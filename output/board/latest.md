@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2026-11-28_2214
+# ATS / LinkedIn board — 7-day view — 2026-11-28_2224
 
-- Updated (PT): 2026-11-28 14:17 PST
-- Snapshot (UTC): 2026-11-28T22:17:31.413186+00:00
+- Updated (PT): 2026-11-28 14:28 PST
+- Snapshot (UTC): 2026-11-28T22:28:36.586119+00:00
 - Last 24 hours: 9
 - Last 3 days: 19
 
@@ -9,15 +9,15 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 ## Run stats
 
-- Source raw: ATS 2971 / Linkedin 4649 / Indeed 195 / Glassdoor 380 (Big Company Official runs separately)
-- Funnel: after dedup 8129 -> after company filter 7641 -> after hard filter 7017 -> after role+seniority prefilter 2344 | dropped 5606
+- Source raw: ATS 2971 / Linkedin 4649 / Indeed 195 / Glassdoor 381 (Big Company Official runs separately)
+- Funnel: after dedup 8130 -> after company filter 7642 -> after hard filter 7018 -> after role+seniority prefilter 2344 | dropped 5607
 - LLM usage: jobs scored 0 / API requests 0 / cache reused 80 (cross-pipeline 3) / rule fallback+overflow 1874 (thin local cards 1182, recency-gated 0, overflow 0, new/changed 0)
 - LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 4 / rescored <24h 0
 - LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
 - New jobs discovered this run: 0
 - Output sizing: Tier A 18 / Tier B 118 / A+B actionable 136 / Shown in latest.md 136 (no hard cap)
 - Recency (kept): <3h 0 / 3-24h 0 / 1-3d 36 / newly-disc 44 / 3-7d 5 / >7d 1869
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3930 of 3931 / Indeed unique 178 of 178
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3931 of 3932 / Indeed unique 178 of 178
 - Linkedin top exact-unique queries: software engineer=1477, ai engineer=1022, backend engineer=528
 - Indeed top exact-unique queries: software engineer=68, platform engineer=68, infrastructure engineer=61, software engineer ii=46, associate software engineer=46
 
@@ -55,7 +55,7 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 82 | cached_llm | syncareer | Wipro | AI Engineer | Louisville, Kentucky, United States | - | 1to3d |  | ai | - | unreviewed | not_dedicated | - | [open](https://careers.wipro.com/job/AI-Engineer/221487-en_US) |
 | 83 | cached_llm | indeed | Capgemini | UI Full stack | New York, NY, US | 2026-11-26 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c468d1aad0254749) |
 | 82 | cached_llm | indeed | Assignar | Forward Deployed Engineer (Denver) | Remote, US | 2026-11-01 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a78c68ce8bb1a420) |
-| 75 | rule_fallback | linkedin | Evlo AI | Backend Engineer | Los Angeles, CA | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-evlo-ai-4495335088) |
+| 79 | metadata_ai_fallback | linkedin | Evlo AI | Backend Engineer | Los Angeles, CA | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-evlo-ai-4495335088) |
 | 75 | rule_fallback | linkedin | Raydar | Software Engineer | Seattle, WA | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-raydar-4495892309) |
 | 75 | rule_fallback | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-11-26 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4495035380) |
 | 78 | cached_llm | indeed | CLERA | Founding AI / Backend Engineer | New York, NY, US | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=1ac51274f6dea349) |

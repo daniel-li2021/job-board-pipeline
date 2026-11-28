@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-11-28 14:14 PST
-- Snapshot (UTC): 2026-11-28T22:14:48.565686+00:00
+- Updated (PT): 2026-11-28 14:24 PST
+- Snapshot (UTC): 2026-11-28T22:24:59.407597+00:00
 - Jobs: 19 (Tier A/B only)
 - Last 24 hours: 9
 - Last 3 days: 19
@@ -24,7 +24,7 @@ The 7-day dump is `latest.md`.
 | B | 82 | syncareer | Wipro | AI Engineer | Louisville, Kentucky, United States | - | 1to3d | - | unreviewed | not_dedicated | [open](https://careers.wipro.com/job/AI-Engineer/221487-en_US) |
 | B | 83 | indeed | Capgemini | UI Full stack | New York, NY, US | 2026-11-26 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c468d1aad0254749) |
 | B | 82 | indeed | Assignar | Forward Deployed Engineer (Denver) | Remote, US | 2026-11-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a78c68ce8bb1a420) |
-| B | 75 | linkedin | Evlo AI | Backend Engineer | Los Angeles, CA | 2026-11-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-evlo-ai-4495335088) |
+| B | 79 | linkedin | Evlo AI | Backend Engineer | Los Angeles, CA | 2026-11-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-evlo-ai-4495335088) |
 | B | 75 | linkedin | Raydar | Software Engineer | Seattle, WA | 2026-11-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-raydar-4495892309) |
 | B | 75 | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-11-26 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4495035380) |
 | B | 78 | indeed | CLERA | Founding AI / Backend Engineer | New York, NY, US | 2026-11-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1ac51274f6dea349) |
