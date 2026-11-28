@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-11-28 08:20 PST
-- Snapshot (UTC): 2026-11-28T16:20:59.153431+00:00
+- Updated (PT): 2026-11-28 14:14 PST
+- Snapshot (UTC): 2026-11-28T22:14:48.565686+00:00
 - Jobs: 19 (Tier A/B only)
 - Last 24 hours: 9
 - Last 3 days: 19
@@ -20,7 +20,7 @@ The 7-day dump is `latest.md`.
 | B | 87 | indeed | EBRIX DIGI PROPERTY | Software Engineer | Los Angeles, CA, US | 2026-11-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=584c6369f872beff) |
 | B | 83 | indeed | GitHub | Software Engineer II | Remote, US | 2026-11-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=753d074ac81b22a9) |
 | B | 80 | linkedin | Oracle | Platform Software Engineer 2 | Kansas City, MO | 2026-11-26 | 1to3d | Oracle | unreviewed | official_gap | [open](https://www.linkedin.com/jobs/view/platform-software-engineer-2-at-oracle-4493478003) |
-| B | 83 | linkedin | Rippling | Software Engineer II, Backend - Platform Team | New York, NY | 2026-11-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-platform-team-at-rippling-4495881952) |
+| B | 80 | linkedin | Rippling | Software Engineer II, Backend - Platform Team | New York, NY | 2026-11-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-platform-team-at-rippling-4495881952) |
 | B | 82 | syncareer | Wipro | AI Engineer | Louisville, Kentucky, United States | - | 1to3d | - | unreviewed | not_dedicated | [open](https://careers.wipro.com/job/AI-Engineer/221487-en_US) |
 | B | 83 | indeed | Capgemini | UI Full stack | New York, NY, US | 2026-11-26 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c468d1aad0254749) |
 | B | 82 | indeed | Assignar | Forward Deployed Engineer (Denver) | Remote, US | 2026-11-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a78c68ce8bb1a420) |

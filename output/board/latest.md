@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2026-11-28_1620
+# ATS / LinkedIn board — 7-day view — 2026-11-28_2214
 
-- Updated (PT): 2026-11-28 08:23 PST
-- Snapshot (UTC): 2026-11-28T16:23:47.946019+00:00
+- Updated (PT): 2026-11-28 14:17 PST
+- Snapshot (UTC): 2026-11-28T22:17:31.413186+00:00
 - Last 24 hours: 9
 - Last 3 days: 19
 
@@ -9,15 +9,15 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 ## Run stats
 
-- Source raw: ATS 2973 / Linkedin 4652 / Indeed 195 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8134 -> after company filter 7645 -> after hard filter 7021 -> after role+seniority prefilter 2346 | dropped 5608
-- LLM usage: jobs scored 15 / API requests 3 / cache reused 65 (cross-pipeline 3) / rule fallback+overflow 1876 (thin local cards 1182, recency-gated 0, overflow 0, new/changed 15)
-- LLM cache causes: new 12 / material JD 3 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 4 / rescored <24h 3
-- LLM cost: model gpt-6-luna / API requests 3 / jobs scored 15 / tokens input 20995 (cached 0) / output 2853 (reasoning 1820) / estimated cost $0.0035
-- New jobs discovered this run: 56
+- Source raw: ATS 2971 / Linkedin 4649 / Indeed 195 / Glassdoor 380 (Big Company Official runs separately)
+- Funnel: after dedup 8129 -> after company filter 7641 -> after hard filter 7017 -> after role+seniority prefilter 2344 | dropped 5606
+- LLM usage: jobs scored 0 / API requests 0 / cache reused 80 (cross-pipeline 3) / rule fallback+overflow 1874 (thin local cards 1182, recency-gated 0, overflow 0, new/changed 0)
+- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 4 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
+- New jobs discovered this run: 0
 - Output sizing: Tier A 18 / Tier B 118 / A+B actionable 136 / Shown in latest.md 136 (no hard cap)
-- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 36 / newly-disc 44 / 3-7d 5 / >7d 1871
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3931 of 3932 / Indeed unique 178 of 178
+- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 36 / newly-disc 44 / 3-7d 5 / >7d 1869
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3930 of 3931 / Indeed unique 178 of 178
 - Linkedin top exact-unique queries: software engineer=1477, ai engineer=1022, backend engineer=528
 - Indeed top exact-unique queries: software engineer=68, platform engineer=68, infrastructure engineer=61, software engineer ii=46, associate software engineer=46
 
@@ -48,18 +48,18 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Verified | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 87 | llm | indeed | EBRIX DIGI PROPERTY | Software Engineer | Los Angeles, CA, US | 2026-11-28 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=584c6369f872beff) |
+| 87 | cached_llm | indeed | EBRIX DIGI PROPERTY | Software Engineer | Los Angeles, CA, US | 2026-11-28 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=584c6369f872beff) |
 | 83 | cached_llm | indeed | GitHub | Software Engineer II | Remote, US | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=753d074ac81b22a9) |
 | 80 | rule_fallback | linkedin | Oracle | Platform Software Engineer 2 | Kansas City, MO | 2026-11-26 | 1to3d | low | swe | Oracle | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/platform-software-engineer-2-at-oracle-4493478003) |
-| 83 | metadata_ai_fallback | linkedin | Rippling | Software Engineer II, Backend - Platform Team | New York, NY | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-platform-team-at-rippling-4495881952) |
+| 80 | rule_fallback | linkedin | Rippling | Software Engineer II, Backend - Platform Team | New York, NY | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-platform-team-at-rippling-4495881952) |
 | 82 | cached_llm | syncareer | Wipro | AI Engineer | Louisville, Kentucky, United States | - | 1to3d |  | ai | - | unreviewed | not_dedicated | - | [open](https://careers.wipro.com/job/AI-Engineer/221487-en_US) |
-| 83 | llm | indeed | Capgemini | UI Full stack | New York, NY, US | 2026-11-26 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c468d1aad0254749) |
+| 83 | cached_llm | indeed | Capgemini | UI Full stack | New York, NY, US | 2026-11-26 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c468d1aad0254749) |
 | 82 | cached_llm | indeed | Assignar | Forward Deployed Engineer (Denver) | Remote, US | 2026-11-01 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a78c68ce8bb1a420) |
 | 75 | rule_fallback | linkedin | Evlo AI | Backend Engineer | Los Angeles, CA | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-evlo-ai-4495335088) |
 | 75 | rule_fallback | linkedin | Raydar | Software Engineer | Seattle, WA | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-raydar-4495892309) |
 | 75 | rule_fallback | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-11-26 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4495035380) |
 | 78 | cached_llm | indeed | CLERA | Founding AI / Backend Engineer | New York, NY, US | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=1ac51274f6dea349) |
-| 76 | llm | indeed | Innovative Livestock Services Inc | Data Engineer | Great Bend, KS, US | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c21089d9db20ebcf) |
+| 76 | cached_llm | indeed | Innovative Livestock Services Inc | Data Engineer | Great Bend, KS, US | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c21089d9db20ebcf) |
 | 76 | cached_llm | indeed | Deep Space Robots | Developer | Richardson, TX, US | 2026-11-27 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=f3021de1827e87da) |
 | 92 | cached_llm | linkedin | University of Utah | Web Developers, Full Stack I | Salt Lake City, UT | 2026-11-20 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/web-developers-full-stack-i-at-university-of-utah-4492857144) |
 | 93 | rule_fallback | linkedin | Jefferies | Associate, Software Developer - Fixed Income Technology (NY Repo) | New York, NY | 2026-09-23 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/associate-software-developer-fixed-income-technology-ny-repo-at-jefferies-4456899712) |
