@@ -298,7 +298,7 @@
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-11-28T07:18:28.597735+00:00"
+    "jd_recovery_at": "2026-11-28T22:14:06.395400+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -12491,7 +12491,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-11-26T23:07:10.093599+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_round_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4469762253",
@@ -18096,12 +18097,12 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "caa8d47cc407c6d3ba74",
-          "attempted_at": "2026-11-28T07:18:03.428095+00:00",
+          "attempted_at": "2026-11-28T22:14:06.395400+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-11-28T07:18:28.597735+00:00",
+      "official_search_attempted_at": "2026-11-28T22:14:06.395400+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -18111,9 +18112,10 @@
       "linkedin_detail_triage_hash": "121b1b5ec4b7457c9e6c",
       "linkedin_detail_deferred_at": "2026-11-28T07:18:03.428095+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-28T07:18:03.428095+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4481676872",
@@ -29050,7 +29052,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-11-26T20:00:21.925858+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_round_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4465568519",
@@ -42875,7 +42878,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-11-26T20:00:21.925858+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_round_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4470975760",
@@ -51609,12 +51613,12 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "dee9e5360a5c915fa56e",
-          "attempted_at": "2026-11-28T07:18:03.428095+00:00",
+          "attempted_at": "2026-11-28T22:14:06.395400+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-11-28T07:18:28.597735+00:00",
+      "official_search_attempted_at": "2026-11-28T22:14:06.395400+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -51624,9 +51628,10 @@
       "linkedin_detail_triage_hash": "8c4a7a63da112b93a9ee",
       "linkedin_detail_deferred_at": "2026-11-28T07:18:03.428095+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-28T07:18:03.428095+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4469948238",
@@ -88779,7 +88784,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-11-26T23:07:10.093599+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_round_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4448467952",
@@ -99278,12 +99284,12 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "763a11d595097c82dc9e",
-          "attempted_at": "2026-11-28T07:18:03.428095+00:00",
+          "attempted_at": "2026-11-28T22:14:06.395400+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-11-28T07:18:28.597735+00:00",
+      "official_search_attempted_at": "2026-11-28T22:14:06.395400+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -99293,9 +99299,10 @@
       "linkedin_detail_triage_hash": "269aa31a4a7388cb3477",
       "linkedin_detail_deferred_at": "2026-11-28T07:18:03.428095+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-28T07:18:03.428095+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4469976425",
@@ -102458,12 +102465,12 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "d7a250443ef5d605e521",
-          "attempted_at": "2026-11-28T07:18:03.428095+00:00",
+          "attempted_at": "2026-11-28T22:14:06.395400+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-11-28T07:18:28.597735+00:00",
+      "official_search_attempted_at": "2026-11-28T22:14:06.395400+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -102473,9 +102480,10 @@
       "linkedin_detail_triage_hash": "42abb64398cb3690c27f",
       "linkedin_detail_deferred_at": "2026-11-28T07:18:03.428095+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-28T07:18:03.428095+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4471443941",
