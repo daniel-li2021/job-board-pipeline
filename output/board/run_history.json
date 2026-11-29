@@ -2,6 +2,409 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-11-29T01:21:27.899868+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 13,
+      "cache_reused": 61,
+      "peer_reused": 3,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 13,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 12,
+        "material_jd_change": 1
+      },
+      "rescored_within_24h": 1,
+      "fallback_count": 0,
+      "rule_count": 1874,
+      "requests": 2,
+      "input_tokens": 11929,
+      "cached_input_tokens": 0,
+      "output_tokens": 2382,
+      "reasoning_tokens": 1291,
+      "estimated_usd": 0.002384,
+      "latency_seconds": 15.677,
+      "latency_measured": true,
+      "effective_rpm": 7.65,
+      "effective_tpm": 54771.96,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 2,
+      "primary_batches_total": 2,
+      "batches_attempted": 2,
+      "batches_succeeded": 2,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 13,
+      "funnel": {
+        "after_dedup": 8105,
+        "after_company": 7624,
+        "after_hard_filter": 6999,
+        "after_prefilter": 2338,
+        "official_duplicates_suppressed": 390,
+        "retry_only_carried": 0,
+        "dropped": 5589
+      },
+      "output": {
+        "tier_a": 16,
+        "tier_b": 116,
+        "ab_before_cap": 132,
+        "shown": 132,
+        "new_jobs": 40,
+        "new_jobs_added": 2,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 1,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 39,
+            "added": 2
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3513,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 15,
+          "identity_needed": 11,
+          "http_requests": 11,
+          "identities_resolved": 9,
+          "jds_resolved": 2,
+          "direct_http_resolved": 2,
+          "remaining_no_jd": 3513,
+          "failure_reasons": {
+            "linkedin_rate_limited": 4
+          }
+        },
+        "remaining_no_jd": 3472,
+        "failure_reasons": {
+          "no_enrichment_path": 2867,
+          "linkedin_rate_limited": 168,
+          "linkedin_http_429": 6,
+          "official_detail_deferred": 50,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-439b2abdee7cc7c3",
+              "company": "CLERA",
+              "title": "Automation Engineer, Dealership Integrations (Software Engineer)"
+            },
+            {
+              "key": "id::indeed::in-03b66fe9261017ec",
+              "company": "CLERA",
+              "title": "Product Engineer, Consumer Products"
+            },
+            {
+              "key": "id::indeed::in-a89da80bf21e509c",
+              "company": "CLERA",
+              "title": "Software Engineer, Video Pipeline"
+            },
+            {
+              "key": "id::indeed::in-8d11776966ff2d25",
+              "company": "CLERA",
+              "title": "Founding Forward Deployed Engineer"
+            },
+            {
+              "key": "id::indeed::in-b68e6db3bd9d4dcd",
+              "company": "The Bud Grower",
+              "title": "Freelance E-Commerce Developer – Front-End & Back-End"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 6.356,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 5,
+            "input_tokens": 4077,
+            "cached_input_tokens": 0,
+            "output_tokens": 978,
+            "reasoning_tokens": 624,
+            "estimated_usd": 0.000897
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-439b2abdee7cc7c3",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production backend reliability",
+                "Retries and failure handling"
+              ],
+              "main_gaps": [
+                "Desktop automation integrations",
+                "Direct user workflow discovery"
+              ]
+            },
+            {
+              "key": "id::indeed::in-03b66fe9261017ec",
+              "match_score": 54.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "TypeScript React Node.js",
+                "Production full-stack applications"
+              ],
+              "main_gaps": [
+                "Three years consumer product shipping",
+                "Payments and subscriptions"
+              ]
+            },
+            {
+              "key": "id::indeed::in-a89da80bf21e509c",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production backend systems",
+                "Monitoring and resilient processing"
+              ],
+              "main_gaps": [
+                "Video ingestion and processing"
+              ]
+            },
+            {
+              "key": "id::indeed::in-8d11776966ff2d25",
+              "match_score": 57.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production software delivery",
+                "Practical integrations and APIs"
+              ],
+              "main_gaps": [
+                "Three years production experience",
+                "Direct end-user solution delivery"
+              ]
+            },
+            {
+              "key": "id::indeed::in-b68e6db3bd9d4dcd",
+              "match_score": 36.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack development experience",
+                "Frontend and backend skills"
+              ],
+              "main_gaps": [
+                "WordPress WooCommerce Elementor",
+                "E-commerce conversion optimization"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-7c94a0b63e501efc",
+              "company": "CLERA",
+              "title": "Platform Engineer, Kubernetes"
+            },
+            {
+              "key": "id::indeed::in-62a92aabb378cc81",
+              "company": "",
+              "title": "Founding Engineer, AI Platform"
+            },
+            {
+              "key": "id::indeed::in-9023387dba26299c",
+              "company": "CLERA",
+              "title": "Founding Backend Engineer"
+            },
+            {
+              "key": "id::indeed::in-3d3337689912c1ba",
+              "company": "CLERA",
+              "title": "Founding Engineer, Infrastructure"
+            },
+            {
+              "key": "id::indeed::in-519955f3eeef893f",
+              "company": "CLERA",
+              "title": "Machine Learning Engineer (Mid-Level)"
+            },
+            {
+              "key": "id::indeed::in-cce67b45c91d22d4",
+              "company": "MemComputing, Inc.",
+              "title": "Machine Learning/AI Engineer"
+            },
+            {
+              "key": "id::indeed::in-2222bc0c513cd6b9",
+              "company": "Iconic Results",
+              "title": "Software Developer – Internal Tools & IT Support"
+            },
+            {
+              "key": "id::indeed::in-00b0995b5bff6816",
+              "company": "Thoro",
+              "title": "Motion & Controls Autonomy Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 9.321,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 8,
+            "input_tokens": 7852,
+            "cached_input_tokens": 0,
+            "output_tokens": 1404,
+            "reasoning_tokens": 667,
+            "estimated_usd": 0.001487
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-7c94a0b63e501efc",
+              "match_score": 43.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Kubernetes and Terraform familiarity",
+                "Production cloud deployments"
+              ],
+              "main_gaps": [
+                "Go Kubernetes operators",
+                "Production multi-cluster operations"
+              ]
+            },
+            {
+              "key": "id::indeed::in-62a92aabb378cc81",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Shipped production LLM agent",
+                "LLM evaluation harnesses"
+              ],
+              "main_gaps": [
+                "Production on-call ownership",
+                "Queues and background jobs"
+              ]
+            },
+            {
+              "key": "id::indeed::in-9023387dba26299c",
+              "match_score": 53.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Async backend services",
+                "Retries and reliability"
+              ],
+              "main_gaps": [
+                "Four years production experience",
+                "Messaging systems at scale"
+              ]
+            },
+            {
+              "key": "id::indeed::in-3d3337689912c1ba",
+              "match_score": 42.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud infrastructure exposure",
+                "Production observability"
+              ],
+              "main_gaps": [
+                "Production Kubernetes ownership",
+                "Three years startup experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-519955f3eeef893f",
+              "match_score": 64.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "ML model evaluation",
+                "Python and PyTorch"
+              ],
+              "main_gaps": [
+                "Production ML pipeline ownership",
+                "Production model monitoring"
+              ]
+            },
+            {
+              "key": "id::indeed::in-cce67b45c91d22d4",
+              "match_score": 56.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "PyTorch fine-tuning",
+                "LLM training and evaluation"
+              ],
+              "main_gaps": [
+                "GPU profiling and kernel development",
+                "Independent GPU model training"
+              ]
+            },
+            {
+              "key": "id::indeed::in-2222bc0c513cd6b9",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack software development",
+                "JavaScript and SQL"
+              ],
+              "main_gaps": [
+                "Employee IT support experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-00b0995b5bff6816",
+              "match_score": 24.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and C++ experience",
+                "Systematic software testing"
+              ],
+              "main_gaps": [
+                "Robot control theory",
+                "Physical vehicle controller experience"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-11-28T22:24:59.407597+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -18721,110 +19124,6 @@
         "official_duplicates_suppressed": 386,
         "retry_only_carried": 0,
         "dropped": 5842
-      },
-      "output": {
-        "tier_a": 21,
-        "tier_b": 131,
-        "ab_before_cap": 152,
-        "shown": 152,
-        "new_jobs": 0,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3487,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 33,
-          "identity_needed": 33,
-          "http_requests": 33,
-          "identities_resolved": 26,
-          "jds_resolved": 8,
-          "direct_http_resolved": 8,
-          "remaining_no_jd": 3487,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3446,
-        "failure_reasons": {
-          "no_enrichment_path": 2848,
-          "linkedin_rate_limited": 164,
-          "linkedin_http_429": 6,
-          "official_detail_deferred": 48,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 378
-        }
-      },
-      "comparison": {},
-      "batches": []
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-11-24T09:59:28.843069+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 207,
-      "peer_reused": 1,
-      "same_content_reused": 5,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1858,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8483,
-        "after_company": 7987,
-        "after_hard_filter": 7366,
-        "after_prefilter": 2451,
-        "official_duplicates_suppressed": 386,
-        "retry_only_carried": 0,
-        "dropped": 5843
       },
       "output": {
         "tier_a": 21,
