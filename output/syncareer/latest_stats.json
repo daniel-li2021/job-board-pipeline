@@ -1,30 +1,30 @@
 {
-  "run_at": "2026-11-28T15:52:20.802494+00:00",
-  "elapsed_seconds": 67.299,
-  "remote_elapsed_seconds": 38.042,
+  "run_at": "2026-11-29T00:52:02.947948+00:00",
+  "elapsed_seconds": 50.613,
+  "remote_elapsed_seconds": 32.723,
   "funnel": {
-    "scoring_candidates": 60
+    "scoring_candidates": 45
   },
   "llm": {
-    "reused": 54,
-    "llm": 9,
-    "new_or_changed": 12,
-    "rule": 3,
-    "sent": 10,
+    "reused": 41,
+    "llm": 5,
+    "new_or_changed": 5,
+    "rule": 1,
+    "sent": 5,
     "api_requests": 2,
-    "recency_skipped": 2,
+    "recency_skipped": 0,
     "overflow": 0,
-    "peer_reused": 6,
-    "thin_source_rule": 0,
-    "retryable_fallbacks": 1,
+    "peer_reused": 1,
+    "thin_source_rule": 1,
+    "retryable_fallbacks": 0,
     "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
     "non_material_change_reused": 0,
     "same_content_reused": 0,
     "rescored_within_24h": 1,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 8,
-      "prior_rule_result_now_eligible_for_llm": 4
+      "genuinely_new_job": 4,
+      "prior_rule_result_now_eligible_for_llm": 1
     },
     "batch_size": 10,
     "primary_batches_total": 2,
@@ -37,8 +37,8 @@
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 21.603,
-    "json_results": 10,
+    "latency_seconds": 12.65,
+    "json_results": 5,
     "batches": [
       {
         "batch": 1,
@@ -46,14 +46,19 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://www.tesla.com/careers/search/job/291179",
-            "company": "Tesla",
-            "title": "IT Manufacturing Support Technician, Infrastructure Engineering"
+            "key": "url::https://brinks-careers.com/en/job/software-engineer/lenexa-ks/R83163",
+            "company": "Brink's, Incorporated",
+            "title": "Software Engineer"
           },
           {
-            "key": "url::https://www.experis.com/en/job/410249/platform-administrator",
-            "company": "Experis",
-            "title": "Platform Administrator"
+            "key": "url::https://careers.acuityinc.com/job/Boulder-Software-Engineer-Applied-Research-&-Technology-CO-80301/1444830000",
+            "company": "Acuity Brands Lighting",
+            "title": "Software Engineer - Applied Research & Technology"
+          },
+          {
+            "key": "url::https://brinks-careers.com/en/job/software-engineer/lenexa-ks/R82932",
+            "company": "Brink's, Incorporated",
+            "title": "Software Engineer"
           },
           {
             "key": "url::https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Corporate/LOA-Analyst---Policy--Program-and-Platform-Administration_R276681?jobFamilyGroup=ff9b973fe5191022b20f1e7c801a0000&jobFamilyGroup=b014cc62fe6601e773d7027cc9289027&jobFamilyGroup=b014cc62fe66019a776de67bc9288a27&jobFamilyGroup=ff9b973fe5191022b20f1fb21b210000&jobFamilyGroup=b014cc62fe66014bee64397cc9289c27&jobFamilyGroup=ff9b973fe5191022b20f1add172d0000&jobFamilyGroup=b014cc62fe66014c40e2507cc928a027&jobFamilyGroup=ff9b973fe5191022b20f20e783bb0000&jobFamilyGroup=b014cc62fe660159730c9e7cc928b627&jobFamilyGroup=b014cc62fe6601ae29f9967cc928b427&jobFamilyGroup=b014cc62fe66017574ad8f7cc928b227&jobFamilyGroup=b014cc62fe66019f8dbb7b7cc928ac27&jobFamilyGroup=ff9b973fe5191022b20f2182197d0000&jobFamilyGroup=ff9b973fe5191022b20f1de1b0de0000&jobFamilyGroup=ff9b973fe5191022b20f1d47038f0000&jobFamilyGroup=ff9b973fe5191022b20f1cac58a60000&jobFamilyGroup=b014cc62fe6601f56e45857cc928ae27&jobFamilyGroup=b014cc62fe66015d04d5227cc9289a27&jobFamilyGroup=b014cc62fe66017bab291d7cc9289827&jobFamilyGroup=b014cc62fe660144aa0ce17cc928c227&jobFamilyGroup=ff9b973fe5191022b20f1b76d1af0001",
@@ -65,58 +70,67 @@
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 9.093,
+        "latency_seconds": 9.042,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 3,
-          "input_tokens": 4348,
+          "jobs_scored": 4,
+          "input_tokens": 5723,
           "cached_input_tokens": 1851,
-          "output_tokens": 1150,
-          "reasoning_tokens": 458,
-          "estimated_usd": 0.000843
+          "output_tokens": 1351,
+          "reasoning_tokens": 579,
+          "estimated_usd": 0.001081
         },
         "decisions": [
           {
-            "key": "url::https://www.tesla.com/careers/search/job/291179",
-            "match_score": 34.0,
+            "key": "url::https://brinks-careers.com/en/job/software-engineer/lenexa-ks/R83163",
+            "match_score": 77.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "production software delivery",
+              "testing and release workflows"
+            ],
+            "main_gaps": [
+              "2+ years experience"
+            ]
+          },
+          {
+            "key": "url::https://careers.acuityinc.com/job/Boulder-Software-Engineer-Applied-Research-&-Technology-CO-80301/1444830000",
+            "match_score": 58.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python API development",
+              "production microservices"
+            ],
+            "main_gaps": [
+              "edge ML deployment",
+              "computer vision/AV integration"
+            ]
+          },
+          {
+            "key": "url::https://brinks-careers.com/en/job/software-engineer/lenexa-ks/R82932",
+            "match_score": 77.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "production software delivery",
+              "testing and release workflows"
+            ],
+            "main_gaps": [
+              "2+ years experience"
+            ]
+          },
+          {
+            "key": "url::https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Corporate/LOA-Analyst---Policy--Program-and-Platform-Administration_R276681?jobFamilyGroup=ff9b973fe5191022b20f1e7c801a0000&jobFamilyGroup=b014cc62fe6601e773d7027cc9289027&jobFamilyGroup=b014cc62fe66019a776de67bc9288a27&jobFamilyGroup=ff9b973fe5191022b20f1fb21b210000&jobFamilyGroup=b014cc62fe66014bee64397cc9289c27&jobFamilyGroup=ff9b973fe5191022b20f1add172d0000&jobFamilyGroup=b014cc62fe66014c40e2507cc928a027&jobFamilyGroup=ff9b973fe5191022b20f20e783bb0000&jobFamilyGroup=b014cc62fe660159730c9e7cc928b627&jobFamilyGroup=b014cc62fe6601ae29f9967cc928b427&jobFamilyGroup=b014cc62fe66017574ad8f7cc928b227&jobFamilyGroup=b014cc62fe66019f8dbb7b7cc928ac27&jobFamilyGroup=ff9b973fe5191022b20f2182197d0000&jobFamilyGroup=ff9b973fe5191022b20f1de1b0de0000&jobFamilyGroup=ff9b973fe5191022b20f1d47038f0000&jobFamilyGroup=ff9b973fe5191022b20f1cac58a60000&jobFamilyGroup=b014cc62fe6601f56e45857cc928ae27&jobFamilyGroup=b014cc62fe66015d04d5227cc9289a27&jobFamilyGroup=b014cc62fe66017bab291d7cc9289827&jobFamilyGroup=b014cc62fe660144aa0ce17cc928c227&jobFamilyGroup=ff9b973fe5191022b20f1b76d1af0001",
+            "match_score": 5.0,
             "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production troubleshooting",
-              "Linux/DevOps exposure"
-            ],
+            "top_match_reasons": [],
             "main_gaps": [
-              "Desktop support experience",
-              "Hardware troubleshooting"
-            ]
-          },
-          {
-            "key": "url::https://www.experis.com/en/job/410249/platform-administrator",
-            "match_score": 42.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Platform reliability",
-              "Workflow implementation"
-            ],
-            "main_gaps": [
-              "Sprinklr administration",
-              "Platform governance and analytics"
-            ]
-          },
-          {
-            "key": "url::https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Corporate/LOA-Analyst---Policy--Program-and-Platform-Administration_R276681?jobFamilyGroup=ff9b973fe5191022b20f1e7c801a0000&jobFamilyGroup=b014cc62fe6601e773d7027cc9289027&jobFamilyGroup=b014cc62fe66019a776de67bc9288a27&jobFamilyGroup=ff9b973fe5191022b20f1fb21b210000&jobFamilyGroup=b014cc62fe66014bee64397cc9289c27&jobFamilyGroup=ff9b973fe5191022b20f1add172d0000&jobFamilyGroup=b014cc62fe66014c40e2507cc928a027&jobFamilyGroup=ff9b973fe5191022b20f20e783bb0000&jobFamilyGroup=ff9b973fe5191022b20f159730c9e7cc928b627&jobFamilyGroup=b014cc62fe6601ae29f9967cc928b427&jobFamilyGroup=b014cc62fe66017574ad8f7cc928b227&jobFamilyGroup=b014cc62fe66019f8dbb7b7cc928ac27&jobFamilyGroup=ff9b973fe5191022b20f2182197d0000&jobFamilyGroup=ff9b973fe5191022b20f1de1b0de0000&jobFamilyGroup=ff9b973fe5191022b20f1d47038f0000&jobFamilyGroup=ff9b973fe5191022b20f1cac58a60000&jobFamilyGroup=b014cc62fe6601f56e45857cc928ae27&jobFamilyGroup=b014cc62fe66015d04d5227cc9289a27&jobFamilyGroup=b014cc62fe66017bab291d7cc9289827&jobFamilyGroup=b014cc62fe660144aa0ce17cc928c227&jobFamilyGroup=ff9b973fe5191022b20f1b76d1af0001",
-            "match_score": 12.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Data reporting",
-              "Confidential recordkeeping"
-            ],
-            "main_gaps": [
-              "Leave administration",
-              "FMLA/ADA knowledge"
+              "leave law administration",
+              "HR case management"
             ]
           }
         ]
@@ -127,146 +141,35 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "company": "Kforce",
-            "title": "Software Engineer - AI-Assisted Development"
-          },
-          {
-            "key": "url::https://www.tesla.com/careers/search/job/291190",
-            "company": "Tesla",
-            "title": "Software Engineer, Generative SI Platform Engineering"
-          },
-          {
-            "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=147046",
-            "company": "IBM",
-            "title": "Quality Engineer-Full Stack"
-          },
-          {
-            "key": "url::https://group1.applicantpro.com/jobs/4289239",
-            "company": "Group One Trading",
-            "title": "AI Platform Engineer"
-          },
-          {
-            "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=147075",
-            "company": "IBM",
-            "title": "Infrastructure Specialist-Platform Engineering Services"
-          },
-          {
-            "key": "url::https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540?Country=bc33aa3152ec42d4995f4791a106ed09&Country=29247e57dbaf46fb855b224e03170bc7&Country=d903bb3fedad45039383f6de334ad4db&Country=a30a87ed25634629aa6c3958aa2b91ea",
-            "company": "Brambles",
-            "title": "Software Developer – Applications"
-          },
-          {
-            "key": "url::https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Enablement-Forward-Deployed-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1445030400",
-            "company": "Teradyne",
-            "title": "AI Enablement Forward Deployed Engineer (Teradyne, North Reading, MA)"
+            "key": "url::https://www.github.careers/careers-home/jobs/7070?lang=en-us",
+            "company": "GitHub",
+            "title": "Software Engineer II"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 12.51,
+        "latency_seconds": 3.608,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 7,
-          "input_tokens": 8865,
+          "jobs_scored": 1,
+          "input_tokens": 3997,
           "cached_input_tokens": 2724,
-          "output_tokens": 1931,
-          "reasoning_tokens": 1151,
-          "estimated_usd": 0.001607
+          "output_tokens": 318,
+          "reasoning_tokens": 238,
+          "estimated_usd": 0.000314
         },
         "decisions": [
           {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "match_score": 74.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Node.js and Python development",
-              "REST APIs and CI/CD"
-            ],
-            "main_gaps": [
-              "Microsoft Azure experience",
-              "AI coding tool experience"
-            ]
-          },
-          {
-            "key": "url::https://www.tesla.com/careers/search/job/291190",
-            "match_score": 64.0,
+            "key": "url::https://www.github.careers/careers-home/jobs/7070?lang=en-us",
+            "match_score": 84.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Agent and retrieval systems",
-              "Distributed systems experience"
-            ],
-            "main_gaps": [
-              "Golang expertise",
-              "Infrastructure management at scale"
-            ]
-          },
-          {
-            "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=147046",
-            "match_score": 65.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Automated testing experience",
-              "Full-stack application development"
-            ],
-            "main_gaps": [
-              "Test automation frameworks",
-              "Automation tooling experience"
-            ]
-          },
-          {
-            "key": "url::https://group1.applicantpro.com/jobs/4289239",
-            "match_score": 57.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production agent systems",
-              "Evaluation and observability"
-            ],
-            "main_gaps": [
-              "Secure agent execution environments",
-              "Shared platform architecture"
-            ]
-          },
-          {
-            "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=147075",
-            "match_score": 48.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Cloud deployment experience",
-              "Production troubleshooting"
-            ],
-            "main_gaps": [
-              "Infrastructure incident management",
-              "Risk assessment and mitigation"
-            ]
-          },
-          {
-            "key": "url::https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540?Country=bc33aa3152ec42d4995f4791a106ed09&Country=29247e57dbaf46fb855b224e03170bc7&Country=d903bb3fedad45039383f6de334ad4db&Country=a30a87ed25634629aa6c3958aa2b91ea",
-            "match_score": 91.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python and Spark pipelines",
-              "Cloud microservices and data processing"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Enablement-Forward-Deployed-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1445030400",
-            "match_score": 86.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Hands-on AI integrations",
-              "Testing, evaluation, and deployment"
+              "MCP agent infrastructure",
+              "Production APIs and CI/CD"
             ],
             "main_gaps": []
           }
@@ -274,23 +177,23 @@
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 9,
-    "input_tokens": 13213,
+    "jobs_scored": 5,
+    "input_tokens": 9720,
     "cached_input_tokens": 4575,
-    "output_tokens": 3081,
-    "reasoning_tokens": 1609,
-    "estimated_usd": 0.00245,
+    "output_tokens": 1669,
+    "reasoning_tokens": 817,
+    "estimated_usd": 0.001395,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 9
+    "scored": 5
   },
   "output": {
-    "tier_a": 5,
-    "tier_b": 0,
-    "tier_c": 55,
+    "tier_a": 3,
+    "tier_b": 2,
+    "tier_c": 40,
     "shown": 5,
-    "new_jobs": 15,
-    "new_jobs_added": 2
+    "new_jobs": 5,
+    "new_jobs_added": 1
   },
   "screen_method": "cache+llm",
   "failures": {
@@ -301,15 +204,15 @@
       "query": "Software",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 5,
+      "pages_fetched": 4,
       "stop_reason": "empty_page",
-      "raw_jobs": 49,
-      "unique_jobs": 49,
-      "unique_contribution": 49,
-      "first_pass_survivors": 36,
-      "original_postings_resolved": 13,
-      "jds_resolved": 11,
-      "elapsed_seconds": 2.512
+      "raw_jobs": 31,
+      "unique_jobs": 31,
+      "unique_contribution": 31,
+      "first_pass_survivors": 25,
+      "original_postings_resolved": 7,
+      "jds_resolved": 5,
+      "elapsed_seconds": 2.068
     },
     {
       "query": "Full Stack",
@@ -317,27 +220,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 5,
-      "unique_jobs": 5,
-      "unique_contribution": 3,
-      "first_pass_survivors": 5,
-      "original_postings_resolved": 2,
-      "jds_resolved": 2,
-      "elapsed_seconds": 0.629
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 2,
+      "first_pass_survivors": 2,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.652
     },
     {
       "query": "AI",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 4,
+      "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 37,
-      "unique_jobs": 37,
-      "unique_contribution": 36,
-      "first_pass_survivors": 17,
+      "raw_jobs": 26,
+      "unique_jobs": 26,
+      "unique_contribution": 26,
+      "first_pass_survivors": 10,
       "original_postings_resolved": 4,
       "jds_resolved": 3,
-      "elapsed_seconds": 2.472
+      "elapsed_seconds": 2.022
     },
     {
       "query": "Machine Learning",
@@ -345,27 +248,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 4,
-      "unique_jobs": 4,
-      "unique_contribution": 2,
-      "first_pass_survivors": 3,
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 1,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.604
+      "elapsed_seconds": 0.734
     },
     {
       "query": "Infrastructure",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 16,
-      "unique_jobs": 16,
-      "unique_contribution": 13,
-      "first_pass_survivors": 14,
-      "original_postings_resolved": 4,
+      "raw_jobs": 13,
+      "unique_jobs": 13,
+      "unique_contribution": 10,
+      "first_pass_survivors": 12,
+      "original_postings_resolved": 3,
       "jds_resolved": 1,
-      "elapsed_seconds": 1.102
+      "elapsed_seconds": 0.626
     },
     {
       "query": "Forward Deployed",
@@ -379,7 +282,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.914
+      "elapsed_seconds": 0.608
     },
     {
       "query": "DevOps",
@@ -387,13 +290,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 3,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 2,
       "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.598
+      "elapsed_seconds": 1.561
     },
     {
       "query": "Backend",
@@ -401,13 +304,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 2,
-      "unique_jobs": 2,
+      "raw_jobs": 1,
+      "unique_jobs": 1,
       "unique_contribution": 1,
-      "first_pass_survivors": 2,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.63
+      "first_pass_survivors": 1,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.633
     },
     {
       "query": "Platform",
@@ -415,13 +318,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 10,
-      "unique_jobs": 10,
-      "unique_contribution": 6,
-      "first_pass_survivors": 9,
+      "raw_jobs": 7,
+      "unique_jobs": 7,
+      "unique_contribution": 4,
+      "first_pass_survivors": 7,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.611
+      "elapsed_seconds": 0.618
     },
     {
       "query": "New Grad",
@@ -429,13 +332,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 2,
-      "unique_jobs": 2,
-      "unique_contribution": 2,
+      "raw_jobs": 1,
+      "unique_jobs": 1,
+      "unique_contribution": 1,
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.596
+      "elapsed_seconds": 0.61
     },
     {
       "query": "LLM",
@@ -449,7 +352,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.608
+      "elapsed_seconds": 0.655
     },
     {
       "query": "Data Engineer",
@@ -457,13 +360,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 5,
-      "unique_jobs": 5,
+      "raw_jobs": 4,
+      "unique_jobs": 4,
       "unique_contribution": 4,
       "first_pass_survivors": 4,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.613
+      "elapsed_seconds": 0.654
     },
     {
       "query": "Site Reliability",
@@ -471,20 +374,20 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 2,
-      "unique_jobs": 2,
+      "raw_jobs": 1,
+      "unique_jobs": 1,
       "unique_contribution": 0,
-      "first_pass_survivors": 2,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.603
+      "elapsed_seconds": 1.544
     }
   ],
   "enrichment": {
-    "needed": 8,
-    "detail_api_resolved": 85,
+    "needed": 6,
+    "detail_api_resolved": 59,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 8
+    "remaining_no_jd": 6
   }
 }
