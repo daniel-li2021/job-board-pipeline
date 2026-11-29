@@ -1,31 +1,32 @@
-# ATS / LinkedIn board — 7-day view — 2026-11-29_1620
+# ATS / LinkedIn board — 7-day view — 2026-11-29_2107
 
-- Updated (PT): 2026-11-29 08:23 PST
-- Snapshot (UTC): 2026-11-29T16:23:30.235917+00:00
-- Last 24 hours: 2
+- Updated (PT): 2026-11-29 13:09 PST
+- Snapshot (UTC): 2026-11-29T21:09:45.547614+00:00
+- Last 24 hours: 5
 - Last 3 days: 14
 
 If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) instead of this file.
 
 ## Run stats
 
-- Source raw: ATS 2984 / Linkedin 4649 / Indeed 118 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8066 -> after company filter 7593 -> after hard filter 6969 -> after role+seniority prefilter 2329 | dropped 5561
-- LLM usage: jobs scored 9 / API requests 2 / cache reused 52 (cross-pipeline 3) / rule fallback+overflow 1878 (thin local cards 1182, recency-gated 0, overflow 0, new/changed 9)
-- LLM cache causes: new 9 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 4 / rescored <24h 0
-- LLM cost: model gpt-6-luna / API requests 2 / jobs scored 9 / tokens input 12546 (cached 0) / output 1619 (reasoning 1002) / estimated cost $0.0021
-- New jobs discovered this run: 28
-- Output sizing: Tier A 15 / Tier B 115 / A+B actionable 130 / Shown in latest.md 130 (no hard cap)
-- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 38 / newly-disc 21 / 3-7d 10 / >7d 1870
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3931 of 3932 / Indeed unique 113 of 113
-- Linkedin top exact-unique queries: software engineer=1477, ai engineer=1022, backend engineer=528
+- Source raw: ATS 2978 / Linkedin 4654 / Indeed 118 / Glassdoor 380 (Big Company Official runs separately)
+- Funnel: after dedup 8064 -> after company filter 7592 -> after hard filter 6967 -> after role+seniority prefilter 2333 | dropped 5556
+- LLM usage: jobs scored 2 / API requests 1 / cache reused 61 (cross-pipeline 3) / rule fallback+overflow 1880 (thin local cards 1186, recency-gated 0, overflow 0, new/changed 2)
+- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 2 / non-material reused 0 / same-content reused 3 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 1 / jobs scored 2 / tokens input 2490 (cached 0) / output 578 (reasoning 439) / estimated cost $0.0005
+- New jobs discovered this run: 6
+- Output sizing: Tier A 16 / Tier B 114 / A+B actionable 130 / Shown in latest.md 130 (no hard cap)
+- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 36 / newly-disc 25 / 3-7d 12 / >7d 1870
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3935 of 3936 / Indeed unique 113 of 113
+- Linkedin top exact-unique queries: software engineer=1477, ai engineer=1028, backend engineer=528
 - Indeed top exact-unique queries: software engineer=78, platform engineer=35, software engineer ii=26, associate software engineer=26, new grad software engineer=26
 
-## Tier A - apply now / referral (15)
+## Tier A - apply now / referral (16)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Verified | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 92 | cached_llm | linkedin | Cisco | Software Engineer | Durham, NC | 2026-11-26 | 1to3d | low | swe | - | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-cisco-4495278676) |
+| 93 | metadata_ai_fallback | linkedin | Thales | AI Engineer - Graduate | Orlando, FL | 2026-11-29 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/ai-engineer-graduate-at-thales-4479222074) |
 | 87 | cached_llm | indeed | EBRIX DIGI PROPERTY | Software Engineer | Los Angeles, CA, US | 2026-11-28 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=584c6369f872beff) |
 | 88 | rule_fallback | linkedin | Archer | Software Engineer I-Java/Springboot/SQL (Commercial & Investment Bank  | Newark, DE | 2026-11-27 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-i-java-springboot-sql-commercial-investment-bank-post-trade-technology-at-archer-4495085178) |
 | 93 | rule_fallback | linkedin | Zappos | Data Engineer I, Zappos Analytics | New York, NY | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/data-engineer-i-zappos-analytics-at-zappos-4468526196) |
@@ -41,17 +42,16 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 93 | rule_fallback | linkedin | Kareer Basycs | Junior Python Developer | United States | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/junior-python-developer-at-kareer-basycs-4468572925) |
 | 93 | rule_fallback | linkedin | IBM | Entry Level Software Developer-Tucson-AZ | Tucson, AZ | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/entry-level-software-developer-tucson-az-at-ibm-4468180871) |
 
-## Tier B - worth applying (115)
+## Tier B - worth applying (114)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Verified | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 83 | cached_llm | indeed | GitHub | Software Engineer II | Remote, US | 2026-11-27 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=753d074ac81b22a9) |
-| 80 | rule_fallback | linkedin | Oracle | Platform Software Engineer 2 | Kansas City, MO | 2026-11-26 | 1to3d | low | swe | Oracle | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/platform-software-engineer-2-at-oracle-4493478003) |
 | 80 | rule_fallback | linkedin | Rippling | Software Engineer II, Backend - Platform Team | New York, NY | 2026-11-27 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-platform-team-at-rippling-4495881952) |
 | 82 | cached_llm | indeed | CLERA | Software Engineer, Video Pipeline | San Francisco, CA, US | 2026-11-28 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a89da80bf21e509c) |
-| 75 | rule_fallback | linkedin | Evlo AI | Backend Engineer | Los Angeles, CA | 2026-11-27 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-evlo-ai-4495335088) |
+| 75 | rule_fallback | linkedin | Evlo AI | Machine Learning Engineer | Miami, FL | 2026-11-29 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4495622432) |
+| 75 | rule_fallback | linkedin | Jack | Machine Learning Engineer | San Francisco, CA | 2026-11-29 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-jack-4495077406) |
 | 75 | rule_fallback | linkedin | Raydar | Software Engineer | Seattle, WA | 2026-11-27 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-raydar-4495892309) |
-| 75 | rule_fallback | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-11-26 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4495035380) |
 | 78 | cached_llm | indeed | Iconic Results | Software Developer – Internal Tools & IT Support | Phoenix, AZ, US | 2026-11-28 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=2222bc0c513cd6b9) |
 | 78 | cached_llm | indeed | CLERA | Founding AI / Backend Engineer | New York, NY, US | 2026-11-27 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=1ac51274f6dea349) |
 | 76 | cached_llm | indeed | Deep Space Robots | Developer | Richardson, TX, US | 2026-11-27 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=f3021de1827e87da) |
