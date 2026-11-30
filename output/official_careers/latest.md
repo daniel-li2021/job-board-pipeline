@@ -1,7 +1,7 @@
-# Big Tech official careers — 7-day view — 2026-11-30_0037
+# Big Tech official careers — 7-day view — 2026-11-30_1538
 
-- Updated (PT): 2026-11-29 16:39 PST
-- Snapshot (UTC): 2026-11-30T00:39:31.881263+00:00
+- Updated (PT): 2026-11-30 07:40 PST
+- Snapshot (UTC): 2026-11-30T15:40:21.659221+00:00
 - Last 24 hours: 0
 - Last 3 days: 1
 
@@ -9,12 +9,12 @@ Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scori
 
 ## Run stats
 
-- Scraped companies: {'Workday': 1, 'JPMorgan Chase': 555, 'Bloomberg': 16, 'HPE': 13, 'Intel': 6, 'Flex': 1, 'Oracle': 452, 'Visa': 2, 'Amazon': 753, 'Apple': 6, 'Qualcomm': 130, 'Microsoft': 212, 'Google': 233, 'Expedia Group': 1, 'CVS Health': 3, 'Zoom': 1, 'Johnson & Johnson': 2, 'Adobe': 2, 'TikTok': 702, 'Uber': 188, 'DoorDash': 400, 'Snap': 95, 'Pinterest': 129, 'Snowflake': 279, 'ServiceNow': 511, 'Cloudflare': 530, 'Stripe': 415, 'Coinbase': 217, 'Robinhood': 152, 'Figma': 93, 'GitLab': 136, 'Discord': 30, 'Asana': 73, 'Brex': 256, 'Samsara': 264, 'Lyft': 73, 'Spotify': 76, 'Ramp': 171, 'Notion': 86, 'Linear': 22, 'Cohere': 99, 'SAP': 72, 'Disney': 111, 'AMD': 462, 'Pure Storage': 244, 'Databricks': 485, 'Roblox': 234, 'Airbnb': 102, 'Anthropic': 503, 'AppLovin': 27, 'ByteDance': 453, 'Chime': 76, 'Dell': 101, 'Dropbox': 36, 'HubSpot': 16, 'Instacart': 87, 'MathWorks': 40, 'MongoDB': 267, 'Morgan Stanley': 111, 'NetApp': 96, 'Netflix': 54, 'OpenAI': 687, 'Palantir': 237, 'PayPal': 68, 'Reddit': 132, 'Roku': 75, 'Block / Square': 165, 'Two Sigma': 41, 'Verkada': 278, 'WeRide': 6, 'Zscaler': 231, 'Chewy': 1, 'Duolingo': 46, 'Equinix': 79, 'IXL Learning': 100, 'Ansys': 19, 'PointClickCare': 74, 'Verizon': 21, 'Yext': 20}
-- Funnel: after dedup 13243 -> after company filter 13243 -> after hard filter 10059 -> after role+seniority prefilter 2192 | dropped 11051
-- LLM usage: scored 1 / API requests 1 / cache reused 164 (cross-pipeline 0) / rule fallback 2027
-- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 1 / non-material reused 0 / same-content reused 2 / rescored <24h 0
-- LLM cost: model gpt-6-luna / API requests 1 / jobs scored 1 / tokens input 3433 (cached 0) / output 418 (reasoning 323) / estimated cost $0.0006
-- New jobs discovered this run: 4
+- Scraped companies: {'JPMorgan Chase': 556, 'Bloomberg': 17, 'Oracle': 6, 'HPE': 13, 'Intel': 6, 'Visa': 2, 'Amazon': 755, 'Microsoft': 214, 'Google': 230, 'Qualcomm': 127, 'Expedia Group': 1, 'CVS Health': 3, 'Zoom': 1, 'Johnson & Johnson': 2, 'Dell': 80, 'Apple': 276, 'TikTok': 702, 'Uber': 188, 'DoorDash': 399, 'Snap': 95, 'Pinterest': 128, 'Snowflake': 277, 'ServiceNow': 511, 'Cloudflare': 535, 'Stripe': 414, 'Coinbase': 216, 'Robinhood': 152, 'Figma': 92, 'GitLab': 134, 'Discord': 30, 'Asana': 72, 'Brex': 256, 'Samsara': 262, 'Lyft': 73, 'Spotify': 77, 'Ramp': 171, 'Notion': 87, 'Linear': 22, 'Cohere': 100, 'SAP': 72, 'Disney': 111, 'AMD': 461, 'Pure Storage': 244, 'Databricks': 483, 'Roblox': 234, 'Airbnb': 102, 'Anthropic': 502, 'AppLovin': 27, 'ByteDance': 454, 'Chime': 76, 'Dropbox': 36, 'HubSpot': 13, 'Instacart': 87, 'MathWorks': 40, 'MongoDB': 267, 'Morgan Stanley': 110, 'NetApp': 95, 'Netflix': 52, 'OpenAI': 683, 'Palantir': 235, 'PayPal': 69, 'Reddit': 132, 'Roku': 75, 'Block / Square': 163, 'Two Sigma': 41, 'Verkada': 277, 'WeRide': 6, 'Workday': 111, 'Zscaler': 232, 'Chewy': 1, 'Duolingo': 46, 'Equinix': 79, 'IXL Learning': 100, 'Yahoo': 42, 'Ansys': 18, 'Flex': 97, 'PointClickCare': 74, 'Verizon': 15, 'Yext': 20}
+- Funnel: after dedup 13220 -> after company filter 13220 -> after hard filter 10052 -> after role+seniority prefilter 2238 | dropped 10982
+- LLM usage: scored 7 / API requests 2 / cache reused 156 (cross-pipeline 0) / rule fallback 2075
+- LLM cache causes: new 9 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 2 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 2 / jobs scored 7 / tokens input 9916 (cached 0) / output 1562 (reasoning 977) / estimated cost $0.0018
+- New jobs discovered this run: 53
 - Output: Tier A 0 / Tier B 6 / shown 6
 
 ## Tier A - apply now / referral (0)
