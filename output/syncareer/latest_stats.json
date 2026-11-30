@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-11-29T15:51:49.616858+00:00",
-  "elapsed_seconds": 34.601,
-  "remote_elapsed_seconds": 19.921,
+  "run_at": "2026-11-30T00:51:35.449539+00:00",
+  "elapsed_seconds": 23.276,
+  "remote_elapsed_seconds": 21.197,
   "funnel": {
-    "scoring_candidates": 29
+    "scoring_candidates": 14
   },
   "llm": {
-    "reused": 25,
-    "llm": 4,
-    "new_or_changed": 4,
+    "reused": 14,
+    "llm": 0,
+    "new_or_changed": 0,
     "rule": 0,
-    "sent": 4,
-    "api_requests": 2,
+    "sent": 0,
+    "api_requests": 0,
     "recency_skipped": 0,
     "overflow": 0,
     "peer_reused": 0,
@@ -22,166 +22,39 @@
     "non_material_change_reused": 0,
     "same_content_reused": 0,
     "rescored_within_24h": 0,
-    "new_or_changed_reasons": {
-      "genuinely_new_job": 4
-    },
+    "new_or_changed_reasons": {},
     "batch_size": 10,
-    "primary_batches_total": 2,
-    "batches_total": 2,
-    "batches_succeeded": 2,
-    "batches_attempted": 2,
+    "primary_batches_total": 0,
+    "batches_total": 0,
+    "batches_succeeded": 0,
+    "batches_attempted": 0,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 12.279,
-    "json_results": 4,
-    "batches": [
-      {
-        "batch": 1,
-        "route": "resume_swe",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://www.home.sandvik/en/careers/job-search/sales-and-product-service/R0098542",
-            "company": "Sandvik",
-            "title": "Software Support Engineer"
-          },
-          {
-            "key": "url::https://www.reyrey.com/company/careers/job-openings/8533",
-            "company": "Reynolds and Reynolds",
-            "title": "Software Support Consultant (Entry Level)"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 7.111,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 2,
-          "input_tokens": 3183,
-          "cached_input_tokens": 0,
-          "output_tokens": 788,
-          "reasoning_tokens": 632,
-          "estimated_usd": 0.000712
-        },
-        "decisions": [
-          {
-            "key": "url::https://www.home.sandvik/en/careers/job-search/sales-and-product-service/R0098542",
-            "match_score": 80.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production troubleshooting",
-              "Python and AI automation"
-            ],
-            "main_gaps": [
-              "Customer-facing support experience"
-            ]
-          },
-          {
-            "key": "url::https://www.reyrey.com/company/careers/job-openings/8533",
-            "match_score": 81.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Analytical software troubleshooting",
-              "Relevant computer science degree"
-            ],
-            "main_gaps": [
-              "Customer-facing support experience"
-            ]
-          }
-        ]
-      },
-      {
-        "batch": 2,
-        "route": "both",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://jobs.ashbyhq.com/wayve/f2877f86-31bd-49a7-bf36-52d6e1ff92f2",
-            "company": "Wayve",
-            "title": "Software Engineer, Simulation"
-          },
-          {
-            "key": "url::https://emphasys-software.com/careers",
-            "company": "Emphasys Software",
-            "title": "Azure Cloud Infrastructure Engineer - US"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 5.168,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 2,
-          "input_tokens": 5081,
-          "cached_input_tokens": 0,
-          "output_tokens": 529,
-          "reasoning_tokens": 358,
-          "estimated_usd": 0.000773
-        },
-        "decisions": [
-          {
-            "key": "url::https://jobs.ashbyhq.com/wayve/f2877f86-31bd-49a7-bf36-52d6e1ff92f2",
-            "match_score": 74.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production software systems",
-              "Integration, testing, performance"
-            ],
-            "main_gaps": [
-              "C++ production depth",
-              "Simulation integration experience"
-            ]
-          },
-          {
-            "key": "url::https://emphasys-software.com/careers",
-            "match_score": 64.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Cloud deployment and CI/CD",
-              "Terraform and infrastructure experience"
-            ],
-            "main_gaps": [
-              "Azure infrastructure ownership",
-              "Cloud security and SOC 2"
-            ]
-          }
-        ]
-      }
-    ],
+    "latency_seconds": 0.0,
+    "json_results": 0,
+    "batches": [],
     "model": "gpt-6-luna",
-    "jobs_scored": 4,
-    "input_tokens": 8264,
+    "jobs_scored": 0,
+    "input_tokens": 0,
     "cached_input_tokens": 0,
-    "output_tokens": 1317,
-    "reasoning_tokens": 990,
-    "estimated_usd": 0.001485,
-    "scoring_version": "v7-compact-early-career",
-    "reasoning_effort": "medium",
-    "scored": 4
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "estimated_usd": 0.0,
+    "scored": 0
   },
   "output": {
-    "tier_a": 3,
+    "tier_a": 1,
     "tier_b": 3,
-    "tier_c": 23,
-    "shown": 6,
-    "new_jobs": 5,
-    "new_jobs_added": 2
+    "tier_c": 10,
+    "shown": 4,
+    "new_jobs": 20,
+    "new_jobs_added": 0
   },
-  "screen_method": "cache+llm",
+  "screen_method": "cache",
   "failures": {
     "llm": []
   },
@@ -190,15 +63,15 @@
       "query": "Software",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 20,
-      "unique_jobs": 20,
-      "unique_contribution": 20,
-      "first_pass_survivors": 17,
-      "original_postings_resolved": 5,
-      "jds_resolved": 4,
-      "elapsed_seconds": 1.213
+      "raw_jobs": 13,
+      "unique_jobs": 13,
+      "unique_contribution": 13,
+      "first_pass_survivors": 11,
+      "original_postings_resolved": 1,
+      "jds_resolved": 1,
+      "elapsed_seconds": 1.028
     },
     {
       "query": "Full Stack",
@@ -212,7 +85,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.11
+      "elapsed_seconds": 0.177
     },
     {
       "query": "AI",
@@ -220,13 +93,13 @@
       "page_budget": 6,
       "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 16,
-      "unique_jobs": 16,
-      "unique_contribution": 16,
-      "first_pass_survivors": 6,
-      "original_postings_resolved": 1,
+      "raw_jobs": 26,
+      "unique_jobs": 26,
+      "unique_contribution": 26,
+      "first_pass_survivors": 2,
+      "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.955
+      "elapsed_seconds": 1.182
     },
     {
       "query": "Machine Learning",
@@ -240,7 +113,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.622
+      "elapsed_seconds": 0.667
     },
     {
       "query": "Infrastructure",
@@ -248,13 +121,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 8,
-      "unique_jobs": 8,
-      "unique_contribution": 6,
-      "first_pass_survivors": 8,
-      "original_postings_resolved": 1,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 1,
+      "first_pass_survivors": 2,
+      "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.573
+      "elapsed_seconds": 0.983
     },
     {
       "query": "Forward Deployed",
@@ -268,21 +141,21 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.531
+      "elapsed_seconds": 0.66
     },
     {
       "query": "DevOps",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 2,
+      "pages_fetched": 1,
       "stop_reason": "empty_page",
-      "raw_jobs": 2,
-      "unique_jobs": 2,
-      "unique_contribution": 2,
-      "first_pass_survivors": 2,
+      "raw_jobs": 0,
+      "unique_jobs": 0,
+      "unique_contribution": 0,
+      "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.556
+      "elapsed_seconds": 0.16
     },
     {
       "query": "Backend",
@@ -296,7 +169,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.107
+      "elapsed_seconds": 0.168
     },
     {
       "query": "Platform",
@@ -304,13 +177,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 6,
-      "unique_jobs": 6,
-      "unique_contribution": 4,
-      "first_pass_survivors": 6,
+      "raw_jobs": 4,
+      "unique_jobs": 4,
+      "unique_contribution": 2,
+      "first_pass_survivors": 4,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.55
+      "elapsed_seconds": 0.638
     },
     {
       "query": "New Grad",
@@ -324,35 +197,35 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.1
+      "elapsed_seconds": 0.157
     },
     {
       "query": "LLM",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 2,
+      "pages_fetched": 1,
       "stop_reason": "empty_page",
-      "raw_jobs": 1,
-      "unique_jobs": 1,
-      "unique_contribution": 1,
-      "first_pass_survivors": 1,
+      "raw_jobs": 0,
+      "unique_jobs": 0,
+      "unique_contribution": 0,
+      "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.522
+      "elapsed_seconds": 0.158
     },
     {
       "query": "Data Engineer",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 2,
+      "pages_fetched": 1,
       "stop_reason": "empty_page",
-      "raw_jobs": 1,
-      "unique_jobs": 1,
-      "unique_contribution": 1,
-      "first_pass_survivors": 1,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.52
+      "raw_jobs": 0,
+      "unique_jobs": 0,
+      "unique_contribution": 0,
+      "first_pass_survivors": 0,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.167
     },
     {
       "query": "Site Reliability",
@@ -366,14 +239,14 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.55
+      "elapsed_seconds": 0.656
     }
   ],
   "enrichment": {
-    "needed": 4,
-    "detail_api_resolved": 38,
+    "needed": 0,
+    "detail_api_resolved": 36,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 4
+    "remaining_no_jd": 0
   }
 }
