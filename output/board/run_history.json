@@ -2,6 +2,108 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-11-30T21:36:11.416807+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 93,
+      "peer_reused": 2,
+      "same_content_reused": 2,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1880,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8171,
+        "after_company": 7697,
+        "after_hard_filter": 7073,
+        "after_prefilter": 2354,
+        "official_duplicates_suppressed": 381,
+        "retry_only_carried": 0,
+        "dropped": 5642
+      },
+      "output": {
+        "tier_a": 17,
+        "tier_b": 114,
+        "ab_before_cap": 131,
+        "shown": 131,
+        "new_jobs": 0,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3510,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 20,
+          "identity_needed": 20,
+          "http_requests": 15,
+          "identities_resolved": 6,
+          "remaining_no_jd": 3510,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3475,
+        "failure_reasons": {
+          "no_enrichment_path": 2870,
+          "linkedin_rate_limited": 167,
+          "linkedin_http_429": 6,
+          "official_detail_deferred": 51,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-11-30T21:20:10.311894+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -8906,157 +9008,6 @@
                 "10+ years systems engineering",
                 "Infrastructure leadership and security"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-11-26T05:31:58.844157+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 1,
-      "cache_reused": 287,
-      "peer_reused": 4,
-      "same_content_reused": 9,
-      "non_material_change_reused": 0,
-      "new_or_changed": 1,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1862,
-      "requests": 1,
-      "input_tokens": 2185,
-      "cached_input_tokens": 0,
-      "output_tokens": 368,
-      "reasoning_tokens": 292,
-      "estimated_usd": 0.000403,
-      "latency_seconds": 4.191,
-      "latency_measured": true,
-      "effective_rpm": 14.32,
-      "effective_tpm": 36549.75,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 1,
-      "funnel": {
-        "after_dedup": 8732,
-        "after_company": 8215,
-        "after_hard_filter": 7594,
-        "after_prefilter": 2555,
-        "official_duplicates_suppressed": 405,
-        "retry_only_carried": 0,
-        "dropped": 5987
-      },
-      "output": {
-        "tier_a": 33,
-        "tier_b": 138,
-        "ab_before_cap": 171,
-        "shown": 171,
-        "new_jobs": 5,
-        "new_jobs_added": 2,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 3,
-            "added": 1
-          },
-          "linkedin": {
-            "found": 2,
-            "added": 1
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3490,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 45,
-          "identity_needed": 44,
-          "identities_resolved": 29,
-          "cache_reused": 3,
-          "http_requests": 38,
-          "jds_resolved": 1,
-          "direct_http_resolved": 1,
-          "remaining_no_jd": 3490,
-          "failure_reasons": {
-            "no_direct_or_official_url": 1
-          }
-        },
-        "remaining_no_jd": 3448,
-        "failure_reasons": {
-          "no_enrichment_path": 2850,
-          "linkedin_rate_limited": 163,
-          "linkedin_http_429": 6,
-          "official_detail_deferred": 47,
-          "no_direct_or_official_url": 1,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://careers.wipro.com/job/AI-Engineer/221655-en_US",
-              "company": "Wipro",
-              "title": "AI Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.191,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2185,
-            "cached_input_tokens": 0,
-            "output_tokens": 368,
-            "reasoning_tokens": 292,
-            "estimated_usd": 0.000403
-          },
-          "decisions": [
-            {
-              "key": "url::https://careers.wipro.com/job/AI-Engineer/221655-en_US",
-              "match_score": 82.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production AI solutions",
-                "LLM agent development"
-              ],
-              "main_gaps": []
             }
           ]
         }
