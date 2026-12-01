@@ -2,6 +2,449 @@
   "runs": [
     {
       "pipeline": "official",
+      "run_at": "2026-12-01T15:37:46.665123+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 14,
+      "cache_reused": 189,
+      "peer_reused": 0,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 25,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 24,
+        "material_jd_change": 1
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2007,
+      "requests": 2,
+      "input_tokens": 15171,
+      "cached_input_tokens": 0,
+      "output_tokens": 3830,
+      "reasoning_tokens": 2539,
+      "estimated_usd": 0.003432,
+      "latency_seconds": 41.08,
+      "latency_measured": true,
+      "effective_rpm": 2.92,
+      "effective_tpm": 27752.19,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 2,
+      "primary_batches_total": 2,
+      "batches_attempted": 2,
+      "batches_succeeded": 2,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 14,
+      "funnel": {
+        "after_dedup": 13020,
+        "after_company": 13020,
+        "after_hard_filter": 9805,
+        "after_prefilter": 2210,
+        "dropped": 10810
+      },
+      "output": {
+        "tier_a": 0,
+        "tier_b": 7,
+        "shown": 7,
+        "new_jobs": 286,
+        "new_jobs_added": 0
+      },
+      "enrichment": {
+        "discovered": 13070,
+        "needed": 326,
+        "source_jds_available": 12744,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 326
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/107844585794740934-network-implementation-engineer-network-delivery-implementation",
+              "company": "Google",
+              "title": "Network Implementation Engineer, Network Delivery Implementation"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617490/software-development-engineer-cornerstone-bidder",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Cornerstone Bidder"
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810347",
+              "company": "JPMorgan Chase",
+              "title": "Software Engineer [Multiple Positions Available]"
+            },
+            {
+              "key": "url::https://careers.qualcomm.com/careers/job/446722317858",
+              "company": "Qualcomm",
+              "title": "#Software Security Engineer"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697191/simulation-synthetic-data-engineer-special-projects",
+              "company": "Apple",
+              "title": "Simulation Synthetic Data Engineer - Special Projects"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697176/cpu-clock-implementation-engineer",
+              "company": "Apple",
+              "title": "CPU Clock Implementation Engineer"
+            },
+            {
+              "key": "url::https://joinbytedance.com/search/7691489352052394245",
+              "company": "ByteDance",
+              "title": "Software Architect, GPU System"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 22.043,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 7,
+            "input_tokens": 6206,
+            "cached_input_tokens": 0,
+            "output_tokens": 1381,
+            "reasoning_tokens": 854,
+            "estimated_usd": 0.001311
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/107844585794740934-network-implementation-engineer-network-delivery-implementation",
+              "match_score": 30.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Deployment troubleshooting",
+                "Technical documentation"
+              ],
+              "main_gaps": [
+                "Carrier WAN experience",
+                "Layer 1/2/3 networking"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617490/software-development-engineer-cornerstone-bidder",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed backend systems",
+                "Reliability and performance"
+              ],
+              "main_gaps": [
+                "3+ years non-internship experience"
+              ]
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810347",
+              "match_score": 62.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud APIs and microservices",
+                "AWS/GCP deployment"
+              ],
+              "main_gaps": [
+                "2 years qualifying experience",
+                "Prometheus/Grafana monitoring"
+              ]
+            },
+            {
+              "key": "url::https://careers.qualcomm.com/careers/job/446722317858",
+              "match_score": 39.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software engineering experience",
+                "C++ programming"
+              ],
+              "main_gaps": [
+                "Embedded systems and drivers",
+                "Secure C programming"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697191/simulation-synthetic-data-engineer-special-projects",
+              "match_score": 64.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data pipeline engineering",
+                "Evaluation tooling"
+              ],
+              "main_gaps": [
+                "Simulation-based data generation"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697176/cpu-clock-implementation-engineer",
+              "match_score": 20.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "General software engineering"
+              ],
+              "main_gaps": [
+                "CPU clock implementation",
+                "Hardware design experience"
+              ]
+            },
+            {
+              "key": "url::https://joinbytedance.com/search/7691489352052394245",
+              "match_score": 24.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Systems software experience",
+                "Performance and reliability"
+              ],
+              "main_gaps": [
+                "GPU/kernel systems expertise",
+                "5+ years technical leadership"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/112852655100830406-software-engineer-developer-acceleration-ai-geo",
+              "company": "Google",
+              "title": "Software Engineer, Developer Acceleration AI, Geo"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/124422815959917254-research-software-engineer-iii-ai-ml",
+              "company": "Google",
+              "title": "Research Software Engineer III, AI/ML"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617444/software-development-engineer-ii-aws-invoicing",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, AWS Invoicing"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617407/applied-scientist-computational-modeling-omhs-scs",
+              "company": "Amazon",
+              "title": "Applied Scientist - Computational Modeling, OMHS SCS"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617408/applied-scientist-computational-modeling-omhs-scs",
+              "company": "Amazon",
+              "title": "Applied Scientist - Computational Modeling, OMHS SCS"
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810760",
+              "company": "JPMorgan Chase",
+              "title": "Software Engineer III-Full Stack Java Trading Platform"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/125256451932201670-product-data-scientist-cloud-abuse-security-engineering",
+              "company": "Google",
+              "title": "Product Data Scientist, Cloud Abuse Security Engineering"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 19.037,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 7,
+            "input_tokens": 8965,
+            "cached_input_tokens": 0,
+            "output_tokens": 2449,
+            "reasoning_tokens": 1685,
+            "estimated_usd": 0.002121
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/112852655100830406-software-engineer-developer-acceleration-ai-geo",
+              "match_score": 70.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production software systems",
+                "AI/ML infrastructure"
+              ],
+              "main_gaps": [
+                "2 years developer tools",
+                "2 years AI/ML experience"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/124422815959917254-research-software-engineer-iii-ai-ml",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM evaluation pipelines",
+                "model optimization"
+              ],
+              "main_gaps": [
+                "clinical AI evaluation",
+                "reinforcement learning"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617444/software-development-engineer-ii-aws-invoicing",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production agentic AI",
+                "reliable software systems"
+              ],
+              "main_gaps": [
+                "3 years non-internship experience",
+                "2 years system design"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617407/applied-scientist-computational-modeling-omhs-scs",
+              "match_score": 29.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production ML systems",
+                "quantitative education"
+              ],
+              "main_gaps": [
+                "PhD requirement",
+                "computer vision or first-principles modeling"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617408/applied-scientist-computational-modeling-omhs-scs",
+              "match_score": 29.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production ML systems",
+                "quantitative education"
+              ],
+              "main_gaps": [
+                "PhD requirement",
+                "computer vision or first-principles modeling"
+              ]
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810760",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java and React development",
+                "production code and testing"
+              ],
+              "main_gaps": [
+                "3 years applied experience",
+                "enterprise AI-assisted tools"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/125256451932201670-product-data-scientist-cloud-abuse-security-engineering",
+              "match_score": 29.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "quantitative background",
+                "model evaluation experience"
+              ],
+              "main_gaps": [
+                "8 years analytics experience",
+                "causal inference and abuse modeling"
+              ]
+            }
+          ]
+        }
+      ],
+      "scrape_failure_sources": [
+        "nvidia",
+        "salesforce",
+        "adobe",
+        "meta",
+        "capitalone",
+        "oracle",
+        "walmart",
+        "cisco",
+        "sap",
+        "hpe",
+        "ebay",
+        "zoom",
+        "expedia",
+        "intel",
+        "redhat",
+        "visa",
+        "workday",
+        "zillow",
+        "cvs",
+        "f5",
+        "wells-fargo",
+        "yahoo",
+        "flex",
+        "iqvia",
+        "johnson-johnson",
+        "nasdaq",
+        "stryker",
+        "transunion",
+        "travelers"
+      ],
+      "scrape_failure_causes": {
+        "nvidia": "429",
+        "salesforce": "429",
+        "adobe": "429",
+        "meta": "error",
+        "capitalone": "429",
+        "oracle": "error",
+        "walmart": "429",
+        "cisco": "429",
+        "sap": "timeout",
+        "hpe": "429",
+        "ebay": "429",
+        "zoom": "429",
+        "expedia": "429",
+        "intel": "429",
+        "redhat": "429",
+        "visa": "429",
+        "workday": "429",
+        "zillow": "429",
+        "cvs": "429",
+        "f5": "429",
+        "wells-fargo": "429",
+        "yahoo": "429",
+        "flex": "429",
+        "iqvia": "429",
+        "johnson-johnson": "429",
+        "nasdaq": "429",
+        "stryker": "429",
+        "transunion": "429",
+        "travelers": "429"
+      }
+    },
+    {
+      "pipeline": "official",
       "run_at": "2026-12-01T00:39:14.733985+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -8367,343 +8810,6 @@
         "nvidia": "429",
         "salesforce": "429",
         "adobe": "429",
-        "meta": "error",
-        "capitalone": "429",
-        "walmart": "429",
-        "cisco": "429",
-        "hpe": "429",
-        "ebay": "429",
-        "zoom": "429",
-        "expedia": "429",
-        "intel": "429",
-        "redhat": "429",
-        "visa": "429",
-        "workday": "429",
-        "zillow": "429",
-        "cvs": "429",
-        "f5": "429",
-        "wells-fargo": "429",
-        "yahoo": "429",
-        "flex": "429",
-        "iqvia": "429",
-        "johnson-johnson": "429",
-        "nasdaq": "429",
-        "stryker": "429",
-        "transunion": "429",
-        "travelers": "429"
-      }
-    },
-    {
-      "pipeline": "official",
-      "run_at": "2026-11-21T15:37:52.909786+00:00",
-      "mode": "pipeline",
-      "health": "degraded",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 8,
-      "cache_reused": 386,
-      "peer_reused": 0,
-      "same_content_reused": 7,
-      "non_material_change_reused": 0,
-      "new_or_changed": 10,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 10
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2046,
-      "requests": 3,
-      "input_tokens": 14280,
-      "cached_input_tokens": 0,
-      "output_tokens": 2004,
-      "reasoning_tokens": 1411,
-      "estimated_usd": 0.002429,
-      "latency_seconds": 20.618,
-      "latency_measured": true,
-      "effective_rpm": 8.73,
-      "effective_tpm": 47387.72,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 3,
-      "primary_batches_total": 3,
-      "batches_attempted": 3,
-      "batches_succeeded": 3,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 8,
-      "funnel": {
-        "after_dedup": 13756,
-        "after_company": 13756,
-        "after_hard_filter": 10568,
-        "after_prefilter": 2440,
-        "dropped": 11316
-      },
-      "output": {
-        "tier_a": 3,
-        "tier_b": 34,
-        "shown": 37,
-        "new_jobs": 75,
-        "new_jobs_added": 2
-      },
-      "enrichment": {
-        "discovered": 13799,
-        "needed": 455,
-        "source_jds_available": 13344,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 455
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200696405/purchasing-operations-analyst-infrastructure-services",
-              "company": "Apple",
-              "title": "Purchasing Operations Analyst, Infrastructure Services"
-            },
-            {
-              "key": "url::https://joinbytedance.com/search/7709818147554347317",
-              "company": "ByteDance",
-              "title": "Solutions Architect"
-            },
-            {
-              "key": "url::https://joinbytedance.com/search/7709798801414850869",
-              "company": "ByteDance",
-              "title": "Solutions Architect"
-            },
-            {
-              "key": "url::https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Business-Process-Architect_R173566-1",
-              "company": "Adobe",
-              "title": "Business Process Architect"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 7.307,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 4,
-            "input_tokens": 4774,
-            "cached_input_tokens": 0,
-            "output_tokens": 772,
-            "reasoning_tokens": 482,
-            "estimated_usd": 0.000863
-          },
-          "decisions": [
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200696405/purchasing-operations-analyst-infrastructure-services",
-              "match_score": 18.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "Purchasing operations",
-                "Order fulfillment execution"
-              ]
-            },
-            {
-              "key": "url::https://joinbytedance.com/search/7709818147554347317",
-              "match_score": 43.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AI model evaluation",
-                "Technical implementation"
-              ],
-              "main_gaps": [
-                "Generative media production",
-                "Technical presales experience"
-              ]
-            },
-            {
-              "key": "url::https://joinbytedance.com/search/7709798801414850869",
-              "match_score": 43.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AI model evaluation",
-                "Technical implementation"
-              ],
-              "main_gaps": [
-                "Generative media production",
-                "Technical presales experience"
-              ]
-            },
-            {
-              "key": "url::https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Business-Process-Architect_R173566-1",
-              "match_score": 15.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "10+ years experience",
-                "Renewals process architecture"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
-              "company": "Anthropic",
-              "title": "Research Engineer, Finetuning"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.01,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3975,
-            "cached_input_tokens": 0,
-            "output_tokens": 348,
-            "reasoning_tokens": 268,
-            "estimated_usd": 0.000571
-          },
-          "decisions": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
-              "match_score": 84.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Model fine-tuning and evaluation",
-                "End-to-end AI engineering"
-              ],
-              "main_gaps": []
-            }
-          ]
-        },
-        {
-          "batch": 3,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200696408/software-development-engineer-test",
-              "company": "Apple",
-              "title": "Software Development Engineer - Test"
-            },
-            {
-              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557076009",
-              "company": "Microsoft",
-              "title": "Cloud Solution Architect - Cloud & AI Data Platform"
-            },
-            {
-              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557076012",
-              "company": "Microsoft",
-              "title": "Solution Engineer - Cloud & AI Data Platform"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 9.301,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 3,
-            "input_tokens": 5531,
-            "cached_input_tokens": 0,
-            "output_tokens": 884,
-            "reasoning_tokens": 661,
-            "estimated_usd": 0.000995
-          },
-          "decisions": [
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200696408/software-development-engineer-test",
-              "match_score": 81.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "ML evaluation tooling",
-                "Automated regression testing"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557076009",
-              "match_score": 61.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "Cloud deployment experience",
-                "Data platform workflows"
-              ],
-              "main_gaps": [
-                "Customer architecture consulting",
-                "Azure data platform experience"
-              ]
-            },
-            {
-              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557076012",
-              "match_score": 58.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "Hands-on technical implementations",
-                "Data engineering experience"
-              ],
-              "main_gaps": [
-                "Technical presales experience",
-                "Azure analytics platform experience"
-              ]
-            }
-          ]
-        }
-      ],
-      "scrape_failure_sources": [
-        "nvidia",
-        "salesforce",
-        "meta",
-        "capitalone",
-        "walmart",
-        "cisco",
-        "hpe",
-        "ebay",
-        "zoom",
-        "expedia",
-        "intel",
-        "redhat",
-        "visa",
-        "workday",
-        "zillow",
-        "cvs",
-        "f5",
-        "wells-fargo",
-        "yahoo",
-        "flex",
-        "iqvia",
-        "johnson-johnson",
-        "nasdaq",
-        "stryker",
-        "transunion",
-        "travelers"
-      ],
-      "scrape_failure_causes": {
-        "nvidia": "429",
-        "salesforce": "429",
         "meta": "error",
         "capitalone": "429",
         "walmart": "429",
