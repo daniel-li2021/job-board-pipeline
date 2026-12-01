@@ -3,51 +3,6 @@
   "events": [
     {
       "pipeline": "official",
-      "stamp": "2026-11-16_1538",
-      "emitted_at": "2026-11-16T15:40:55.385486+00:00",
-      "event_kind": "new_or_promoted_ab",
-      "count": 2,
-      "jobs": [
-        {
-          "canonical_job_key": "url::https://www.google.com/about/careers/applications/jobs/results/114224284045320902-t-software-engineer-iii-ai-ml-genai-google-cloud",
-          "job_id": "114224284045320902",
-          "tier": "A",
-          "match_score": 86.0,
-          "company": "Google",
-          "title": "[T] Software Engineer III, AI/ML GenAI, Google Cloud",
-          "location": "New York, NY, USA",
-          "posted_date": "2026-11-16",
-          "date_confidence": "high",
-          "first_seen": "2026-11-16T15:38:52.858635+00:00",
-          "referral_name": "Google",
-          "review_status": "unreviewed",
-          "official_url": "https://www.google.com/about/careers/applications/jobs/results/114224284045320902-t-software-engineer-iii-ai-ml-genai-google-cloud",
-          "source_url": "https://www.google.com/about/careers/applications/jobs/results/114224284045320902-t-software-engineer-iii-ai-ml-genai-google-cloud",
-          "source": "google_official_careers",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/114224284045320902-t-software-engineer-iii-ai-ml-genai-google-cloud"
-        },
-        {
-          "canonical_job_key": "url::https://www.google.com/about/careers/applications/jobs/results/143282246063661766-software-engineer-home-and-health-infrastructure-special-projects",
-          "job_id": "143282246063661766",
-          "tier": "B",
-          "match_score": 74.0,
-          "company": "Google",
-          "title": "Software Engineer, Home and Health Infrastructure, Special Projects",
-          "location": "Los Angeles, CA, USA",
-          "posted_date": "2026-11-16",
-          "date_confidence": "high",
-          "first_seen": "2026-11-16T15:38:52.858635+00:00",
-          "referral_name": "Google",
-          "review_status": "unreviewed",
-          "official_url": "https://www.google.com/about/careers/applications/jobs/results/143282246063661766-software-engineer-home-and-health-infrastructure-special-projects",
-          "source_url": "https://www.google.com/about/careers/applications/jobs/results/143282246063661766-software-engineer-home-and-health-infrastructure-special-projects",
-          "source": "google_official_careers",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/143282246063661766-software-engineer-home-and-health-infrastructure-special-projects"
-        }
-      ]
-    },
-    {
-      "pipeline": "official",
       "stamp": "2026-11-17_1538",
       "emitted_at": "2026-11-17T15:41:09.965873+00:00",
       "event_kind": "new_or_promoted_ab",
@@ -1226,6 +1181,51 @@
           "source_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021",
           "source": "jpmorgan_chase_official_careers",
           "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021"
+        }
+      ]
+    },
+    {
+      "pipeline": "official",
+      "stamp": "2026-12-01_0039",
+      "emitted_at": "2026-12-01T00:42:11.764525+00:00",
+      "event_kind": "new_or_promoted_ab",
+      "count": 2,
+      "jobs": [
+        {
+          "canonical_job_key": "url::https://jobs.apple.com/en-us/details/200697131/software-development-engineer-in-test-siri-ai-quality-engineering",
+          "job_id": "200697131-0836",
+          "tier": "B",
+          "match_score": 84.0,
+          "company": "Apple",
+          "title": "Software Development Engineer in Test - Siri AI Quality Engineering",
+          "location": "Cupertino, United States of America",
+          "posted_date": "2026-11-30",
+          "date_confidence": "high",
+          "first_seen": "2026-12-01T00:39:14.733985+00:00",
+          "referral_name": "Apple",
+          "review_status": "unreviewed",
+          "official_url": "https://jobs.apple.com/en-us/details/200697131/software-development-engineer-in-test-siri-ai-quality-engineering",
+          "source_url": "https://jobs.apple.com/en-us/details/200697131/software-development-engineer-in-test-siri-ai-quality-engineering",
+          "source": "apple_official_careers",
+          "url": "https://jobs.apple.com/en-us/details/200697131/software-development-engineer-in-test-siri-ai-quality-engineering"
+        },
+        {
+          "canonical_job_key": "url::https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai",
+          "job_id": "200694948-0836",
+          "tier": "B",
+          "match_score": 76.0,
+          "company": "Apple",
+          "title": "Machine Learning Engineer- Gen AI",
+          "location": "Cupertino, United States of America",
+          "posted_date": "2026-11-30",
+          "date_confidence": "high",
+          "first_seen": "2026-12-01T00:39:14.733985+00:00",
+          "referral_name": "Apple",
+          "review_status": "unreviewed",
+          "official_url": "https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai",
+          "source_url": "https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai",
+          "source": "apple_official_careers",
+          "url": "https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai"
         }
       ]
     }
