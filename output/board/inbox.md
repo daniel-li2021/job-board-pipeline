@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-11-30 17:21 PST
-- Snapshot (UTC): 2026-12-01T01:21:42.398086+00:00
-- Jobs: 41 (Tier A/B only)
-- Last 24 hours: 34
-- Last 3 days: 41
+- Updated (PT): 2026-11-30 21:01 PST
+- Snapshot (UTC): 2026-12-01T05:01:22.878889+00:00
+- Jobs: 42 (Tier A/B only)
+- Last 24 hours: 35
+- Last 3 days: 42
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -29,12 +29,13 @@ The 7-day dump is `latest.md`.
 | B | 84 | indeed | Burns & McDonnell | Assistant Software Developer - Aviation & Federal (Kansas City) | Kansas City, MO, US | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=21250fa03eb0ff6c) |
 | B | 83 | indeed | Spark Change, LLC | Software Engineer | Mission, KS, US | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c81224f18a38f483) |
 | B | 82 | indeed | Data Metrics | "Java" OR " React" OR "Full Stack" | Mountain View, CA, US | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=78549e3f845a26d4) |
+| B | 84 | linkedin | U.S. Bank | Software Engineer 2 - API Engineer | Minneapolis, MN | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-api-engineer-at-u-s-bank-4496531276) |
 | B | 80 | linkedin | Rippling | Software Engineer II, Backend - Platform Team | New York, NY | 2026-11-27 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-platform-team-at-rippling-4495881952) |
 | B | 83 | indeed |  | Forward Deployed Engineer | San Francisco, CA, US | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=9ca5caceba605336) |
 | B | 82 | indeed | Simpson Strong-Tie | Associate Equipment Software Engineer (Early Career / New Graduate) | Fulton, MO, US | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ba663723f972092a) |
 | B | 75 | linkedin | Evlo AI | Machine Learning Engineer | Miami, FL | 2026-11-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4495622432) |
 | B | 75 | linkedin | Jack | Machine Learning Engineer | San Francisco, CA | 2026-11-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-jack-4495077406) |
-| B | 77 | linkedin | Corporate Visions | AI Engineer | New York, NY | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-corporate-visions-4495999062) |
+| B | 78 | linkedin | Corporate Visions | AI Engineer | New York, NY | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-corporate-visions-4495999062) |
 | B | 75 | linkedin | Raydar | Software Engineer | Seattle, WA | 2026-11-27 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-raydar-4495892309) |
 | B | 78 | linkedin | Emonics LLC | Generative AI Engineer | Columbus, OH | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/generative-ai-engineer-at-emonics-llc-4495967929) |
 | B | 78 | indeed | Nice Autos | Web Developer-Work From Home | Pearl, MS, US | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=965adad0581288c7) |

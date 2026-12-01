@@ -2,6 +2,114 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-01T05:01:22.878889+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 0,
+      "cache_reused": 213,
+      "peer_reused": 2,
+      "same_content_reused": 2,
+      "non_material_change_reused": 0,
+      "new_or_changed": 1,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 1
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1884,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8565,
+        "after_company": 8062,
+        "after_hard_filter": 7440,
+        "after_prefilter": 2492,
+        "official_duplicates_suppressed": 395,
+        "retry_only_carried": 0,
+        "dropped": 5886
+      },
+      "output": {
+        "tier_a": 21,
+        "tier_b": 138,
+        "ab_before_cap": 159,
+        "shown": 159,
+        "new_jobs": 12,
+        "new_jobs_added": 1,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 7,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 5,
+            "added": 1
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3525,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 45,
+          "identity_needed": 40,
+          "http_requests": 39,
+          "identities_resolved": 20,
+          "jds_resolved": 7,
+          "direct_http_resolved": 7,
+          "remaining_no_jd": 3525,
+          "failure_reasons": {
+            "linkedin_rate_limited": 5
+          }
+        },
+        "remaining_no_jd": 3486,
+        "failure_reasons": {
+          "no_enrichment_path": 2877,
+          "linkedin_rate_limited": 171,
+          "linkedin_http_429": 6,
+          "official_detail_deferred": 51,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-01T01:21:42.398086+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -10497,162 +10605,6 @@
               "main_gaps": [
                 "Automotive and firmware experience",
                 "Four-plus years relevant experience"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-11-26T23:25:10.499551+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 1,
-      "cache_reused": 314,
-      "peer_reused": 4,
-      "same_content_reused": 10,
-      "non_material_change_reused": 0,
-      "new_or_changed": 1,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1868,
-      "requests": 1,
-      "input_tokens": 2031,
-      "cached_input_tokens": 0,
-      "output_tokens": 387,
-      "reasoning_tokens": 294,
-      "estimated_usd": 0.000397,
-      "latency_seconds": 3.477,
-      "latency_measured": true,
-      "effective_rpm": 17.26,
-      "effective_tpm": 41725.63,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 1,
-      "funnel": {
-        "after_dedup": 8734,
-        "after_company": 8211,
-        "after_hard_filter": 7587,
-        "after_prefilter": 2583,
-        "official_duplicates_suppressed": 400,
-        "retry_only_carried": 0,
-        "dropped": 5957
-      },
-      "output": {
-        "tier_a": 40,
-        "tier_b": 150,
-        "ab_before_cap": 190,
-        "shown": 190,
-        "new_jobs": 10,
-        "new_jobs_added": 2,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 2,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 8,
-            "added": 2
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3505,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 54,
-          "http_requests": 38,
-          "scrapling_requests": 1,
-          "identity_needed": 48,
-          "identities_resolved": 34,
-          "cache_reused": 4,
-          "jds_resolved": 5,
-          "direct_http_resolved": 5,
-          "remaining_no_jd": 3505,
-          "failure_reasons": {
-            "no_direct_or_official_url": 5,
-            "structured_jd_not_found": 1
-          }
-        },
-        "remaining_no_jd": 3463,
-        "failure_reasons": {
-          "no_enrichment_path": 2864,
-          "linkedin_rate_limited": 160,
-          "linkedin_http_429": 6,
-          "no_direct_or_official_url": 5,
-          "official_detail_deferred": 47,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://jobs.comcast.com/job/reston/software-engineer-3-freewheel/45483/102768471136",
-              "company": "Comcast",
-              "title": "Software Engineer 3 - FreeWheel"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.477,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2031,
-            "cached_input_tokens": 0,
-            "output_tokens": 387,
-            "reasoning_tokens": 294,
-            "estimated_usd": 0.000397
-          },
-          "decisions": [
-            {
-              "key": "url::https://jobs.comcast.com/job/reston/software-engineer-3-freewheel/45483/102768471136",
-              "match_score": 62.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Collaborative software development",
-                "Software design and integration"
-              ],
-              "main_gaps": [
-                "Technical leadership experience",
-                "Mentoring junior engineers"
               ]
             }
           ]
