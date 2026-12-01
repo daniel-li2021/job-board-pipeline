@@ -1,163 +1,172 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4348,
+  "count": 4353,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-11-30T23:00:09.939608+00:00",
+    "scraped_at": "2026-12-01T05:00:23.755883+00:00",
     "collector": {
-      "commit": "0c55b576b40d268a0ea03aa2fd56cff7ea9844ff",
+      "commit": "dfd2df4544863aa4907ce58f5248969bf80425ec",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 41.867,
+    "elapsed_seconds": 17.5,
     "query_stats": [
       {
-        "query": "ai engineer",
+        "query": "backend engineer",
         "group": "primary",
-        "page_budget": 3,
-        "pages_fetched": 2,
-        "stop_reason": "recovery_search_budget",
-        "raw_jobs": 20,
-        "unique_jobs": 20,
-        "unique_contribution": 18,
-        "first_pass_survivors": 18,
+        "page_budget": 2,
+        "pages_fetched": 1,
+        "stop_reason": "blocked_http_429",
+        "raw_jobs": 10,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 10,
         "original_postings_resolved": 0,
-        "jds_resolved": 6,
-        "elapsed_seconds": 14.766,
-        "new_to_ledger": 11,
-        "rediscovered": 9,
+        "jds_resolved": 0,
+        "elapsed_seconds": 12.245,
+        "new_to_ledger": 5,
+        "rediscovered": 5,
         "page_yields": [
           {
             "page": 0,
             "raw": 10,
-            "new_to_ledger": 7,
-            "known": 3
-          },
-          {
-            "page": 1,
-            "raw": 10,
-            "new_to_ledger": 4,
-            "known": 6
+            "new_to_ledger": 5,
+            "known": 5
           }
         ]
-      },
-      {
-        "query": "full-stack engineer",
-        "group": "primary",
-        "page_budget": 2,
-        "pages_fetched": 0,
-        "stop_reason": "recovery_search_budget",
-        "raw_jobs": 0,
-        "unique_jobs": 0,
-        "unique_contribution": 0,
-        "first_pass_survivors": 0,
-        "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 0.0,
-        "new_to_ledger": 0,
-        "rediscovered": 0,
-        "page_yields": []
       },
       {
         "query": "software engineer",
         "group": "primary",
         "page_budget": 5,
         "pages_fetched": 0,
-        "stop_reason": "recovery_search_budget",
+        "stop_reason": "source_unavailable",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
         "first_pass_survivors": 0,
         "original_postings_resolved": 0,
         "jds_resolved": 0,
-        "elapsed_seconds": 0.0,
-        "new_to_ledger": 0,
-        "rediscovered": 0,
-        "page_yields": []
+        "elapsed_seconds": 0.0
+      },
+      {
+        "query": "ai engineer",
+        "group": "primary",
+        "page_budget": 3,
+        "pages_fetched": 0,
+        "stop_reason": "source_unavailable",
+        "raw_jobs": 0,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 0,
+        "original_postings_resolved": 0,
+        "jds_resolved": 0,
+        "elapsed_seconds": 0.0
       }
     ],
     "search_collection": {
       "cooldown_active": false,
       "probe": false,
-      "query_cursor": 91,
+      "query_cursor": 92,
       "requests": 2,
       "responses": 2,
-      "pages_fetched": 2,
-      "http_status": 0,
-      "rate_limited": false,
+      "pages_fetched": 1,
+      "http_status": 429,
+      "rate_limited": true,
       "budget_exhausted": false,
-      "rate_limit_event": {},
+      "rate_limit_event": {
+        "at": "2026-12-01T05:00:36.032959+00:00",
+        "endpoint": "search",
+        "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+        "query": "backend engineer",
+        "page": 1,
+        "retry_after": "",
+        "retry_after_until": "2026-12-01T05:00:36.032959+00:00",
+        "request_ordinal": 2,
+        "endpoint_ordinal": 2,
+        "round_counts": {
+          "search": 2,
+          "detail": 0
+        },
+        "rolling_counts": {
+          "60": {
+            "search": 2,
+            "detail": 0
+          },
+          "3600": {
+            "search": 2,
+            "detail": 0
+          },
+          "86400": {
+            "search": 7,
+            "detail": 3
+          }
+        }
+      },
       "transport_stop_reason": "",
-      "new_to_ledger": 11,
-      "rediscovered": 9,
-      "coverage_limited": true
+      "new_to_ledger": 5,
+      "rediscovered": 5,
+      "coverage_limited": false
     },
     "detail_enrichment": {
       "eligible": 9,
       "cache_reused": 0,
-      "requests": 2,
-      "responses": 2,
-      "successful_responses": 2,
-      "attempted_ids": [
-        "4496524048",
-        "4495085178"
-      ],
-      "http_status_counts": {
-        "200": 2
-      },
+      "requests": 0,
+      "responses": 0,
+      "successful_responses": 0,
+      "attempted_ids": [],
+      "http_status_counts": {},
       "request_limit": 12,
-      "budget_deferred": 7,
-      "budget_exhausted": true,
+      "budget_deferred": 0,
+      "budget_exhausted": false,
       "retry_deferred": 0,
       "retry_attempts": 0,
       "exact_official": 0,
       "official_deferred": 0,
       "rate_limited": false,
-      "jds_resolved": 2,
+      "jds_resolved": 0,
       "external_apply_urls": 0,
       "failed": 0,
-      "detail_jds_fetched": 2,
+      "detail_jds_fetched": 0,
       "intentional_skips": 0,
-      "blocked": "",
+      "blocked": "rate_limited_no_further_requests",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 7,
+      "remaining_no_jd": 9,
       "failure_reasons": {
-        "linkedin_rate_limited": 4,
-        "no_description": 3
+        "linkedin_rate_limited": 9
       },
-      "transport_stop_reason": "recovery_detail_budget",
-      "protected_requests": 1,
-      "protected_jds_resolved": 1,
+      "protected_requests": 0,
+      "protected_jds_resolved": 0,
       "protected_deferred": 7,
       "queue": [
         {
-          "job_id": "4495999062",
-          "first_seen": "2026-11-30T23:00:09.939608+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-30T23:00:09.939608+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "recovery_detail_budget",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4487670160",
-          "first_seen": "2026-11-30T23:00:09.939608+00:00",
+          "job_id": "4495913717",
+          "first_seen": "2026-12-01T05:00:23.755883+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
           "attempted_at": null,
           "attempted_this_phase": false,
-          "resolved": true,
-          "method": "remote_exact_peer",
+          "resolved": false,
+          "method": null,
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4496531276",
+          "first_seen": "2026-12-01T05:00:23.755883+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
           "deferred_reason": null,
           "past_fresh": false
         },
@@ -171,7 +180,20 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "recovery_detail_budget",
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4495999062",
+          "first_seen": "2026-11-30T23:00:09.939608+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-11-30T23:00:09.939608+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": false
         },
         {
@@ -184,34 +206,8 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "recovery_detail_budget",
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": false
-        },
-        {
-          "job_id": "4496524048",
-          "first_seen": "2026-11-30T23:00:09.939608+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": null,
-          "attempted_at": "2026-11-30T23:00:38.429774+00:00",
-          "attempted_this_phase": true,
-          "resolved": true,
-          "method": "linkedin_http",
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4495085178",
-          "first_seen": "2026-11-28T07:18:03.428095+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-28T07:18:03.428095+00:00",
-          "attempted_at": "2026-11-30T23:00:38.429774+00:00",
-          "attempted_this_phase": true,
-          "resolved": true,
-          "method": "linkedin_http",
-          "deferred_reason": null,
-          "past_fresh": true
         },
         {
           "job_id": "4495622432",
@@ -223,7 +219,7 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "recovery_detail_budget",
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": true
         },
         {
@@ -236,7 +232,7 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "recovery_detail_budget",
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": true
         },
         {
@@ -249,7 +245,7 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "recovery_detail_budget",
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": true
         },
         {
@@ -262,47 +258,41 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "recovery_detail_budget",
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": true
         }
       ],
       "admission": {
-        "candidates": 13,
+        "candidates": 12,
         "rules_skipped": 3,
         "rule_reasons": {
           "prefilter:senior": 3
         },
         "cache_reused": 0,
-        "non_linkedin_resolved": 1,
-        "triage_evaluated": 4,
-        "triage_deferred": 0,
-        "worth_detail": 9
+        "non_linkedin_resolved": 0,
+        "worth_detail": 7
       },
       "cooldown_active": false,
       "probe": false,
       "round_request_limit": 12,
-      "round_requests": 2,
+      "round_requests": 0,
       "status": "active"
     },
     "official_enrichment": {
-      "dedicated_matches": 2,
-      "remote_exact_peer": 3,
-      "cache": 2,
       "search_provider_failures": 1,
-      "no_match": 4,
-      "search_requests": 6,
+      "no_match": 5,
+      "search_requests": 4,
       "search_provider": "bing",
       "official_page_requests": 1,
-      "remaining_no_jd": 13
+      "remaining_no_jd": 10
     },
     "partial": true,
-    "blocked_reason": "focused query coverage",
-    "collected_count": 18,
-    "carried_count": 4330,
+    "blocked_reason": "blocked with HTTP 429",
+    "collected_count": 10,
+    "carried_count": 4343,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
-    "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-11-30T23:00:52.361672+00:00"
+    "last_full_source_provenance": {}
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4739,7 +4729,12 @@
     "linkedin|id|4480845436": "2026-11-30T23:00:09.939608+00:00",
     "linkedin|id|4495967929": "2026-11-30T23:00:09.939608+00:00",
     "linkedin|id|4496524048": "2026-11-30T23:00:09.939608+00:00",
-    "linkedin|id|4495983945": "2026-11-30T23:00:09.939608+00:00"
+    "linkedin|id|4495983945": "2026-11-30T23:00:09.939608+00:00",
+    "linkedin|id|4489840204": "2026-12-01T05:00:23.755883+00:00",
+    "linkedin|id|4489262494": "2026-12-01T05:00:23.755883+00:00",
+    "linkedin|id|4495913717": "2026-12-01T05:00:23.755883+00:00",
+    "linkedin|id|4481391732": "2026-12-01T05:00:23.755883+00:00",
+    "linkedin|id|4496531276": "2026-12-01T05:00:23.755883+00:00"
   },
   "jobs": [
     {
@@ -6307,7 +6302,7 @@
       "title": "Senior Software Engineer (Java) - Banking Accounts",
       "location": "Chicago, IL",
       "posted_date": "2026-09-27",
-      "aggregator_posted_date": "2026-10-18",
+      "aggregator_posted_date": "2026-11-30",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-java-banking-accounts-at-adyen-4453740875",
@@ -6322,8 +6317,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-10-18T22:00:09.153867+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4468772768",
@@ -17278,7 +17273,7 @@
       "enrichment_status": "resolved",
       "direct_original_fetched": true,
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4458251161",
@@ -20826,7 +20821,7 @@
       "official_jd_fetched_at": "2026-09-26T19:10:11.295841+00:00",
       "direct_original_fetched": true,
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4426153567",
@@ -22747,7 +22742,7 @@
       "title": "Middle Backend Developer (PHP · AWS Lambda · AI)",
       "location": "Evanston, IL",
       "posted_date": "2026-10-30",
-      "aggregator_posted_date": "2026-11-16",
+      "aggregator_posted_date": "2026-11-30",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/middle-backend-developer-php-%C2%B7-aws-lambda-%C2%B7-ai-at-bear-claw-4484868228",
@@ -22776,8 +22771,8 @@
           "outcome": "no_match"
         }
       },
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4485097824",
@@ -23407,7 +23402,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4469986153",
@@ -33097,7 +33092,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-30T23:00:09.939608+00:00",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4480845436",
@@ -33138,7 +33133,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-11-30T23:00:09.939608+00:00",
+      "official_search_attempted_at": "2026-12-01T05:00:23.755883+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -33148,9 +33143,10 @@
       "linkedin_detail_triage_hash": "9828d622560dfcbdc2ef",
       "linkedin_detail_deferred_at": "2026-11-30T23:00:09.939608+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "recovery_detail_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4480848347",
@@ -42798,7 +42794,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-11-30T23:00:09.939608+00:00",
+      "official_search_attempted_at": "2026-12-01T05:00:23.755883+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -42808,9 +42804,10 @@
       "linkedin_detail_triage_hash": "cb7709a7b3d8116513d8",
       "linkedin_detail_deferred_at": "2026-11-30T23:00:09.939608+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "recovery_detail_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4489293750",
@@ -43512,7 +43509,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4454826253",
@@ -43562,7 +43559,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4454818358",
@@ -45082,7 +45079,7 @@
         }
       },
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4426732783",
@@ -50259,7 +50256,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-11-30T23:00:09.939608+00:00",
+      "official_search_attempted_at": "2026-12-01T05:00:23.755883+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -50269,9 +50266,10 @@
       "linkedin_detail_triage_hash": "21f160f27444ad4fb3fb",
       "linkedin_detail_deferred_at": "2026-11-30T23:00:09.939608+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "recovery_detail_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4484645301",
@@ -52781,7 +52779,7 @@
       "source_verified_at": "2026-11-29T21:06:09.672427+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited",
-      "enrichment_deferred_reason": "recovery_detail_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4469935653",
@@ -71777,6 +71775,42 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4495913717",
+      "source": "linkedin",
+      "company": "Jack",
+      "title": "Back End Developer",
+      "location": "San Francisco Bay Area",
+      "posted_date": "2026-11-30",
+      "aggregator_posted_date": "2026-11-30",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/back-end-developer-at-jack-4495913717",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-01T05:00:23.755883+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "e2e0f1fb91352b21dab6",
+          "attempted_at": "2026-12-01T05:00:23.755883+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-01T05:00:23.755883+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4495077406",
       "source": "linkedin",
       "company": "Jack",
@@ -71818,7 +71852,7 @@
       "source_verified_at": "2026-11-29T21:06:09.672427+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited",
-      "enrichment_deferred_reason": "recovery_detail_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4464873992",
@@ -75810,7 +75844,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4444779063",
@@ -82440,6 +82474,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4481391732",
+      "source": "linkedin",
+      "company": "Mobi.AI",
+      "title": "Senior Backend / AI Applications Engineer",
+      "location": "Somerville, MA",
+      "posted_date": "2026-11-30",
+      "aggregator_posted_date": "2026-11-30",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-backend-ai-applications-engineer-at-mobi-ai-4481391732",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-01T05:00:23.755883+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4478039951",
       "source": "linkedin",
       "company": "Mojang Studios",
@@ -87659,6 +87719,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4489840204",
+      "source": "linkedin",
+      "company": "Omnissa",
+      "title": "Senior Software Engineer, Backend/Distributed Systems - AI Security & Governance",
+      "location": "Atlanta, GA",
+      "posted_date": "2026-11-30",
+      "aggregator_posted_date": "2026-11-30",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-distributed-systems-ai-security-governance-at-omnissa-4489840204",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-01T05:00:23.755883+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4472087276",
       "source": "linkedin",
       "company": "OneCrew",
@@ -91737,7 +91823,7 @@
       "title": "Senior Backend Software Engineer",
       "location": "Los Angeles, CA",
       "posted_date": "2026-09-26",
-      "aggregator_posted_date": "2026-10-18",
+      "aggregator_posted_date": "2026-11-30",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-backend-software-engineer-at-otter-4453504214",
@@ -91752,8 +91838,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-10-18T22:00:09.153867+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4410855365",
@@ -99641,7 +99727,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4473749819",
@@ -99759,7 +99845,7 @@
       "source_verified_at": "2026-11-28T07:18:03.428095+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited",
-      "enrichment_deferred_reason": "recovery_detail_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4469976425",
@@ -102940,7 +103026,7 @@
       "source_verified_at": "2026-11-28T07:18:03.428095+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited",
-      "enrichment_deferred_reason": "recovery_detail_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4471443941",
@@ -108424,7 +108510,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4471506051",
@@ -109050,6 +109136,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4489262494",
+      "source": "linkedin",
+      "company": "Skyrocket Ventures",
+      "title": "Sr. Backend Software Engineer - Hypergrowth Conversational AI Startup",
+      "location": "San Francisco, CA",
+      "posted_date": "2026-11-30",
+      "aggregator_posted_date": "2026-11-30",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/sr-backend-software-engineer-hypergrowth-conversational-ai-startup-at-skyrocket-ventures-4489262494",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-01T05:00:23.755883+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4487572568",
       "source": "linkedin",
       "company": "Slack",
@@ -109078,13 +109190,13 @@
       "job_id": "4487576214",
       "source": "linkedin",
       "company": "Slack",
-      "title": "Senior Software Engineer (LMTS), Backend – Enterprise Productivity",
+      "title": "Lead Software Engineer, Backend – Enterprise Productivity",
       "location": "Seattle, WA",
       "posted_date": "2026-11-05",
-      "aggregator_posted_date": "2026-11-05",
+      "aggregator_posted_date": "2026-11-30",
       "updated_date": "",
       "date_confidence": "low",
-      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-lmts-backend-%E2%80%93-enterprise-productivity-at-slack-4487576214",
+      "source_url": "https://www.linkedin.com/jobs/view/lead-software-engineer-backend-%E2%80%93-enterprise-productivity-at-slack-4487576214",
       "official_url": "",
       "description": "",
       "sponsorship": "Unknown",
@@ -109092,13 +109204,12 @@
       "first_seen": "2026-11-05T07:10:14.239898+00:00",
       "discovery_queries": {
         "linkedin": [
-          "software engineer"
+          "backend engineer"
         ]
       },
-      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-05T20:00:19.859538+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4477479571",
@@ -112783,7 +112894,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-30T23:00:09.939608+00:00",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4447251825",
@@ -112959,7 +113070,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4445407063",
@@ -116464,7 +116575,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4470961913",
@@ -120280,7 +120391,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-30T23:00:09.939608+00:00",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4474992950",
@@ -124110,6 +124221,52 @@
       "enrichment_deferred_reason": "linkedin_detail_cooldown"
     },
     {
+      "job_id": "4496531276",
+      "source": "linkedin",
+      "company": "U.S. Bank",
+      "title": "Software Engineer 2 - API Engineer",
+      "location": "Minneapolis, MN",
+      "posted_date": "2026-11-30",
+      "aggregator_posted_date": "2026-11-30",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-2-api-engineer-at-u-s-bank-4496531276",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-01T05:00:23.755883+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "bddd3526c9a58416f8c8",
+          "attempted_at": "2026-12-01T05:00:23.755883+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "0791701dca5f166173ed",
+          "attempted_at": "2026-12-01T05:00:23.755883+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "c5995f5f01d58272bdb2",
+          "attempted_at": "2026-12-01T05:00:23.755883+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-01T05:00:23.755883+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4463615209",
       "source": "linkedin",
       "company": "U.S. Venture, Inc.",
@@ -125135,7 +125292,7 @@
       "official_jd_fetched_at": "2026-10-17T23:30:25.820907+00:00",
       "direct_original_fetched": true,
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4458562159",
@@ -133723,7 +133880,7 @@
       "title": "Senior/Staff Software Engineer - Ride and Fleet Services",
       "location": "Foster City, CA",
       "posted_date": "2026-09-26",
-      "aggregator_posted_date": "2026-10-18",
+      "aggregator_posted_date": "2026-11-30",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-staff-software-engineer-ride-and-fleet-services-at-zoox-4361235241",
@@ -133738,8 +133895,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-10-18T22:00:09.153867+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4468598243",
