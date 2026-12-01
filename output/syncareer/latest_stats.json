@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-11-30T15:51:32.301011+00:00",
-  "elapsed_seconds": 11.993,
-  "remote_elapsed_seconds": 10.309,
+  "run_at": "2026-12-01T00:51:39.707626+00:00",
+  "elapsed_seconds": 26.54,
+  "remote_elapsed_seconds": 16.837,
   "funnel": {
     "scoring_candidates": 8
   },
   "llm": {
-    "reused": 8,
-    "llm": 0,
-    "new_or_changed": 0,
+    "reused": 4,
+    "llm": 4,
+    "new_or_changed": 4,
     "rule": 0,
-    "sent": 0,
-    "api_requests": 0,
+    "sent": 4,
+    "api_requests": 2,
     "recency_skipped": 0,
     "overflow": 0,
     "peer_reused": 0,
@@ -22,39 +22,165 @@
     "non_material_change_reused": 0,
     "same_content_reused": 0,
     "rescored_within_24h": 0,
-    "new_or_changed_reasons": {},
+    "new_or_changed_reasons": {
+      "genuinely_new_job": 4
+    },
     "batch_size": 10,
-    "primary_batches_total": 0,
-    "batches_total": 0,
-    "batches_succeeded": 0,
-    "batches_attempted": 0,
+    "primary_batches_total": 2,
+    "batches_total": 2,
+    "batches_succeeded": 2,
+    "batches_attempted": 2,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 0.0,
-    "json_results": 0,
-    "batches": [],
+    "latency_seconds": 7.684,
+    "json_results": 4,
+    "batches": [
+      {
+        "batch": 1,
+        "route": "resume_swe",
+        "attempt": "initial",
+        "jobs": [
+          {
+            "key": "url::https://careers.lamresearch.com/careers/job/1099553634170?domain=lamresearch.com&hl=en",
+            "company": "Lam Research",
+            "title": "Software Engineer Sys 3"
+          },
+          {
+            "key": "url::https://careers.humana.com/us/en/job/R-436474/Big-Data-Software-Engineer",
+            "company": "Humana",
+            "title": "Big Data Software Engineer"
+          }
+        ],
+        "model": "gpt-6-luna",
+        "scoring_version": "v7-compact-early-career",
+        "reasoning_effort": "medium",
+        "status": "success",
+        "latency_seconds": 4.353,
+        "usage": {
+          "model": "gpt-6-luna",
+          "api_requests": 1,
+          "jobs_scored": 2,
+          "input_tokens": 3915,
+          "cached_input_tokens": 1851,
+          "output_tokens": 490,
+          "reasoning_tokens": 325,
+          "estimated_usd": 0.00047
+        },
+        "decisions": [
+          {
+            "key": "url::https://careers.lamresearch.com/careers/job/1099553634170?domain=lamresearch.com&hl=en",
+            "match_score": 43.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Object-oriented software",
+              "Software development experience"
+            ],
+            "main_gaps": [
+              "I2C/SPI/UART protocols",
+              "Embedded controls systems"
+            ]
+          },
+          {
+            "key": "url::https://careers.humana.com/us/en/job/R-436474/Big-Data-Software-Engineer",
+            "match_score": 92.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python and PySpark",
+              "Databricks data workflows"
+            ],
+            "main_gaps": []
+          }
+        ]
+      },
+      {
+        "batch": 2,
+        "route": "both",
+        "attempt": "initial",
+        "jobs": [
+          {
+            "key": "url::https://jobs.intuit.com/job/new-york/software-engineer-2-mid-market/27595/103941323296",
+            "company": "Intuit",
+            "title": "Software Engineer 2 - Mid Market"
+          },
+          {
+            "key": "url::https://careers.humana.com/us/en/job/R-438497/Software-Engineer-Salesforce",
+            "company": "Humana",
+            "title": "Software Engineer, Salesforce"
+          }
+        ],
+        "model": "gpt-6-luna",
+        "scoring_version": "v7-compact-early-career",
+        "reasoning_effort": "medium",
+        "status": "success",
+        "latency_seconds": 3.331,
+        "usage": {
+          "model": "gpt-6-luna",
+          "api_requests": 1,
+          "jobs_scored": 2,
+          "input_tokens": 4718,
+          "cached_input_tokens": 2724,
+          "output_tokens": 457,
+          "reasoning_tokens": 289,
+          "estimated_usd": 0.000455
+        },
+        "decisions": [
+          {
+            "key": "url::https://jobs.intuit.com/job/new-york/software-engineer-2-mid-market/27595/103941323296",
+            "match_score": 76.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production AI applications",
+              "Distributed backend systems"
+            ],
+            "main_gaps": [
+              "2+ years large-scale development",
+              "Cross-functional technical leadership"
+            ]
+          },
+          {
+            "key": "url::https://careers.humana.com/us/en/job/R-438497/Software-Engineer-Salesforce",
+            "match_score": 68.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "API and enterprise integrations",
+              "Applied AI workflows"
+            ],
+            "main_gaps": [
+              "Salesforce platform development",
+              "Agile delivery experience"
+            ]
+          }
+        ]
+      }
+    ],
     "model": "gpt-6-luna",
-    "jobs_scored": 0,
-    "input_tokens": 0,
-    "cached_input_tokens": 0,
-    "output_tokens": 0,
-    "reasoning_tokens": 0,
-    "estimated_usd": 0.0,
-    "scored": 0
+    "jobs_scored": 4,
+    "input_tokens": 8633,
+    "cached_input_tokens": 4575,
+    "output_tokens": 947,
+    "reasoning_tokens": 614,
+    "estimated_usd": 0.000925,
+    "scoring_version": "v7-compact-early-career",
+    "reasoning_effort": "medium",
+    "scored": 4
   },
   "output": {
-    "tier_a": 0,
+    "tier_a": 1,
     "tier_b": 2,
-    "tier_c": 6,
-    "shown": 2,
-    "new_jobs": 0,
-    "new_jobs_added": 0
+    "tier_c": 5,
+    "shown": 3,
+    "new_jobs": 25,
+    "new_jobs_added": 1
   },
-  "screen_method": "cache",
+  "screen_method": "cache+llm",
   "failures": {
     "llm": []
   },
@@ -65,13 +191,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 9,
-      "unique_jobs": 9,
-      "unique_contribution": 9,
+      "raw_jobs": 10,
+      "unique_jobs": 10,
+      "unique_contribution": 10,
       "first_pass_survivors": 8,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.735
+      "elapsed_seconds": 0.972
     },
     {
       "query": "Full Stack",
@@ -85,21 +211,21 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.146
+      "elapsed_seconds": 0.169
     },
     {
       "query": "AI",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 4,
       "stop_reason": "empty_page",
-      "raw_jobs": 20,
-      "unique_jobs": 20,
-      "unique_contribution": 20,
+      "raw_jobs": 40,
+      "unique_jobs": 40,
+      "unique_contribution": 40,
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.959
+      "elapsed_seconds": 1.636
     },
     {
       "query": "Machine Learning",
@@ -113,7 +239,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.117
+      "elapsed_seconds": 0.176
     },
     {
       "query": "Infrastructure",
@@ -127,7 +253,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.518
+      "elapsed_seconds": 0.617
     },
     {
       "query": "Forward Deployed",
@@ -141,7 +267,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.101
+      "elapsed_seconds": 0.141
     },
     {
       "query": "DevOps",
@@ -155,7 +281,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.093
+      "elapsed_seconds": 0.156
     },
     {
       "query": "Backend",
@@ -169,7 +295,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.122
+      "elapsed_seconds": 0.164
     },
     {
       "query": "Platform",
@@ -183,7 +309,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.15
+      "elapsed_seconds": 0.168
     },
     {
       "query": "New Grad",
@@ -197,7 +323,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.096
+      "elapsed_seconds": 0.129
     },
     {
       "query": "LLM",
@@ -211,7 +337,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.091
+      "elapsed_seconds": 0.128
     },
     {
       "query": "Data Engineer",
@@ -225,7 +351,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.096
+      "elapsed_seconds": 0.132
     },
     {
       "query": "Site Reliability",
@@ -239,12 +365,12 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.092
+      "elapsed_seconds": 0.132
     }
   ],
   "enrichment": {
     "needed": 0,
-    "detail_api_resolved": 8,
+    "detail_api_resolved": 29,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
     "remaining_no_jd": 0
