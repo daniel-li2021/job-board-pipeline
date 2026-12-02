@@ -2,6 +2,632 @@
   "runs": [
     {
       "pipeline": "official",
+      "run_at": "2026-12-02T15:38:10.071073+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 22,
+      "cache_reused": 203,
+      "peer_reused": 0,
+      "same_content_reused": 3,
+      "non_material_change_reused": 0,
+      "new_or_changed": 23,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 21,
+        "material_jd_change": 1,
+        "prior_rule_result_recency_gated": 1
+      },
+      "rescored_within_24h": 1,
+      "fallback_count": 0,
+      "rule_count": 2020,
+      "requests": 4,
+      "input_tokens": 28188,
+      "cached_input_tokens": 1851,
+      "output_tokens": 4437,
+      "reasoning_tokens": 2570,
+      "estimated_usd": 0.004871,
+      "latency_seconds": 33.538,
+      "latency_measured": true,
+      "effective_rpm": 7.16,
+      "effective_tpm": 58366.63,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 4,
+      "primary_batches_total": 4,
+      "batches_attempted": 4,
+      "batches_succeeded": 4,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 22,
+      "funnel": {
+        "after_dedup": 13495,
+        "after_company": 13495,
+        "after_hard_filter": 10234,
+        "after_prefilter": 2245,
+        "dropped": 11250
+      },
+      "output": {
+        "tier_a": 2,
+        "tier_b": 10,
+        "shown": 12,
+        "new_jobs": 125,
+        "new_jobs_added": 1
+      },
+      "enrichment": {
+        "discovered": 13543,
+        "needed": 324,
+        "source_jds_available": 13219,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 324
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10618786/software-development-engineer-iii-managed-operations-mo",
+              "company": "Amazon",
+              "title": "Software Development Engineer III, Managed Operations (MO)"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200635416/software-engineer-applied-networking-security",
+              "company": "Apple",
+              "title": "Software Engineer, Applied Networking Security"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/91535117503079110-network-implementation-engineer-network-delivery-implementation",
+              "company": "Google",
+              "title": "Network Implementation Engineer, Network Delivery Implementation"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/93162532151141062-network-implementation-engineer-network-delivery-implementation-pryor-creek-muskogee-or-stillwater",
+              "company": "Google",
+              "title": "Network Implementation Engineer, Network Delivery Implementation - Pryor Creek, Muskogee or Stillwater"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10618911/software-development-engineer-ii-fae",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, FAE"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617512/software-development-engineer-digital-acceleration",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Digital Acceleration"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications",
+              "company": "Apple",
+              "title": "iOS Software Engineer - Video Applications"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352380",
+              "company": "Oracle",
+              "title": "Data Center Electrical Architect"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/107844585794740934-network-implementation-engineer-network-delivery-implementation",
+              "company": "Google",
+              "title": "Network Implementation Engineer, Network Delivery Implementation"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617664/data-engineer-ii-amz27252-1",
+              "company": "Amazon",
+              "title": "Data Engineer II - AMZ27252.1"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 11.927,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 9244,
+            "cached_input_tokens": 0,
+            "output_tokens": 1668,
+            "reasoning_tokens": 896,
+            "estimated_usd": 0.001758
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10618786/software-development-engineer-iii-managed-operations-mo",
+              "match_score": 48.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production software delivery",
+                "Reliability and observability"
+              ],
+              "main_gaps": [
+                "Senior-level ownership",
+                "Infrastructure operations experience"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200635416/software-engineer-applied-networking-security",
+              "match_score": 54.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Systems and backend engineering",
+                "Performance and reliability"
+              ],
+              "main_gaps": [
+                "Security engineering expertise",
+                "Networking protocol experience"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/91535117503079110-network-implementation-engineer-network-delivery-implementation",
+              "match_score": 24.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Linux and scripting familiarity"
+              ],
+              "main_gaps": [
+                "Carrier WAN deployment experience",
+                "Layer 1 networking expertise"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/93162532151141062-network-implementation-engineer-network-delivery-implementation-pryor-creek-muskogee-or-stillwater",
+              "match_score": 23.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Linux and scripting familiarity"
+              ],
+              "main_gaps": [
+                "Carrier WAN deployment experience",
+                "Field installation leadership"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10618911/software-development-engineer-ii-fae",
+              "match_score": 56.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Spark and data pipelines",
+                "AWS production deployment"
+              ],
+              "main_gaps": [
+                "Scala and EMR production workloads",
+                "Finance allocation systems"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617512/software-development-engineer-digital-acceleration",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed backend services",
+                "Full-stack production delivery"
+              ],
+              "main_gaps": [
+                "Three years non-internship experience",
+                "Senior-level mentoring and ownership"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications",
+              "match_score": 46.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development"
+              ],
+              "main_gaps": [
+                "Native iOS development",
+                "Video application experience"
+              ]
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352380",
+              "match_score": 14.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Electrical architecture expertise"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/107844585794740934-network-implementation-engineer-network-delivery-implementation",
+              "match_score": 23.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Linux and scripting familiarity"
+              ],
+              "main_gaps": [
+                "Carrier WAN deployment experience",
+                "Field installation leadership"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10617664/data-engineer-ii-amz27252-1",
+              "match_score": 49.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data pipelines and SQL",
+                "Large-scale data processing"
+              ],
+              "main_gaps": [
+                "Oracle and OLAP technologies",
+                "Required BI data-modeling experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352353",
+              "company": "Oracle",
+              "title": "MySQL Architect, Community & Ecosystem"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697387/hardware-systems-design-integration-engineer-airpods",
+              "company": "Apple",
+              "title": "Hardware Systems Design & Integration Engineer - AirPods"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.064,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 3597,
+            "cached_input_tokens": 1851,
+            "output_tokens": 561,
+            "reasoning_tokens": 406,
+            "estimated_usd": 0.000474
+          },
+          "decisions": [
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352353",
+              "match_score": 28.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment",
+                "Relational database familiarity"
+              ],
+              "main_gaps": [
+                "8–10 years MySQL/cloud",
+                "Community advocacy leadership"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697387/hardware-systems-design-integration-engineer-airpods",
+              "match_score": 12.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Hardware systems integration"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10618909/applied-scientist-ii-amz1513176",
+              "company": "Amazon",
+              "title": "Applied Scientist II (AMZ1513176)"
+            },
+            {
+              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557095987",
+              "company": "Microsoft",
+              "title": "Change Architect"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.387,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 4061,
+            "cached_input_tokens": 0,
+            "output_tokens": 665,
+            "reasoning_tokens": 502,
+            "estimated_usd": 0.000739
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10618909/applied-scientist-ii-amz1513176",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Applied ML development",
+                "Python model deployment"
+              ],
+              "main_gaps": [
+                "Varied supervised/unsupervised models",
+                "Statistical modeling depth"
+              ]
+            },
+            {
+              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557095987",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI implementation experience"
+              ],
+              "main_gaps": [
+                "15+ years leadership",
+                "Organizational change management"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 4,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10618513/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, AWS Compliance & Security Assurance, AWS Compliance & Security Assurance"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/105817223792075462-software-engineer-iii-chronicle-data-processing",
+              "company": "Google",
+              "title": "Software Engineer III, Chronicle, Data Processing"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352259",
+              "company": "Oracle",
+              "title": "[Remote] Machine Learning Engineer"
+            },
+            {
+              "key": "url::https://careers.qualcomm.com/careers/job/446722449905",
+              "company": "Qualcomm",
+              "title": "#Software Engineer"
+            },
+            {
+              "key": "url::https://careers.qualcomm.com/careers/job/446722250929",
+              "company": "Qualcomm",
+              "title": "AI Software Engineer, CPU CAD & Engineering Productivity"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/74491725199876806-partner-solutions-engineer-chrome-and-web-ecosystems",
+              "company": "Google",
+              "title": "Partner Solutions Engineer, Chrome and Web Ecosystems"
+            },
+            {
+              "key": "id::amd_official_careers::102731",
+              "company": "AMD",
+              "title": "Algorithm and Performance Optimization Engineer - GPU Libraries"
+            },
+            {
+              "key": "url::https://careers.qualcomm.com/careers/job/446722454088",
+              "company": "Qualcomm",
+              "title": "CAD Implementation Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 11.16,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 8,
+            "input_tokens": 11286,
+            "cached_input_tokens": 0,
+            "output_tokens": 1543,
+            "reasoning_tokens": 766,
+            "estimated_usd": 0.0019
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10618513/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance",
+              "match_score": 65.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed services",
+                "Production operations"
+              ],
+              "main_gaps": [
+                "3+ years professional development",
+                "Security and compliance systems"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/105817223792075462-software-engineer-iii-chronicle-data-processing",
+              "match_score": 59.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems",
+                "Security analytics interest"
+              ],
+              "main_gaps": [
+                "C++ development experience",
+                "Cloud security"
+              ]
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352259",
+              "match_score": 86.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM systems",
+                "ML serving and deployment"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://careers.qualcomm.com/careers/job/446722449905",
+              "match_score": 43.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C/C++ programming",
+                "AI tools and MCP"
+              ],
+              "main_gaps": [
+                "Embedded firmware development",
+                "Hardware-software interfaces"
+              ]
+            },
+            {
+              "key": "url::https://careers.qualcomm.com/careers/job/446722250929",
+              "match_score": 68.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic AI and RAG",
+                "End-to-end AI applications"
+              ],
+              "main_gaps": [
+                "5+ years relevant experience"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/74491725199876806-partner-solutions-engineer-chrome-and-web-ecosystems",
+              "match_score": 43.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Web development",
+                "Technical partner collaboration"
+              ],
+              "main_gaps": [
+                "6 years web technologies",
+                "Partner-facing troubleshooting"
+              ]
+            },
+            {
+              "key": "id::amd_official_careers::102731",
+              "match_score": 28.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and data workflows",
+                "AI/ML familiarity"
+              ],
+              "main_gaps": [
+                "GPU kernel optimization",
+                "GPU performance profiling"
+              ]
+            },
+            {
+              "key": "url::https://careers.qualcomm.com/careers/job/446722454088",
+              "match_score": 29.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python scripting",
+                "Software tool development"
+              ],
+              "main_gaps": [
+                "ASIC physical design",
+                "Synthesis and place-and-route"
+              ]
+            }
+          ]
+        }
+      ],
+      "scrape_failure_sources": [
+        "nvidia",
+        "salesforce",
+        "adobe",
+        "meta",
+        "capitalone",
+        "walmart",
+        "cisco",
+        "hpe",
+        "ebay",
+        "zoom",
+        "expedia",
+        "intel",
+        "redhat",
+        "visa",
+        "workday",
+        "zillow",
+        "cvs",
+        "f5",
+        "wells-fargo",
+        "yahoo",
+        "flex",
+        "iqvia",
+        "johnson-johnson",
+        "nasdaq",
+        "stryker",
+        "transunion",
+        "travelers"
+      ],
+      "scrape_failure_causes": {
+        "nvidia": "429",
+        "salesforce": "429",
+        "adobe": "429",
+        "meta": "error",
+        "capitalone": "429",
+        "walmart": "429",
+        "cisco": "429",
+        "hpe": "429",
+        "ebay": "429",
+        "zoom": "429",
+        "expedia": "429",
+        "intel": "429",
+        "redhat": "429",
+        "visa": "429",
+        "workday": "429",
+        "zillow": "429",
+        "cvs": "429",
+        "f5": "429",
+        "wells-fargo": "429",
+        "yahoo": "429",
+        "flex": "429",
+        "iqvia": "429",
+        "johnson-johnson": "429",
+        "nasdaq": "429",
+        "stryker": "429",
+        "transunion": "429",
+        "travelers": "429"
+      }
+    },
+    {
+      "pipeline": "official",
       "run_at": "2026-12-02T00:37:31.697925+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -9487,170 +10113,6 @@
         "flex": "429",
         "iqvia": "429",
         "johnson-johnson": "429",
-        "nasdaq": "429",
-        "stryker": "429",
-        "transunion": "429",
-        "travelers": "429"
-      }
-    },
-    {
-      "pipeline": "official",
-      "run_at": "2026-11-22T15:39:31.870357+00:00",
-      "mode": "pipeline",
-      "health": "degraded",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 1,
-      "cache_reused": 356,
-      "peer_reused": 0,
-      "same_content_reused": 5,
-      "non_material_change_reused": 0,
-      "new_or_changed": 3,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 3
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1928,
-      "requests": 1,
-      "input_tokens": 3233,
-      "cached_input_tokens": 0,
-      "output_tokens": 216,
-      "reasoning_tokens": 117,
-      "estimated_usd": 0.000431,
-      "latency_seconds": 3.825,
-      "latency_measured": true,
-      "effective_rpm": 15.69,
-      "effective_tpm": 54101.96,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 1,
-      "funnel": {
-        "after_dedup": 13942,
-        "after_company": 13942,
-        "after_hard_filter": 10743,
-        "after_prefilter": 2285,
-        "dropped": 11657
-      },
-      "output": {
-        "tier_a": 1,
-        "tier_b": 32,
-        "shown": 33,
-        "new_jobs": 113,
-        "new_jobs_added": 0
-      },
-      "enrichment": {
-        "discovered": 13987,
-        "needed": 288,
-        "source_jds_available": 13699,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 288
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://zoom.wd5.myworkdayjobs.com/Zoom/job/Remote--US/Solutions-Engineer_R19876",
-              "company": "Zoom",
-              "title": "Solutions Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.825,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3233,
-            "cached_input_tokens": 0,
-            "output_tokens": 216,
-            "reasoning_tokens": 117,
-            "estimated_usd": 0.000431
-          },
-          "decisions": [
-            {
-              "key": "url::https://zoom.wd5.myworkdayjobs.com/Zoom/job/Remote--US/Solutions-Engineer_R19876",
-              "match_score": 36.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "API and cloud experience",
-                "Customer-facing platform engineering"
-              ],
-              "main_gaps": [
-                "8+ years enterprise presales",
-                "UCaaS platform expertise"
-              ]
-            }
-          ]
-        }
-      ],
-      "scrape_failure_sources": [
-        "nvidia",
-        "salesforce",
-        "adobe",
-        "meta",
-        "capitalone",
-        "walmart",
-        "cisco",
-        "hpe",
-        "ebay",
-        "expedia",
-        "intel",
-        "visa",
-        "workday",
-        "zillow",
-        "cvs",
-        "f5",
-        "wells-fargo",
-        "yahoo",
-        "flex",
-        "iqvia",
-        "nasdaq",
-        "stryker",
-        "transunion",
-        "travelers"
-      ],
-      "scrape_failure_causes": {
-        "nvidia": "429",
-        "salesforce": "429",
-        "adobe": "429",
-        "meta": "error",
-        "capitalone": "429",
-        "walmart": "429",
-        "cisco": "429",
-        "hpe": "429",
-        "ebay": "429",
-        "expedia": "429",
-        "intel": "429",
-        "visa": "429",
-        "workday": "429",
-        "zillow": "429",
-        "cvs": "429",
-        "f5": "429",
-        "wells-fargo": "429",
-        "yahoo": "429",
-        "flex": "429",
-        "iqvia": "429",
         "nasdaq": "429",
         "stryker": "429",
         "transunion": "429",
