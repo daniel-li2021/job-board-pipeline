@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4353,
+  "count": 4358,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-01T05:00:23.755883+00:00",
+    "scraped_at": "2026-12-02T08:41:17.802082+00:00",
     "collector": {
-      "commit": "dfd2df4544863aa4907ce58f5248969bf80425ec",
+      "commit": "c3e61d1ddfeb9ce2d9b8a210cf0d8def36286f57",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 17.5,
+    "elapsed_seconds": 26.836,
     "query_stats": [
       {
-        "query": "backend engineer",
+        "query": "software engineer",
         "group": "primary",
-        "page_budget": 2,
+        "page_budget": 5,
         "pages_fetched": 1,
         "stop_reason": "blocked_http_429",
         "raw_jobs": 10,
@@ -25,8 +25,8 @@
         "unique_contribution": 0,
         "first_pass_survivors": 10,
         "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 12.245,
+        "jds_resolved": 5,
+        "elapsed_seconds": 12.147,
         "new_to_ledger": 5,
         "rediscovered": 5,
         "page_yields": [
@@ -37,20 +37,6 @@
             "known": 5
           }
         ]
-      },
-      {
-        "query": "software engineer",
-        "group": "primary",
-        "page_budget": 5,
-        "pages_fetched": 0,
-        "stop_reason": "source_unavailable",
-        "raw_jobs": 0,
-        "unique_jobs": 0,
-        "unique_contribution": 0,
-        "first_pass_survivors": 0,
-        "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 0.0
       },
       {
         "query": "ai engineer",
@@ -65,12 +51,26 @@
         "original_postings_resolved": 0,
         "jds_resolved": 0,
         "elapsed_seconds": 0.0
+      },
+      {
+        "query": "full-stack engineer",
+        "group": "primary",
+        "page_budget": 2,
+        "pages_fetched": 0,
+        "stop_reason": "source_unavailable",
+        "raw_jobs": 0,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 0,
+        "original_postings_resolved": 0,
+        "jds_resolved": 0,
+        "elapsed_seconds": 0.0
       }
     ],
     "search_collection": {
       "cooldown_active": false,
       "probe": false,
-      "query_cursor": 92,
+      "query_cursor": 93,
       "requests": 2,
       "responses": 2,
       "pages_fetched": 1,
@@ -78,13 +78,13 @@
       "rate_limited": true,
       "budget_exhausted": false,
       "rate_limit_event": {
-        "at": "2026-12-01T05:00:36.032959+00:00",
+        "at": "2026-12-02T08:41:29.957813+00:00",
         "endpoint": "search",
         "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
-        "query": "backend engineer",
+        "query": "software engineer",
         "page": 1,
         "retry_after": "",
-        "retry_after_until": "2026-12-01T05:00:36.032959+00:00",
+        "retry_after_until": "2026-12-02T08:41:29.957813+00:00",
         "request_ordinal": 2,
         "endpoint_ordinal": 2,
         "round_counts": {
@@ -101,8 +101,8 @@
             "detail": 0
           },
           "86400": {
-            "search": 7,
-            "detail": 3
+            "search": 2,
+            "detail": 0
           }
         }
       },
@@ -112,7 +112,7 @@
       "coverage_limited": false
     },
     "detail_enrichment": {
-      "eligible": 9,
+      "eligible": 10,
       "cache_reused": 0,
       "requests": 0,
       "responses": 0,
@@ -136,17 +136,43 @@
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 9,
+      "remaining_no_jd": 8,
       "failure_reasons": {
-        "linkedin_rate_limited": 9
+        "linkedin_rate_limited": 8
       },
       "protected_requests": 0,
       "protected_jds_resolved": 0,
-      "protected_deferred": 7,
+      "protected_deferred": 5,
       "queue": [
         {
-          "job_id": "4495913717",
-          "first_seen": "2026-12-01T05:00:23.755883+00:00",
+          "job_id": "4497276447",
+          "first_seen": "2026-12-02T08:41:17.802082+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": "tentative_official",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4497268843",
+          "first_seen": "2026-12-02T08:41:17.802082+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": "tentative_official",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4489478095",
+          "first_seen": "2026-12-02T08:41:17.802082+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
@@ -158,8 +184,21 @@
           "past_fresh": false
         },
         {
-          "job_id": "4496531276",
-          "first_seen": "2026-12-01T05:00:23.755883+00:00",
+          "job_id": "4497217261",
+          "first_seen": "2026-12-02T08:41:17.802082+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4494849028",
+          "first_seen": "2026-12-02T08:41:17.802082+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
@@ -181,7 +220,7 @@
           "resolved": false,
           "method": null,
           "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "past_fresh": true
         },
         {
           "job_id": "4495999062",
@@ -194,7 +233,7 @@
           "resolved": false,
           "method": null,
           "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "past_fresh": true
         },
         {
           "job_id": "4495967929",
@@ -207,7 +246,7 @@
           "resolved": false,
           "method": null,
           "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "past_fresh": true
         },
         {
           "job_id": "4495622432",
@@ -234,43 +273,15 @@
           "method": null,
           "deferred_reason": "linkedin_rate_limited",
           "past_fresh": true
-        },
-        {
-          "job_id": "4495892309",
-          "first_seen": "2026-11-28T07:18:03.428095+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-28T07:18:03.428095+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
-        },
-        {
-          "job_id": "4495881952",
-          "first_seen": "2026-11-28T07:18:03.428095+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-28T07:18:03.428095+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
         }
       ],
       "admission": {
-        "candidates": 12,
-        "rules_skipped": 3,
-        "rule_reasons": {
-          "prefilter:senior": 3
-        },
+        "candidates": 10,
+        "rules_skipped": 0,
+        "rule_reasons": {},
         "cache_reused": 0,
         "non_linkedin_resolved": 0,
-        "worth_detail": 7
+        "worth_detail": 5
       },
       "cooldown_active": false,
       "probe": false,
@@ -279,20 +290,25 @@
       "status": "active"
     },
     "official_enrichment": {
+      "cache": 2,
+      "remote_exact_peer": 1,
+      "ats_board_cache_hits": 4,
       "search_provider_failures": 1,
-      "no_match": 5,
-      "search_requests": 4,
+      "tentative_official": 2,
+      "no_match": 3,
+      "search_requests": 11,
       "search_provider": "bing",
-      "official_page_requests": 1,
-      "remaining_no_jd": 10
+      "official_page_requests": 5,
+      "remaining_no_jd": 5
     },
     "partial": true,
     "blocked_reason": "blocked with HTTP 429",
     "collected_count": 10,
-    "carried_count": 4343,
+    "carried_count": 4348,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
-    "last_full_source_provenance": {}
+    "last_full_source_provenance": {},
+    "jd_recovery_at": "2026-12-02T08:41:46.771759+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4734,7 +4750,12 @@
     "linkedin|id|4489262494": "2026-12-01T05:00:23.755883+00:00",
     "linkedin|id|4495913717": "2026-12-01T05:00:23.755883+00:00",
     "linkedin|id|4481391732": "2026-12-01T05:00:23.755883+00:00",
-    "linkedin|id|4496531276": "2026-12-01T05:00:23.755883+00:00"
+    "linkedin|id|4496531276": "2026-12-01T05:00:23.755883+00:00",
+    "linkedin|id|4497276447": "2026-12-02T08:41:17.802082+00:00",
+    "linkedin|id|4497268843": "2026-12-02T08:41:17.802082+00:00",
+    "linkedin|id|4489478095": "2026-12-02T08:41:17.802082+00:00",
+    "linkedin|id|4497217261": "2026-12-02T08:41:17.802082+00:00",
+    "linkedin|id|4494849028": "2026-12-02T08:41:17.802082+00:00"
   },
   "jobs": [
     {
@@ -6318,7 +6339,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468772768",
@@ -7607,6 +7628,99 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-20T07:02:05.435297+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4497268843",
+      "source": "linkedin",
+      "company": "Affirm",
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "location": "Salt Lake City, UT",
+      "posted_date": "2026-12-02",
+      "aggregator_posted_date": "2026-12-02",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497268843",
+      "official_url": "",
+      "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>Our team owns the refund experience for Affirm customers. We build the customer-facing features, backend services and data foundations that make refunds clear, fast and reliable. Refunds touch a large share of our customers, so the work has a direct, visible impact on their trust in Affirm. We're a growing team with a full roadmap, which means we can invest consistently in this area.</p> <p>We're collaborative and ownership-minded. Engineers own their work from design through on-call, raise risks early, and share what they learn. We care about clear written communication and constructive code review, and we work closely with partner teams across the company.<br><br><br><strong>What You'll Do</strong></p> <ul> <li>With the support of your team, you will work on tasks that contribute to the team's projects and goals.</li> <li>You will work collaboratively and proactively with your team and stakeholders, bringing them along for your work and helping to create visibility and dialog regarding the risks and trade-offs related to your work.</li> <li>You will strike the right balance of speed and quality in your work, ensuring that we hit our business goals while protecting our systems from downtime.</li> <li>You will contribute to a sense of community on your team by engaging in growth and development activities.</li> </ul> <p><br><strong>What We Look For</strong></p> <ul> <li>You have previous work or internship experience shipping web apps using declarative UI frameworks like React or Vue.</li> <li>You have previous work or internship designing, developing and launching APIs at scale using languages like Python or Kotlin.</li> <li>You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.</li> <li>You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.</li> <li>Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.</li> <li>You have strong verbal and written communication skills that support effective collaboration with our global engineering team.</li> <li>This position requires either equivalent practical experience or a Bachelor’s degree in a related field.</li> </ul> <p>&nbsp;</p> <p><br>Base Pay Grade - J<br>Equity Grade - 5<br>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.<br>Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)<br><br>USA base pay range (CA, WA, NY, NJ, CT) per year: $<span data-formula-id=\"_c_f_4zYZFddFQ5_0\" data-error=\"false\" data-placeholder=\"false\" data-loading=\"false\" data-recalculating=\"false\" data-inactive=\"false\">130,000</span> - $<span data-formula-id=\"_c_f_4zYZFddFQ5_1\" data-error=\"false\" data-placeholder=\"false\" data-loading=\"false\" data-recalculating=\"false\" data-inactive=\"false\">180,000</span> USD</p> <p>USA base pay range (all other U.S. states) per year: $<span data-formula-id=\"_c_f_4zYZFddFQ5_0\" data-error=\"false\" data-placeholder=\"false\" data-loading=\"false\" data-recalculating=\"false\" data-inactive=\"false\">115,000</span> - $<span data-formula-id=\"_c_f_4zYZFddFQ5_1\" data-error=\"false\" data-placeholder=\"false\" data-loading=\"false\" data-recalculating=\"false\" data-inactive=\"false\">165,000</span> USD</p> <p>#LI-Remote</p> <p>&nbsp;</p><div class=\"content-conclusion\"><div> <p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p> <p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p> <ul> <li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li> <li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li> <li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li> <li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li> </ul> <p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p> <p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p> </div> <div> <p>By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp;<a href=\"https://www.affirm.com/global-candidate-privacy-notice\" target=\"_blank\">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p> </div></div>",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-02T08:41:17.802082+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "13419495619d9c0636ec",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "1e9c7934cbb71c0e8ba2",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "jd_tentative": true,
+      "tentative_official_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "jd_recovery_at": "2026-12-02T08:41:17.802082+00:00",
+      "enrichment_method": "tentative_official",
+      "enrichment_status": "tentative",
+      "official_search_status": "tentative",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
+    },
+    {
+      "job_id": "4497276447",
+      "source": "linkedin",
+      "company": "Affirm",
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "location": "Boise, ID",
+      "posted_date": "2026-12-02",
+      "aggregator_posted_date": "2026-12-02",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497276447",
+      "official_url": "",
+      "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>Our team owns the refund experience for Affirm customers. We build the customer-facing features, backend services and data foundations that make refunds clear, fast and reliable. Refunds touch a large share of our customers, so the work has a direct, visible impact on their trust in Affirm. We're a growing team with a full roadmap, which means we can invest consistently in this area.</p> <p>We're collaborative and ownership-minded. Engineers own their work from design through on-call, raise risks early, and share what they learn. We care about clear written communication and constructive code review, and we work closely with partner teams across the company.<br><br><br><strong>What You'll Do</strong></p> <ul> <li>With the support of your team, you will work on tasks that contribute to the team's projects and goals.</li> <li>You will work collaboratively and proactively with your team and stakeholders, bringing them along for your work and helping to create visibility and dialog regarding the risks and trade-offs related to your work.</li> <li>You will strike the right balance of speed and quality in your work, ensuring that we hit our business goals while protecting our systems from downtime.</li> <li>You will contribute to a sense of community on your team by engaging in growth and development activities.</li> </ul> <p><br><strong>What We Look For</strong></p> <ul> <li>You have previous work or internship experience shipping web apps using declarative UI frameworks like React or Vue.</li> <li>You have previous work or internship designing, developing and launching APIs at scale using languages like Python or Kotlin.</li> <li>You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.</li> <li>You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.</li> <li>Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.</li> <li>You have strong verbal and written communication skills that support effective collaboration with our global engineering team.</li> <li>This position requires either equivalent practical experience or a Bachelor’s degree in a related field.</li> </ul> <p>&nbsp;</p> <p><br>Base Pay Grade - J<br>Equity Grade - 5<br>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.<br>Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)<br><br>USA base pay range (CA, WA, NY, NJ, CT) per year: $<span data-formula-id=\"_c_f_4zYZFddFQ5_0\" data-error=\"false\" data-placeholder=\"false\" data-loading=\"false\" data-recalculating=\"false\" data-inactive=\"false\">130,000</span> - $<span data-formula-id=\"_c_f_4zYZFddFQ5_1\" data-error=\"false\" data-placeholder=\"false\" data-loading=\"false\" data-recalculating=\"false\" data-inactive=\"false\">180,000</span> USD</p> <p>USA base pay range (all other U.S. states) per year: $<span data-formula-id=\"_c_f_4zYZFddFQ5_0\" data-error=\"false\" data-placeholder=\"false\" data-loading=\"false\" data-recalculating=\"false\" data-inactive=\"false\">115,000</span> - $<span data-formula-id=\"_c_f_4zYZFddFQ5_1\" data-error=\"false\" data-placeholder=\"false\" data-loading=\"false\" data-recalculating=\"false\" data-inactive=\"false\">165,000</span> USD</p> <p>#LI-Remote</p> <p>&nbsp;</p><div class=\"content-conclusion\"><div> <p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p> <p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p> <ul> <li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li> <li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li> <li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li> <li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li> </ul> <p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p> <p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p> </div> <div> <p>By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp;<a href=\"https://www.affirm.com/global-candidate-privacy-notice\" target=\"_blank\">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p> </div></div>",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-02T08:41:17.802082+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "known_ats_board": {
+          "input_hash": "5e62fb8460d8e14fb36d",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "generic_search": {
+          "input_hash": "048d6a912796c66664a0",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "56d0c5e16aebf37bc57d",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "jd_tentative": true,
+      "tentative_official_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "jd_recovery_at": "2026-12-02T08:41:17.802082+00:00",
+      "enrichment_method": "tentative_official",
+      "enrichment_status": "tentative",
+      "official_search_status": "tentative",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4483662482",
@@ -13509,6 +13623,52 @@
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-10-18T04:00:17.502213+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4489478095",
+      "source": "linkedin",
+      "company": "Amazon Web Services (AWS)",
+      "title": "Software Dev Engineer-II, Route 53 Resolver",
+      "location": "Herndon, VA",
+      "posted_date": "2026-12-01",
+      "aggregator_posted_date": "2026-12-01",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-dev-engineer-ii-route-53-resolver-at-amazon-web-services-aws-4489478095",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-02T08:41:17.802082+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "1a4a6372e79410da68dd",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "7242208b57df0a0f3d1b",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "3995ba84940d6e031c91",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-02T08:41:46.771759+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4490161693",
@@ -22772,7 +22932,7 @@
         }
       },
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4485097824",
@@ -29862,7 +30022,7 @@
       "title": "Senior Software Engineer, Java",
       "location": "New York, NY",
       "posted_date": "2026-09-27",
-      "aggregator_posted_date": "2026-11-09",
+      "aggregator_posted_date": "2026-12-01",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-java-at-clear-4436371317",
@@ -29877,8 +30037,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-10T07:04:05.730197+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4441242438",
@@ -67052,6 +67212,52 @@
       "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
+      "job_id": "4494849028",
+      "source": "linkedin",
+      "company": "Humana",
+      "title": "Software Engineer",
+      "location": "Chicago, IL",
+      "posted_date": "2026-12-01",
+      "aggregator_posted_date": "2026-12-01",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-at-humana-4494849028",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-02T08:41:17.802082+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "f090e74249a296854404",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "60b580084965044866e0",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "07ce869bfa952baff511",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-02T08:41:46.771759+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4463687644",
       "source": "linkedin",
       "company": "Huntington National Bank",
@@ -69450,7 +69656,7 @@
       "title": "Java Fullstack Software Engineer II - Kubernetes / React",
       "location": "Tampa, FL",
       "posted_date": "2026-11-10",
-      "aggregator_posted_date": "2026-11-10",
+      "aggregator_posted_date": "2026-12-01",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/java-fullstack-software-engineer-ii-kubernetes-react-at-jpmorganchase-4489421005",
@@ -69465,17 +69671,17 @@
         ]
       },
       "recovery_methods": {},
-      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210762543",
-      "official_search_verified": true,
-      "official_jd_fetched_at": "2026-11-10T07:04:05.730197+00:00",
-      "jd_recovery_at": "2026-11-10T07:04:05.730197+00:00",
-      "enrichment_method": "remote_exact_peer",
+      "enrichment_method": "board_cache",
       "enrichment_status": "resolved",
+      "jd_recovery_at": "2026-11-10T07:04:05.730197+00:00",
       "official_search_status": "resolved",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-02T08:41:17.802082+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-10T07:04:05.730197+00:00",
-      "source_verified_at": "2026-11-10T07:04:05.730197+00:00",
-      "verified_this_run": false
+      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210762543",
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4490197011",
@@ -69758,7 +69964,7 @@
       "title": "Java Software Engineer III - AWS",
       "location": "Tampa, FL",
       "posted_date": "2026-09-24",
-      "aggregator_posted_date": "2026-11-10",
+      "aggregator_posted_date": "2026-12-01",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/java-software-engineer-iii-aws-at-jpmorganchase-4469711591",
@@ -69774,8 +69980,8 @@
       },
       "linkedin_detail_attempted_at": "2026-09-25T07:49:35.464359+00:00",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-11T06:39:54.929424+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4468507096",
@@ -71808,7 +72014,7 @@
       "enrichment_status": "unresolved",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4495077406",
@@ -82497,7 +82703,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4478039951",
@@ -82635,7 +82841,7 @@
       "title": "Senior Software Engineer, Atlas Clusters Security",
       "location": "Portland, OR",
       "posted_date": "2026-10-20",
-      "aggregator_posted_date": "2026-11-10",
+      "aggregator_posted_date": "2026-12-01",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-atlas-clusters-security-at-mongodb-4481298716",
@@ -82658,9 +82864,8 @@
       "official_jd_fetched_at": "2026-11-11T06:39:54.929424+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-10-20T07:02:05.435297+00:00",
-      "application_url": "https://www.mongodb.com/careers/job/?gh_jid=8189170",
-      "source_verified_at": "2026-11-11T06:39:54.929424+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4481502658",
@@ -87742,7 +87947,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4472087276",
@@ -91839,7 +92044,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4410855365",
@@ -109159,7 +109364,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4487572568",
@@ -109209,7 +109414,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4477479571",
@@ -124116,6 +124321,52 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4497217261",
+      "source": "linkedin",
+      "company": "U.S. Bank",
+      "title": "Software Engineer 2 (Java Spring Boot React)",
+      "location": "Gresham, OR",
+      "posted_date": "2026-12-01",
+      "aggregator_posted_date": "2026-12-01",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-2-java-spring-boot-react-at-u-s-bank-4497217261",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-02T08:41:17.802082+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "2f63ce88f5118bdc313a",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "ccc17dc55c2d845b0983",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "638927eb870111955ba6",
+          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-02T08:41:46.771759+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4485289348",
       "source": "linkedin",
       "company": "U.S. Bank",
@@ -124264,7 +124515,7 @@
       "enrichment_status": "unresolved",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4463615209",
@@ -130348,12 +130599,12 @@
       "title": "Senior Software Engineer- Backend",
       "location": "Sunnyvale, CA",
       "posted_date": "2026-09-26",
-      "aggregator_posted_date": "2026-11-09",
+      "aggregator_posted_date": "2026-12-01",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-at-walmart-global-tech-4416365897",
       "official_url": "",
-      "description": "",
+      "description": "Position Summary... What you'll do... Immigration sponsorship is not available for this role. Applicants must be authorized to work for any employer in the United States without current or future visa sponsorship. This is a full-time onsite role based in Sunnyvale, CA; remote and hybrid options are not available. About the Team: Every time a customer opens a Walmart product page, in any of our markets, a decision engine works behind the scenes to choose the right seller, the right price, and the right delivery promise, shaped by what that customer cares about. That’s us. The Buybox team owns the offer-selection that powers Search, the Product Details Page, and Recommendations. These systems serve high-volume traffic on a tight latency budget, so every millisecond and every design decision counts. Getting it right matters to customers, to sellers, and to Walmart’s business. We’re a small team that works like a startup inside one of the world’s largest retailers. Ideas move quickly from whiteboard to production. Engineers own systems end to end, and AI agents are part of how we build every day. We like hard problems, honest debate about design, and helping each other get better. What You'll Do: Design and build high-throughput, low-latency services that power offer selection and pricing at scale. Build and evolve the streaming and batch pipelines (Kafka, Flink, BigQuery, Airflow) that feed our algorithms and AI/ML models. Partner with data scientists to take ML models from experiment to production, and measure real customer impact through A/B tests. Build with AI agents and AI-assisted development, and help shape how the team uses them. Lead design and code reviews, and help us move faster, from PR to build to canary deploy. Build the tooling that keeps our decisions trustworthy: flip analysis, parity testing, and experiment dashboards. Drive technical discussions with product, science, and partner teams across Search, Item Page, and Recommendations. What You'll Bring: 5+ years building production software, including 3+ years in Java and/or Python. A strong foundation in distributed systems, data structures, and algorithms. Experience building and operating microservices (REST/GraphQL) that are highly available, fault tolerant, and scalable. Hands-on experience with streaming systems such as Kafka or Flink. Experience with a public cloud (GCP or AWS). Comfort owning ambiguous problems end to end and driving design decisions across teams. The ability to explain complex technical ideas clearly to engineers and non-engineers alike. Preferred Skills and Experience: Experience building production-grade AI/ML systems. Experience with experimentation platforms and A/B testing at scale. Familiarity with BigQuery, Airflow, or ML pipeline tooling [e.g., TensorFlow/Kubeflow]. Background in pricing, marketplaces, offer ranking, or e-commerce. Node.js or React, for internal tooling. About Walmart Global Tech: Imagine working in an environment where one line of code can make life easier for hundreds of millions of people. That's what we do at Walmart Global Tech. We're a team of software engineers, data scientists, cybersecurity experts and service professionals within the world's leading retailer who make an epic impact and are at the forefront of the next retail disruption. People are why we innovate, and people power our innovations. We are people-led and tech-empowered. We train our team in the skillsets of the future and bring in experts like you to help us grow. We have roles for those chasing their first opportunity as well as those looking for the opportunity that will define their career. Here, you can kickstart a great career in tech, gain new skills and experience for virtually every industry, or leverage your expertise to innovate at scale, impact millions and reimagine the future of retail. Walmart’s culture is a competitive advantage, and it’s fostered by being together. Working together in person allows us to collaborate, align quickly and innovate with greater speed. We use our campuses to create purposeful connections rooted in deepening understanding and investing in the development of our associates. Benefits: Beyond our great compensation package, you can receive incentive awards for your performance. Other great perks include 401(k) match, stock purchase plan, paid maternity and parental leave, PTO, multiple health plans, and much more. Equal Opportunity Employer: Walmart, Inc. is an Equal Opportunity Employer - by choice. We believe we are best equipped to help our associates, customers, and the communities we serve live better when we really know them. That means understanding, respecting, and valuing unique styles, experiences, identities, ideas and opinions while being welcoming of all people. The above information has been designed to indicate the general nature and level of work performed in the role. It is not designed to contain or be interpreted as a comprehensive inventory of all responsibilities and qualifications required of employees assigned to this job. The full Job Description can be made available as part of the hiring process. #LI-onsite ㅤ ㅤ ㅤ ㅤ ‎ Minimum Qualifications... Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications. Option 1: Bachelor's degree in computer science, computer engineering, computer information systems, software engineering, or related area and 3 years’ experience in software engineering or related area. Option 2: 5 years’ experience in software engineering or related area. Preferred Qualifications... Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications. Master’s degree in Computer Science, Computer Engineering, Computer Information Systems, Software Engineering, or related area and 1 year's experience in software engineering or related area., We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to create accessible products and services following Walmart’s accessibility standards and guidelines for supporting an inclusive culture. Primary Location... 815 Eleventh Ave, Sunnyvale, CA 94089-4731, United States of America Walmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-09-06T00:48:23.207467+00:00",
@@ -130363,8 +130614,17 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-10T07:04:05.730197+00:00",
-      "verified_this_run": false
+      "application_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Sunnyvale-CA/Senior--Software-Engineer--Backend-_R-2604641",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-02T08:41:17.802082+00:00",
+      "jd_recovery_at": "2026-12-02T08:41:17.802082+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-02T08:41:17.802082+00:00",
+      "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4398410645",
@@ -133896,7 +134156,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-01T05:00:23.755883+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468598243",
