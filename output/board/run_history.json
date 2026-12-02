@@ -2,6 +2,155 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-02T08:42:37.988053+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 1,
+      "cache_reused": 326,
+      "peer_reused": 2,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 2,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 2
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1888,
+      "requests": 1,
+      "input_tokens": 3281,
+      "cached_input_tokens": 0,
+      "output_tokens": 173,
+      "reasoning_tokens": 105,
+      "estimated_usd": 0.000415,
+      "latency_seconds": 2.284,
+      "latency_measured": true,
+      "effective_rpm": 26.27,
+      "effective_tpm": 90735.55,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 1,
+      "funnel": {
+        "after_dedup": 8792,
+        "after_company": 8284,
+        "after_hard_filter": 7642,
+        "after_prefilter": 2619,
+        "official_duplicates_suppressed": 404,
+        "retry_only_carried": 0,
+        "dropped": 5995
+      },
+      "output": {
+        "tier_a": 34,
+        "tier_b": 148,
+        "ab_before_cap": 182,
+        "shown": 182,
+        "new_jobs": 15,
+        "new_jobs_added": 4,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 10,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 5,
+            "added": 4
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3531,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 68,
+          "identity_needed": 65,
+          "http_requests": 61,
+          "identities_resolved": 45,
+          "jds_resolved": 9,
+          "direct_http_resolved": 9,
+          "remaining_no_jd": 3531,
+          "failure_reasons": {
+            "linkedin_rate_limited": 3
+          }
+        },
+        "remaining_no_jd": 3488,
+        "failure_reasons": {
+          "no_enrichment_path": 2876,
+          "linkedin_rate_limited": 174,
+          "linkedin_http_429": 6,
+          "official_detail_deferred": 51,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::linkedin::4497268843",
+              "company": "Affirm",
+              "title": "Software Engineer I, Fullstack (Disputes Platform)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 2.284,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 3281,
+            "cached_input_tokens": 0,
+            "output_tokens": 173,
+            "reasoning_tokens": 105,
+            "estimated_usd": 0.000415
+          },
+          "decisions": [
+            {
+              "key": "id::linkedin::4497268843",
+              "match_score": 94.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React apps and Python APIs",
+                "Production services and tested code"
+              ],
+              "main_gaps": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-02T01:21:42.713007+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -15711,116 +15860,6 @@
           ]
         }
       ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-11-27T05:11:05.111087+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 183,
-      "peer_reused": 4,
-      "same_content_reused": 5,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1869,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8444,
-        "after_company": 7934,
-        "after_hard_filter": 7310,
-        "after_prefilter": 2444,
-        "official_duplicates_suppressed": 392,
-        "retry_only_carried": 0,
-        "dropped": 5806
-      },
-      "output": {
-        "tier_a": 26,
-        "tier_b": 130,
-        "ab_before_cap": 156,
-        "shown": 156,
-        "new_jobs": 0,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3505,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 59,
-          "http_requests": 46,
-          "scrapling_requests": 1,
-          "identity_needed": 53,
-          "identities_resolved": 30,
-          "cache_reused": 4,
-          "jds_resolved": 6,
-          "direct_http_resolved": 6,
-          "remaining_no_jd": 3505,
-          "failure_reasons": {
-            "no_direct_or_official_url": 5,
-            "structured_jd_not_found": 1
-          }
-        },
-        "remaining_no_jd": 3464,
-        "failure_reasons": {
-          "no_enrichment_path": 2863,
-          "linkedin_rate_limited": 160,
-          "linkedin_http_429": 6,
-          "no_direct_or_official_url": 5,
-          "official_detail_deferred": 49,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": []
     }
   ]
 }

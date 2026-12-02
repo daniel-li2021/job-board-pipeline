@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-01 17:21 PST
-- Snapshot (UTC): 2026-12-02T01:21:42.713007+00:00
-- Jobs: 60 (Tier A/B only)
-- Last 24 hours: 37
-- Last 3 days: 60
+- Updated (PT): 2026-12-02 00:42 PST
+- Snapshot (UTC): 2026-12-02T08:42:37.988053+00:00
+- Jobs: 64 (Tier A/B only)
+- Last 24 hours: 40
+- Last 3 days: 64
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -14,6 +14,8 @@ The 7-day dump is `latest.md`.
 | A | 95 | indeed | Agilant Solutions, Inc | Junior AI Engineer | Naperville, IL, US | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4f31c5ec3b8b68c7) |
 | A | 95 | linkedin | Thales | AI Engineer - Graduate | Orlando, FL | 2026-11-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-graduate-at-thales-4479222074) |
 | A | 90 | indeed | fullstory | Data Engineer | Atlanta, GA, US | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6803f54817d4d0f0) |
+| A | 94 | linkedin | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Salt Lake City, UT | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497268843) |
+| A | 94 | linkedin | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Boise, ID | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497276447) |
 | A | 93 | indeed | SAP | Machine Learning Engineer | Palo Alto, CA, US | 2026-12-01 | newly_discovered | SAP | unreviewed | official_identity_unmatched | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164461175-machine-learning-engineer-) |
 | A | 92 | indeed | Veradigm | Associate Software Engineer | Raleigh, NC, US | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=33481aa1ed687661) |
 | A | 92 | indeed | Merck | Specialist Agentic AI Product Engineer | Rahway, NJ, US | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=bd2bc8de9a06e4a2) |
@@ -30,7 +32,7 @@ The 7-day dump is `latest.md`.
 | A | 87 | indeed | Everbank | Associate Software Engineer | Lewisville, TX, US | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7a8cae253fbf4117) |
 | A | 86 | indeed | Intellibee Inc | AI Developer | Indianapolis, IN, US | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c789a82bd77a6ec8) |
 | A | 85 | indeed | Wolf Technologies | Software Engineer | Texas City, TX, US | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=0db46bc1f90194d8) |
-| B | 80 | indeed | Chewy | Software Engineer II | Boston, Massachusetts, United States of America | 2026-12-02 | lt3h | - | unreviewed | official_identity_unmatched | [open](https://careers.chewy.com/us/en/job/R31648/Software-Engineer-II?rx_a=0&rx_c=&rx_ch=jobp4p&rx_group=128096&rx_id=7ae124a1-ed1e-11f1-a98a-05a4514f9a5f&rx_job=R31648&rx_medium=cpc&rx_paid=0&rx_product=programmatic-ppc%2Ccore&rx_r=none&rx_source=indeed&rx_ts=20261202T000413Z&rx_vp=cpc&utm_campaign=cpc_job_posting&utm_medium=cpc&utm_source=Indeed&rx_viewer=e129ac0fedee11f1ae327b1346b495564bd471e70e114379a69afc0069887e2b) |
+| B | 80 | indeed | Chewy | Software Engineer II | Boston, Massachusetts, United States of America | 2026-12-02 | 3to24h | - | unreviewed | official_identity_unmatched | [open](https://careers.chewy.com/us/en/job/R31648/Software-Engineer-II?rx_a=0&rx_c=&rx_ch=jobp4p&rx_group=128096&rx_id=7ae124a1-ed1e-11f1-a98a-05a4514f9a5f&rx_job=R31648&rx_medium=cpc&rx_paid=0&rx_product=programmatic-ppc%2Ccore&rx_r=none&rx_source=indeed&rx_ts=20261202T000413Z&rx_vp=cpc&utm_campaign=cpc_job_posting&utm_medium=cpc&utm_source=Indeed&rx_viewer=843bcfb4ee2c11f1a6d7736af40ffb5a8600438882e643a8901163227e7664f6) |
 | B | 87 | indeed | MagicBell | Software Engineer | San Francisco, CA, US | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e3abe6e78f6b9308) |
 | B | 85 | indeed | MiniMed | Software Development Engineer in Test I | Northridge, CA, US | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a47a77b57b139848) |
 | B | 88 | indeed | Talkdesk | Applied AI Engineer | Dallas, TX, US | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8cfcb9bf977a7800) |
@@ -44,9 +46,11 @@ The 7-day dump is `latest.md`.
 | B | 83 | indeed | Spark Change, LLC | Software Engineer | Mission, KS, US | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c81224f18a38f483) |
 | B | 82 | indeed | Motus | AI & Automation Engineer, Revenue Operations | Chicago, IL, US | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=442cdd9f2ad69ff3) |
 | B | 83 | indeed | BAE Systems USA | Web Developer | Maple Grove, MN, US | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=876c97dd6222c31c) |
-| B | 80 | linkedin | U.S. Bank | Software Engineer 2 - API Engineer | Minneapolis, MN | 2026-11-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-api-engineer-at-u-s-bank-4496531276) |
+| B | 80 | linkedin | U.S. Bank | Software Engineer 2 (Java Spring Boot React) | Gresham, OR | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-java-spring-boot-react-at-u-s-bank-4497217261) |
+| B | 80 | linkedin | U.S. Bank | Software Engineer 2 - API Engineer | Minneapolis, MN | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-api-engineer-at-u-s-bank-4496531276) |
 | B | 82 | indeed | Simpson Strong-Tie | Associate Equipment Software Engineer (Early Career / New Graduate) | Fulton, MO, US | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ba663723f972092a) |
 | B | 75 | indeed | Metropolitan Transportation Authority | Computer Associate (Software) Level 1-3 - C++, Node.js (TWU Represente | New York, NY, US | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ea6a1a094ff3d8cd) |
+| B | 75 | linkedin | Humana | Software Engineer | Chicago, IL | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-humana-4494849028) |
 | B | 75 | linkedin | Evlo AI | Machine Learning Engineer | Miami, FL | 2026-11-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4495622432) |
 | B | 75 | linkedin | Jack | Machine Learning Engineer | San Francisco, CA | 2026-11-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-jack-4495077406) |
 | B | 75 | linkedin | Corporate Visions | AI Engineer | New York, NY | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-corporate-visions-4495999062) |
