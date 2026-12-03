@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-03 08:21 PST
-- Snapshot (UTC): 2026-12-03T16:21:12.206554+00:00
-- Jobs: 78 (Tier A/B only)
-- Last 24 hours: 43
-- Last 3 days: 78
+- Updated (PT): 2026-12-03 14:24 PST
+- Snapshot (UTC): 2026-12-03T22:24:33.362771+00:00
+- Jobs: 77 (Tier A/B only)
+- Last 24 hours: 42
+- Last 3 days: 77
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -19,8 +19,8 @@ The 7-day dump is `latest.md`.
 | A | 96 | indeed | Capgemini | Junior Data & AI Engineer | New York, NY, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=cc3ef2affd3a0631) |
 | A | 92 | indeed | PowerSchool Group | Associate Software Engineer | Plano, TX, US | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7ee4f98b394bc840) |
 | A | 94 | indeed | Affirm | Software Engineer I, Fullstack (Disputes Platform) | San Francisco, CA, US | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=11c0a5ecb88bb200) |
-| A | 94 | linkedin | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Salt Lake City, UT | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497268843) |
 | A | 94 | linkedin | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Boise, ID | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497276447) |
+| A | 92 | linkedin | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Salt Lake City, UT | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497268843) |
 | A | 93 | indeed | Cintas | Software Engineer-Level 1-Emerging Technology | Mason, OH, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f46215b3fdf97bf9) |
 | A | 94 | indeed | NIKE | Software Engineer I | Beaverton, OR, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f4f52ccdf0c6ff90) |
 | A | 94 | indeed | Reconyx, Inc. | Junior Software Developer | Holmen, WI, US | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8f985b0d86043dd8) |
@@ -67,7 +67,6 @@ The 7-day dump is `latest.md`.
 | B | 84 | indeed | WEC Energy Group | IT Applications Analyst - Developer | Milwaukee, WI, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c5a416dda875073f) |
 | B | 82 | indeed | Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX | Dallas, TX, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a0b0be0b54a43dae) |
 | B | 75 | indeed | CNH Industrial | Software Engineer | Sioux Falls, SD, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d03928484e65cc99) |
-| B | 75 | indeed | Booz Allen Hamilton | Back End Developer | Remote, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4ae62cec59da1355) |
 | B | 75 | linkedin | Humana | Software Engineer | Chicago, IL | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-humana-4494849028) |
 | B | 75 | linkedin | Corporate Visions | AI Engineer | New York, NY | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-corporate-visions-4495999062) |
 | B | 75 | linkedin | Emonics LLC | Generative AI Engineer | Columbus, OH | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/generative-ai-engineer-at-emonics-llc-4495967929) |
