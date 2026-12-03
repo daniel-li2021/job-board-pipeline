@@ -308,7 +308,7 @@
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-02T08:41:46.771759+00:00"
+    "jd_recovery_at": "2026-12-03T08:21:22.077758+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -7667,11 +7667,19 @@
       "tentative_official_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
       "jd_recovery_at": "2026-12-02T08:41:17.802082+00:00",
       "enrichment_method": "tentative_official",
-      "enrichment_status": "tentative",
+      "enrichment_status": "deferred",
       "official_search_status": "tentative",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Early-career fullstack role; requirements and platform responsibilities could meaningfully clarify fit."
+      },
+      "linkedin_detail_triage_hash": "70d4c97a065c4290160d",
+      "linkedin_detail_deferred_at": "2026-12-03T08:21:22.077758+00:00",
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4497276447",
@@ -7716,11 +7724,19 @@
       "tentative_official_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
       "jd_recovery_at": "2026-12-02T08:41:17.802082+00:00",
       "enrichment_method": "tentative_official",
-      "enrichment_status": "tentative",
+      "enrichment_status": "deferred",
       "official_search_status": "tentative",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Early-career fullstack role; requirements and platform responsibilities could meaningfully clarify fit."
+      },
+      "linkedin_detail_triage_hash": "62ea4632f5773370dbc9",
+      "linkedin_detail_deferred_at": "2026-12-03T08:21:22.077758+00:00",
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4483662482",
@@ -13648,27 +13664,35 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "1a4a6372e79410da68dd",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         },
         "direct_careers": {
           "input_hash": "7242208b57df0a0f3d1b",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         },
         "site_exact": {
           "input_hash": "3995ba84940d6e031c91",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-02T08:41:46.771759+00:00",
+      "official_search_attempted_at": "2026-12-03T08:21:22.077758+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "unresolved",
+      "enrichment_status": "deferred",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Relevant software role; SDE-II scope and experience requirements could change fit."
+      },
+      "linkedin_detail_triage_hash": "bf90d139caf83096b73f",
+      "linkedin_detail_deferred_at": "2026-12-03T08:21:22.077758+00:00",
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4490161693",
@@ -33303,10 +33327,10 @@
       "linkedin_detail_triage_hash": "9828d622560dfcbdc2ef",
       "linkedin_detail_deferred_at": "2026-11-30T23:00:09.939608+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
       "verified_this_run": false,
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4480848347",
@@ -42964,10 +42988,10 @@
       "linkedin_detail_triage_hash": "cb7709a7b3d8116513d8",
       "linkedin_detail_deferred_at": "2026-11-30T23:00:09.939608+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
       "verified_this_run": false,
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4489293750",
@@ -50426,10 +50450,10 @@
       "linkedin_detail_triage_hash": "21f160f27444ad4fb3fb",
       "linkedin_detail_deferred_at": "2026-11-30T23:00:09.939608+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-11-30T23:00:09.939608+00:00",
       "verified_this_run": false,
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4484645301",
@@ -67235,27 +67259,35 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "f090e74249a296854404",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         },
         "direct_careers": {
           "input_hash": "60b580084965044866e0",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         },
         "site_exact": {
           "input_hash": "07ce869bfa952baff511",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-02T08:41:46.771759+00:00",
+      "official_search_attempted_at": "2026-12-03T08:21:22.077758+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "unresolved",
+      "enrichment_status": "deferred",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Plausible software role; seniority, responsibilities, and required skills are unknown."
+      },
+      "linkedin_detail_triage_hash": "509e3eee017839c54496",
+      "linkedin_detail_deferred_at": "2026-12-03T08:21:22.077758+00:00",
+      "enrichment_deferred_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4463687644",
@@ -124344,27 +124376,34 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "2f63ce88f5118bdc313a",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         },
         "direct_careers": {
           "input_hash": "ccc17dc55c2d845b0983",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         },
         "site_exact": {
           "input_hash": "638927eb870111955ba6",
-          "attempted_at": "2026-12-02T08:41:17.802082+00:00",
+          "attempted_at": "2026-12-03T08:21:22.077758+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-02T08:41:46.771759+00:00",
+      "official_search_attempted_at": "2026-12-03T08:21:22.077758+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_failure_reason": "linkedin_http_429",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Relevant Java fullstack role; Engineer 2 qualifications and scope could clarify fit."
+      },
+      "linkedin_detail_triage_hash": "606fa3b459432e35a55e",
+      "linkedin_detail_attempted_at": "2026-12-03T08:21:50.475313+00:00"
     },
     {
       "job_id": "4485289348",
