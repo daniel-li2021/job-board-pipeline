@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-03 14:24 PST
-- Snapshot (UTC): 2026-12-03T22:24:33.362771+00:00
-- Jobs: 77 (Tier A/B only)
+- Updated (PT): 2026-12-03 15:37 PST
+- Snapshot (UTC): 2026-12-03T23:37:04.751642+00:00
+- Jobs: 74 (Tier A/B only)
 - Last 24 hours: 42
-- Last 3 days: 77
+- Last 3 days: 74
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -24,7 +24,6 @@ The 7-day dump is `latest.md`.
 | A | 93 | indeed | Cintas | Software Engineer-Level 1-Emerging Technology | Mason, OH, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f46215b3fdf97bf9) |
 | A | 94 | indeed | NIKE | Software Engineer I | Beaverton, OR, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f4f52ccdf0c6ff90) |
 | A | 94 | indeed | Reconyx, Inc. | Junior Software Developer | Holmen, WI, US | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8f985b0d86043dd8) |
-| A | 94 | linkedin | Ande | Software Engineer, AI (Early Career) | New York, NY | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ai-early-career-at-ande-4496524048) |
 | A | 93 | indeed | SITELINE SERVICES | Associate Software Developer | Abilene, TX, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d83884183b6c05e7) |
 | A | 92 | indeed | Varsity Brands | Full Stack Developer | Indianapolis, IN, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=5b64c57a3db59799) |
 | A | 92 | indeed |  | Full Stack Developer | Anchorage, AK, US | 2026-03-04 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=410a175c1e108c13) |
@@ -68,8 +67,6 @@ The 7-day dump is `latest.md`.
 | B | 82 | indeed | Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX | Dallas, TX, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a0b0be0b54a43dae) |
 | B | 75 | indeed | CNH Industrial | Software Engineer | Sioux Falls, SD, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d03928484e65cc99) |
 | B | 75 | linkedin | Humana | Software Engineer | Chicago, IL | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-humana-4494849028) |
-| B | 75 | linkedin | Corporate Visions | AI Engineer | New York, NY | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-corporate-visions-4495999062) |
-| B | 75 | linkedin | Emonics LLC | Generative AI Engineer | Columbus, OH | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/generative-ai-engineer-at-emonics-llc-4495967929) |
 | B | 78 | indeed | Affirm | Software Engineer II, Fullstack (Zero to One Labs) | San Francisco, CA, US | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8ff927293521105a) |
 | B | 77 | indeed | Transamerica | Software Engineer - AI Assisted Engineering | Denver, CO, US | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d9129a2c82910939) |
 | B | 79 | indeed | Metis Strategy | Associate, AI Engineer - Internal Technology | Washington, DC, US | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=af368a767f0ff22e) |
