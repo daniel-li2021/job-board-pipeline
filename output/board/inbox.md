@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-02 17:21 PST
-- Snapshot (UTC): 2026-12-03T01:21:47.356444+00:00
+- Updated (PT): 2026-12-03 00:22 PST
+- Snapshot (UTC): 2026-12-03T08:22:38.445474+00:00
 - Jobs: 70 (Tier A/B only)
 - Last 24 hours: 49
 - Last 3 days: 70
@@ -56,7 +56,7 @@ The 7-day dump is `latest.md`.
 | B | 83 | indeed | ServiceTitan | Software Engineer | CA, US | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1ead7fc3c413efb4) |
 | B | 82 | indeed | Moboware Inc. | Full Stack Developer | Irvine, CA, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=72c29d6d06bf3f13) |
 | B | 83 | indeed | BAE Systems USA | Web Developer | Maple Grove, MN, US | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=876c97dd6222c31c) |
-| B | 83 | linkedin | U.S. Bank | Software Engineer 2 (Java Spring Boot React) | Gresham, OR | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-java-spring-boot-react-at-u-s-bank-4497217261) |
+| B | 80 | linkedin | U.S. Bank | Software Engineer 2 (Java Spring Boot React) | Gresham, OR | 2026-12-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-java-spring-boot-react-at-u-s-bank-4497217261) |
 | B | 80 | linkedin | U.S. Bank | Software Engineer 2 - API Engineer | Minneapolis, MN | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-api-engineer-at-u-s-bank-4496531276) |
 | B | 84 | indeed | WEC Energy Group | IT Applications Analyst - Developer | Milwaukee, WI, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c5a416dda875073f) |
 | B | 82 | indeed | Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX | Dallas, TX, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a0b0be0b54a43dae) |
