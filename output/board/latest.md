@@ -1,23 +1,23 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-04_0308
+# ATS / LinkedIn board — 7-day view — 2026-12-04_0518
 
-- Updated (PT): 2026-12-03 19:13 PST
-- Snapshot (UTC): 2026-12-04T03:13:07.817318+00:00
+- Updated (PT): 2026-12-03 21:23 PST
+- Snapshot (UTC): 2026-12-04T05:23:08.279642+00:00
 - Last 24 hours: 45
-- Last 3 days: 78
+- Last 3 days: 77
 
 If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) instead of this file.
 
 ## Run stats
 
-- Source raw: ATS 3012 / Linkedin 4667 / Indeed 883 / Glassdoor 380 (Big Company Official runs separately)
-- Funnel: after dedup 8876 -> after company filter 8363 -> after hard filter 7733 -> after role+seniority prefilter 2654 | dropped 6044
+- Source raw: ATS 3012 / Linkedin 4666 / Indeed 883 / Glassdoor 380 (Big Company Official runs separately)
+- Funnel: after dedup 8875 -> after company filter 8363 -> after hard filter 7733 -> after role+seniority prefilter 2654 | dropped 6044
 - LLM usage: jobs scored 0 / API requests 0 / cache reused 371 (cross-pipeline 2) / rule fallback+overflow 1890 (thin local cards 1190, recency-gated 0, overflow 0, new/changed 0)
-- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 4 / rescored <24h 0
+- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 3 / rescored <24h 0
 - LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
-- New jobs discovered this run: 5
-- Output sizing: Tier A 45 / Tier B 153 / A+B actionable 198 / Shown in latest.md 198 (no hard cap)
-- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 101 / newly-disc 258 / 3-7d 13 / >7d 1889
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3954 of 3955 / Indeed unique 856 of 856
+- New jobs discovered this run: 1
+- Output sizing: Tier A 45 / Tier B 152 / A+B actionable 197 / Shown in latest.md 197 (no hard cap)
+- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 99 / newly-disc 258 / 3-7d 15 / >7d 1889
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3953 of 3954 / Indeed unique 856 of 856
 - Linkedin top exact-unique queries: software engineer=1483, ai engineer=1037, full-stack engineer=450
 - Indeed top exact-unique queries: ai engineer=249, software engineer=225, associate software engineer=88, new grad software engineer=88, platform engineer=88
 
@@ -71,7 +71,7 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 93 | rule_fallback | linkedin | Kareer Basycs | Junior Python Developer | United States | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/junior-python-developer-at-kareer-basycs-4468572925) |
 | 93 | rule_fallback | linkedin | IBM | Entry Level Software Developer-Tucson-AZ | Tucson, AZ | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/entry-level-software-developer-tucson-az-at-ibm-4468180871) |
 
-## Tier B - worth applying (153)
+## Tier B - worth applying (152)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Verified | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -95,7 +95,6 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 83 | cached_llm | indeed | First Resonance | Forward Deployed Engineer (Denver) | Denver, CO, US | 2026-12-03 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=776452cc230af4ec) |
 | 82 | cached_llm | indeed | Moboware Inc. | Full Stack Developer | Irvine, CA, US | 2026-12-02 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=72c29d6d06bf3f13) |
 | 80 | rule_fallback | linkedin | U.S. Bank | Software Engineer 2 (Java Spring Boot React) | Gresham, OR | 2026-12-01 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-2-java-spring-boot-react-at-u-s-bank-4497217261) |
-| 80 | rule_fallback | linkedin | U.S. Bank | Software Engineer 2 - API Engineer | Minneapolis, MN | 2026-11-30 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-2-api-engineer-at-u-s-bank-4496531276) |
 | 83 | cached_llm | indeed | Schweitzer Engineering Laboratories | Associate/ Software Engineer - Test Emphasis | Pullman, WA, US | 2026-12-02 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=befeff33d9e44335) |
 | 84 | cached_llm | indeed | WEC Energy Group | IT Applications Analyst - Developer | Milwaukee, WI, US | 2026-12-02 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c5a416dda875073f) |
 | 83 | cached_llm | indeed | Sotera Health Corporate | AI Engineer | Broadview Heights, OH, US | 2026-12-03 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=ec5a3b2853ab59a7) |

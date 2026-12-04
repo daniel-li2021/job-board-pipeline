@@ -2,6 +2,110 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-04T05:18:48.398409+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 371,
+      "peer_reused": 2,
+      "same_content_reused": 3,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1890,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8875,
+        "after_company": 8363,
+        "after_hard_filter": 7733,
+        "after_prefilter": 2654,
+        "official_duplicates_suppressed": 393,
+        "retry_only_carried": 0,
+        "dropped": 6044
+      },
+      "output": {
+        "tier_a": 45,
+        "tier_b": 152,
+        "ab_before_cap": 197,
+        "shown": 197,
+        "new_jobs": 1,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 1,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3528,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 57,
+          "identity_needed": 57,
+          "http_requests": 50,
+          "identities_resolved": 33,
+          "jds_resolved": 5,
+          "direct_http_resolved": 5,
+          "remaining_no_jd": 3528,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3488,
+        "failure_reasons": {
+          "no_enrichment_path": 2876,
+          "linkedin_rate_limited": 171,
+          "linkedin_http_429": 8,
+          "official_detail_deferred": 51,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 380
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-04T03:08:55.950463+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -25277,178 +25381,6 @@
               "top_match_reasons": [],
               "main_gaps": [
                 "Facilities maintenance experience"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-11-29T21:07:42.816652+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 2,
-      "cache_reused": 61,
-      "peer_reused": 3,
-      "same_content_reused": 3,
-      "non_material_change_reused": 0,
-      "new_or_changed": 2,
-      "new_or_changed_reasons": {
-        "prior_rule_result_now_eligible_for_llm": 2
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1880,
-      "requests": 1,
-      "input_tokens": 2490,
-      "cached_input_tokens": 0,
-      "output_tokens": 578,
-      "reasoning_tokens": 439,
-      "estimated_usd": 0.000538,
-      "latency_seconds": 5.516,
-      "latency_measured": true,
-      "effective_rpm": 10.88,
-      "effective_tpm": 33372.01,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 2,
-      "funnel": {
-        "after_dedup": 8064,
-        "after_company": 7592,
-        "after_hard_filter": 6967,
-        "after_prefilter": 2333,
-        "official_duplicates_suppressed": 390,
-        "retry_only_carried": 0,
-        "dropped": 5556
-      },
-      "output": {
-        "tier_a": 16,
-        "tier_b": 114,
-        "ab_before_cap": 130,
-        "shown": 130,
-        "new_jobs": 6,
-        "new_jobs_added": 3,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 6,
-            "added": 3
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3520,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 5,
-          "identity_needed": 2,
-          "http_requests": 2,
-          "identities_resolved": 2,
-          "jds_resolved": 2,
-          "direct_http_resolved": 2,
-          "remaining_no_jd": 3520,
-          "failure_reasons": {
-            "no_direct_or_official_url": 3
-          }
-        },
-        "remaining_no_jd": 3478,
-        "failure_reasons": {
-          "no_enrichment_path": 2876,
-          "linkedin_rate_limited": 162,
-          "linkedin_http_429": 6,
-          "official_detail_deferred": 50,
-          "no_direct_or_official_url": 3,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::linkedin::4493478003",
-              "company": "Oracle",
-              "title": "Platform Software Engineer 2"
-            },
-            {
-              "key": "id::linkedin::4495335088",
-              "company": "Evlo AI",
-              "title": "Backend Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 5.516,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 2,
-            "input_tokens": 2490,
-            "cached_input_tokens": 0,
-            "output_tokens": 578,
-            "reasoning_tokens": 439,
-            "estimated_usd": 0.000538
-          },
-          "decisions": [
-            {
-              "key": "id::linkedin::4493478003",
-              "match_score": 64.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "REST API development",
-                "Python and SQL"
-              ],
-              "main_gaps": [
-                "Javelin/Oracle DB",
-                "J2EE and Oracle SQL Server"
-              ]
-            },
-            {
-              "key": "id::linkedin::4495335088",
-              "match_score": 68.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production backend services",
-                "Python APIs and AWS"
-              ],
-              "main_gaps": [
-                "3–7 years backend experience",
-                "Kafka or RabbitMQ"
               ]
             }
           ]

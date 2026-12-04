@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-03 19:08 PST
-- Snapshot (UTC): 2026-12-04T03:08:55.950463+00:00
-- Jobs: 78 (Tier A/B only)
+- Updated (PT): 2026-12-03 21:18 PST
+- Snapshot (UTC): 2026-12-04T05:18:48.398409+00:00
+- Jobs: 77 (Tier A/B only)
 - Last 24 hours: 45
-- Last 3 days: 78
+- Last 3 days: 77
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -62,7 +62,6 @@ The 7-day dump is `latest.md`.
 | B | 83 | indeed | First Resonance | Forward Deployed Engineer (Denver) | Denver, CO, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=776452cc230af4ec) |
 | B | 82 | indeed | Moboware Inc. | Full Stack Developer | Irvine, CA, US | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=72c29d6d06bf3f13) |
 | B | 80 | linkedin | U.S. Bank | Software Engineer 2 (Java Spring Boot React) | Gresham, OR | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-java-spring-boot-react-at-u-s-bank-4497217261) |
-| B | 80 | linkedin | U.S. Bank | Software Engineer 2 - API Engineer | Minneapolis, MN | 2026-11-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-api-engineer-at-u-s-bank-4496531276) |
 | B | 83 | indeed | Schweitzer Engineering Laboratories | Associate/ Software Engineer - Test Emphasis | Pullman, WA, US | 2026-12-02 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=befeff33d9e44335) |
 | B | 84 | indeed | WEC Energy Group | IT Applications Analyst - Developer | Milwaukee, WI, US | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c5a416dda875073f) |
 | B | 83 | indeed | Sotera Health Corporate | AI Engineer | Broadview Heights, OH, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ec5a3b2853ab59a7) |
