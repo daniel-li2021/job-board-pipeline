@@ -2,6 +2,110 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-04T03:08:55.950463+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 371,
+      "peer_reused": 2,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1890,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8876,
+        "after_company": 8363,
+        "after_hard_filter": 7733,
+        "after_prefilter": 2654,
+        "official_duplicates_suppressed": 393,
+        "retry_only_carried": 0,
+        "dropped": 6044
+      },
+      "output": {
+        "tier_a": 45,
+        "tier_b": 153,
+        "ab_before_cap": 198,
+        "shown": 198,
+        "new_jobs": 5,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 5,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3528,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 57,
+          "identity_needed": 57,
+          "http_requests": 48,
+          "identities_resolved": 33,
+          "jds_resolved": 5,
+          "direct_http_resolved": 5,
+          "remaining_no_jd": 3528,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3488,
+        "failure_reasons": {
+          "no_enrichment_path": 2876,
+          "linkedin_rate_limited": 172,
+          "linkedin_http_429": 7,
+          "official_detail_deferred": 51,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 380
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-04T01:21:58.856843+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -25345,328 +25449,6 @@
               "main_gaps": [
                 "3–7 years backend experience",
                 "Kafka or RabbitMQ"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-11-29T16:20:54.971363+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 9,
-      "cache_reused": 52,
-      "peer_reused": 3,
-      "same_content_reused": 4,
-      "non_material_change_reused": 0,
-      "new_or_changed": 9,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 9
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1878,
-      "requests": 2,
-      "input_tokens": 12546,
-      "cached_input_tokens": 0,
-      "output_tokens": 1619,
-      "reasoning_tokens": 1002,
-      "estimated_usd": 0.002064,
-      "latency_seconds": 12.522,
-      "latency_measured": true,
-      "effective_rpm": 9.58,
-      "effective_tpm": 67872.54,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 9,
-      "funnel": {
-        "after_dedup": 8066,
-        "after_company": 7593,
-        "after_hard_filter": 6969,
-        "after_prefilter": 2329,
-        "official_duplicates_suppressed": 390,
-        "retry_only_carried": 0,
-        "dropped": 5561
-      },
-      "output": {
-        "tier_a": 15,
-        "tier_b": 115,
-        "ab_before_cap": 130,
-        "shown": 130,
-        "new_jobs": 28,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 28,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3513,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 2,
-          "identity_needed": 2,
-          "http_requests": 2,
-          "identities_resolved": 2,
-          "jds_resolved": 2,
-          "direct_http_resolved": 2,
-          "remaining_no_jd": 3513,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3472,
-        "failure_reasons": {
-          "no_enrichment_path": 2867,
-          "linkedin_rate_limited": 168,
-          "linkedin_http_429": 6,
-          "official_detail_deferred": 50,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-de16a88dc55c07d0",
-              "company": "",
-              "title": "GIS Programmer (Systems Programmer II)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.322,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3156,
-            "cached_input_tokens": 0,
-            "output_tokens": 306,
-            "reasoning_tokens": 219,
-            "estimated_usd": 0.000469
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-de16a88dc55c07d0",
-              "match_score": 57.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend and database systems",
-                "Python data pipelines"
-              ],
-              "main_gaps": [
-                "SDE geospatial data models",
-                "GIS data integration and ETL"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-709b9486c2dcc594",
-              "company": "BV Teck",
-              "title": "Blockchain Developer"
-            },
-            {
-              "key": "id::indeed::in-5f6488fcc2bcc49e",
-              "company": "BV Teck",
-              "title": "BI Developer"
-            },
-            {
-              "key": "id::indeed::in-edbbda7d5e00699c",
-              "company": "BV Teck",
-              "title": "Looker Developer"
-            },
-            {
-              "key": "id::indeed::in-aafe401044f01271",
-              "company": "Procentrix",
-              "title": "Mid-Level Software Developer – Azure & AI Integration"
-            },
-            {
-              "key": "id::indeed::in-fd7e926a4a3b8441",
-              "company": "Quill Corporation",
-              "title": "Data Engineer"
-            },
-            {
-              "key": "id::indeed::in-94fa5c1bebebb89d",
-              "company": "",
-              "title": "AMS Design Automation Engineer, Internal Software"
-            },
-            {
-              "key": "id::indeed::in-919d7520e2f5a3ff",
-              "company": "Airwyse",
-              "title": "Software & Systems Integration Engineer"
-            },
-            {
-              "key": "id::indeed::in-492e723fc495dc41",
-              "company": "BV Teck",
-              "title": "Data Science Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 9.2,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 8,
-            "input_tokens": 9390,
-            "cached_input_tokens": 0,
-            "output_tokens": 1313,
-            "reasoning_tokens": 783,
-            "estimated_usd": 0.001595
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-709b9486c2dcc594",
-              "match_score": 18.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend services",
-                "AWS deployment"
-              ],
-              "main_gaps": [
-                "Solidity and EVM",
-                "Production blockchain experience"
-              ]
-            },
-            {
-              "key": "id::indeed::in-5f6488fcc2bcc49e",
-              "match_score": 48.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "SQL and data workflows",
-                "Production software"
-              ],
-              "main_gaps": [
-                "BI dashboard development",
-                "Six-plus years experience"
-              ]
-            },
-            {
-              "key": "id::indeed::in-edbbda7d5e00699c",
-              "match_score": 43.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "SQL and data workflows",
-                "Production software"
-              ],
-              "main_gaps": [
-                "LookML and semantic modeling",
-                "Six-plus years experience"
-              ]
-            },
-            {
-              "key": "id::indeed::in-aafe401044f01271",
-              "match_score": 60.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "React and TypeScript",
-                "REST API development"
-              ],
-              "main_gaps": [
-                "C#/.NET and Azure Functions"
-              ]
-            },
-            {
-              "key": "id::indeed::in-fd7e926a4a3b8441",
-              "match_score": 69.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python/Spark data pipelines",
-                "SQL and data integration"
-              ],
-              "main_gaps": [
-                "Data warehouse modeling"
-              ]
-            },
-            {
-              "key": "id::indeed::in-94fa5c1bebebb89d",
-              "match_score": 5.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python tooling"
-              ],
-              "main_gaps": [
-                "Analog/mixed-signal IC design",
-                "EDA design automation"
-              ]
-            },
-            {
-              "key": "id::indeed::in-919d7520e2f5a3ff",
-              "match_score": 55.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python software development",
-                "Software integration"
-              ],
-              "main_gaps": [
-                "Hardware/edge system integration"
-              ]
-            },
-            {
-              "key": "id::indeed::in-492e723fc495dc41",
-              "match_score": 69.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python and SQL",
-                "ML/data pipeline experience"
-              ],
-              "main_gaps": [
-                "Production feature pipelines",
-                "Data quality monitoring"
               ]
             }
           ]

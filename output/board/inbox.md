@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-03 17:21 PST
-- Snapshot (UTC): 2026-12-04T01:21:58.856843+00:00
+- Updated (PT): 2026-12-03 19:08 PST
+- Snapshot (UTC): 2026-12-04T03:08:55.950463+00:00
 - Jobs: 78 (Tier A/B only)
 - Last 24 hours: 45
 - Last 3 days: 78
@@ -18,8 +18,8 @@ The 7-day dump is `latest.md`.
 | A | 96 | indeed | Capgemini | Junior Data & AI Engineer | New York, NY, US | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=cc3ef2affd3a0631) |
 | A | 92 | indeed | PowerSchool Group | Associate Software Engineer | Plano, TX, US | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7ee4f98b394bc840) |
 | A | 94 | indeed | Affirm | Software Engineer I, Fullstack (Disputes Platform) | San Francisco, CA, US | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=11c0a5ecb88bb200) |
-| A | 94 | linkedin | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Boise, ID | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497276447) |
 | A | 92 | linkedin | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Salt Lake City, UT | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497268843) |
+| A | 92 | linkedin | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Boise, ID | 2026-12-02 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-fullstack-disputes-platform-at-affirm-4497276447) |
 | A | 94 | indeed | Hitachi Energy | AI Engineer | Dallas, TX, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ada48c1c902cce55) |
 | A | 90 | indeed | Western Governors University | Associate Software Engineer | Salt Lake City, UT, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=df60245c730aae4b) |
 | A | 94 | indeed | Aurora Innovation | Software Engineer - Customer Experience | Dallas, TX, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ec4afa71352436f9) |
