@@ -2,6 +2,113 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-05T06:35:31.501593+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 336,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1905,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8938,
+        "after_company": 8417,
+        "after_hard_filter": 7784,
+        "after_prefilter": 2632,
+        "official_duplicates_suppressed": 391,
+        "retry_only_carried": 0,
+        "dropped": 6135
+      },
+      "output": {
+        "tier_a": 47,
+        "tier_b": 141,
+        "ab_before_cap": 188,
+        "shown": 188,
+        "new_jobs": 6,
+        "new_jobs_added": 1,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 2,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 4,
+            "added": 1
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3532,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 85,
+          "identity_needed": 83,
+          "http_requests": 72,
+          "identities_resolved": 53,
+          "jds_resolved": 13,
+          "direct_http_resolved": 13,
+          "remaining_no_jd": 3532,
+          "failure_reasons": {
+            "no_direct_or_official_url": 2
+          }
+        },
+        "remaining_no_jd": 3497,
+        "failure_reasons": {
+          "no_enrichment_path": 2883,
+          "linkedin_rate_limited": 171,
+          "linkedin_http_429": 8,
+          "official_detail_deferred": 51,
+          "no_direct_or_official_url": 2,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 380
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-05T01:21:52.065403+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -29705,108 +29812,6 @@
           "http_requests": 15,
           "identities_resolved": 6,
           "remaining_no_jd": 3510,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3475,
-        "failure_reasons": {
-          "no_enrichment_path": 2870,
-          "linkedin_rate_limited": 167,
-          "linkedin_http_429": 6,
-          "official_detail_deferred": 51,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": []
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-11-30T21:20:10.311894+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 93,
-      "peer_reused": 2,
-      "same_content_reused": 2,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1880,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8165,
-        "after_company": 7699,
-        "after_hard_filter": 7075,
-        "after_prefilter": 2354,
-        "official_duplicates_suppressed": 381,
-        "retry_only_carried": 0,
-        "dropped": 5644
-      },
-      "output": {
-        "tier_a": 17,
-        "tier_b": 114,
-        "ab_before_cap": 131,
-        "shown": 131,
-        "new_jobs": 5,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 5,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3518,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 20,
-          "identity_needed": 20,
-          "http_requests": 15,
-          "identities_resolved": 6,
-          "remaining_no_jd": 3518,
           "failure_reasons": {}
         },
         "remaining_no_jd": 3475,

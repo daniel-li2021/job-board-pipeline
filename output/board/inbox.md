@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-04 17:21 PST
-- Snapshot (UTC): 2026-12-05T01:21:52.065403+00:00
-- Jobs: 68 (Tier A/B only)
-- Last 24 hours: 43
-- Last 3 days: 68
+- Updated (PT): 2026-12-04 22:35 PST
+- Snapshot (UTC): 2026-12-05T06:35:31.501593+00:00
+- Jobs: 69 (Tier A/B only)
+- Last 24 hours: 44
+- Last 3 days: 69
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -66,6 +66,7 @@ The 7-day dump is `latest.md`.
 | B | 81 | indeed | Gormat | Journeyman Software Developer | Annapolis Junction, MD, US | 2026-12-03 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=3b5ca5dc62ac1308) |
 | B | 76 | indeed | State Street | Software Engineer II - Java, Officer | Burlington, MA, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4508a719cfb59d32) |
 | B | 75 | linkedin | Humana | Software Engineer | Chicago, IL | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-humana-4494849028) |
+| B | 75 | linkedin | Amoha Recruitment Services LLC | Machine Learning Engineer | Austin, TX | 2026-12-04 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-amoha-recruitment-services-llc-4498594615) |
 | B | 76 | indeed | Keysight Technologies | R&D Software Engineer | Calabasas, CA, US | 2026-12-03 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=71b04fa5d82d0a10) |
 | B | 78 | indeed | Insperity | Software Engineer | TX, US | 2026-12-04 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=60084040c59459b1) |
 | B | 78 | indeed | Dover Corporation | Associate Data Engineer | Remote, US | 2026-12-04 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=da1b8f2e23bd67a8) |
