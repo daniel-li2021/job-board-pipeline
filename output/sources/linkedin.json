@@ -1,49 +1,49 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4358,
+  "count": 4362,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-02T08:41:17.802082+00:00",
+    "scraped_at": "2026-12-05T06:34:37.145483+00:00",
     "collector": {
-      "commit": "c3e61d1ddfeb9ce2d9b8a210cf0d8def36286f57",
+      "commit": "b46be28f1bf192c572eddeb12e327377bdd70629",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 26.836,
+    "elapsed_seconds": 12.298,
     "query_stats": [
-      {
-        "query": "software engineer",
-        "group": "primary",
-        "page_budget": 5,
-        "pages_fetched": 1,
-        "stop_reason": "blocked_http_429",
-        "raw_jobs": 10,
-        "unique_jobs": 0,
-        "unique_contribution": 0,
-        "first_pass_survivors": 10,
-        "original_postings_resolved": 0,
-        "jds_resolved": 5,
-        "elapsed_seconds": 12.147,
-        "new_to_ledger": 5,
-        "rediscovered": 5,
-        "page_yields": [
-          {
-            "page": 0,
-            "raw": 10,
-            "new_to_ledger": 5,
-            "known": 5
-          }
-        ]
-      },
       {
         "query": "ai engineer",
         "group": "primary",
         "page_budget": 3,
+        "pages_fetched": 1,
+        "stop_reason": "global_page_budget",
+        "raw_jobs": 10,
+        "unique_jobs": 10,
+        "unique_contribution": 8,
+        "first_pass_survivors": 7,
+        "original_postings_resolved": 0,
+        "jds_resolved": 2,
+        "elapsed_seconds": 0.515,
+        "new_to_ledger": 7,
+        "rediscovered": 3,
+        "page_yields": [
+          {
+            "page": 0,
+            "raw": 10,
+            "new_to_ledger": 7,
+            "known": 3
+          }
+        ]
+      },
+      {
+        "query": "full-stack engineer",
+        "group": "primary",
+        "page_budget": 2,
         "pages_fetched": 0,
-        "stop_reason": "source_unavailable",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
@@ -53,11 +53,11 @@
         "elapsed_seconds": 0.0
       },
       {
-        "query": "full-stack engineer",
+        "query": "software engineer",
         "group": "primary",
-        "page_budget": 2,
+        "page_budget": 5,
         "pages_fetched": 0,
-        "stop_reason": "source_unavailable",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
@@ -69,246 +69,133 @@
     ],
     "search_collection": {
       "cooldown_active": false,
-      "probe": false,
-      "query_cursor": 93,
-      "requests": 2,
-      "responses": 2,
+      "probe": true,
+      "query_cursor": 97,
+      "requests": 1,
+      "responses": 1,
       "pages_fetched": 1,
-      "http_status": 429,
-      "rate_limited": true,
-      "budget_exhausted": false,
-      "rate_limit_event": {
-        "at": "2026-12-02T08:41:29.957813+00:00",
-        "endpoint": "search",
-        "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
-        "query": "software engineer",
-        "page": 1,
-        "retry_after": "",
-        "retry_after_until": "2026-12-02T08:41:29.957813+00:00",
-        "request_ordinal": 2,
-        "endpoint_ordinal": 2,
-        "round_counts": {
-          "search": 2,
-          "detail": 0
-        },
-        "rolling_counts": {
-          "60": {
-            "search": 2,
-            "detail": 0
-          },
-          "3600": {
-            "search": 2,
-            "detail": 0
-          },
-          "86400": {
-            "search": 2,
-            "detail": 0
-          }
-        }
-      },
+      "http_status": 0,
+      "rate_limited": false,
+      "budget_exhausted": true,
+      "rate_limit_event": {},
       "transport_stop_reason": "",
-      "new_to_ledger": 5,
-      "rediscovered": 5,
-      "coverage_limited": false
+      "new_to_ledger": 7,
+      "rediscovered": 3,
+      "coverage_limited": true
     },
     "detail_enrichment": {
-      "eligible": 10,
+      "eligible": 3,
       "cache_reused": 0,
-      "requests": 0,
-      "responses": 0,
-      "successful_responses": 0,
-      "attempted_ids": [],
-      "http_status_counts": {},
-      "request_limit": 12,
-      "budget_deferred": 0,
-      "budget_exhausted": false,
+      "requests": 1,
+      "responses": 1,
+      "successful_responses": 1,
+      "attempted_ids": [
+        "4490518645"
+      ],
+      "http_status_counts": {
+        "200": 1
+      },
+      "request_limit": 1,
+      "budget_deferred": 2,
+      "budget_exhausted": true,
       "retry_deferred": 0,
       "retry_attempts": 0,
       "exact_official": 0,
       "official_deferred": 0,
       "rate_limited": false,
-      "jds_resolved": 0,
+      "jds_resolved": 1,
       "external_apply_urls": 0,
       "failed": 0,
-      "detail_jds_fetched": 0,
+      "detail_jds_fetched": 1,
       "intentional_skips": 0,
-      "blocked": "rate_limited_no_further_requests",
+      "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 8,
+      "remaining_no_jd": 2,
       "failure_reasons": {
-        "linkedin_rate_limited": 8
+        "no_description": 2
       },
       "protected_requests": 0,
       "protected_jds_resolved": 0,
-      "protected_deferred": 5,
+      "protected_deferred": 2,
       "queue": [
         {
-          "job_id": "4497276447",
-          "first_seen": "2026-12-02T08:41:17.802082+00:00",
+          "job_id": "4498594615",
+          "first_seen": "2026-12-05T06:34:37.145483+00:00",
           "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
+          "needs_jd": true,
+          "deferred_at": "2026-12-05T06:34:37.145483+00:00",
           "attempted_at": null,
           "attempted_this_phase": false,
           "resolved": false,
-          "method": "tentative_official",
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4490518645",
+          "first_seen": "2026-12-05T06:34:37.145483+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": null,
+          "attempted_at": "2026-12-05T06:34:45.570916+00:00",
+          "attempted_this_phase": true,
+          "resolved": true,
+          "method": "linkedin_http",
           "deferred_reason": null,
           "past_fresh": false
         },
         {
-          "job_id": "4497268843",
-          "first_seen": "2026-12-02T08:41:17.802082+00:00",
+          "job_id": "4490521597",
+          "first_seen": "2026-12-05T06:34:37.145483+00:00",
           "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
+          "needs_jd": true,
+          "deferred_at": "2026-12-05T06:34:37.145483+00:00",
           "attempted_at": null,
           "attempted_this_phase": false,
           "resolved": false,
-          "method": "tentative_official",
-          "deferred_reason": null,
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
           "past_fresh": false
-        },
-        {
-          "job_id": "4489478095",
-          "first_seen": "2026-12-02T08:41:17.802082+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4497217261",
-          "first_seen": "2026-12-02T08:41:17.802082+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4494849028",
-          "first_seen": "2026-12-02T08:41:17.802082+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4480845436",
-          "first_seen": "2026-11-30T23:00:09.939608+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-30T23:00:09.939608+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
-        },
-        {
-          "job_id": "4495999062",
-          "first_seen": "2026-11-30T23:00:09.939608+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-30T23:00:09.939608+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
-        },
-        {
-          "job_id": "4495967929",
-          "first_seen": "2026-11-30T23:00:09.939608+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-30T23:00:09.939608+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
-        },
-        {
-          "job_id": "4495622432",
-          "first_seen": "2026-11-29T21:06:09.672427+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-29T21:06:09.672427+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
-        },
-        {
-          "job_id": "4495077406",
-          "first_seen": "2026-11-29T21:06:09.672427+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-11-29T21:06:09.672427+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
         }
       ],
       "admission": {
-        "candidates": 10,
-        "rules_skipped": 0,
-        "rule_reasons": {},
+        "candidates": 5,
+        "rules_skipped": 2,
+        "rule_reasons": {
+          "prefilter:senior": 2
+        },
         "cache_reused": 0,
         "non_linkedin_resolved": 0,
-        "worth_detail": 5
+        "triage_evaluated": 3,
+        "triage_deferred": 0,
+        "worth_detail": 3
       },
       "cooldown_active": false,
-      "probe": false,
-      "round_request_limit": 12,
-      "round_requests": 0,
-      "status": "active"
+      "probe": true,
+      "round_request_limit": 1,
+      "round_requests": 1,
+      "status": "probe"
     },
     "official_enrichment": {
-      "cache": 2,
-      "remote_exact_peer": 1,
-      "ats_board_cache_hits": 4,
+      "exact_indeed_peer": 1,
+      "cache": 1,
       "search_provider_failures": 1,
-      "tentative_official": 2,
       "no_match": 3,
-      "search_requests": 11,
+      "search_requests": 4,
       "search_provider": "bing",
-      "official_page_requests": 5,
-      "remaining_no_jd": 5
+      "official_page_requests": 0,
+      "remaining_no_jd": 6
     },
     "partial": true,
-    "blocked_reason": "blocked with HTTP 429",
-    "collected_count": 10,
-    "carried_count": 4348,
+    "blocked_reason": "search page budget exhausted",
+    "collected_count": 8,
+    "carried_count": 4355,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-04T05:18:09.595643+00:00"
+    "jd_recovery_at": "2026-12-05T06:34:50.068527+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4755,7 +4642,12 @@
     "linkedin|id|4497268843": "2026-12-02T08:41:17.802082+00:00",
     "linkedin|id|4489478095": "2026-12-02T08:41:17.802082+00:00",
     "linkedin|id|4497217261": "2026-12-02T08:41:17.802082+00:00",
-    "linkedin|id|4494849028": "2026-12-02T08:41:17.802082+00:00"
+    "linkedin|id|4494849028": "2026-12-02T08:41:17.802082+00:00",
+    "linkedin|id|4498837124": "2026-12-05T06:34:37.145483+00:00",
+    "linkedin|id|4498594615": "2026-12-05T06:34:37.145483+00:00",
+    "linkedin|id|4490518645": "2026-12-05T06:34:37.145483+00:00",
+    "linkedin|id|4498176567": "2026-12-05T06:34:37.145483+00:00",
+    "linkedin|id|4490521597": "2026-12-05T06:34:37.145483+00:00"
   },
   "jobs": [
     {
@@ -7668,7 +7560,7 @@
       "enrichment_status": "resolved",
       "official_search_status": "tentative",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
@@ -7724,7 +7616,7 @@
       "enrichment_status": "resolved",
       "official_search_status": "tentative",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
@@ -9899,7 +9791,7 @@
       "title": "AI/ML Engineer III",
       "location": "Chicago, IL",
       "posted_date": "2026-10-22",
-      "aggregator_posted_date": "2026-11-13",
+      "aggregator_posted_date": "2026-12-04",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/ai-ml-engineer-iii-at-ahold-delhaize-usa-4482467068",
@@ -9920,8 +9812,8 @@
           "outcome": "no_match"
         }
       },
-      "source_verified_at": "2026-11-14T08:24:22.168358+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4482470014",
@@ -13681,7 +13573,7 @@
       "official_search_status": "no_match",
       "enrichment_status": "resolved",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
@@ -17307,6 +17199,49 @@
       "source_verified_at": "2026-11-18T08:56:37.422222+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
+    },
+    {
+      "job_id": "4498594615",
+      "source": "linkedin",
+      "company": "Amoha Recruitment Services LLC",
+      "title": "Machine Learning Engineer",
+      "location": "Austin, TX",
+      "posted_date": "2026-12-04",
+      "aggregator_posted_date": "2026-12-04",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-amoha-recruitment-services-llc-4498594615",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-05T06:34:37.145483+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "c0c9e20433a89769e7cd",
+          "attempted_at": "2026-12-05T06:34:37.145483+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-05T06:34:50.068527+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Machine learning is a target role; missing scope and requirements could change fit."
+      },
+      "linkedin_detail_triage_hash": "df616c430bc472ba6c62",
+      "linkedin_detail_deferred_at": "2026-12-05T06:34:37.145483+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4472788503",
@@ -25325,6 +25260,49 @@
       "enrichment_status": "resolved"
     },
     {
+      "job_id": "4490521597",
+      "source": "linkedin",
+      "company": "Booz Allen Hamilton",
+      "title": "AI/ML Engineer",
+      "location": "McLean, VA",
+      "posted_date": "2026-12-04",
+      "aggregator_posted_date": "2026-12-04",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/ai-ml-engineer-at-booz-allen-hamilton-4490521597",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-05T06:34:37.145483+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "aad0ab75ebf75a3edaf4",
+          "attempted_at": "2026-12-05T06:34:37.145483+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-05T06:34:50.068527+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "AI/ML is a target role; missing scope and requirements could change fit."
+      },
+      "linkedin_detail_triage_hash": "855215f515167c28eda8",
+      "linkedin_detail_deferred_at": "2026-12-05T06:34:37.145483+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4490524513",
       "source": "linkedin",
       "company": "Booz Allen Hamilton",
@@ -30062,7 +30040,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4441242438",
@@ -46660,7 +46638,7 @@
       "title": "Senior Generative AI Engineer III - Federal Health & State & Local",
       "location": "Nashville, TN",
       "posted_date": "2026-11-12",
-      "aggregator_posted_date": "2026-11-12",
+      "aggregator_posted_date": "2026-12-04",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-generative-ai-engineer-iii-federal-health-state-local-at-deloitte-4490338401",
@@ -46676,8 +46654,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-13T06:56:15.245222+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4464082317",
@@ -51710,7 +51688,7 @@
       "title": "Machine Learning Engineer",
       "location": "San Francisco, CA",
       "posted_date": "2026-10-21",
-      "aggregator_posted_date": "2026-11-12",
+      "aggregator_posted_date": "2026-12-04",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evenup-4481152600",
@@ -51725,17 +51703,17 @@
         ]
       },
       "recovery_methods": {},
-      "application_url": "https://jobs.ashbyhq.com/evenup/affdd14d-7563-49c4-8a78-dce44daf5c37",
-      "official_search_verified": true,
-      "official_jd_fetched_at": "2026-11-13T06:56:15.245222+00:00",
-      "jd_recovery_at": "2026-11-13T06:56:15.245222+00:00",
-      "enrichment_method": "remote_exact_peer",
+      "enrichment_method": "board_cache",
       "enrichment_status": "resolved",
+      "jd_recovery_at": "2026-11-13T06:56:15.245222+00:00",
       "official_search_status": "resolved",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-05T06:34:37.145483+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-13T06:56:15.245222+00:00",
-      "source_verified_at": "2026-11-13T06:56:15.245222+00:00",
-      "verified_this_run": false
+      "application_url": "https://jobs.ashbyhq.com/evenup/affdd14d-7563-49c4-8a78-dce44daf5c37",
+      "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4437312010",
@@ -67279,7 +67257,7 @@
       "enrichment_status": "unresolved",
       "enrichment_failure_reason": "linkedin_http_429",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
@@ -69713,7 +69691,7 @@
       "direct_original_fetched_at": "2026-11-10T07:04:05.730197+00:00",
       "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210762543",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4490197011",
@@ -70013,7 +69991,7 @@
       "linkedin_detail_attempted_at": "2026-09-25T07:49:35.464359+00:00",
       "recovery_methods": {},
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468507096",
@@ -82897,7 +82875,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-10-20T07:02:05.435297+00:00",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4481502658",
@@ -89204,6 +89182,36 @@
       "recovery_methods": {},
       "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4498837124",
+      "source": "linkedin",
+      "company": "Optum",
+      "title": "Senior AI/ML Engineer - 2406079",
+      "location": "Eden Prairie, MN",
+      "posted_date": "2026-12-04",
+      "aggregator_posted_date": "2026-12-04",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-ai-ml-engineer-2406079-at-optum-4498837124",
+      "official_url": "",
+      "description": "Senior AI/ML Engineer \\- 2406079 EMPLOYER: Optum Services, Inc. JOB TITLE: Senior AI/ML Engineer LOCATION: 1 Optum Circle, Eden Prairie, MN 55344 (Telecommuting available from anywhere in the U.S.) DUTIES: Develop and deploy AI and machine learning solutions for healthcare applications using structured and unstructured data; build, evaluate, and optimize machine learning and deep learning models in distributed computing environments; design and conduct experiments, analyze results, and develop data visualizations to support model evaluation and performance monitoring; collaborate with business stakeholders and cross\\-functional teams to translate business needs into scalable technical solutions; support compliance efforts by collaborating with cross functional teams, including Responsible Use of AI (RUAI), as needed to align with company policies and standards; develop and maintain production\\-level code and technical documentation; collaborate with engineering teams to build and enhance scalable data pipelines and MLOps processes, including cloud\\-based infrastructure, for model deployment and monitoring; and stay up to date with emerging technologies and industry best practices. Telecommuting is available from anywhere in the U.S. REQUIREMENTS: Employer will accept a Master's degree in Computer Science, Computer Engineering, Data Science, Artificial Intelligence, Machine Learning, Statistics, or a related field and 3 years of experience in the job offered or in an AI/ML Engineer\\-related occupation. Experience must include: * Machine learning model development, evaluation, and deployment in production environments; * Deep learning and neural networks including transformer\\-based models; * Large Language Models including prompt engineering and multi\\-step workflows or LLM\\-based orchestration; * Model optimization and performance tuning; * Build or maintain machine learning pipelines for data processing and model deployment; * Monitor performance tracking and maintenance of machine learning systems; * Deploy or manage machine learning workloads with Cloud platforms like AWS or Azure; * Programming in Python for machine learning model development and deployment; and * Machine learning frameworks such as PyTorch, TensorFlow, or scikit\\-learn. RATE OF PAY: $230,000 per year Please apply via careers.uhg.com and search for job \\#2406079 Careers with Optum. Here's the idea. We built an entire organization around one giant objective; make health care work better for everyone. So when it comes to how we use the world's large accumulation of health\\-related information, or guide health and lifestyle choices or manage pharmacy benefits for millions, our first goal is to leap beyond the status quo and uncover new ways to serve. Optum, part of the UnitedHealth Group family of businesses, brings together some of the greatest minds and most advanced ideas on where health care has to go in order to reach its fullest potential. For you, that means working on high performance teams against sophisticated challenges that matter. Optum, incredible ideas in one incredible company and a singular opportunity to do your life's best work.(sm) UnitedHealth Group offers a full range of comprehensive benefits, including medical, dental and vision, as well as matching 401k and an employee stock purchase plan. Diversity creates a healthier atmosphere: UnitedHealth Group is an Equal Employment Opportunity/Affirmative Action employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, age, national origin, protected veteran status, disability status, sexual orientation, gender identity or expression, marital status, genetic information, or any other characteristic protected by law. UnitedHealth Group is a drug\\-free workplace. Candidates are required to pass a drug test before beginning employment.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-05T06:34:37.145483+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "jd_recovery_at": "2026-12-05T06:34:37.145483+00:00",
+      "enrichment_method": "exact_indeed_peer",
+      "enrichment_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4477636215",
@@ -108158,6 +108166,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4498176567",
+      "source": "linkedin",
+      "company": "ServiceNow",
+      "title": "Staff Machine Learning Engineer",
+      "location": "Santa Clara, CA",
+      "posted_date": "2026-12-04",
+      "aggregator_posted_date": "2026-12-04",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-at-servicenow-4498176567",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-05T06:34:37.145483+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4468153313",
       "source": "linkedin",
       "company": "ServiceNow",
@@ -124396,7 +124430,7 @@
       "enrichment_status": "unresolved",
       "enrichment_failure_reason": "linkedin_http_429",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
@@ -130663,7 +130697,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-02T08:41:17.802082+00:00",
       "source_verified_at": "2026-12-02T08:41:17.802082+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4398410645",
