@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-05 08:21 PST
-- Snapshot (UTC): 2026-12-05T16:21:19.057362+00:00
-- Jobs: 67 (Tier A/B only)
-- Last 24 hours: 39
-- Last 3 days: 67
+- Updated (PT): 2026-12-05 14:05 PST
+- Snapshot (UTC): 2026-12-05T22:05:09.442249+00:00
+- Jobs: 69 (Tier A/B only)
+- Last 24 hours: 41
+- Last 3 days: 69
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -62,6 +62,8 @@ The 7-day dump is `latest.md`.
 | B | 82 | indeed | TalentOla | Forward Deployed Engineer (FDE) – AI & Databricks | Dallas, TX, US | 2026-12-04 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=3712783af708d51c) |
 | B | 81 | indeed | Gormat | Journeyman Software Developer | Annapolis Junction, MD, US | 2026-12-03 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=3b5ca5dc62ac1308) |
 | B | 76 | indeed | State Street | Software Engineer II - Java, Officer | Burlington, MA, US | 2026-12-03 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4508a719cfb59d32) |
+| B | 75 | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-05 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497724138) |
+| B | 75 | linkedin | Venmo | Software Engineer, Backend Python | Austin, TX | 2026-12-05 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497727067) |
 | B | 75 | linkedin | Amoha Recruitment Services LLC | Machine Learning Engineer | Austin, TX | 2026-12-04 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-amoha-recruitment-services-llc-4498594615) |
 | B | 75 | indeed | Comcast | Data Engineer 3 - Data Analytics & Business Intelligence | Philadelphia, PA, US | 2026-12-04 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=852c7d363b237573) |
 | B | 77 | indeed | Twitch | Software Engineer I, Ads | San Francisco, CA, US | 2026-12-05 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e1a1ee2f808f8c1c) |
