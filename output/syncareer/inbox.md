@@ -1,26 +1,24 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-04 07:53 PST
-- Snapshot (UTC): 2026-12-04T15:53:26.003457+00:00
-- Jobs: 26
-- Last 24 hours: 11
-- Last 3 days: 26
+- Updated (PT): 2026-12-04 16:53 PST
+- Snapshot (UTC): 2026-12-05T00:53:19.768136+00:00
+- Jobs: 23
+- Last 24 hours: 9
+- Last 3 days: 23
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| B | 82.0 | Syncareer | Interclypse | DevOps Engineer | Annapolis Junction, Maryland, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706926) |
 | A | 91.0 | Syncareer | Reynolds and Reynolds | Software Developer | Dayton, Ohio, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.reyrey.com/company/careers/job-openings/1206) |
 | B | 80.0 | Syncareer | HP | Software Systems Engineer | Spring, Texas, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://apply.hp.com/careers/job/45496383?domain=hp.com) |
 | A | 86.0 | Syncareer | Interclypse | Software Engineer | Annapolis Junction, Maryland, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706903) |
-| B | 82.0 | Syncareer | Interclypse | DevOps Engineer | Annapolis Junction, Maryland, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706926) |
+| A | 97.0 | Syncareer | Nike | Software Engineer I | Beaverton, Oregon, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.nike.com/software-engineer-i/job/R-97300) |
+| A | 86.0 | Syncareer | Garmin | Software Engineer 1 | Olathe, Kansas, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.garmin.com/jobs/23237?lang=en-us&previousLocale=en-US) |
+| B | 78.0 | Syncareer | The Predictive Index | AI Operations Engineer (Agentic Workflows) | Westwood, Massachusetts, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/predictiveindex/jobs/8962511002) |
 | B | 75.0 | Syncareer | State Farm | Software Engineer (SDET – Quality Engineering & Automation) | Bloomington, Illinois, United States | 2026-12-02 | No sponsor | - | unreviewed | not_dedicated | [open](https://jobs.statefarm.com/main/jobs/53784?lang=en-us) |
-| B | 78.0 | Syncareer | Constellation Energy | Software Engineer, AI | Chicago, Illinois, United States | 2026-12-02 | Sponsor | - | unreviewed | not_dedicated | [open](https://jobs.constellationenergy.com/careers-home/jobs/143645?lang=en-us) |
-| B | 82.0 | Syncareer | DTE Energy | IT Software Developer | Detroit, Michigan, United States | 2026-12-02 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.dteenergy.com/job/Detroit-IT-Software-Developer-MI-48201/1455139500/) |
-| B | 84.0 | Syncareer | State Farm | Software Engineer | Bloomington, Illinois, United States | 2026-12-02 | No sponsor | - | unreviewed | not_dedicated | [open](https://jobs.statefarm.com/main/jobs/53916?lang=en-us) |
-| B | 74.0 | Syncareer | Tyler Technologies | Software Engineer | Yarmouth, Maine, United States | 2026-12-02 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.tylertech.com/careers/job-listings/software-engineer-26-25619-01) |
 | B | 84.0 | Syncareer | ASML | Software Design Engineer | Wilton, Connecticut, United States | 2026-12-02 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.asml.com/en/careers/find-your-job/software-design-engineer-j00357114) |
-| B | 74.0 | Syncareer | Nelnet | Data Engineer | United States | 2026-12-02 | No sponsor | - | unreviewed | not_dedicated | [open](https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Data-Engineer_R23435?utm_source=google&utm_medium=organic&nn_uuid=7fb07fba-405e-4a4c-b214-670b3c34f383) |
 | A | 89.0 | Syncareer | IBM | Entry Level Software Engineer 2027 | Austin, Texas, United States | 2026-12-02 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407&source=WEB_Search_NA) |
 | A | 94.0 | Syncareer | Cencora | Engineer I, AI Engineering (Applied/GenAI) | Pennsylvania, United States | 2026-12-02 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.cencora.com/us/en/job/R2613668/Engineer-I-AI-Engineering-Applied-GenAI) |
 | A | 92.0 | Syncareer | Affirm | Software Engineer I, Fullstack (Disputes Platform) | United States | 2026-12-02 | Sponsor | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
@@ -33,6 +31,5 @@ If you check every 1–2 days, **only open this file**. Dated run files are in `
 | B | 87.0 | Syncareer | Trimble | Software Engineering Intern | Portsmouth, New Hampshire, United States | 2026-11-30 | No sponsor | - | unreviewed | not_dedicated | [open](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965) |
 | B | 75.0 | Syncareer | BRG | Junior Software Engineer | Chicago, Illinois, United States | 2026-11-30 | No sponsor | - | unreviewed | not_dedicated | [open](https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Chicago-IL/Junior-Software-Engineer_JR101279) |
 | B | 82.0 | Syncareer | Burns & McDonnell | Assistant Software Developer - Aviation & Federal (Kansas City) | Kansas City, Missouri, United States | 2026-11-30 | No sponsor | - | unreviewed | not_dedicated | [open](https://burnsmcd.jobs/kansas-city-mo/assistant-software-developer-aviation-federal-kansas-city/FF8135DA5D7749E5B5264EFA597FBBF6/job/) |
-| A | 92.0 | Syncareer | Veradigm | Associate Software Engineer | Raleigh, North Carolina, United States | 2026-11-30 | No sponsor | - | unreviewed | not_dedicated | [open](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219?locationCountry=bc33aa3152ec42d4995f4791a106ed09) |
-| B | 78.0 | Syncareer | eBay | Software Engineer 2, Search Backend | New York City, New York, United States | 2026-12-03 | No sponsor | YES (eBay) | unreviewed | official_identity_unmatched | [open](https://jobs.ebayinc.com/us/en/job/R0077548/Software-Engineer-2-Search-Backend) |
 | B | 78.0 | Syncareer | NVIDIA | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 | Santa Clara, California, United States | 2026-12-03 | Sponsor | YES (NVIDIA) | unreviewed | official_identity_unmatched | [open](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766?locationHierarchy1=2fcb99c455831013ea52df1adb7432a8&locationHierarchy1=2fcb99c455831013ea52f785717432d2&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8&locationHierarchy1=2fcb99c455831013ea52ed162d4932c0&locationHierarchy1=2fcb99c455831013ea52b157d0d6325a&locationHierarchy1=2fcb99c455831013ea529fe151e3323c&locationHierarchy1=2fcb99c455831013ea529c3b93ba3236&locationHierarchy1=2fcb99c455831013ea528dce556b3224) |
+| B | 78.0 | Syncareer | eBay | Software Engineer 2, Search Backend | New York City, New York, United States | 2026-12-03 | No sponsor | YES (eBay) | unreviewed | official_identity_unmatched | [open](https://jobs.ebayinc.com/us/en/job/R0077548/Software-Engineer-2-Search-Backend) |
