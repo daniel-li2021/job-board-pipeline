@@ -1,9 +1,9 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-06 13:55 PST
-- Snapshot (UTC): 2026-12-06T21:55:13.756221+00:00
+- Updated (PT): 2026-12-06 14:05 PST
+- Snapshot (UTC): 2026-12-06T22:05:43.921514+00:00
 - Jobs: 30 (Tier A/B only)
-- Last 24 hours: 5
+- Last 24 hours: 3
 - Last 3 days: 30
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
@@ -31,8 +31,8 @@ The 7-day dump is `latest.md`.
 | B | 82 | indeed | State of Arizona | C#.NET Entry/Intermediate Developer | Phoenix, AZ, US | 2026-12-04 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c5e249a3fcb974dd) |
 | B | 82 | indeed | TalentOla | Forward Deployed Engineer (FDE) – AI & Databricks | Dallas, TX, US | 2026-12-04 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=3712783af708d51c) |
 | B | 79 | indeed |  | Test Automation Developer/ Engineer | Franklin, TN, US | 2026-12-05 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=092a935f4ff8ac2a) |
-| B | 75 | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-05 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497724138) |
-| B | 75 | linkedin | Venmo | Software Engineer, Backend Python | Austin, TX | 2026-12-05 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497727067) |
+| B | 75 | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-05 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497724138) |
+| B | 75 | linkedin | Venmo | Software Engineer, Backend Python | Austin, TX | 2026-12-05 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497727067) |
 | B | 75 | linkedin | Amoha Recruitment Services LLC | Machine Learning Engineer | Austin, TX | 2026-12-04 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-amoha-recruitment-services-llc-4498594615) |
 | B | 77 | indeed | Twitch | Software Engineer I, Ads | San Francisco, CA, US | 2026-12-05 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e1a1ee2f808f8c1c) |
 | B | 78 | indeed |  | AI ENGINEER, MASTER GENERALIST | Casselberry, FL, US | 2026-12-05 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=720a99857629011a) |

@@ -1,8 +1,8 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-06_2155
+# ATS / LinkedIn board — 7-day view — 2026-12-06_2205
 
-- Updated (PT): 2026-12-06 13:57 PST
-- Snapshot (UTC): 2026-12-06T21:57:58.380614+00:00
-- Last 24 hours: 5
+- Updated (PT): 2026-12-06 14:08 PST
+- Snapshot (UTC): 2026-12-06T22:08:25.852050+00:00
+- Last 24 hours: 3
 - Last 3 days: 30
 
 If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) instead of this file.
@@ -10,14 +10,14 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 ## Run stats
 
 - Source raw: ATS 3019 / Linkedin 4660 / Indeed 444 / Glassdoor 380 (Big Company Official runs separately)
-- Funnel: after dedup 8444 -> after company filter 7947 -> after hard filter 7314 -> after role+seniority prefilter 2445 | dropped 5817
+- Funnel: after dedup 8446 -> after company filter 7947 -> after hard filter 7314 -> after role+seniority prefilter 2445 | dropped 5817
 - LLM usage: jobs scored 0 / API requests 0 / cache reused 168 (cross-pipeline 0) / rule fallback+overflow 1891 (thin local cards 1196, recency-gated 0, overflow 0, new/changed 0)
 - LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 0 / rescored <24h 0
 - LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
-- New jobs discovered this run: 2
+- New jobs discovered this run: 0
 - Output sizing: Tier A 29 / Tier B 121 / A+B actionable 150 / Shown in latest.md 150 (no hard cap)
-- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 110 / newly-disc 58 / 3-7d 11 / >7d 1880
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3962 of 3963 / Indeed unique 436 of 436
+- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 112 / newly-disc 56 / 3-7d 11 / >7d 1880
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3964 of 3965 / Indeed unique 436 of 436
 - Linkedin top exact-unique queries: software engineer=1479, ai engineer=1040, backend engineer=538
 - Indeed top exact-unique queries: software engineer=255, ai engineer=118, platform engineer=78, software engineer ii=48, associate software engineer=48
 
@@ -66,8 +66,8 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 82 | cached_llm | indeed | State of Arizona | C#.NET Entry/Intermediate Developer | Phoenix, AZ, US | 2026-12-04 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c5e249a3fcb974dd) |
 | 82 | cached_llm | indeed | TalentOla | Forward Deployed Engineer (FDE) – AI & Databricks | Dallas, TX, US | 2026-12-04 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=3712783af708d51c) |
 | 79 | cached_llm | indeed |  | Test Automation Developer/ Engineer | Franklin, TN, US | 2026-12-05 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=092a935f4ff8ac2a) |
-| 75 | rule_fallback | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-05 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497724138) |
-| 75 | rule_fallback | linkedin | Venmo | Software Engineer, Backend Python | Austin, TX | 2026-12-05 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497727067) |
+| 75 | rule_fallback | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-05 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497724138) |
+| 75 | rule_fallback | linkedin | Venmo | Software Engineer, Backend Python | Austin, TX | 2026-12-05 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497727067) |
 | 75 | rule_fallback | linkedin | Amoha Recruitment Services LLC | Machine Learning Engineer | Austin, TX | 2026-12-04 | 1to3d | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-amoha-recruitment-services-llc-4498594615) |
 | 77 | cached_llm | indeed | Twitch | Software Engineer I, Ads | San Francisco, CA, US | 2026-12-05 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=e1a1ee2f808f8c1c) |
 | 78 | cached_llm | indeed |  | AI ENGINEER, MASTER GENERALIST | Casselberry, FL, US | 2026-12-05 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=720a99857629011a) |
