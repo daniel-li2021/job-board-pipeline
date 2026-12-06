@@ -1035,6 +1035,33 @@
           "url": "https://careers.amd.com/api/jobs"
         }
       ]
+    },
+    {
+      "pipeline": "official",
+      "stamp": "2026-12-06_1537",
+      "emitted_at": "2026-12-06T15:39:13.703644+00:00",
+      "event_kind": "new_or_promoted_ab",
+      "count": 1,
+      "jobs": [
+        {
+          "canonical_job_key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352615",
+          "job_id": "352615",
+          "tier": "B",
+          "match_score": 75.0,
+          "company": "Oracle",
+          "title": "Site Reliability Engineer 1",
+          "location": "Nashville, TN, United States",
+          "posted_date": "2026-12-03",
+          "date_confidence": "high",
+          "first_seen": "2026-12-06T15:37:49.714753+00:00",
+          "referral_name": "Oracle",
+          "review_status": "unreviewed",
+          "official_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352615",
+          "source_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352615",
+          "source": "oracle_official_careers",
+          "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352615"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-05 16:38 PST
-- Snapshot (UTC): 2026-12-06T00:38:46.605036+00:00
+- Updated (PT): 2026-12-06 07:37 PST
+- Snapshot (UTC): 2026-12-06T15:37:49.714753+00:00
 - Jobs: 18 (Tier A/B only)
 - Last 24 hours: 0
 - Last 3 days: 18
@@ -20,7 +20,7 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 | B | 75 | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-04 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--PySpark-_R1002589-2) |
 | B | 75 | official | Capital One | Full-stack Engineer 5, Marketing and Messaging | Plano, TX | 2026-12-04 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-5--Marketing-and-Messaging-Experimentation_R1002180-1) |
 | B | 75 | official | Capital One | Full-stack Engineer 4, Agentic Orchestration | New York, NY; Richmond, VA; McLean, VA | 2026-12-04 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002667) |
-| B | 78 | official | Apple | Software Engineer (Distributed Systems & Reliability), Infrastructure  | Seattle, United States of America | 2026-12-04 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) |
+| B | 78 | official | Apple | Software Engineer (Distributed Systems & Reliability), Infrastructure  | Austin, United States of America | 2026-12-04 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) |
 | B | 77 | official | Apple | DevOps Engineer, G&A Solutions Engineering (GSE) | Austin, United States of America | 2026-12-04 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200697414/devops-engineer-g-a-solutions-engineering-gse) |
 | B | 75 | official | Amazon | Solutions Architect II - AMZ10342251 | Seattle, Washington, USA | 2026-12-04 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10620876/solutions-architect-ii-amz10342251) |
 | B | 73 | official | AMD | ML Compiler Engineer | San Jose, California | 2026-12-04 | 1to3d | AMD | unreviewed | official_canonical | [open](https://careers.amd.com/api/jobs) |
