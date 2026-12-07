@@ -3,33 +3,6 @@
   "events": [
     {
       "pipeline": "official",
-      "stamp": "2026-11-23_1540",
-      "emitted_at": "2026-11-23T15:42:06.541000+00:00",
-      "event_kind": "new_or_promoted_ab",
-      "count": 1,
-      "jobs": [
-        {
-          "canonical_job_key": "url::https://www.google.com/about/careers/applications/jobs/results/77680133900509894-software-engineer-health-frontier",
-          "job_id": "77680133900509894",
-          "tier": "B",
-          "match_score": 83.0,
-          "company": "Google",
-          "title": "Software Engineer, Health Frontier",
-          "location": "Mountain View, CA, USA",
-          "posted_date": "2026-11-23",
-          "date_confidence": "high",
-          "first_seen": "2026-11-23T15:40:06.719411+00:00",
-          "referral_name": "Google",
-          "review_status": "unreviewed",
-          "official_url": "https://www.google.com/about/careers/applications/jobs/results/77680133900509894-software-engineer-health-frontier",
-          "source_url": "https://www.google.com/about/careers/applications/jobs/results/77680133900509894-software-engineer-health-frontier",
-          "source": "google_official_careers",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/77680133900509894-software-engineer-health-frontier"
-        }
-      ]
-    },
-    {
-      "pipeline": "official",
       "stamp": "2026-11-24_1538",
       "emitted_at": "2026-11-24T15:41:24.880859+00:00",
       "event_kind": "new_or_promoted_ab",
@@ -1060,6 +1033,51 @@
           "source_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352615",
           "source": "oracle_official_careers",
           "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352615"
+        }
+      ]
+    },
+    {
+      "pipeline": "official",
+      "stamp": "2026-12-07_1537",
+      "emitted_at": "2026-12-07T15:40:53.925892+00:00",
+      "event_kind": "new_or_promoted_ab",
+      "count": 2,
+      "jobs": [
+        {
+          "canonical_job_key": "url::https://apply.careers.microsoft.com/careers/job/1970393557114914",
+          "job_id": "200070000",
+          "tier": "A",
+          "match_score": 94.0,
+          "company": "Microsoft",
+          "title": "Software Engineering, CoreAI",
+          "location": "United States, Washington, Redmond",
+          "posted_date": "2026-12-07",
+          "date_confidence": "high",
+          "first_seen": "2026-12-07T15:37:59.306420+00:00",
+          "referral_name": "Microsoft",
+          "review_status": "unreviewed",
+          "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+          "source_url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+          "source": "microsoft_official_careers",
+          "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914"
+        },
+        {
+          "canonical_job_key": "url::https://www.google.com/about/careers/applications/jobs/results/89239328634348230-software-engineer-iii-ai-ml-shopping-on-gemini-personalization",
+          "job_id": "89239328634348230",
+          "tier": "B",
+          "match_score": 86.0,
+          "company": "Google",
+          "title": "Software Engineer III, AI/ML, Shopping on Gemini Personalization",
+          "location": "Mountain View, CA, USA",
+          "posted_date": "2026-12-07",
+          "date_confidence": "high",
+          "first_seen": "2026-12-07T15:37:59.306420+00:00",
+          "referral_name": "Google",
+          "review_status": "unreviewed",
+          "official_url": "https://www.google.com/about/careers/applications/jobs/results/89239328634348230-software-engineer-iii-ai-ml-shopping-on-gemini-personalization",
+          "source_url": "https://www.google.com/about/careers/applications/jobs/results/89239328634348230-software-engineer-iii-ai-ml-shopping-on-gemini-personalization",
+          "source": "google_official_careers",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/89239328634348230-software-engineer-iii-ai-ml-shopping-on-gemini-personalization"
         }
       ]
     }
