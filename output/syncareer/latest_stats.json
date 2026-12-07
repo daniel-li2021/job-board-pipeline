@@ -1,44 +1,45 @@
 {
-  "run_at": "2026-12-06T15:52:33.382474+00:00",
-  "elapsed_seconds": 78.254,
-  "remote_elapsed_seconds": 45.226,
+  "run_at": "2026-12-07T00:52:24.426535+00:00",
+  "elapsed_seconds": 71.655,
+  "remote_elapsed_seconds": 46.452,
   "funnel": {
-    "scoring_candidates": 83
+    "scoring_candidates": 77
   },
   "llm": {
-    "reused": 77,
-    "llm": 12,
+    "reused": 71,
+    "llm": 10,
     "new_or_changed": 12,
-    "rule": 1,
-    "sent": 12,
-    "api_requests": 3,
-    "recency_skipped": 0,
+    "rule": 4,
+    "sent": 10,
+    "api_requests": 2,
+    "recency_skipped": 2,
     "overflow": 0,
-    "peer_reused": 7,
-    "thin_source_rule": 0,
+    "peer_reused": 6,
+    "thin_source_rule": 2,
     "retryable_fallbacks": 0,
-    "historical_seen_skipped": 1,
+    "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
     "non_material_change_reused": 0,
     "same_content_reused": 0,
     "rescored_within_24h": 0,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 10,
-      "prior_rule_result_now_eligible_for_llm": 2
+      "genuinely_new_job": 7,
+      "prior_rule_result_now_eligible_for_llm": 4,
+      "prior_rule_result_recency_gated": 1
     },
     "batch_size": 10,
-    "primary_batches_total": 3,
-    "batches_total": 3,
-    "batches_succeeded": 3,
-    "batches_attempted": 3,
+    "primary_batches_total": 2,
+    "batches_total": 2,
+    "batches_succeeded": 2,
+    "batches_attempted": 2,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 23.131,
-    "json_results": 11,
+    "latency_seconds": 17.344,
+    "json_results": 9,
     "batches": [
       {
         "batch": 1,
@@ -46,186 +47,132 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://job-boards.greenhouse.io/schonfeld/jobs/8430252",
-            "company": "Schonfeld",
-            "title": "Software Engineer"
+            "key": "url::https://www.kforce.com/find-work/search-jobs",
+            "company": "Kforce",
+            "title": "Software Developer / Application Developer"
           },
           {
-            "key": "url::https://careers.lamresearch.com/careers/job/1099557272232?domain=lamresearch.com&hl=en",
-            "company": "Lam Research",
-            "title": "2027 Summer - Computational Software Engineering Intern - PhD"
+            "key": "url::https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
+            "company": "Motorola Solutions",
+            "title": "Android Software Engineer"
           },
           {
-            "key": "url::https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Software-Development-Engineer-3_R173821?locationCountry=d4afdeb461d446e4babd204bd102dba8&locationCountry=29247e57dbaf46fb855b224e03170bc7&locationCountry=80938777cac5440fab50d729f9634969&locationCountry=d903bb3fedad45039383f6de334ad4db&locationCountry=bc33aa3152ec42d4995f4791a106ed09&locationCountry=a30a87ed25634629aa6c3958aa2b91ea",
-            "company": "Adobe",
-            "title": "Software Development Engineer 3"
+            "key": "url::https://job-boards.greenhouse.io/twitch/jobs/8971865002",
+            "company": "Twitch",
+            "title": "Software Engineer I, Ads"
           },
           {
-            "key": "url::https://job-boards.greenhouse.io/affirm/jobs/8222697003",
-            "company": "Affirm",
-            "title": "Software Engineer I, Backend"
+            "key": "url::https://hntb.jobs/houston-tx/returning-new-grad-field-engineer-i-central-division-for-currentprevious-hntb-interns-only/33086FE9E03A47C18876C0C9B1AAC914/job",
+            "company": "HNTB",
+            "title": "Returning New Grad Field Engineer I- Central Division- For Current/Previous HNTB Interns Only"
           },
           {
-            "key": "url::https://job-boards.greenhouse.io/affirm/jobs/8222698003",
-            "company": "Affirm",
-            "title": "Software Engineer I, Backend"
+            "key": "url::https://careers.intuitive.com/en/jobs/744000165329459/JOB213941/software-engineer-in-test",
+            "company": "Intuitive",
+            "title": "Software Engineer in Test"
           },
           {
-            "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156521BR",
-            "company": "Infosys",
-            "title": "Data Engineer with Spark, Scala, PySpark, Airflow, Python, SQL, Apache Iceberg Experience"
+            "key": "url::https://www.kforce.com/find-work/search-jobs",
+            "company": "Kforce",
+            "title": "Diagnostic Software (C) Engineer"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 11.317,
+        "latency_seconds": 8.516,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 6,
-          "input_tokens": 8046,
+          "jobs_scored": 5,
+          "input_tokens": 7486,
           "cached_input_tokens": 0,
-          "output_tokens": 1797,
-          "reasoning_tokens": 1214,
-          "estimated_usd": 0.001703
+          "output_tokens": 1183,
+          "reasoning_tokens": 705,
+          "estimated_usd": 0.00134
         },
         "decisions": [
           {
-            "key": "url::https://job-boards.greenhouse.io/schonfeld/jobs/8430252",
-            "match_score": 62.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Low-latency backend optimization",
-              "Python APIs and services"
-            ],
-            "main_gaps": [
-              "Production modern C++",
-              "Kafka experience"
-            ]
-          },
-          {
-            "key": "url::https://careers.lamresearch.com/careers/job/1099557272232?domain=lamresearch.com&hl=en",
-            "match_score": 37.0,
+            "key": "url::https://www.kforce.com/find-work/search-jobs",
+            "match_score": 26.0,
             "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Software engineering background",
-              "Applied mathematics education"
+              "C and C++",
+              "Linux development"
             ],
             "main_gaps": [
-              "PhD candidacy",
-              "Plasma process simulation"
+              "Embedded system software",
+              "Linux device drivers"
             ]
           },
           {
-            "key": "url::https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Software-Development-Engineer-3_R173821?locationCountry=d4afdeb461d446e4babd204bd102dba8&locationCountry=29247e57dbaf46fb855b224e03170bc7&locationCountry=80938777cac5440fab50d729f9634969&locationCountry=d903bb3fedad45039383f6de334ad4db&locationCountry=bc33aa3152ec42d4995f4791a106ed09&locationCountry=a30a87ed25634629aa6c3958aa2b91ea",
-            "match_score": 45.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "AWS deployment experience",
-              "CI/CD and observability"
-            ],
-            "main_gaps": [
-              "Large-scale Linux operations",
-              "Secrets and certificate management"
-            ]
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/affirm/jobs/8222697003",
-            "match_score": 90.0,
+            "key": "url::https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
+            "match_score": 52.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Python backend systems",
-              "Production distributed services"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/affirm/jobs/8222698003",
-            "match_score": 15.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "non_us",
-            "top_match_reasons": [
-              "Python backend systems",
-              "Production distributed services"
+              "Java and C++",
+              "Software testing experience"
             ],
             "main_gaps": [
-              "Canada residency restriction"
+              "Android development experience",
+              "Kotlin and Android SDK"
             ]
           },
           {
-            "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156521BR",
-            "match_score": 53.0,
+            "key": "url::https://job-boards.greenhouse.io/twitch/jobs/8971865002",
+            "match_score": 74.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Distributed services",
+              "Production software development"
+            ],
+            "main_gaps": [
+              "2+ years professional experience",
+              "Consumer-facing products at scale"
+            ]
+          },
+          {
+            "key": "url::https://hntb.jobs/houston-tx/returning-new-grad-field-engineer-i-central-division-for-currentprevious-hntb-interns-only/33086FE9E03A47C18876C0C9B1AAC914/job",
+            "match_score": 12.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Entry-level role"
+            ],
+            "main_gaps": [
+              "Engineering bachelor's degree",
+              "Construction field inspection"
+            ]
+          },
+          {
+            "key": "url::https://careers.intuitive.com/en/jobs/744000165329459/JOB213941/software-engineer-in-test",
+            "match_score": 48.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Spark data pipelines",
-              "Python and SQL ingestion"
+              "Python test automation",
+              "RAG and evaluation systems"
             ],
             "main_gaps": [
-              "Scala, Airflow, and Iceberg",
-              "Tableau and offshore leadership"
+              "Embedded and electromechanical systems",
+              "Machine learning techniques"
             ]
           }
         ]
       },
       {
         "batch": 2,
-        "route": "resume_ai",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://www.datologyai.com/careers/0f49ad94-74d1-45f4-bcf6-bb6fbef4d1e0",
-            "company": "Datology AI",
-            "title": "Research Scientist, Post-Training"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 3.207,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 1,
-          "input_tokens": 3368,
-          "cached_input_tokens": 0,
-          "output_tokens": 277,
-          "reasoning_tokens": 165,
-          "estimated_usd": 0.000475
-        },
-        "decisions": [
-          {
-            "key": "url::https://www.datologyai.com/careers/0f49ad94-74d1-45f4-bcf6-bb6fbef4d1e0",
-            "match_score": 48.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "LLM fine-tuning",
-              "ML evaluation platform"
-            ],
-            "main_gaps": [
-              "3+ years deep learning research",
-              "Post-training data curation algorithms"
-            ]
-          }
-        ]
-      },
-      {
-        "batch": 3,
         "route": "both",
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://job-boards.greenhouse.io/stratacareers/jobs/8219824003",
-            "company": "Strata Decision Technology",
-            "title": "Agentic AI Developer"
+            "key": "url::https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4",
+            "company": "Baseten",
+            "title": "Systems Engineer, Fleet Infrastructure"
           },
           {
             "key": "url::https://www.kforce.com/find-work/search-jobs",
@@ -233,113 +180,104 @@
             "title": "Forward Deployed Engineer"
           },
           {
-            "key": "url::https://www.metacareers.com/profile/job_details/1716715563447639",
-            "company": "Meta",
-            "title": "Software Engineer"
+            "key": "url::https://careers.rocket.com/us/en/job/R-085429/Builder-Software-Development-Engineer-Xome",
+            "company": "Rocket",
+            "title": "Builder (Software Development Engineer) | Xome"
           },
           {
-            "key": "url::https://careers.cisco.com/global/en/job/2031413/Embedded-Software-Engineer",
-            "company": "Cisco",
-            "title": "Embedded Software Engineer"
-          },
-          {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "company": "Kforce",
-            "title": "Software Quality Engineer II"
+            "key": "url::https://jobs.intuit.com/job/mountain-view/software-engineer-2-data-platform/27595/104185659840",
+            "company": "Intuit",
+            "title": "Software Engineer 2 - Data Platform"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 8.607,
+        "latency_seconds": 8.828,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
           "jobs_scored": 4,
-          "input_tokens": 8165,
+          "input_tokens": 6573,
           "cached_input_tokens": 0,
-          "output_tokens": 1259,
-          "reasoning_tokens": 748,
-          "estimated_usd": 0.001446
+          "output_tokens": 1369,
+          "reasoning_tokens": 1053,
+          "estimated_usd": 0.001342
         },
         "decisions": [
           {
-            "key": "url::https://job-boards.greenhouse.io/stratacareers/jobs/8219824003",
-            "match_score": 74.0,
+            "key": "url::https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4",
+            "match_score": 38.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Production agentic AI",
-              "RAG, MCP, evaluation"
+              "Python automation",
+              "Production cloud operations"
             ],
             "main_gaps": [
-              "4–6 years experience",
-              "AWS managed AI services"
+              "Linux server troubleshooting",
+              "Hardware diagnostics and vendor investigations"
             ]
           },
           {
             "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "match_score": 52.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python and automated testing",
-              "CI/CD and AI tooling"
-            ],
-            "main_gaps": [
-              "Native mobile QA automation",
-              "Consumer app testing"
-            ]
-          },
-          {
-            "key": "url::https://www.metacareers.com/profile/job_details/1716715563447639",
-            "match_score": 68.0,
+            "match_score": 92.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "ML and LLM systems",
-              "Production software engineering"
+              "Production LLM and RAG",
+              "Full-stack AI deployment"
+            ],
+            "main_gaps": []
+          },
+          {
+            "key": "url::https://careers.rocket.com/us/en/job/R-085429/Builder-Software-Development-Engineer-Xome",
+            "match_score": 77.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Full-stack production development",
+              "LLM evaluation and RAG"
             ],
             "main_gaps": [
-              "Applied model training",
-              "Kafka streaming workflows"
+              "2–5 years professional experience"
             ]
           },
           {
-            "key": "url::https://careers.cisco.com/global/en/job/2031413/Embedded-Software-Engineer",
-            "match_score": 28.0,
-            "seniority_fit": "mismatch",
+            "key": "url::https://jobs.intuit.com/job/mountain-view/software-engineer-2-data-platform/27595/104185659840",
+            "match_score": 69.0,
+            "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Python and C++"
+              "Spark and data pipelines",
+              "Cloud services and CI/CD"
             ],
             "main_gaps": [
-              "Hardware and device drivers",
-              "Linux hardware bring-up"
+              "3+ years software engineering experience"
             ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 12,
-    "input_tokens": 19579,
+    "jobs_scored": 10,
+    "input_tokens": 14059,
     "cached_input_tokens": 0,
-    "output_tokens": 3333,
-    "reasoning_tokens": 2127,
-    "estimated_usd": 0.003624,
+    "output_tokens": 2552,
+    "reasoning_tokens": 1758,
+    "estimated_usd": 0.002682,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 12
+    "scored": 10
   },
   "output": {
-    "tier_a": 10,
-    "tier_b": 5,
-    "tier_c": 68,
-    "shown": 15,
-    "new_jobs": 47,
-    "new_jobs_added": 1
+    "tier_a": 3,
+    "tier_b": 11,
+    "tier_c": 63,
+    "shown": 14,
+    "new_jobs": 17,
+    "new_jobs_added": 3
   },
   "screen_method": "cache+llm",
   "failures": {
@@ -355,10 +293,10 @@
       "raw_jobs": 90,
       "unique_jobs": 90,
       "unique_contribution": 90,
-      "first_pass_survivors": 71,
+      "first_pass_survivors": 72,
       "original_postings_resolved": 25,
       "jds_resolved": 21,
-      "elapsed_seconds": 3.464
+      "elapsed_seconds": 3.504
     },
     {
       "query": "Full Stack",
@@ -366,13 +304,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 7,
-      "unique_jobs": 7,
-      "unique_contribution": 5,
-      "first_pass_survivors": 6,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.518
+      "raw_jobs": 5,
+      "unique_jobs": 5,
+      "unique_contribution": 4,
+      "first_pass_survivors": 4,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.978
     },
     {
       "query": "AI",
@@ -380,13 +318,13 @@
       "page_budget": 6,
       "pages_fetched": 5,
       "stop_reason": "empty_page",
-      "raw_jobs": 59,
-      "unique_jobs": 59,
-      "unique_contribution": 55,
-      "first_pass_survivors": 23,
-      "original_postings_resolved": 7,
-      "jds_resolved": 3,
-      "elapsed_seconds": 1.89
+      "raw_jobs": 51,
+      "unique_jobs": 51,
+      "unique_contribution": 48,
+      "first_pass_survivors": 14,
+      "original_postings_resolved": 3,
+      "jds_resolved": 2,
+      "elapsed_seconds": 2.044
     },
     {
       "query": "Machine Learning",
@@ -394,13 +332,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 15,
-      "unique_jobs": 15,
-      "unique_contribution": 11,
-      "first_pass_survivors": 11,
-      "original_postings_resolved": 5,
-      "jds_resolved": 5,
-      "elapsed_seconds": 0.509
+      "raw_jobs": 12,
+      "unique_jobs": 12,
+      "unique_contribution": 9,
+      "first_pass_survivors": 8,
+      "original_postings_resolved": 3,
+      "jds_resolved": 3,
+      "elapsed_seconds": 0.591
     },
     {
       "query": "Infrastructure",
@@ -408,13 +346,13 @@
       "page_budget": 6,
       "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 24,
-      "unique_jobs": 24,
-      "unique_contribution": 19,
-      "first_pass_survivors": 11,
-      "original_postings_resolved": 7,
+      "raw_jobs": 19,
+      "unique_jobs": 19,
+      "unique_contribution": 14,
+      "first_pass_survivors": 8,
+      "original_postings_resolved": 5,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.957
+      "elapsed_seconds": 1.065
     },
     {
       "query": "Forward Deployed",
@@ -422,13 +360,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 9,
-      "unique_jobs": 9,
-      "unique_contribution": 6,
-      "first_pass_survivors": 4,
-      "original_postings_resolved": 2,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.519
+      "raw_jobs": 6,
+      "unique_jobs": 6,
+      "unique_contribution": 4,
+      "first_pass_survivors": 2,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.61
     },
     {
       "query": "DevOps",
@@ -436,13 +374,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 4,
-      "unique_jobs": 4,
-      "unique_contribution": 4,
-      "first_pass_survivors": 4,
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 3,
+      "first_pass_survivors": 3,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.5
+      "elapsed_seconds": 0.602
     },
     {
       "query": "Backend",
@@ -454,9 +392,9 @@
       "unique_jobs": 5,
       "unique_contribution": 0,
       "first_pass_survivors": 5,
-      "original_postings_resolved": 3,
-      "jds_resolved": 3,
-      "elapsed_seconds": 0.503
+      "original_postings_resolved": 2,
+      "jds_resolved": 2,
+      "elapsed_seconds": 0.603
     },
     {
       "query": "Platform",
@@ -464,16 +402,30 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 12,
-      "unique_jobs": 12,
-      "unique_contribution": 7,
-      "first_pass_survivors": 8,
-      "original_postings_resolved": 1,
+      "raw_jobs": 10,
+      "unique_jobs": 10,
+      "unique_contribution": 5,
+      "first_pass_survivors": 7,
+      "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.572
+      "elapsed_seconds": 0.608
     },
     {
       "query": "New Grad",
+      "group": "syncareer",
+      "page_budget": 6,
+      "pages_fetched": 2,
+      "stop_reason": "empty_page",
+      "raw_jobs": 1,
+      "unique_jobs": 1,
+      "unique_contribution": 1,
+      "first_pass_survivors": 1,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.613
+    },
+    {
+      "query": "LLM",
       "group": "syncareer",
       "page_budget": 6,
       "pages_fetched": 1,
@@ -484,21 +436,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.093
-    },
-    {
-      "query": "LLM",
-      "group": "syncareer",
-      "page_budget": 6,
-      "pages_fetched": 2,
-      "stop_reason": "empty_page",
-      "raw_jobs": 1,
-      "unique_jobs": 1,
-      "unique_contribution": 1,
-      "first_pass_survivors": 0,
-      "original_postings_resolved": 0,
-      "jds_resolved": 0,
-      "elapsed_seconds": 0.52
+      "elapsed_seconds": 0.129
     },
     {
       "query": "Data Engineer",
@@ -506,13 +444,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 11,
-      "unique_jobs": 11,
-      "unique_contribution": 10,
+      "raw_jobs": 10,
+      "unique_jobs": 10,
+      "unique_contribution": 9,
       "first_pass_survivors": 8,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.495
+      "elapsed_seconds": 0.599
     },
     {
       "query": "Site Reliability",
@@ -526,14 +464,14 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.512
+      "elapsed_seconds": 0.615
     }
   ],
   "enrichment": {
-    "needed": 19,
-    "detail_api_resolved": 150,
+    "needed": 7,
+    "detail_api_resolved": 118,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 19
+    "remaining_no_jd": 7
   }
 }
