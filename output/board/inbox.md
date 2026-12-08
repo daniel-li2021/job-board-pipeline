@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-07 17:21 PST
-- Snapshot (UTC): 2026-12-08T01:21:45.291963+00:00
-- Jobs: 45 (Tier A/B only)
-- Last 24 hours: 41
-- Last 3 days: 45
+- Updated (PT): 2026-12-07 21:56 PST
+- Snapshot (UTC): 2026-12-08T05:56:08.872031+00:00
+- Jobs: 46 (Tier A/B only)
+- Last 24 hours: 42
+- Last 3 days: 46
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -18,6 +18,7 @@ The 7-day dump is `latest.md`.
 | A | 91 | indeed |  | Entry-Level Software Developer – OPT / STEM OPT Candidates Welcome Job | Dallas, TX, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1559c0d1b5281871) |
 | A | 91 | indeed | Built Technologies | Software Engineer I - Internal Tooling New | Nashville, TN, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8a6ee3fe74daacb0) |
 | A | 91 | indeed | Machina Cognita Technologies | Junior Software Engineer | VA, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d4196edce5005301) |
+| A | 93 | linkedin | Perpay Inc. | Software Engineer, New Grad | Philadelphia, PA | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-new-grad-at-perpay-inc-4355383969) |
 | A | 93 | linkedin | Machina Cognita Technologies | Junior Software Engineer | Carlsbad, CA | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-software-engineer-at-machina-cognita-technologies-4498647333) |
 | A | 88 | indeed | Audible | Software Development Engineer - Data | Newark, NJ, US | 2026-12-06 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=479cc6f172c5c460) |
 | A | 88 | indeed | Wayve | Full Stack Software Engineer, Evaluation Tools | Sunnyvale, CA, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=668a401a63149e0f) |
