@@ -2,6 +2,207 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-08T23:16:39.154063+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 4,
+      "cache_reused": 288,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 5,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 5
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1907,
+      "requests": 1,
+      "input_tokens": 9042,
+      "cached_input_tokens": 0,
+      "output_tokens": 1151,
+      "reasoning_tokens": 876,
+      "estimated_usd": 0.00148,
+      "latency_seconds": 9.018,
+      "latency_measured": true,
+      "effective_rpm": 6.65,
+      "effective_tpm": 67817.7,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 4,
+      "funnel": {
+        "after_dedup": 8804,
+        "after_company": 8300,
+        "after_hard_filter": 7662,
+        "after_prefilter": 2576,
+        "official_duplicates_suppressed": 377,
+        "retry_only_carried": 0,
+        "dropped": 6053
+      },
+      "output": {
+        "tier_a": 41,
+        "tier_b": 138,
+        "ab_before_cap": 179,
+        "shown": 179,
+        "new_jobs": 57,
+        "new_jobs_added": 4,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 52,
+            "added": 1
+          },
+          "linkedin": {
+            "found": 5,
+            "added": 3
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3543,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 54,
+          "http_requests": 44,
+          "scrapling_requests": 1,
+          "identity_needed": 46,
+          "identities_resolved": 30,
+          "jds_resolved": 10,
+          "direct_http_resolved": 10,
+          "remaining_no_jd": 3543,
+          "failure_reasons": {
+            "identity_mismatch": 1,
+            "linkedin_rate_limited": 7
+          }
+        },
+        "remaining_no_jd": 3508,
+        "failure_reasons": {
+          "no_enrichment_path": 2883,
+          "linkedin_rate_limited": 181,
+          "linkedin_http_429": 8,
+          "official_detail_deferred": 54,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 380
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+              "company": "GitLab",
+              "title": "Intermediate Backend Engineer"
+            },
+            {
+              "key": "url::https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
+              "company": "Coinbase",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5505796008",
+              "company": "Anthropic",
+              "title": "Hardware Systems Engineer, Thermal"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5499889008",
+              "company": "Anthropic",
+              "title": "Structural Engineer, Data Center Infrastructure"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 9.018,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 4,
+            "input_tokens": 9042,
+            "cached_input_tokens": 0,
+            "output_tokens": 1151,
+            "reasoning_tokens": 876,
+            "estimated_usd": 0.00148
+          },
+          "decisions": [
+            {
+              "key": "url::https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production backend APIs",
+                "Automated testing and reliability"
+              ],
+              "main_gaps": [
+                "AI coding tools"
+              ]
+            },
+            {
+              "key": "url::https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
+              "match_score": 72.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production software engineering",
+                "Human-reviewed AI workflows"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5505796008",
+              "match_score": 8.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Liquid-cooling thermal design",
+                "CFD and hardware validation"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5499889008",
+              "match_score": 5.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Structural engineering experience",
+                "8+ years structural design"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-08T16:21:24.561447+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -22697,110 +22898,6 @@
           ]
         }
       ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-03T23:37:04.751642+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 373,
-      "peer_reused": 2,
-      "same_content_reused": 2,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1890,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8901,
-        "after_company": 8383,
-        "after_hard_filter": 7753,
-        "after_prefilter": 2655,
-        "official_duplicates_suppressed": 392,
-        "retry_only_carried": 0,
-        "dropped": 6062
-      },
-      "output": {
-        "tier_a": 46,
-        "tier_b": 148,
-        "ab_before_cap": 194,
-        "shown": 194,
-        "new_jobs": 13,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 13,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3529,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 48,
-          "identity_needed": 48,
-          "http_requests": 48,
-          "identities_resolved": 36,
-          "jds_resolved": 3,
-          "direct_http_resolved": 3,
-          "remaining_no_jd": 3529,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3488,
-        "failure_reasons": {
-          "no_enrichment_path": 2875,
-          "linkedin_rate_limited": 173,
-          "linkedin_http_429": 7,
-          "official_detail_deferred": 51,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 380
-        }
-      },
-      "comparison": {},
-      "batches": []
     }
   ]
 }

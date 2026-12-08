@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-08 08:21 PST
-- Snapshot (UTC): 2026-12-08T16:21:24.561447+00:00
-- Jobs: 59 (Tier A/B only)
-- Last 24 hours: 46
-- Last 3 days: 59
+- Updated (PT): 2026-12-08 15:16 PST
+- Snapshot (UTC): 2026-12-08T23:16:39.154063+00:00
+- Jobs: 61 (Tier A/B only)
+- Last 24 hours: 50
+- Last 3 days: 61
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -19,7 +19,7 @@ The 7-day dump is `latest.md`.
 | A | 91 | indeed | Built Technologies | Software Engineer I - Internal Tooling New | Nashville, TN, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8a6ee3fe74daacb0) |
 | A | 91 | indeed | Machina Cognita Technologies | Junior Software Engineer | VA, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d4196edce5005301) |
 | A | 93 | linkedin | Perpay Inc. | Software Engineer, New Grad | Philadelphia, PA | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-new-grad-at-perpay-inc-4355383969) |
-| A | 92 | linkedin | Machina Cognita Technologies | Junior Software Engineer | Carlsbad, CA | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-software-engineer-at-machina-cognita-technologies-4498647333) |
+| A | 93 | linkedin | Machina Cognita Technologies | Junior Software Engineer | Carlsbad, CA | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-software-engineer-at-machina-cognita-technologies-4498647333) |
 | A | 88 | indeed | Audible | Software Development Engineer - Data | Newark, NJ, US | 2026-12-06 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=479cc6f172c5c460) |
 | A | 88 | indeed | Wayve | Full Stack Software Engineer, Evaluation Tools | Sunnyvale, CA, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=668a401a63149e0f) |
 | A | 89 | indeed | Rippling | Software Engineer II, Backend Full Stack - HR Product | San Francisco, CA, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1c2daa861c7d951d) |
@@ -38,6 +38,7 @@ The 7-day dump is `latest.md`.
 | A | 85 | indeed | Vforce Infotech | Generative AI Engineer | Edison, NJ, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ee1054dcbfc55bb6) |
 | A | 89 | indeed | Interco | Junior Software Developer | St. Louis, MO, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=990c57583ba4dcc5) |
 | A | 88 | indeed | Wipro | DEVELOPER AI - PRODUCT SOFTWARE ENGINEERING - L1 1 | Plano, TX, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=34cffa1b2a0281f9) |
+| B | 72 | greenhouse | Coinbase | Software Engineer | Remote - USA | 2026-12-08 | 3to24h | - | unreviewed | official_identity_unmatched | [open](https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950) |
 | B | 93 | indeed | CLERA | Research Engineer, AI Evals | Palo Alto, CA, US | 2026-12-06 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=cef08ab6d757daa3) |
 | B | 87 | indeed | Indeed | Software Engineer II | Remote, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e31c351c7f96f02a) |
 | B | 86 | indeed | Deluxe Corporation | Data Engineer - Associate | Atlanta, GA, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=9cb9d84668b104f3) |
@@ -53,13 +54,14 @@ The 7-day dump is `latest.md`.
 | B | 83 | indeed | Rushdown Studios | Associate Backend Engineer | Albany, NY, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=27b9c676034453c2) |
 | B | 83 | indeed | Infosys | Java React Developer | Indianapolis, IN, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7c3054ab0589ae91) |
 | B | 83 | indeed | Infosys | Google Cloud & Data Studio Data Engineer | Dallas, TX, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=caeafd7056f5c57c) |
+| B | 80 | linkedin | Cox Automotive Inc. | Software Engineer II | Atlanta, GA | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-at-cox-automotive-inc-4499481464) |
 | B | 82 | indeed | Google | Research Engineer, Live Experiment Analysis | Mountain View, CA, US | 2026-12-07 | newly_discovered | Google | unreviewed | official_identity_unmatched | [open](https://www.google.com/about/careers/applications/jobs/results/126771261127697094-research-engineer/) |
 | B | 83 | indeed | Roche | Software Development Engineer II | Boston, MA, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1d42d57e45da93b8) |
 | B | 84 | indeed | University of Illinois | Associate Software Engineer/Software Engineer-Hybrid | Urbana, IL, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c5fd425ea5766598) |
 | B | 83 | indeed | University of Illinois | Associate Software Engineer/Software Engineer | Urbana, IL, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6c07b97b1f064c90) |
 | B | 83 | indeed |  | AI Engineer | Remote, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=5e8b58dc671792b1) |
-| B | 75 | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-05 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497724138) |
-| B | 75 | linkedin | Venmo | Software Engineer, Backend Python | Austin, TX | 2026-12-05 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4497727067) |
+| B | 75 | linkedin | Humana | Software Engineer | Louisville, KY | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-humana-4496824358) |
+| B | 79 | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4499440966) |
 | B | 77 | indeed | General Motors (GM) | Software Engineer, AV Data Collection | Sunnyvale, CA, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e00c93d5e4a42de6) |
 | B | 76 | indeed | Tinder | Machine Learning Engineer II | Los Angeles, CA, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b3d9c5abf283510f) |
 | B | 77 | indeed |  | Junior ServiceNow Developer | Reston, VA, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=432dcf2b04f443b1) |
