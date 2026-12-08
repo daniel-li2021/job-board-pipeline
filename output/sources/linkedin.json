@@ -1,49 +1,49 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4368,
+  "count": 4373,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-07T23:49:15.890977+00:00",
+    "scraped_at": "2026-12-08T05:55:12.625947+00:00",
     "collector": {
-      "commit": "f55397b5f80ed59c662a3a152c54594063312ea8",
+      "commit": "a257dd5a70e801693e57efeb7b84749f5d8c4636",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 65.204,
+    "elapsed_seconds": 16.033,
     "query_stats": [
       {
-        "query": "ai engineer",
+        "query": "full-stack engineer",
         "group": "primary",
-        "page_budget": 3,
+        "page_budget": 2,
         "pages_fetched": 1,
-        "stop_reason": "global_page_budget",
-        "raw_jobs": 10,
-        "unique_jobs": 10,
-        "unique_contribution": 9,
-        "first_pass_survivors": 7,
+        "stop_reason": "blocked_http_429",
+        "raw_jobs": 9,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 9,
         "original_postings_resolved": 0,
-        "jds_resolved": 1,
-        "elapsed_seconds": 0.494,
+        "jds_resolved": 0,
+        "elapsed_seconds": 11.408,
         "new_to_ledger": 5,
-        "rediscovered": 5,
+        "rediscovered": 4,
         "page_yields": [
           {
             "page": 0,
-            "raw": 10,
+            "raw": 9,
             "new_to_ledger": 5,
-            "known": 5
+            "known": 4
           }
         ]
       },
       {
-        "query": "backend engineer",
+        "query": "software engineer",
         "group": "primary",
-        "page_budget": 2,
+        "page_budget": 5,
         "pages_fetched": 0,
-        "stop_reason": "global_page_budget",
+        "stop_reason": "source_unavailable",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
@@ -53,11 +53,11 @@
         "elapsed_seconds": 0.0
       },
       {
-        "query": "software engineer",
+        "query": "ai engineer",
         "group": "primary",
-        "page_budget": 5,
+        "page_budget": 3,
         "pages_fetched": 0,
-        "stop_reason": "global_page_budget",
+        "stop_reason": "source_unavailable",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
@@ -69,29 +69,57 @@
     ],
     "search_collection": {
       "cooldown_active": false,
-      "probe": true,
-      "query_cursor": 100,
-      "requests": 1,
-      "responses": 1,
+      "probe": false,
+      "query_cursor": 101,
+      "requests": 2,
+      "responses": 2,
       "pages_fetched": 1,
-      "http_status": 0,
-      "rate_limited": false,
-      "budget_exhausted": true,
-      "rate_limit_event": {},
+      "http_status": 429,
+      "rate_limited": true,
+      "budget_exhausted": false,
+      "rate_limit_event": {
+        "at": "2026-12-08T05:55:23.943117+00:00",
+        "endpoint": "search",
+        "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+        "query": "full-stack engineer",
+        "page": 1,
+        "retry_after": "",
+        "retry_after_until": "2026-12-08T05:55:23.943117+00:00",
+        "request_ordinal": 2,
+        "endpoint_ordinal": 2,
+        "round_counts": {
+          "search": 2,
+          "detail": 0
+        },
+        "rolling_counts": {
+          "60": {
+            "search": 2,
+            "detail": 0
+          },
+          "3600": {
+            "search": 2,
+            "detail": 0
+          },
+          "86400": {
+            "search": 3,
+            "detail": 2
+          }
+        }
+      },
       "transport_stop_reason": "",
       "new_to_ledger": 5,
-      "rediscovered": 5,
-      "coverage_limited": true
+      "rediscovered": 4,
+      "coverage_limited": false
     },
     "detail_enrichment": {
-      "eligible": 0,
+      "eligible": 3,
       "cache_reused": 0,
       "requests": 0,
       "responses": 0,
       "successful_responses": 0,
       "attempted_ids": [],
       "http_status_counts": {},
-      "request_limit": 12,
+      "request_limit": 0,
       "budget_deferred": 0,
       "budget_exhausted": false,
       "retry_deferred": 0,
@@ -103,105 +131,89 @@
       "external_apply_urls": 0,
       "failed": 0,
       "detail_jds_fetched": 0,
-      "intentional_skips": 0,
+      "intentional_skips": 3,
       "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 0,
+      "remaining_no_jd": 3,
       "failure_reasons": {},
       "protected_requests": 0,
       "protected_jds_resolved": 0,
       "protected_deferred": 0,
       "queue": [
         {
+          "job_id": "4355383969",
+          "first_seen": "2026-12-08T05:55:12.625947+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4496831692",
+          "first_seen": "2026-12-08T05:55:12.625947+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
           "job_id": "4498647333",
           "first_seen": "2026-12-07T23:49:15.890977+00:00",
           "priority": "normal",
-          "needs_jd": null,
+          "needs_jd": true,
           "deferred_at": null,
-          "attempted_at": null,
+          "attempted_at": "2026-12-08T00:35:03.904275+00:00",
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_triage_unavailable",
+          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": false
-        },
-        {
-          "job_id": "4498624406",
-          "first_seen": "2026-12-07T23:49:15.890977+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_detail_triage_unavailable",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4498594615",
-          "first_seen": "2026-12-05T06:34:37.145483+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": "2026-12-05T06:34:37.145483+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_detail_triage_unavailable",
-          "past_fresh": true
-        },
-        {
-          "job_id": "4490521597",
-          "first_seen": "2026-12-05T06:34:37.145483+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": "2026-12-05T06:34:37.145483+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_detail_triage_unavailable",
-          "past_fresh": true
         }
       ],
       "admission": {
         "candidates": 6,
-        "rules_skipped": 2,
+        "rules_skipped": 3,
         "rule_reasons": {
-          "citizen_or_clearance": 2
+          "prefilter:senior": 3
         },
         "cache_reused": 0,
         "non_linkedin_resolved": 0,
-        "triage_evaluated": 4,
-        "triage_deferred": 4,
-        "worth_detail": 0
+        "worth_detail": 1
       },
-      "cooldown_active": false,
+      "cooldown_active": true,
       "probe": false,
-      "round_request_limit": 12,
+      "round_request_limit": 0,
       "round_requests": 0,
-      "status": "active"
+      "status": "cooldown",
+      "cooldown_until": "2026-12-08T12:32:55.761324+00:00"
     },
     "official_enrichment": {
-      "cache": 1,
       "search_provider_failures": 1,
-      "no_match": 2,
+      "no_match": 3,
       "search_requests": 3,
       "search_provider": "bing",
       "official_page_requests": 0,
-      "remaining_no_jd": 8
+      "remaining_no_jd": 9
     },
     "partial": true,
-    "blocked_reason": "search page budget exhausted",
+    "blocked_reason": "blocked with HTTP 429",
     "collected_count": 9,
-    "carried_count": 4361,
+    "carried_count": 4364,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
-    "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-08T00:32:55.761324+00:00"
+    "last_full_source_provenance": {}
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4661,7 +4673,12 @@
     "linkedin|id|4499423258": "2026-12-07T23:49:15.890977+00:00",
     "linkedin|id|4499429067": "2026-12-07T23:49:15.890977+00:00",
     "linkedin|id|4498647333": "2026-12-07T23:49:15.890977+00:00",
-    "linkedin|id|4498624406": "2026-12-07T23:49:15.890977+00:00"
+    "linkedin|id|4498624406": "2026-12-07T23:49:15.890977+00:00",
+    "linkedin|id|4499484336": "2026-12-08T05:55:12.625947+00:00",
+    "linkedin|id|4355383969": "2026-12-08T05:55:12.625947+00:00",
+    "linkedin|id|4496831688": "2026-12-08T05:55:12.625947+00:00",
+    "linkedin|id|4499424934": "2026-12-08T05:55:12.625947+00:00",
+    "linkedin|id|4496831692": "2026-12-08T05:55:12.625947+00:00"
   },
   "jobs": [
     {
@@ -46611,7 +46628,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4475069036",
@@ -46637,7 +46654,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4490338401",
@@ -52613,7 +52630,7 @@
       "linkedin_detail_triage_hash": "15901f2ddc1fb0673a1c",
       "enrichment_status": "resolved",
       "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_attempted_at": "2026-12-08T00:35:03.904275+00:00",
       "linkedin_detail_fetched_at": "2026-12-08T00:35:03.904275+00:00",
       "linkedin_detail_resolved": true,
@@ -54653,7 +54670,7 @@
       "title": "Full-Stack Web Developer",
       "location": "Omaha, NE",
       "posted_date": "2026-10-02",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/full-stack-web-developer-at-farm-family-4465853078",
@@ -54668,8 +54685,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4470226813",
@@ -68321,6 +68338,42 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4496831692",
+      "source": "linkedin",
+      "company": "Idaho National Laboratory",
+      "title": "Software Developer",
+      "location": "Idaho Falls, ID",
+      "posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-08",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-developer-at-idaho-national-laboratory-4496831692",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T05:55:12.625947+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "e8826e8b0944a0a98832",
+          "attempted_at": "2026-12-08T05:55:12.625947+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T05:55:12.625947+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4427222595",
       "source": "linkedin",
       "company": "Illumio",
@@ -79389,7 +79442,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-08T00:32:55.761324+00:00",
+      "official_search_attempted_at": "2026-12-08T05:55:12.625947+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -79397,11 +79450,11 @@
         "reason": "Junior software role is relevant; responsibilities and required skills remain unknown."
       },
       "linkedin_detail_triage_hash": "b5e0910e1389c4bcb8c7",
-      "enrichment_status": "unresolved",
+      "enrichment_status": "deferred",
       "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_attempted_at": "2026-12-08T00:35:03.904275+00:00",
-      "enrichment_failure_reason": "linkedin_http_429"
+      "enrichment_deferred_reason": "linkedin_detail_cooldown"
     },
     {
       "job_id": "4487250069",
@@ -94887,6 +94940,42 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4355383969",
+      "source": "linkedin",
+      "company": "Perpay Inc.",
+      "title": "Software Engineer, New Grad",
+      "location": "Philadelphia, PA",
+      "posted_date": "2026-12-07",
+      "aggregator_posted_date": "2026-12-07",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-new-grad-at-perpay-inc-4355383969",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T05:55:12.625947+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "f556ba2af9b67550d563",
+          "attempted_at": "2026-12-08T05:55:12.625947+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T05:55:12.625947+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4470453364",
       "source": "linkedin",
       "company": "Perpay Inc.",
@@ -95384,7 +95473,7 @@
       "official_jd_fetched_at": "2026-10-04T20:38:30.474792+00:00",
       "direct_original_fetched": true,
       "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4476104343",
@@ -108498,13 +108587,39 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4499424934",
+      "source": "linkedin",
+      "company": "Sid Mashburn and Ann Mashburn",
+      "title": "Senior Full-Stack Developer, Technology",
+      "location": "Atlanta, GA",
+      "posted_date": "2026-12-07",
+      "aggregator_posted_date": "2026-12-07",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-full-stack-developer-technology-at-sid-mashburn-and-ann-mashburn-4499424934",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T05:55:12.625947+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4454797312",
       "source": "linkedin",
       "company": "Sidley Austin LLP",
       "title": "Senior Software Engineer",
       "location": "Miami, FL",
       "posted_date": "2026-10-04",
-      "aggregator_posted_date": "2026-10-04",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-sidley-austin-llp-4454797312",
@@ -108515,12 +108630,12 @@
       "first_seen": "2026-09-12T13:04:55.284183+00:00",
       "discovery_queries": {
         "linkedin": [
-          "software engineer"
+          "full-stack engineer"
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-10-04T20:38:30.474792+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4454798332",
@@ -112848,7 +112963,7 @@
       "title": "Fullstack Engineer (Mid-Level)",
       "location": "New York, NY",
       "posted_date": "2026-10-03",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/fullstack-engineer-mid-level-at-spade-4466394933",
@@ -112863,8 +112978,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4453599999",
@@ -119614,7 +119729,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4473837218",
@@ -119640,7 +119755,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4452741653",
@@ -122958,6 +123073,32 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-19T04:00:20.814811+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4496831688",
+      "source": "linkedin",
+      "company": "Trinity Solar",
+      "title": "Senior Full Stack Developer",
+      "location": "Iselin, NJ",
+      "posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-08",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-full-stack-developer-at-trinity-solar-4496831688",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T05:55:12.625947+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4476248379",
@@ -127516,6 +127657,32 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-11T05:04:13.978383+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4499484336",
+      "source": "linkedin",
+      "company": "Vast",
+      "title": "Senior Software Engineer, Enterprise Applications",
+      "location": "Long Beach, CA",
+      "posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-08",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-enterprise-applications-at-vast-4499484336",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T05:55:12.625947+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4459085377",
@@ -135282,7 +135449,7 @@
       "title": "Full Stack Engineer - Assistant Vice President",
       "location": "Salt Lake City, UT",
       "posted_date": "2026-10-04",
-      "aggregator_posted_date": "2026-10-04",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/full-stack-engineer-assistant-vice-president-at-icapital-4419973522",
@@ -135297,8 +135464,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-10-04T22:00:07.759820+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4490043711",
