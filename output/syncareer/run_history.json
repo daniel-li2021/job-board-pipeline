@@ -2,6 +2,530 @@
   "runs": [
     {
       "pipeline": "syncareer",
+      "run_at": "2026-12-08T15:52:50.559958+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 19,
+      "cache_reused": 10,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 22,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 20,
+        "prior_rule_result_now_eligible_for_llm": 2
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 2,
+      "rule_count": 3,
+      "requests": 3,
+      "input_tokens": 32424,
+      "cached_input_tokens": 1851,
+      "output_tokens": 7648,
+      "reasoning_tokens": 3056,
+      "estimated_usd": 0.006899,
+      "latency_seconds": 56.312,
+      "latency_measured": true,
+      "effective_rpm": 3.2,
+      "effective_tpm": 42696.41,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 21,
+      "funnel": {
+        "scoring_candidates": 32
+      },
+      "output": {
+        "tier_a": 1,
+        "tier_b": 2,
+        "tier_c": 29,
+        "shown": 3,
+        "new_jobs": 61,
+        "new_jobs_added": 1
+      },
+      "enrichment": {
+        "needed": 1,
+        "detail_api_resolved": 77,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 1
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812517",
+              "company": "JPMorgan Chase",
+              "title": "Software Engineer [Multiple Positions Available]"
+            },
+            {
+              "key": "url::https://search-careers.gm.com/en/jobs/jr-202625346/software-engineer",
+              "company": "General Motors",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://nationalindemnity.wd5.myworkdayjobs.com/en-US/NICO/job/Omaha-NE/Software-Engineer_R14973-3",
+              "company": "National Indemnity Company",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://www.bmwgroup.jobs/us/en/jobfinder/job-description-copy.200284.html",
+              "company": "BMW Group",
+              "title": "IT Infrastructure Engineer Intern (Summer 2027)"
+            },
+            {
+              "key": "url::https://www.kforce.com/find-work/search-jobs",
+              "company": "Kforce",
+              "title": "Software Developer / Application Developer"
+            },
+            {
+              "key": "url::https://pnc.wd5.myworkdayjobs.com/en-US/External/job/PA---Pittsburgh-15222/Software-Engineer-Linux-Kubernetes_R237838-1?jobFamily=212fee894bd90164b34581093c073f99&jobFamily=4b200b4f2af41001146bb3e8d4c90000&jobFamily=212fee894bd9013a942ea8093c07099a&jobFamily=212fee894bd901220876ba093c07839a&jobFamily=212fee894bd901031a15ad093c07299a&jobFamily=212fee894bd901df68ffb6093c076b9a&jobFamily=212fee894bd9019952ef9f093c07dd99&jobFamily=212fee894bd901177dbcaf093c073b9a&jobFamily=ecfe462481801001145e795c333f0000&jobFamily=c1ad2fda60ec017e325c6b951411f60b&jobFamily=ecfe462481801001145e262a26f10000&jobFamily=212fee894bd901c1ed9faa093c07179a&jobFamily=212fee894bd901ec16608f093c077d99&jobFamily=212fee894bd90158e33b83093c074f99&jobFamily=212fee894bd90124378797093c07af99&jobFamily=212fee894bd9011ea81c88093c077599&jobFamily=212fee894bd9015ada10ac093c07219a&jobFamily=212fee894bd901572c4e93093c079799&jobFamily=6013e82a6ec8100114307d1f6c060000&jobFamily=212fee894bd901beb30a9e093c07d399&jobFamily=212fee894bd90147011d99093c07b799&jobFamily=212fee894bd9015f553fc8093c07d99a&jobFamily=212fee894bd901aca8ebbd093c079b9a&jobFamily=212fee894bd901bd2e7282093c074999&jobFamily=212fee894bd901293e1abd093c07959a&jobFamily=212fee894bd901eb936db5093c07619a&jobFamily=212fee894bd901377e7c90093c078799&jobFamily=212fee894bd901c1c9a6bd093c07999a&jobFamily=212fee894bd901851d8ca6093c07019a&jobFamily=212fee894bd901eaee8c95093c07a399&jobFamily=212fee894bd901a4777487093c076f99&jobFamily=212fee894bd901eb94d883093c075399&jobFamily=212fee894bd90135784480093c073999&jobFamily=b7ea20f03d8410015904e98868ae0000&jobFamily=b9bf0bd0833410011454dbc93e6a0000&jobFamily=4b200b4f2af41001146b266a894c0000&jobFamily=212fee894bd901c432d47c093c071d99&jobFamily=212fee894bd901371b08c6093c07cd9a&jobFamily=212fee894bd901eae8a5b6093c07699a&jobFamily=212fee894bd901be7be8b4093c075d9a&jobFamily=212fee894bd9018ae196b2093c074d9a&jobFamily=212fee894bd9010ab503a7093c07039a&jobFamily=212fee894bd90187ef12c2093c07b79a&jobFamily=212fee894bd90100a997c0093c07ad9a&jobFamily=212fee894bd901379851c0093c07ab9a",
+              "company": "PNC Financial Services",
+              "title": "Software Engineer-Linux/Kubernetes"
+            },
+            {
+              "key": "url::https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
+              "company": "Zebra Technologies",
+              "title": "2027 Summer Internship (US) - Firmware / Software Engineer"
+            },
+            {
+              "key": "url::https://careers.t-mobile.com/engineer-software-oracle-sbc-voice-platforms/job/E300ED41C99096BC660661FBCD836F54",
+              "company": "T-Mobile",
+              "title": "Engineer, Software – Oracle SBC & Voice Platforms"
+            },
+            {
+              "key": "url::https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Mossville-Illinois/Embedded-Software-Engineer_R0000407491",
+              "company": "Caterpillar",
+              "title": "Embedded Software Engineer"
+            },
+            {
+              "key": "url::https://azenta.wd1.myworkdayjobs.com/en-US/AzentaJobs/job/US---South-Plainfield-NJ/Software-Developer_R20260856",
+              "company": "Azenta Life Sciences",
+              "title": "Software Developer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 23.004,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 13282,
+            "cached_input_tokens": 0,
+            "output_tokens": 3294,
+            "reasoning_tokens": 1358,
+            "estimated_usd": 0.002975
+          },
+          "decisions": [
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812517",
+              "match_score": 54.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend services and REST APIs",
+                "Docker and AWS deployments"
+              ],
+              "main_gaps": [
+                "Spring Boot enterprise microservices",
+                "Kafka and Spring Security"
+              ]
+            },
+            {
+              "key": "url::https://search-careers.gm.com/en/jobs/jr-202625346/software-engineer",
+              "match_score": 25.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and C++ programming"
+              ],
+              "main_gaps": [
+                "Embedded control systems",
+                "MATLAB/Simulink and signal processing"
+              ]
+            },
+            {
+              "key": "url::https://nationalindemnity.wd5.myworkdayjobs.com/en-US/NICO/job/Omaha-NE/Software-Engineer_R14973-3",
+              "match_score": 38.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Web application development",
+                "SQL and collaborative development"
+              ],
+              "main_gaps": [
+                "NET and C#",
+                "3–5 years .NET experience"
+              ]
+            },
+            {
+              "key": "url::https://www.bmwgroup.jobs/us/en/jobfinder/job-description-copy.200284.html",
+              "match_score": 85.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud infrastructure and deployments",
+                "Full-stack application development"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://www.kforce.com/find-work/search-jobs",
+              "match_score": 59.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Backend API development"
+              ],
+              "main_gaps": [
+                "3+ years relevant experience",
+                "ORM frameworks"
+              ]
+            },
+            {
+              "key": "url::https://pnc.wd5.myworkdayjobs.com/en-US/External/job/PA---Pittsburgh-15222/Software-Engineer-Linux-Kubernetes_R237838-1?jobFamily=212fee894bd90164b34581093c073f99&jobFamily=4b200b4f2af41001146bb3e8d4c90000&jobFamily=212fee894bd9013a942ea8093c07099a&jobFamily=212fee894bd901220876ba093c07839a&jobFamily=212fee894bd901031a15ad093c07299a&jobFamily=212fee894bd901df68ffb6093c076b9a&jobFamily=212fee894bd9019952ef9f093c07dd99&jobFamily=212fee894bd901177dbcaf093c073b9a&jobFamily=ecfe462481801001145e795c333f0000&jobFamily=c1ad2fda60ec017e325c6b951411f60b&jobFamily=ecfe462481801001145e262a26f10000&jobFamily=212fee894bd901c1ed9faa093c07179a&jobFamily=212fee894bd901ec16608f093c077d99&jobFamily=212fee894bd90158e33b83093c074f99&jobFamily=212fee894bd90124378797093c07af99&jobFamily=212fee894bd9011ea81c88093c077599&jobFamily=212fee894bd9015ada10ac093c07219a&jobFamily=212fee894bd901572c4e93093c079799&jobFamily=6013e82a6ec8100114307d1f6c060000&jobFamily=212fee894bd901beb30a9e093c07d399&jobFamily=212fee894bd90147011d99093c07b799&jobFamily=212fee894bd9015f553fc8093c07d99a&jobFamily=212fee894bd901aca8ebbd093c079b9a&jobFamily=212fee894bd901bd2e7282093c074999&jobFamily=212fee894bd901293e1abd093c07959a&jobFamily=212fee894bd901eb936db5093c07619a&jobFamily=212fee894bd901377e7c90093c078799&jobFamily=212fee894bd901c1c9a6bd093c07999a&jobFamily=212fee894bd901851d8ca6093c07019a&jobFamily=212fee894bd901eaee8c95093c07a399&jobFamily=212fee894bd901a4777487093c076f99&jobFamily=212fee894bd901eb94d883093c075399&jobFamily=212fee894bd90135784480093c073999&jobFamily=b7ea20f03d8410015904e98868ae0000&jobFamily=b9bf0bd0833410011454dbc93e6a0000&jobFamily=4b200b4f2af41001146b266a894c0000&jobFamily=212fee894bd901c432d47c093c071d99&jobFamily=212fee894bd901371b08c6093c07cd9a&jobFamily=212fee894bd901eae8a5b6093c07699a&jobFamily=212fee894bd901be7be8b4093c075d9a&jobFamily=212fee894bd9018ae196b2093c074d9a&jobFamily=212fee894bd9010ab503a7093c07039a&jobFamily=212fee894bd90187ef12c2093c07b79a&jobFamily=212fee894bd90100a997c0093c07ad9a&jobFamily=212fee894bd901379851c0093c07ab9a",
+              "match_score": 56.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Docker and Kubernetes exposure",
+                "Production troubleshooting and testing"
+              ],
+              "main_gaps": [
+                "Physical security platforms",
+                "Enterprise software administration"
+              ]
+            },
+            {
+              "key": "url::https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
+              "match_score": 42.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ programming",
+                "Software testing experience"
+              ],
+              "main_gaps": [
+                "Firmware and embedded systems",
+                "Undergraduate enrollment through 2029"
+              ]
+            },
+            {
+              "key": "url::https://careers.t-mobile.com/engineer-software-oracle-sbc-voice-platforms/job/E300ED41C99096BC660661FBCD836F54",
+              "match_score": 42.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production reliability and observability",
+                "Backend and infrastructure experience"
+              ],
+              "main_gaps": [
+                "Session Border Controller platforms",
+                "SIP and VoIP troubleshooting"
+              ]
+            },
+            {
+              "key": "url::https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Mossville-Illinois/Embedded-Software-Engineer_R0000407491",
+              "match_score": 58.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software testing and troubleshooting",
+                "Cross-functional software delivery"
+              ],
+              "main_gaps": [
+                "Display requirements engineering",
+                "Automotive system integration"
+              ]
+            },
+            {
+              "key": "url::https://azenta.wd1.myworkdayjobs.com/en-US/AzentaJobs/job/US---South-Plainfield-NJ/Software-Developer_R20260856",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack and API development",
+                "React and production software"
+              ],
+              "main_gaps": [
+                "NET and C#",
+                "Entity Framework Core"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://nationalindemnity.wd5.myworkdayjobs.com/en-US/NICO/job/Omaha-NE/Software-Quality-Assurance-Analyst-II_R14800-4",
+              "company": "National Indemnity Company",
+              "title": "Software Quality Assurance Analyst II"
+            },
+            {
+              "key": "url::https://search-careers.gm.com/en/jobs/jr-202624895/launch-electrical-qe-software-module-breakpoint-coordinator",
+              "company": "General Motors",
+              "title": "Launch Electrical QE - Software/Module Breakpoint Coordinator"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.641,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 4000,
+            "cached_input_tokens": 1851,
+            "output_tokens": 654,
+            "reasoning_tokens": 450,
+            "estimated_usd": 0.00056
+          },
+          "decisions": [
+            {
+              "key": "url::https://nationalindemnity.wd5.myworkdayjobs.com/en-US/NICO/job/Omaha-NE/Software-Quality-Assurance-Analyst-II_R14800-4",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Automated testing and regression coverage",
+                "Postman, CI/CD, observability"
+              ],
+              "main_gaps": [
+                "Selenium and C#",
+                "Three years related QA experience"
+              ]
+            },
+            {
+              "key": "url::https://search-careers.gm.com/en/jobs/jr-202624895/launch-electrical-qe-software-module-breakpoint-coordinator",
+              "match_score": 28.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Analytical troubleshooting",
+                "Cross-functional engineering collaboration"
+              ],
+              "main_gaps": [
+                "Automotive electrical and plant experience",
+                "GMS and BIQ4 knowledge"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.smartrecruiters.com/AristaNetworks/744000165544369-software-engineer-network-systems",
+              "company": "Arista Networks",
+              "title": "Software Engineer - Network Systems"
+            },
+            {
+              "key": "url::https://www.bmwgroup.jobs/us/en/jobfinder/job-description-copy.200519.html",
+              "company": "BMW Group",
+              "title": "IT Software Engineer (Data/AI) Co-Op (Summer 2027)"
+            },
+            {
+              "key": "url::https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1?jobFamilyGroup=f336b212ea3d1001baec5187f6270000&jobFamilyGroup=7ecbbff47ce10184a273513be42162fa&jobFamilyGroup=3fe5b654c74d100106ba066ff85c0000&jobFamilyGroup=7ecbbff47ce101123f16523be42164fa&jobFamilyGroup=735a3c2155191001bb00544ed1000000&jobFamilyGroup=7ecbbff47ce101076cb4533be42168fa&jobFamilyGroup=7ecbbff47ce1012c903b553be4216cfa&jobFamilyGroup=7ecbbff47ce101165dd7563be42170fa&jobFamilyGroup=f336b212ea3d1001bb09fddaba6e0000&jobFamilyGroup=7ecbbff47ce101528e2f613be42188fa&jobFamilyGroup=7ecbbff47ce101a66b2f673be42196fa&jobFamilyGroup=7ecbbff47ce101651cf5683be4219afa&jobFamilyGroup=7ecbbff47ce10107308c703be421aafa&jobFamilyGroup=7ecbbff47ce1018596c76b3be421a0fa&jobFamilyGroup=7ecbbff47ce101fe77b56a3be4219efa&jobFamilyGroup=7ecbbff47ce101b5607d583be42174fa&jobFamilyGroup=7ecbbff47ce10103e956593be42176fa&jobFamilyGroup=7ed751e22e8b100106e61aef9a690000&jobFamilyGroup=7ecbbff47ce1014dfa1c5a3be42178fa&jobFamilyGroup=7ecbbff47ce1018efdac713be421acfa&jobFamilyGroup=7ecbbff47ce101b528e55a3be4217afa&jobFamilyGroup=7ecbbff47ce101f68ab55c3be4217efa&jobFamilyGroup=7ecbbff47ce10137bb885d3be42180fa&jobFamilyGroup=7ecbbff47ce101521f725f3be42184fa&jobFamilyGroup=7ecbbff47ce1010a2b4a603be42186fa&jobFamilyGroup=87716f69ca740166328d168ea9016771&jobFamilyGroup=f336b212ea3d1001bb27760d44f20000&jobFamilyGroup=7ecbbff47ce101be8f62653be42192fa",
+              "company": "MSD",
+              "title": "Specialist, Software Engineering"
+            },
+            {
+              "key": "url::https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1?jobFamilyGroup=7ecbbff47ce101df6f65dbe0e3219de0&jobFamilyGroup=7ecbbff47ce10178a2d2503be42160fa&jobFamilyGroup=7ecbbff47ce10184a273513be42162fa&jobFamilyGroup=3fe5b654c74d100106ba066ff85c0000&jobFamilyGroup=7ecbbff47ce101c66aa1723be421aefa&jobFamilyGroup=7ecbbff47ce1016d6fc8523be42166fa&jobFamilyGroup=735a3c2155191001bb00544ed1000000&jobFamilyGroup=7ecbbff47ce101076cb4533be42168fa&jobFamilyGroup=7ecbbff47ce1012c903b553be4216cfa&jobFamilyGroup=7ecbbff47ce101165dd7563be42170fa&jobFamilyGroup=7ecbbff47ce101528e2f613be42188fa&jobFamilyGroup=7ecbbff47ce101a66b2f673be42196fa&jobFamilyGroup=7ecbbff47ce10107308c703be421aafa&jobFamilyGroup=7ecbbff47ce101b5607d583be42174fa&jobFamilyGroup=32bea0b388d8100106d0b27bbbdf0000&jobFamilyGroup=7ecbbff47ce10103e956593be42176fa&jobFamilyGroup=7ed751e22e8b100106e61aef9a690000&jobFamilyGroup=7ecbbff47ce1014dfa1c5a3be42178fa&jobFamilyGroup=7ecbbff47ce1018efdac713be421acfa&jobFamilyGroup=7ecbbff47ce101b528e55a3be4217afa&jobFamilyGroup=7ecbbff47ce10144c394733be421b0fa&jobFamilyGroup=7ecbbff47ce101f68ab55c3be4217efa&jobFamilyGroup=7ecbbff47ce10137bb885d3be42180fa&jobFamilyGroup=7ecbbff47ce101521f725f3be42184fa&jobFamilyGroup=7ecbbff47ce1010a2b4a603be42186fa&jobFamilyGroup=87716f69ca740166328d168ea9016771&jobFamilyGroup=f336b212ea3d1001bb27760d44f20000&jobFamilyGroup=7ecbbff47ce101be8f62653be42192fa",
+              "company": "Merck",
+              "title": "Specialist, Software Engineering"
+            },
+            {
+              "key": "url::https://godirect.wd5.myworkdayjobs.com/en-US/voya_jobs/job/MA-Boston-121-Seaport-Blvd/Software-Engineering-Opportunities---AI---Digital-Technology_JR0033556?jobFamilyGroup=501d456ddb5410d2886ad131b5b65c27&jobFamilyGroup=501d456ddb5410d2886ac5a5b9115c23&jobFamilyGroup=501d456ddb5410d2886ae934f49e5c2f",
+              "company": "Voya Financial",
+              "title": "Software Engineering Opportunities | AI & Digital Technology"
+            },
+            {
+              "key": "url::https://careers.unitedhealthgroup.com/job/minnetonka/ai-ml-engineer/34088/104140218784",
+              "company": "Optum",
+              "title": "AI/ML Engineer"
+            },
+            {
+              "key": "url::https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Datacenter-Software-Systems-Engineer_JR2030349-1?locationHierarchy1=2fcb99c455831013ea52df1adb7432a8&locationHierarchy1=2fcb99c455831013ea52f785717432d2&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8&locationHierarchy1=2fcb99c455831013ea52ed162d4932c0&locationHierarchy1=2fcb99c455831013ea52b157d0d6325a&locationHierarchy1=2fcb99c455831013ea529fe151e3323c&locationHierarchy1=2fcb99c455831013ea529c3b93ba3236&locationHierarchy1=2fcb99c455831013ea528dce556b3224",
+              "company": "NVIDIA",
+              "title": "Datacenter Software Systems Engineer"
+            },
+            {
+              "key": "url::https://keybank.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Brooklyn-OH/Power-Platform-Developer_R-43415?jobFamilyGroup=59216f7b0190100104c039d5f6f10000&jobFamilyGroup=8a3a66d0b19f1001995eed4900ec0000&jobFamilyGroup=001793df81f21030a9688a3596ab4a1f&jobFamilyGroup=001793df81f21030a96843f2b2234a19&jobFamilyGroup=f71b7c9eaa69012662cabc8e4c492d53&jobFamilyGroup=001793df81f21030a9689ad8128b4a21&jobFamilyGroup=001793df81f21030a968ad0823ab4a25&jobFamilyGroup=001793df81f21030a96863af96cb4a1d&jobFamilyGroup=001793df81f21030a968b1aba3ab4a27&jobFamilyGroup=001793df81f21030a9689fd799234a23&jobFamilyGroup=001793df81f21030a9685308870b4a1b",
+              "company": "KeyBank",
+              "title": "Power Platform Developer"
+            },
+            {
+              "key": "url::https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000480126%253B300000000471544%253B300000000471661",
+              "company": "Nokia",
+              "title": "Bell Labs Platform & ASIC Research Intern"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 27.667,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 9,
+            "input_tokens": 15142,
+            "cached_input_tokens": 0,
+            "output_tokens": 3700,
+            "reasoning_tokens": 1248,
+            "estimated_usd": 0.003364
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.smartrecruiters.com/AristaNetworks/744000165544369-software-engineer-network-systems",
+              "match_score": 47.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ and Python",
+                "Linux systems experience"
+              ],
+              "main_gaps": [
+                "Hardware device drivers",
+                "Network systems experience"
+              ]
+            },
+            {
+              "key": "url::https://www.bmwgroup.jobs/us/en/jobfinder/job-description-copy.200519.html",
+              "match_score": 65.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data pipeline engineering",
+                "AWS and data platforms"
+              ],
+              "main_gaps": [
+                "2027 enrolled-student status"
+              ]
+            },
+            {
+              "key": "url::https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1?jobFamilyGroup=f336b212ea3d1001baec5187f6270000&jobFamilyGroup=7ecbbff47ce10184a273513be42162fa&jobFamilyGroup=3fe5b654c74d100106ba066ff85c0000&jobFamilyGroup=7ecbbff47ce101123f16523be42164fa&jobFamilyGroup=735a3c2155191001bb00544ed1000000&jobFamilyGroup=7ecbbff47ce101076cb4533be42168fa&jobFamilyGroup=7ecbbff47ce1012c903b553be4216cfa&jobFamilyGroup=7ecbbff47ce101165dd7563be42170fa&jobFamilyGroup=f336b212ea3d1001bb09fddaba6e0000&jobFamilyGroup=7ecbbff47ce101528e2f613be42188fa&jobFamilyGroup=7ecbbff47ce101a66b2f673be42196fa&jobFamilyGroup=7ecbbff47ce101651cf5683be4219afa&jobFamilyGroup=7ecbbff47ce10107308c703be421aafa&jobFamilyGroup=7ecbbff47ce1018596c76b3be421a0fa&jobFamilyGroup=7ecbbff47ce101fe77b56a3be4219efa&jobFamilyGroup=7ecbbff47ce101b5607d583be42174fa&jobFamilyGroup=7ed751e22e8b100106e61aef9a690000&jobFamilyGroup=7ecbbff47ce1014dfa1c5a3be42178fa&jobFamilyGroup=7ecbbff47ce1018efdac713be421acfa&jobFamilyGroup=7ecbbff47ce101b528e55a3be4217afa&jobFamilyGroup=7ecbbff47ce101f68ab55c3be4217efa&jobFamilyGroup=7ecbbff47ce10137bb885d3be42180fa&jobFamilyGroup=7ecbbff47ce101521f725f3be42184fa&jobFamilyGroup=7ecbbff47ce1010a2b4a603be42186fa&jobFamilyGroup=87716f69ca740166328d168ea9016771&jobFamilyGroup=f336b212ea3d1001bb27760d44f20000&jobFamilyGroup=7ecbbff47ce101be8f62653be42192fa",
+              "match_score": 89.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI application delivery",
+                "Python, React, Databricks"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1?jobFamilyGroup=7ecbbff47ce101df6f65dbe0e3219de0&jobFamilyGroup=7ecbbff47ce10178a2d2503be42160fa&jobFamilyGroup=7ecbbff47ce10184a273513be42162fa&jobFamilyGroup=3fe5b654c74d100106ba066ff85c0000&jobFamilyGroup=7ecbbff47ce101c66aa1723be421aefa&jobFamilyGroup=7ecbbff47ce1016d6fc8523be42166fa&jobFamilyGroup=735a3c2155191001bb00544ed1000000&jobFamilyGroup=7ecbbff47ce101076cb4533be42168fa&jobFamilyGroup=7ecbbff47ce1012c903b553be4216cfa&jobFamilyGroup=7ecbbff47ce101165dd7563be42170fa&jobFamilyGroup=7ecbbff47ce101528e2f613be42188fa&jobFamilyGroup=7ecbbff47ce101a66b2f673be42196fa&jobFamilyGroup=7ecbbff47ce10107308c703be421aafa&jobFamilyGroup=7ecbbff47ce101b5607d583be42174fa&jobFamilyGroup=32bea0b388d8100106d0b27bbbdf0000&jobFamilyGroup=7ecbbff47ce10103e956593be42176fa&jobFamilyGroup=7ed751e22e8b100106e61aef9a690000&jobFamilyGroup=7ecbbff47ce1014dfa1c5a3be42178fa&jobFamilyGroup=7ecbbff47ce1018efdac713be421acfa&jobFamilyGroup=7ecbbff47ce101b528e55a3be4217afa&jobFamilyGroup=7ecbbff47ce10144c394733be421b0fa&jobFamilyGroup=7ecbbff47ce101f68ab55c3be4217efa&jobFamilyGroup=7ecbbff47ce10137bb885d3be42180fa&jobFamilyGroup=7ecbbff47ce101521f725f3be42184fa&jobFamilyGroup=7ecbbff47ce1010a2b4a603be42186fa&jobFamilyGroup=87716f69ca740166328d168ea9016771&jobFamilyGroup=f336b212ea3d1001bb27760d44f20000&jobFamilyGroup=7ecbbff47ce101be8f62653be42192fa",
+              "match_score": 89.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI application delivery",
+                "Python, React, Databricks"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://godirect.wd5.myworkdayjobs.com/en-US/voya_jobs/job/MA-Boston-121-Seaport-Blvd/Software-Engineering-Opportunities---AI---Digital-Technology_JR0033556?jobFamilyGroup=501d456ddb5410d2886ad131b5b65c27&jobFamilyGroup=501d456ddb5410d2886ac5a5b9115c23",
+              "match_score": 84.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production software delivery",
+                "Cloud, APIs, and AI"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://careers.unitedhealthgroup.com/job/minnetonka/ai-ml-engineer/34088/104140218784",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production RAG and LLMs",
+                "Cloud AI deployment"
+              ],
+              "main_gaps": [
+                "3+ years AI/ML experience",
+                "2+ years ML models"
+              ]
+            },
+            {
+              "key": "url::https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Datacenter-Software-Systems-Engineer_JR2030349-1?locationHierarchy1=2fcb99c455831013ea52df1adb7432a8&locationHierarchy1=2fcb99c455831013ea52f785717432d2&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8&locationHierarchy1=2fcb99c455831013ea52ed162d4932c0&locationHierarchy1=2fcb99c455831013ea52b157d0d6325a&locationHierarchy1=2fcb99c455831013ea529fe151e3323c&locationHierarchy1=2fcb99c455831013ea529c3b93ba3236&locationHierarchy1=2fcb99c455831013ea528dce556b3224",
+              "match_score": 40.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Linux troubleshooting",
+                "Software integration experience"
+              ],
+              "main_gaps": [
+                "Datacenter firmware support",
+                "UEFI and OpenBMC"
+              ]
+            },
+            {
+              "key": "url::https://keybank.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Brooklyn-OH/Power-Platform-Developer_R-43415?jobFamilyGroup=59216f7b0190100104c039d5f6f10000&jobFamilyGroup=8a3a66d0b19f1001995eed4900ec0000&jobFamilyGroup=001793df81f21030a9688a3596ab4a1f&jobFamilyGroup=001793df81f21030a96843f2b2234a19&jobFamilyGroup=f71b7c9eaa69012662cabc8e4c492d53&jobFamilyGroup=001793df81f21030a9689ad8128b4a21&jobFamilyGroup=001793df81f21030a968ad0823ab4a25&jobFamilyGroup=001793df81f21030a96863af96cb4a1d&jobFamilyGroup=001793df81f21030a968b1aba3ab4a27&jobFamilyGroup=001793df81f21030a9689fd799234a23&jobFamilyGroup=001793df81f21030a9685308870b4a1b",
+              "match_score": 46.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Enterprise software development",
+                "API and workflow experience"
+              ],
+              "main_gaps": [
+                "Power Platform development",
+                "Copilot Studio agents"
+              ]
+            },
+            {
+              "key": "url::https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000480126%253B300000000471544%253B300000000471661",
+              "match_score": 36.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI/ML frameworks",
+                "Research software experience"
+              ],
+              "main_gaps": [
+                "ASIC/RTL research",
+                "GPU or kernel systems"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "syncareer",
       "run_at": "2026-12-08T00:51:56.708384+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -8003,305 +8527,6 @@
               "top_match_reasons": [
                 "MCP agent infrastructure",
                 "Production APIs and CI/CD"
-              ],
-              "main_gaps": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "syncareer",
-      "run_at": "2026-11-28T15:52:20.802494+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 9,
-      "cache_reused": 54,
-      "peer_reused": 6,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 12,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 8,
-        "prior_rule_result_now_eligible_for_llm": 4
-      },
-      "rescored_within_24h": 1,
-      "fallback_count": 1,
-      "rule_count": 3,
-      "requests": 2,
-      "input_tokens": 13213,
-      "cached_input_tokens": 4575,
-      "output_tokens": 3081,
-      "reasoning_tokens": 1609,
-      "estimated_usd": 0.00245,
-      "latency_seconds": 21.603,
-      "latency_measured": true,
-      "effective_rpm": 5.55,
-      "effective_tpm": 45254.83,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 10,
-      "funnel": {
-        "scoring_candidates": 60
-      },
-      "output": {
-        "tier_a": 5,
-        "tier_b": 0,
-        "tier_c": 55,
-        "shown": 5,
-        "new_jobs": 15,
-        "new_jobs_added": 2
-      },
-      "enrichment": {
-        "needed": 8,
-        "detail_api_resolved": 85,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 8
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://www.tesla.com/careers/search/job/291179",
-              "company": "Tesla",
-              "title": "IT Manufacturing Support Technician, Infrastructure Engineering"
-            },
-            {
-              "key": "url::https://www.experis.com/en/job/410249/platform-administrator",
-              "company": "Experis",
-              "title": "Platform Administrator"
-            },
-            {
-              "key": "url::https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Corporate/LOA-Analyst---Policy--Program-and-Platform-Administration_R276681?jobFamilyGroup=ff9b973fe5191022b20f1e7c801a0000&jobFamilyGroup=b014cc62fe6601e773d7027cc9289027&jobFamilyGroup=b014cc62fe66019a776de67bc9288a27&jobFamilyGroup=ff9b973fe5191022b20f1fb21b210000&jobFamilyGroup=b014cc62fe66014bee64397cc9289c27&jobFamilyGroup=ff9b973fe5191022b20f1add172d0000&jobFamilyGroup=b014cc62fe66014c40e2507cc928a027&jobFamilyGroup=ff9b973fe5191022b20f20e783bb0000&jobFamilyGroup=b014cc62fe660159730c9e7cc928b627&jobFamilyGroup=b014cc62fe6601ae29f9967cc928b427&jobFamilyGroup=b014cc62fe66017574ad8f7cc928b227&jobFamilyGroup=b014cc62fe66019f8dbb7b7cc928ac27&jobFamilyGroup=ff9b973fe5191022b20f2182197d0000&jobFamilyGroup=ff9b973fe5191022b20f1de1b0de0000&jobFamilyGroup=ff9b973fe5191022b20f1d47038f0000&jobFamilyGroup=ff9b973fe5191022b20f1cac58a60000&jobFamilyGroup=b014cc62fe6601f56e45857cc928ae27&jobFamilyGroup=b014cc62fe66015d04d5227cc9289a27&jobFamilyGroup=b014cc62fe66017bab291d7cc9289827&jobFamilyGroup=b014cc62fe660144aa0ce17cc928c227&jobFamilyGroup=ff9b973fe5191022b20f1b76d1af0001",
-              "company": "Sysco",
-              "title": "LOA Analyst - Policy, Program and Platform Administration"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 9.093,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 3,
-            "input_tokens": 4348,
-            "cached_input_tokens": 1851,
-            "output_tokens": 1150,
-            "reasoning_tokens": 458,
-            "estimated_usd": 0.000843
-          },
-          "decisions": [
-            {
-              "key": "url::https://www.tesla.com/careers/search/job/291179",
-              "match_score": 34.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production troubleshooting",
-                "Linux/DevOps exposure"
-              ],
-              "main_gaps": [
-                "Desktop support experience",
-                "Hardware troubleshooting"
-              ]
-            },
-            {
-              "key": "url::https://www.experis.com/en/job/410249/platform-administrator",
-              "match_score": 42.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Platform reliability",
-                "Workflow implementation"
-              ],
-              "main_gaps": [
-                "Sprinklr administration",
-                "Platform governance and analytics"
-              ]
-            },
-            {
-              "key": "url::https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Corporate/LOA-Analyst---Policy--Program-and-Platform-Administration_R276681?jobFamilyGroup=ff9b973fe5191022b20f1e7c801a0000&jobFamilyGroup=b014cc62fe6601e773d7027cc9289027&jobFamilyGroup=b014cc62fe66019a776de67bc9288a27&jobFamilyGroup=ff9b973fe5191022b20f1fb21b210000&jobFamilyGroup=b014cc62fe66014bee64397cc9289c27&jobFamilyGroup=ff9b973fe5191022b20f1add172d0000&jobFamilyGroup=b014cc62fe66014c40e2507cc928a027&jobFamilyGroup=ff9b973fe5191022b20f20e783bb0000&jobFamilyGroup=ff9b973fe5191022b20f159730c9e7cc928b627&jobFamilyGroup=b014cc62fe6601ae29f9967cc928b427&jobFamilyGroup=b014cc62fe66017574ad8f7cc928b227&jobFamilyGroup=b014cc62fe66019f8dbb7b7cc928ac27&jobFamilyGroup=ff9b973fe5191022b20f2182197d0000&jobFamilyGroup=ff9b973fe5191022b20f1de1b0de0000&jobFamilyGroup=ff9b973fe5191022b20f1d47038f0000&jobFamilyGroup=ff9b973fe5191022b20f1cac58a60000&jobFamilyGroup=b014cc62fe6601f56e45857cc928ae27&jobFamilyGroup=b014cc62fe66015d04d5227cc9289a27&jobFamilyGroup=b014cc62fe66017bab291d7cc9289827&jobFamilyGroup=b014cc62fe660144aa0ce17cc928c227&jobFamilyGroup=ff9b973fe5191022b20f1b76d1af0001",
-              "match_score": 12.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Data reporting",
-                "Confidential recordkeeping"
-              ],
-              "main_gaps": [
-                "Leave administration",
-                "FMLA/ADA knowledge"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://www.kforce.com/find-work/search-jobs",
-              "company": "Kforce",
-              "title": "Software Engineer - AI-Assisted Development"
-            },
-            {
-              "key": "url::https://www.tesla.com/careers/search/job/291190",
-              "company": "Tesla",
-              "title": "Software Engineer, Generative SI Platform Engineering"
-            },
-            {
-              "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=147046",
-              "company": "IBM",
-              "title": "Quality Engineer-Full Stack"
-            },
-            {
-              "key": "url::https://group1.applicantpro.com/jobs/4289239",
-              "company": "Group One Trading",
-              "title": "AI Platform Engineer"
-            },
-            {
-              "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=147075",
-              "company": "IBM",
-              "title": "Infrastructure Specialist-Platform Engineering Services"
-            },
-            {
-              "key": "url::https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540?Country=bc33aa3152ec42d4995f4791a106ed09&Country=29247e57dbaf46fb855b224e03170bc7&Country=d903bb3fedad45039383f6de334ad4db&Country=a30a87ed25634629aa6c3958aa2b91ea",
-              "company": "Brambles",
-              "title": "Software Developer – Applications"
-            },
-            {
-              "key": "url::https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Enablement-Forward-Deployed-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1445030400",
-              "company": "Teradyne",
-              "title": "AI Enablement Forward Deployed Engineer (Teradyne, North Reading, MA)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 12.51,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 7,
-            "input_tokens": 8865,
-            "cached_input_tokens": 2724,
-            "output_tokens": 1931,
-            "reasoning_tokens": 1151,
-            "estimated_usd": 0.001607
-          },
-          "decisions": [
-            {
-              "key": "url::https://www.kforce.com/find-work/search-jobs",
-              "match_score": 74.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Node.js and Python development",
-                "REST APIs and CI/CD"
-              ],
-              "main_gaps": [
-                "Microsoft Azure experience",
-                "AI coding tool experience"
-              ]
-            },
-            {
-              "key": "url::https://www.tesla.com/careers/search/job/291190",
-              "match_score": 64.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Agent and retrieval systems",
-                "Distributed systems experience"
-              ],
-              "main_gaps": [
-                "Golang expertise",
-                "Infrastructure management at scale"
-              ]
-            },
-            {
-              "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=147046",
-              "match_score": 65.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Automated testing experience",
-                "Full-stack application development"
-              ],
-              "main_gaps": [
-                "Test automation frameworks",
-                "Automation tooling experience"
-              ]
-            },
-            {
-              "key": "url::https://group1.applicantpro.com/jobs/4289239",
-              "match_score": 57.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production agent systems",
-                "Evaluation and observability"
-              ],
-              "main_gaps": [
-                "Secure agent execution environments",
-                "Shared platform architecture"
-              ]
-            },
-            {
-              "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=147075",
-              "match_score": 48.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud deployment experience",
-                "Production troubleshooting"
-              ],
-              "main_gaps": [
-                "Infrastructure incident management",
-                "Risk assessment and mitigation"
-              ]
-            },
-            {
-              "key": "url::https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540?Country=bc33aa3152ec42d4995f4791a106ed09&Country=29247e57dbaf46fb855b224e03170bc7&Country=d903bb3fedad45039383f6de334ad4db&Country=a30a87ed25634629aa6c3958aa2b91ea",
-              "match_score": 91.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python and Spark pipelines",
-                "Cloud microservices and data processing"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Enablement-Forward-Deployed-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1445030400",
-              "match_score": 86.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Hands-on AI integrations",
-                "Testing, evaluation, and deployment"
               ],
               "main_gaps": []
             }
