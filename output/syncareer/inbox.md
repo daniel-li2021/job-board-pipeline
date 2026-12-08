@@ -1,18 +1,17 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-07 07:51 PST
-- Snapshot (UTC): 2026-12-07T15:51:56.664120+00:00
-- Jobs: 18
-- Last 24 hours: 3
-- Last 3 days: 18
+- Updated (PT): 2026-12-07 16:51 PST
+- Snapshot (UTC): 2026-12-08T00:51:58.187847+00:00
+- Jobs: 15
+- Last 24 hours: 1
+- Last 3 days: 15
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| B | 89.0 | Syncareer | Audible | Software Development Engineer - Data | Newark, New Jersey, United States | 2026-12-06 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.audiblecareers.com/job/newark/software-development-engineer-data/27552/104264657104) |
 | B | 74.0 | Syncareer | Twitch | Software Engineer I, Ads | San Francisco, California, United States | 2026-12-05 | Sponsor | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
-| B | 89.0 | Syncareer | Kforce | Software Developer / Application Developer | Waltham, Massachusetts, United States | 2026-12-05 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.kforce.com/find-work/search-jobs/#/detail/MTY5Nn5BUUd-MjE5NTk1M1Qxfjk5/) |
-| B | 89.0 | Syncareer | Kforce | Diagnostic Software (C) Engineer | San Jose, California, United States | 2026-12-05 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.kforce.com/find-work/search-jobs/#/detail/MTY5Nn5UVlR-MjE5NTk3MVQxfjk5/) |
 | A | 90.0 | Syncareer | Affirm | Software Engineer I, Backend | United States | 2026-12-05 | Sponsor | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | B | 80.0 | Syncareer | Tandem Diabetes | Software Test Engineer I (Systems Test) | High Bluff, California, United States | 2026-12-04 | No sponsor | - | unreviewed | not_dedicated | [open](https://tandemdiabetes.wd12.myworkdayjobs.com/en-US/tandemdiabetes/job/California---High-Bluff/Software-Test-Engineer-I--Systems-Test-_JR101675-1) |
 | B | 86.0 | Syncareer | SoFi | Software Engineer, Data Platform | Seattle, Washington, United States | 2026-12-04 | Sponsor | - | unreviewed | not_dedicated | [open](https://sofi.com/careers/job/8223788003?gh_jid=8223788003) |
@@ -26,5 +25,3 @@ If you check every 1–2 days, **only open this file**. Dated run files are in `
 | B | 85.0 | Syncareer | IBM | Quantum EDA Software Developer | Yorktown Heights, New York, United States | 2026-12-04 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.ibm.com/en_US/careers/JobDetail?jobId=145288&source=WEB_Search_NA) |
 | B | 85.0 | Syncareer | ASML | Software Quality Assurance Engineer | San Jose, California, United States | 2026-12-04 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.asml.com/en/careers/find-your-job/software-quality-assurance-engineer-j00359233) |
 | A | 91.0 | Syncareer | Cintas | Software Engineer-Level 1-Emerging Technology | Mason, Ohio, United States | 2026-12-04 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.cintas.com/job/Mason-Software-Engineer-Level-1-Emerging-Technology-OH-45040/1455560400/) |
-| A | 97.0 | Syncareer | Nike | Software Engineer I | Beaverton, Oregon, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.nike.com/software-engineer-i/job/R-97300) |
-| A | 86.0 | Syncareer | Garmin | Software Engineer 1 | Olathe, Kansas, United States | 2026-12-03 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.garmin.com/jobs/23237?lang=en-us&previousLocale=en-US) |

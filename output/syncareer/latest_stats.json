@@ -1,21 +1,21 @@
 {
-  "run_at": "2026-12-07T15:51:54.589582+00:00",
-  "elapsed_seconds": 39.572,
-  "remote_elapsed_seconds": 27.175,
+  "run_at": "2026-12-08T00:51:56.708384+00:00",
+  "elapsed_seconds": 39.725,
+  "remote_elapsed_seconds": 26.241,
   "funnel": {
-    "scoring_candidates": 44
+    "scoring_candidates": 23
   },
   "llm": {
-    "reused": 39,
+    "reused": 19,
     "llm": 4,
-    "new_or_changed": 5,
-    "rule": 1,
+    "new_or_changed": 6,
+    "rule": 4,
     "sent": 4,
-    "api_requests": 2,
-    "recency_skipped": 1,
+    "api_requests": 1,
+    "recency_skipped": 2,
     "overflow": 0,
-    "peer_reused": 0,
-    "thin_source_rule": 0,
+    "peer_reused": 2,
+    "thin_source_rule": 2,
     "retryable_fallbacks": 0,
     "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
@@ -23,22 +23,22 @@
     "same_content_reused": 0,
     "rescored_within_24h": 0,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 1,
-      "prior_rule_result_now_eligible_for_llm": 4
+      "genuinely_new_job": 4,
+      "prior_rule_result_now_eligible_for_llm": 2
     },
     "batch_size": 10,
-    "primary_batches_total": 2,
-    "batches_total": 2,
-    "batches_succeeded": 2,
-    "batches_attempted": 2,
+    "primary_batches_total": 1,
+    "batches_total": 1,
+    "batches_succeeded": 1,
+    "batches_attempted": 1,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 9.03,
-    "json_results": 3,
+    "latency_seconds": 7.754,
+    "json_results": 4,
     "batches": [
       {
         "batch": 1,
@@ -46,126 +46,115 @@
         "attempt": "initial",
         "jobs": [
           {
+            "key": "url::https://www.audiblecareers.com/job/newark/software-development-engineer-data/27552/104264657104",
+            "company": "Audible",
+            "title": "Software Development Engineer - Data"
+          },
+          {
             "key": "url::https://www.kforce.com/find-work/search-jobs",
             "company": "Kforce",
             "title": "Software Developer / Application Developer"
           },
           {
-            "key": "url::https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Kennesaw-Georgia/Software-Engineer_JR103021",
-            "company": "Crane Co.",
-            "title": "Software Engineer-fully onsite Kennesaw, GA"
+            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137484581340&sort_by=relevance",
+            "company": "John Deere",
+            "title": "Software Engineer"
           },
           {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "company": "Kforce",
-            "title": "Diagnostic Software (C) Engineer"
+            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137484602503&sort_by=relevance",
+            "company": "John Deere",
+            "title": "Software Systems Engineer"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 5.159,
+        "latency_seconds": 7.754,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 2,
-          "input_tokens": 4227,
+          "jobs_scored": 4,
+          "input_tokens": 4837,
           "cached_input_tokens": 0,
-          "output_tokens": 639,
-          "reasoning_tokens": 411,
-          "estimated_usd": 0.000742
+          "output_tokens": 1102,
+          "reasoning_tokens": 771,
+          "estimated_usd": 0.001035
         },
         "decisions": [
           {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "match_score": 24.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "C++ programming",
-              "Software testing and debugging"
-            ],
-            "main_gaps": [
-              "Embedded Linux development",
-              "Device drivers and peripherals"
-            ]
-          },
-          {
-            "key": "url::https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Kennesaw-Georgia/Software-Engineer_JR103021",
-            "match_score": 43.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python software development",
-              "Cross-functional product delivery"
-            ],
-            "main_gaps": [
-              "C#/.NET expertise",
-              "Technical leadership experience"
-            ]
-          }
-        ]
-      },
-      {
-        "batch": 2,
-        "route": "both",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "company": "Kforce",
-            "title": "Forward Deployed Engineer"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 3.871,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 1,
-          "input_tokens": 3740,
-          "cached_input_tokens": 0,
-          "output_tokens": 301,
-          "reasoning_tokens": 230,
-          "estimated_usd": 0.000525
-        },
-        "decisions": [
-          {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
+            "key": "url::https://www.audiblecareers.com/job/newark/software-development-engineer-data/27552/104264657104",
             "match_score": 89.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Production AI applications",
-              "RAG and agent systems"
+              "Data pipeline engineering",
+              "Python and Databricks"
             ],
-            "main_gaps": []
+            "main_gaps": [
+              "MPP workload optimization"
+            ]
+          },
+          {
+            "key": "url::https://www.kforce.com/find-work/search-jobs",
+            "match_score": 61.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Full-stack application development",
+              "React and TypeScript"
+            ],
+            "main_gaps": [
+              "3+ years experience"
+            ]
+          },
+          {
+            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137484581340&sort_by=relevance",
+            "match_score": 73.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Backend and data platform",
+              "AWS deployment"
+            ],
+            "main_gaps": [
+              "1+ year AWS hosting"
+            ]
+          },
+          {
+            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137484602503&sort_by=relevance",
+            "match_score": 35.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "C++ programming"
+            ],
+            "main_gaps": [
+              "Embedded software experience",
+              "CAN/J1939 protocols"
+            ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
     "jobs_scored": 4,
-    "input_tokens": 7967,
+    "input_tokens": 4837,
     "cached_input_tokens": 0,
-    "output_tokens": 940,
-    "reasoning_tokens": 641,
-    "estimated_usd": 0.001267,
+    "output_tokens": 1102,
+    "reasoning_tokens": 771,
+    "estimated_usd": 0.001035,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
     "scored": 4
   },
   "output": {
-    "tier_a": 2,
-    "tier_b": 6,
-    "tier_c": 36,
-    "shown": 8,
-    "new_jobs": 8,
-    "new_jobs_added": 0
+    "tier_a": 1,
+    "tier_b": 2,
+    "tier_c": 20,
+    "shown": 3,
+    "new_jobs": 9,
+    "new_jobs_added": 1
   },
   "screen_method": "cache+llm",
   "failures": {
@@ -176,43 +165,43 @@
       "query": "Software",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 6,
+      "pages_fetched": 4,
       "stop_reason": "empty_page",
-      "raw_jobs": 63,
-      "unique_jobs": 63,
-      "unique_contribution": 63,
-      "first_pass_survivors": 47,
-      "original_postings_resolved": 17,
-      "jds_resolved": 13,
-      "elapsed_seconds": 2.51
+      "raw_jobs": 44,
+      "unique_jobs": 44,
+      "unique_contribution": 44,
+      "first_pass_survivors": 31,
+      "original_postings_resolved": 13,
+      "jds_resolved": 11,
+      "elapsed_seconds": 2.353
     },
     {
       "query": "Full Stack",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 2,
+      "pages_fetched": 1,
       "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 2,
-      "first_pass_survivors": 3,
+      "raw_jobs": 0,
+      "unique_jobs": 0,
+      "unique_contribution": 0,
+      "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.516
+      "elapsed_seconds": 0.242
     },
     {
       "query": "AI",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 4,
+      "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 35,
-      "unique_jobs": 35,
-      "unique_contribution": 33,
-      "first_pass_survivors": 11,
-      "original_postings_resolved": 4,
+      "raw_jobs": 23,
+      "unique_jobs": 23,
+      "unique_contribution": 22,
+      "first_pass_survivors": 5,
+      "original_postings_resolved": 3,
       "jds_resolved": 3,
-      "elapsed_seconds": 1.969
+      "elapsed_seconds": 1.065
     },
     {
       "query": "Machine Learning",
@@ -220,27 +209,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 5,
-      "unique_jobs": 5,
-      "unique_contribution": 5,
-      "first_pass_survivors": 3,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 2,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.494
+      "elapsed_seconds": 0.619
     },
     {
       "query": "Infrastructure",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 16,
-      "unique_jobs": 16,
-      "unique_contribution": 11,
-      "first_pass_survivors": 7,
-      "original_postings_resolved": 6,
+      "raw_jobs": 11,
+      "unique_jobs": 11,
+      "unique_contribution": 8,
+      "first_pass_survivors": 5,
+      "original_postings_resolved": 4,
       "jds_resolved": 2,
-      "elapsed_seconds": 0.878
+      "elapsed_seconds": 0.591
     },
     {
       "query": "Forward Deployed",
@@ -248,13 +237,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 5,
-      "unique_jobs": 5,
-      "unique_contribution": 3,
-      "first_pass_survivors": 2,
+      "raw_jobs": 1,
+      "unique_jobs": 1,
+      "unique_contribution": 1,
+      "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.491
+      "elapsed_seconds": 0.612
     },
     {
       "query": "DevOps",
@@ -268,7 +257,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.094
+      "elapsed_seconds": 0.807
     },
     {
       "query": "Backend",
@@ -282,7 +271,7 @@
       "first_pass_survivors": 4,
       "original_postings_resolved": 2,
       "jds_resolved": 2,
-      "elapsed_seconds": 0.487
+      "elapsed_seconds": 0.624
     },
     {
       "query": "Platform",
@@ -290,13 +279,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 6,
-      "unique_jobs": 6,
-      "unique_contribution": 2,
-      "first_pass_survivors": 4,
+      "raw_jobs": 1,
+      "unique_jobs": 1,
+      "unique_contribution": 0,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.518
+      "elapsed_seconds": 0.619
     },
     {
       "query": "New Grad",
@@ -310,7 +299,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.49
+      "elapsed_seconds": 0.622
     },
     {
       "query": "LLM",
@@ -324,7 +313,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.075
+      "elapsed_seconds": 0.182
     },
     {
       "query": "Data Engineer",
@@ -332,13 +321,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 3,
-      "first_pass_survivors": 2,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 2,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.491
+      "elapsed_seconds": 0.654
     },
     {
       "query": "Site Reliability",
@@ -352,14 +341,14 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.489
+      "elapsed_seconds": 0.893
     }
   ],
   "enrichment": {
-    "needed": 6,
-    "detail_api_resolved": 70,
+    "needed": 2,
+    "detail_api_resolved": 45,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 6
+    "remaining_no_jd": 2
   }
 }
