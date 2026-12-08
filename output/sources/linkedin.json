@@ -1,49 +1,49 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4366,
+  "count": 4368,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-05T22:04:06.677795+00:00",
+    "scraped_at": "2026-12-07T23:49:15.890977+00:00",
     "collector": {
-      "commit": "420c569f13daf622e47bdeb01286d8645e29e8e7",
+      "commit": "f55397b5f80ed59c662a3a152c54594063312ea8",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 19.495,
+    "elapsed_seconds": 65.204,
     "query_stats": [
       {
-        "query": "backend engineer",
+        "query": "ai engineer",
         "group": "primary",
-        "page_budget": 2,
+        "page_budget": 3,
         "pages_fetched": 1,
-        "stop_reason": "blocked_http_429",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 10,
-        "unique_jobs": 0,
-        "unique_contribution": 0,
-        "first_pass_survivors": 8,
+        "unique_jobs": 10,
+        "unique_contribution": 9,
+        "first_pass_survivors": 7,
         "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 13.187,
-        "new_to_ledger": 6,
-        "rediscovered": 4,
+        "jds_resolved": 1,
+        "elapsed_seconds": 0.494,
+        "new_to_ledger": 5,
+        "rediscovered": 5,
         "page_yields": [
           {
             "page": 0,
             "raw": 10,
-            "new_to_ledger": 6,
-            "known": 4
+            "new_to_ledger": 5,
+            "known": 5
           }
         ]
       },
       {
-        "query": "software engineer",
+        "query": "backend engineer",
         "group": "primary",
-        "page_budget": 5,
+        "page_budget": 2,
         "pages_fetched": 0,
-        "stop_reason": "source_unavailable",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
@@ -53,11 +53,11 @@
         "elapsed_seconds": 0.0
       },
       {
-        "query": "ai engineer",
+        "query": "software engineer",
         "group": "primary",
-        "page_budget": 3,
+        "page_budget": 5,
         "pages_fetched": 0,
-        "stop_reason": "source_unavailable",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
@@ -69,50 +69,22 @@
     ],
     "search_collection": {
       "cooldown_active": false,
-      "probe": false,
-      "query_cursor": 98,
-      "requests": 2,
-      "responses": 2,
+      "probe": true,
+      "query_cursor": 100,
+      "requests": 1,
+      "responses": 1,
       "pages_fetched": 1,
-      "http_status": 429,
-      "rate_limited": true,
-      "budget_exhausted": false,
-      "rate_limit_event": {
-        "at": "2026-12-05T22:04:19.925661+00:00",
-        "endpoint": "search",
-        "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
-        "query": "backend engineer",
-        "page": 1,
-        "retry_after": "",
-        "retry_after_until": "2026-12-05T22:04:19.925661+00:00",
-        "request_ordinal": 2,
-        "endpoint_ordinal": 2,
-        "round_counts": {
-          "search": 2,
-          "detail": 0
-        },
-        "rolling_counts": {
-          "60": {
-            "search": 2,
-            "detail": 0
-          },
-          "3600": {
-            "search": 2,
-            "detail": 0
-          },
-          "86400": {
-            "search": 4,
-            "detail": 1
-          }
-        }
-      },
+      "http_status": 0,
+      "rate_limited": false,
+      "budget_exhausted": true,
+      "rate_limit_event": {},
       "transport_stop_reason": "",
-      "new_to_ledger": 6,
-      "rediscovered": 4,
-      "coverage_limited": false
+      "new_to_ledger": 5,
+      "rediscovered": 5,
+      "coverage_limited": true
     },
     "detail_enrichment": {
-      "eligible": 4,
+      "eligible": 0,
       "cache_reused": 0,
       "requests": 0,
       "responses": 0,
@@ -132,21 +104,19 @@
       "failed": 0,
       "detail_jds_fetched": 0,
       "intentional_skips": 0,
-      "blocked": "rate_limited_no_further_requests",
+      "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 4,
-      "failure_reasons": {
-        "linkedin_rate_limited": 4
-      },
+      "remaining_no_jd": 0,
+      "failure_reasons": {},
       "protected_requests": 0,
       "protected_jds_resolved": 0,
-      "protected_deferred": 2,
+      "protected_deferred": 0,
       "queue": [
         {
-          "job_id": "4497727067",
-          "first_seen": "2026-12-05T22:04:06.677795+00:00",
+          "job_id": "4498647333",
+          "first_seen": "2026-12-07T23:49:15.890977+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
@@ -154,12 +124,12 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": null,
+          "deferred_reason": "linkedin_detail_triage_unavailable",
           "past_fresh": false
         },
         {
-          "job_id": "4497724138",
-          "first_seen": "2026-12-05T22:04:06.677795+00:00",
+          "job_id": "4498624406",
+          "first_seen": "2026-12-07T23:49:15.890977+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
@@ -167,45 +137,47 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": null,
+          "deferred_reason": "linkedin_detail_triage_unavailable",
           "past_fresh": false
         },
         {
           "job_id": "4498594615",
           "first_seen": "2026-12-05T06:34:37.145483+00:00",
           "priority": "normal",
-          "needs_jd": true,
+          "needs_jd": null,
           "deferred_at": "2026-12-05T06:34:37.145483+00:00",
           "attempted_at": null,
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "deferred_reason": "linkedin_detail_triage_unavailable",
+          "past_fresh": true
         },
         {
           "job_id": "4490521597",
           "first_seen": "2026-12-05T06:34:37.145483+00:00",
           "priority": "normal",
-          "needs_jd": true,
+          "needs_jd": null,
           "deferred_at": "2026-12-05T06:34:37.145483+00:00",
           "attempted_at": null,
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "deferred_reason": "linkedin_detail_triage_unavailable",
+          "past_fresh": true
         }
       ],
       "admission": {
         "candidates": 6,
         "rules_skipped": 2,
         "rule_reasons": {
-          "prefilter:senior": 2
+          "citizen_or_clearance": 2
         },
         "cache_reused": 0,
         "non_linkedin_resolved": 0,
-        "worth_detail": 2
+        "triage_evaluated": 4,
+        "triage_deferred": 4,
+        "worth_detail": 0
       },
       "cooldown_active": false,
       "probe": false,
@@ -214,21 +186,22 @@
       "status": "active"
     },
     "official_enrichment": {
+      "cache": 1,
       "search_provider_failures": 1,
-      "no_match": 4,
-      "search_requests": 5,
+      "no_match": 2,
+      "search_requests": 3,
       "search_provider": "bing",
       "official_page_requests": 0,
       "remaining_no_jd": 8
     },
     "partial": true,
-    "blocked_reason": "blocked with HTTP 429",
-    "collected_count": 8,
-    "carried_count": 4358,
+    "blocked_reason": "search page budget exhausted",
+    "collected_count": 9,
+    "carried_count": 4361,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-06T22:04:46.831310+00:00"
+    "jd_recovery_at": "2026-12-08T00:32:55.761324+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4684,7 +4657,11 @@
     "linkedin|id|4497727067": "2026-12-05T22:04:06.677795+00:00",
     "linkedin|id|4497724138": "2026-12-05T22:04:06.677795+00:00",
     "linkedin|id|4498933294": "2026-12-05T22:04:06.677795+00:00",
-    "linkedin|id|4496151169": "2026-12-05T22:04:06.677795+00:00"
+    "linkedin|id|4496151169": "2026-12-05T22:04:06.677795+00:00",
+    "linkedin|id|4499423258": "2026-12-07T23:49:15.890977+00:00",
+    "linkedin|id|4499429067": "2026-12-07T23:49:15.890977+00:00",
+    "linkedin|id|4498647333": "2026-12-07T23:49:15.890977+00:00",
+    "linkedin|id|4498624406": "2026-12-07T23:49:15.890977+00:00"
   },
   "jobs": [
     {
@@ -17268,15 +17245,11 @@
       "recovery_candidates": [],
       "official_search_attempted_at": "2026-12-05T22:04:26.858355+00:00",
       "official_search_status": "no_match",
-      "linkedin_detail_triage": {
-        "needs_jd": true,
-        "priority": "normal",
-        "reason": "Machine learning is a target role; missing scope and requirements could change fit."
-      },
-      "linkedin_detail_triage_hash": "df616c430bc472ba6c62",
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "92b34b9bdb99f72b18f8",
       "linkedin_detail_deferred_at": "2026-12-05T06:34:37.145483+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "global_429_pause",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable",
       "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -25328,15 +25301,11 @@
       "recovery_candidates": [],
       "official_search_attempted_at": "2026-12-05T22:04:26.858355+00:00",
       "official_search_status": "no_match",
-      "linkedin_detail_triage": {
-        "needs_jd": true,
-        "priority": "normal",
-        "reason": "AI/ML is a target role; missing scope and requirements could change fit."
-      },
-      "linkedin_detail_triage_hash": "855215f515167c28eda8",
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "a2a7ebf252d95b986817",
       "linkedin_detail_deferred_at": "2026-12-05T06:34:37.145483+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "global_429_pause",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable",
       "source_verified_at": "2026-12-05T06:34:37.145483+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -46625,7 +46594,7 @@
       "title": "Senior Agentic AI Engineer — Healthcare AI",
       "location": "San Antonio, TX",
       "posted_date": "2026-11-15",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-agentic-ai-engineer-%E2%80%94-healthcare-ai-at-deloitte-4475067098",
@@ -46641,8 +46610,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4475069036",
@@ -46651,7 +46620,7 @@
       "title": "Senior Agentic AI Engineer — Healthcare AI",
       "location": "Minneapolis, MN",
       "posted_date": "2026-10-24",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-agentic-ai-engineer-%E2%80%94-healthcare-ai-at-deloitte-4475069036",
@@ -46667,8 +46636,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4490338401",
@@ -52606,6 +52575,51 @@
       "enrichment_method": "linkedin_http"
     },
     {
+      "job_id": "4498624406",
+      "source": "linkedin",
+      "company": "Evlo AI",
+      "title": "LLM / GenAI Engineer",
+      "location": "San Diego, CA",
+      "posted_date": "2026-12-07",
+      "aggregator_posted_date": "2026-12-07",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4498624406",
+      "official_url": "",
+      "description": "About The Role The role focuses on building production LLM and generative AI systems — not demos. This means owning retrieval-augmented generation pipelines, agent orchestration, fine-tuning workflows, and the evaluation infrastructure that makes AI features reliable enough for real users. The team ships GenAI features that handle real production traffic and real enterprise constraints: latency budgets, cost controls, hallucination mitigation, and measurable quality. The role sits at the intersection of applied ML research and solid backend engineering, working directly with product engineers and data scientists. Key Responsibilities Design, build, and maintain production RAG pipelines — chunking strategies, hybrid retrieval, reranking, and context optimization — using LangChain, LlamaIndex, or custom architectures Build agentic workflows with tool calling, multi-step planning, and guardrails, deployed behind low-latency API services Implement systematic LLM evaluation: benchmark suites, LLM-as-judge pipelines, regression testing, and online quality monitoring tied to product metrics Fine-tune and adapt open-weight and frontier models (LoRA, QLoRA, distillation) on domain-specific datasets using PyTorch and Hugging Face Optimize inference cost and latency: quantization, batching, caching strategies, and routing across model providers (OpenAI, Anthropic, vLLM, self-hosted models) Integrate vector databases (pgvector, Pinecone, Weaviate) and embedding pipelines for semantic search at scale Write observable, well-tested code; contribute to architecture reviews and internal LLM engineering standards What We Are Looking For 3–6 years of software engineering experience, including at least 2 years building LLM/GenAI systems in production Strong Python engineering skills: async programming, API design, testing, and cloud infrastructure (AWS, GCP, or Azure) Hands-on experience with RAG architectures and vector databases in production environments Practical knowledge of fine-tuning techniques (LoRA/QLoRA) and the tradeoffs between fine-tuning, prompting, and retrieval Experience building evaluation and observability for LLM systems — not just eyeballing outputs Bachelor's degree in CS, Engineering, or related field, or equivalent practical experience Bonus: Experience with vLLM/TensorRT-LLM for self-hosted inference, Kubernetes-based ML infrastructure, contributions to open-source LLM tooling, or a published paper/project in NLP or generative AI",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-07T23:49:15.890977+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "46a7dfa4f1ed041e5db7",
+          "attempted_at": "2026-12-07T23:49:15.890977+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T00:32:55.761324+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Relevant AI role; seniority, implementation scope, and required skills could change fit."
+      },
+      "linkedin_detail_triage_hash": "15901f2ddc1fb0673a1c",
+      "enrichment_status": "resolved",
+      "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
+      "verified_this_run": true,
+      "linkedin_detail_attempted_at": "2026-12-08T00:35:03.904275+00:00",
+      "linkedin_detail_fetched_at": "2026-12-08T00:35:03.904275+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http"
+    },
+    {
       "job_id": "4469486457",
       "source": "linkedin",
       "company": "Evlo AI",
@@ -54184,7 +54198,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4380976636",
@@ -57429,7 +57443,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4481976976",
@@ -79347,6 +79361,49 @@
       "official_search_status": "no_match"
     },
     {
+      "job_id": "4498647333",
+      "source": "linkedin",
+      "company": "Machina Cognita Technologies",
+      "title": "Junior Software Engineer",
+      "location": "Carlsbad, CA",
+      "posted_date": "2026-12-07",
+      "aggregator_posted_date": "2026-12-07",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/junior-software-engineer-at-machina-cognita-technologies-4498647333",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-07T23:49:15.890977+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "4630039ca9da5bb2cb78",
+          "attempted_at": "2026-12-07T23:49:15.890977+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T00:32:55.761324+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Junior software role is relevant; responsibilities and required skills remain unknown."
+      },
+      "linkedin_detail_triage_hash": "b5e0910e1389c4bcb8c7",
+      "enrichment_status": "unresolved",
+      "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
+      "verified_this_run": true,
+      "linkedin_detail_attempted_at": "2026-12-08T00:35:03.904275+00:00",
+      "enrichment_failure_reason": "linkedin_http_429"
+    },
+    {
       "job_id": "4487250069",
       "source": "linkedin",
       "company": "Macy's",
@@ -95305,7 +95362,7 @@
       "title": "Machine Learning Engineer, Core Engineering",
       "location": "Seattle, WA",
       "posted_date": "2026-10-04",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-core-engineering-at-pinterest-4182358258",
@@ -95326,8 +95383,8 @@
       "official_search_verified": true,
       "official_jd_fetched_at": "2026-10-04T20:38:30.474792+00:00",
       "direct_original_fetched": true,
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4476104343",
@@ -102585,7 +102642,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4466488198",
@@ -107657,7 +107714,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468910606",
@@ -108388,7 +108445,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4447586944",
@@ -119540,7 +119597,7 @@
       "title": "Senior Machine Learning Engineer – NLP/LLM",
       "location": "Ann Arbor, MI",
       "posted_date": "2026-10-03",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-%E2%80%93-nlp-llm-at-thomson-reuters-4473827653",
@@ -119556,8 +119613,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4473837218",
@@ -119566,7 +119623,7 @@
       "title": "Senior Machine Learning Engineer – NLP/LLM",
       "location": "Eagan, MN",
       "posted_date": "2026-10-24",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-07",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-%E2%80%93-nlp-llm-at-thomson-reuters-4473837218",
@@ -119582,8 +119639,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4452741653",
@@ -127798,7 +127855,7 @@
       "enrichment_status": "unresolved",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4497727067",
@@ -127834,7 +127891,7 @@
       "enrichment_status": "unresolved",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4465388942",
@@ -135665,7 +135722,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468507766",
