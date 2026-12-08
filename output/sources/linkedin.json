@@ -1,56 +1,42 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4373,
+  "count": 4379,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-08T05:55:12.625947+00:00",
+    "scraped_at": "2026-12-08T23:13:45.182161+00:00",
     "collector": {
-      "commit": "a257dd5a70e801693e57efeb7b84749f5d8c4636",
+      "commit": "1375448e9acb301217d987c3104b2cb0a4a861be",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 16.033,
+    "elapsed_seconds": 31.16,
     "query_stats": [
-      {
-        "query": "full-stack engineer",
-        "group": "primary",
-        "page_budget": 2,
-        "pages_fetched": 1,
-        "stop_reason": "blocked_http_429",
-        "raw_jobs": 9,
-        "unique_jobs": 0,
-        "unique_contribution": 0,
-        "first_pass_survivors": 9,
-        "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 11.408,
-        "new_to_ledger": 5,
-        "rediscovered": 4,
-        "page_yields": [
-          {
-            "page": 0,
-            "raw": 9,
-            "new_to_ledger": 5,
-            "known": 4
-          }
-        ]
-      },
       {
         "query": "software engineer",
         "group": "primary",
         "page_budget": 5,
-        "pages_fetched": 0,
-        "stop_reason": "source_unavailable",
-        "raw_jobs": 0,
+        "pages_fetched": 1,
+        "stop_reason": "blocked_http_429",
+        "raw_jobs": 10,
         "unique_jobs": 0,
         "unique_contribution": 0,
-        "first_pass_survivors": 0,
+        "first_pass_survivors": 10,
         "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 0.0
+        "jds_resolved": 4,
+        "elapsed_seconds": 11.784,
+        "new_to_ledger": 6,
+        "rediscovered": 4,
+        "page_yields": [
+          {
+            "page": 0,
+            "raw": 10,
+            "new_to_ledger": 6,
+            "known": 4
+          }
+        ]
       },
       {
         "query": "ai engineer",
@@ -65,12 +51,26 @@
         "original_postings_resolved": 0,
         "jds_resolved": 0,
         "elapsed_seconds": 0.0
+      },
+      {
+        "query": "backend engineer",
+        "group": "primary",
+        "page_budget": 2,
+        "pages_fetched": 0,
+        "stop_reason": "source_unavailable",
+        "raw_jobs": 0,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 0,
+        "original_postings_resolved": 0,
+        "jds_resolved": 0,
+        "elapsed_seconds": 0.0
       }
     ],
     "search_collection": {
       "cooldown_active": false,
       "probe": false,
-      "query_cursor": 101,
+      "query_cursor": 102,
       "requests": 2,
       "responses": 2,
       "pages_fetched": 1,
@@ -78,13 +78,13 @@
       "rate_limited": true,
       "budget_exhausted": false,
       "rate_limit_event": {
-        "at": "2026-12-08T05:55:23.943117+00:00",
+        "at": "2026-12-08T23:15:19.899479+00:00",
         "endpoint": "search",
         "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
-        "query": "full-stack engineer",
+        "query": "software engineer",
         "page": 1,
         "retry_after": "",
-        "retry_after_until": "2026-12-08T05:55:23.943117+00:00",
+        "retry_after_until": "2026-12-08T23:15:19.899479+00:00",
         "request_ordinal": 2,
         "endpoint_ordinal": 2,
         "round_counts": {
@@ -93,7 +93,7 @@
         },
         "rolling_counts": {
           "60": {
-            "search": 2,
+            "search": 1,
             "detail": 0
           },
           "3600": {
@@ -101,25 +101,25 @@
             "detail": 0
           },
           "86400": {
-            "search": 3,
+            "search": 5,
             "detail": 2
           }
         }
       },
       "transport_stop_reason": "",
-      "new_to_ledger": 5,
+      "new_to_ledger": 6,
       "rediscovered": 4,
       "coverage_limited": false
     },
     "detail_enrichment": {
-      "eligible": 3,
+      "eligible": 6,
       "cache_reused": 0,
       "requests": 0,
       "responses": 0,
       "successful_responses": 0,
       "attempted_ids": [],
       "http_status_counts": {},
-      "request_limit": 0,
+      "request_limit": 1,
       "budget_deferred": 0,
       "budget_exhausted": false,
       "retry_deferred": 0,
@@ -131,20 +131,22 @@
       "external_apply_urls": 0,
       "failed": 0,
       "detail_jds_fetched": 0,
-      "intentional_skips": 3,
-      "blocked": "",
+      "intentional_skips": 0,
+      "blocked": "rate_limited_no_further_requests",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 3,
-      "failure_reasons": {},
+      "remaining_no_jd": 6,
+      "failure_reasons": {
+        "linkedin_rate_limited": 5
+      },
       "protected_requests": 0,
       "protected_jds_resolved": 0,
       "protected_deferred": 0,
       "queue": [
         {
-          "job_id": "4355383969",
-          "first_seen": "2026-12-08T05:55:12.625947+00:00",
+          "job_id": "4499440966",
+          "first_seen": "2026-12-08T23:13:45.182161+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
@@ -152,12 +154,12 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_cooldown",
+          "deferred_reason": null,
           "past_fresh": false
         },
         {
-          "job_id": "4496831692",
-          "first_seen": "2026-12-08T05:55:12.625947+00:00",
+          "job_id": "4499481464",
+          "first_seen": "2026-12-08T23:13:45.182161+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
@@ -165,7 +167,46 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_cooldown",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4496824358",
+          "first_seen": "2026-12-08T23:13:45.182161+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4500029839",
+          "first_seen": "2026-12-08T23:13:45.182161+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4499876090",
+          "first_seen": "2026-12-08T23:13:45.182161+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": null,
           "past_fresh": false
         },
         {
@@ -183,37 +224,39 @@
         }
       ],
       "admission": {
-        "candidates": 6,
-        "rules_skipped": 3,
+        "candidates": 7,
+        "rules_skipped": 1,
         "rule_reasons": {
-          "prefilter:senior": 3
+          "prefilter:senior": 1
         },
         "cache_reused": 0,
         "non_linkedin_resolved": 0,
         "worth_detail": 1
       },
-      "cooldown_active": true,
-      "probe": false,
-      "round_request_limit": 0,
+      "cooldown_active": false,
+      "probe": true,
+      "round_request_limit": 1,
       "round_requests": 0,
-      "status": "cooldown",
-      "cooldown_until": "2026-12-08T12:32:55.761324+00:00"
+      "status": "probe"
     },
     "official_enrichment": {
+      "cache": 4,
+      "dedicated_matches": 1,
       "search_provider_failures": 1,
-      "no_match": 3,
-      "search_requests": 3,
+      "no_match": 6,
+      "search_requests": 11,
       "search_provider": "bing",
-      "official_page_requests": 0,
-      "remaining_no_jd": 9
+      "official_page_requests": 6,
+      "remaining_no_jd": 6
     },
     "partial": true,
     "blocked_reason": "blocked with HTTP 429",
-    "collected_count": 9,
-    "carried_count": 4364,
+    "collected_count": 10,
+    "carried_count": 4369,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
-    "last_full_source_provenance": {}
+    "last_full_source_provenance": {},
+    "jd_recovery_at": "2026-12-08T23:15:53.221808+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4678,7 +4721,13 @@
     "linkedin|id|4355383969": "2026-12-08T05:55:12.625947+00:00",
     "linkedin|id|4496831688": "2026-12-08T05:55:12.625947+00:00",
     "linkedin|id|4499424934": "2026-12-08T05:55:12.625947+00:00",
-    "linkedin|id|4496831692": "2026-12-08T05:55:12.625947+00:00"
+    "linkedin|id|4496831692": "2026-12-08T05:55:12.625947+00:00",
+    "linkedin|id|4499440966": "2026-12-08T23:13:45.182161+00:00",
+    "linkedin|id|4499481464": "2026-12-08T23:13:45.182161+00:00",
+    "linkedin|id|4483264324": "2026-12-08T23:13:45.182161+00:00",
+    "linkedin|id|4496824358": "2026-12-08T23:13:45.182161+00:00",
+    "linkedin|id|4500029839": "2026-12-08T23:13:45.182161+00:00",
+    "linkedin|id|4499876090": "2026-12-08T23:13:45.182161+00:00"
   },
   "jobs": [
     {
@@ -6479,6 +6528,32 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-27T05:23:24.024617+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4483264324",
+      "source": "linkedin",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (AI Platform)",
+      "location": "Salt Lake City, UT",
+      "posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-08",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-ai-platform-at-affirm-4483264324",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T23:13:45.182161+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4485119067",
@@ -12559,6 +12634,57 @@
       "enrichment_deferred_reason": "linkedin_detail_cooldown"
     },
     {
+      "job_id": "4499876090",
+      "source": "linkedin",
+      "company": "Amazon",
+      "title": "Software Development Engineer, US ADC Security",
+      "location": "Herndon, VA",
+      "posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-08",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-development-engineer-us-adc-security-at-amazon-4499876090",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T23:13:45.182161+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "candidate:12491e5061": {
+          "input_hash": "267f629f40c38d52e765",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        },
+        "generic_search": {
+          "input_hash": "184dbcd3126a39c33d73",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "b437162da4d301af722f",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "b5c53501da22f2534434",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T23:15:53.221808+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4469762253",
       "source": "linkedin",
       "company": "Amazon",
@@ -13453,6 +13579,52 @@
       "verified_this_run": false,
       "enrichment_deferred_reason": "linkedin_rate_limited",
       "enrichment_failure_reason": "linkedin_rate_limited"
+    },
+    {
+      "job_id": "4500029839",
+      "source": "linkedin",
+      "company": "Amazon Web Services (AWS)",
+      "title": "Software Dev Engineer II, ECR - Private",
+      "location": "New York, NY",
+      "posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-08",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-dev-engineer-ii-ecr-private-at-amazon-web-services-aws-4500029839",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T23:13:45.182161+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "56cd3a3bda749a5bf475",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "5da407f79de8790585f8",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "55753f3abe7fe0ad9067",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T23:15:53.221808+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4480591263",
@@ -43150,6 +43322,42 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4499481464",
+      "source": "linkedin",
+      "company": "Cox Automotive Inc.",
+      "title": "Software Engineer II",
+      "location": "Atlanta, GA",
+      "posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-08",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-at-cox-automotive-inc-4499481464",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T23:13:45.182161+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "5ceea311bcb2d70dd8cd",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T23:15:53.221808+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4456425560",
       "source": "linkedin",
       "company": "Cox Automotive Inc.",
@@ -54686,7 +54894,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4470226813",
@@ -67363,6 +67571,52 @@
       "linkedin_detail_attempted_at": "2026-12-04T05:18:11.440134+00:00"
     },
     {
+      "job_id": "4496824358",
+      "source": "linkedin",
+      "company": "Humana",
+      "title": "Software Engineer",
+      "location": "Louisville, KY",
+      "posted_date": "2026-12-07",
+      "aggregator_posted_date": "2026-12-07",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-at-humana-4496824358",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T23:13:45.182161+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "f39b0a18dfcc09f3ed1a",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "1cffb4fe0371178ab485",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "fa382e0d73f05477d89d",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T23:15:53.221808+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4463687644",
       "source": "linkedin",
       "company": "Huntington National Bank",
@@ -68361,17 +68615,18 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "e8826e8b0944a0a98832",
-          "attempted_at": "2026-12-08T05:55:12.625947+00:00",
+          "attempted_at": "2026-12-08T23:15:53.221808+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-08T05:55:12.625947+00:00",
+      "official_search_attempted_at": "2026-12-08T23:15:53.221808+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "deferred",
+      "enrichment_status": "unresolved",
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4427222595",
@@ -69831,7 +70086,7 @@
       "title": "Java Fullstack Software Engineer II - React / Oracle",
       "location": "Tampa, FL",
       "posted_date": "2026-11-17",
-      "aggregator_posted_date": "2026-11-17",
+      "aggregator_posted_date": "2026-12-08",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/java-fullstack-software-engineer-ii-react-oracle-at-jpmorganchase-4490197011",
@@ -69846,17 +70101,17 @@
         ]
       },
       "recovery_methods": {},
-      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793180",
-      "official_search_verified": true,
-      "official_jd_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "jd_recovery_at": "2026-11-17T07:53:12.094912+00:00",
-      "enrichment_method": "remote_exact_peer",
+      "enrichment_method": "board_cache",
       "enrichment_status": "resolved",
+      "jd_recovery_at": "2026-11-17T07:53:12.094912+00:00",
       "official_search_status": "resolved",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-08T23:13:45.182161+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793180",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4489410685",
@@ -69899,7 +70154,7 @@
       "title": "Java Fullstack Software Engineer III - React / Oracle",
       "location": "Tampa, FL",
       "posted_date": "2026-11-17",
-      "aggregator_posted_date": "2026-11-17",
+      "aggregator_posted_date": "2026-12-08",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/java-fullstack-software-engineer-iii-react-oracle-at-jpmorganchase-4490193317",
@@ -69914,17 +70169,17 @@
         ]
       },
       "recovery_methods": {},
-      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784713",
-      "official_search_verified": true,
-      "official_jd_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "jd_recovery_at": "2026-11-17T07:53:12.094912+00:00",
-      "enrichment_method": "remote_exact_peer",
+      "enrichment_method": "board_cache",
       "enrichment_status": "resolved",
+      "jd_recovery_at": "2026-11-17T07:53:12.094912+00:00",
       "official_search_status": "resolved",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-08T23:13:45.182161+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784713",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4476117968",
@@ -79437,12 +79692,12 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "4630039ca9da5bb2cb78",
-          "attempted_at": "2026-12-07T23:49:15.890977+00:00",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-08T05:55:12.625947+00:00",
+      "official_search_attempted_at": "2026-12-08T23:15:53.221808+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -79450,11 +79705,12 @@
         "reason": "Junior software role is relevant; responsibilities and required skills remain unknown."
       },
       "linkedin_detail_triage_hash": "b5e0910e1389c4bcb8c7",
-      "enrichment_status": "deferred",
+      "enrichment_status": "unresolved",
       "source_verified_at": "2026-12-07T23:49:15.890977+00:00",
       "verified_this_run": false,
       "linkedin_detail_attempted_at": "2026-12-08T00:35:03.904275+00:00",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4487250069",
@@ -93747,12 +94003,12 @@
       "title": "Sr Software Engineer, Venmo Platform",
       "location": "Austin, TX",
       "posted_date": "2026-11-17",
-      "aggregator_posted_date": "2026-11-17",
+      "aggregator_posted_date": "2026-12-08",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/sr-software-engineer-venmo-platform-at-paypal-4491112179",
       "official_url": "",
-      "description": "",
+      "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers. We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade. Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities. Job Summary: Venmo's Identity & Platform Engineering team builds the backend services millions of customers rely on every day. As a Backend Engineer here, you'll ship clean, efficient code, partner with experienced engineers, and help strengthen the high-performance systems behind customer trust and experience. This role is ideal for engineers eager to grow their technical depth while working on mission-critical services. Job Description: Essential Responsibilities: Delivers complete solutions spanning all phases of the Software Development Lifecycle (SDLC) (design, implementation, testing, delivery and operations), based on definitions from more senior roles. Advises immediate management on project-level issues Guides junior engineers Operates with little day-to-day supervision, making technical decisions based on knowledge of internal conventions and industry best practices Applies knowledge of technical best practices in making decisions Minimum Qualifications: 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications : Experience with backend development using Python and frameworks such as Django or Flask. Strong foundation in programming concepts and data structures. Understanding of web services and Service-Oriented Architecture (SOA) principles. Exposure to version control systems (e.g., Git) and collaborative development workflows. Interest in large-scale, high-performance distributed systems. Exposure to cloud platforms such as AWS, GCP, or Azure and Infrastructure as Code (Terraform). Hands-on experience with databases (SQL and/or NoSQL). Hands-on experience with low-latency in-memory databases such as Redis. Hands-on experience with event-driven architecture and messaging systems such as SQS/SNS/Kafka/RabbitMQ/Pulsar. Experience implementing CI/CD, automated testing, and observability to improve delivery quality and operational resilience. Contributions to open-source projects or participation in developer communities. Awareness of the payment processing industry and related compliance or regulatory standards. The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is: Primary Location | Pay Range: San Jose, California | ($143,500- $212,850 Annually) Additional Location(s) | Pay Range: Austin, TX | ($130,500 - $193,600 Annually/Hourly) Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable. Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us . For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations. Our Benefits: At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health. Who We Are: Click Here to learn more about our culture and community. Commitment to Diversity and Inclusion PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com . Belonging at PayPal: Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal. Any general requests for consideration of your skills, please Join our Talent Community . We know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-11-17T07:53:12.094912+00:00",
@@ -93763,8 +94019,17 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "enrichment_method": "board_cache",
+      "enrichment_status": "resolved",
+      "jd_recovery_at": "2026-12-02T01:21:42.713007+00:00",
+      "official_search_status": "resolved",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-08T23:13:45.182161+00:00",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-02T01:21:42.713007+00:00",
+      "application_url": "https://paypal.eightfold.ai/careers/job/274922260545",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4491113135",
@@ -94963,17 +95228,18 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "f556ba2af9b67550d563",
-          "attempted_at": "2026-12-08T05:55:12.625947+00:00",
+          "attempted_at": "2026-12-08T23:15:53.221808+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-08T05:55:12.625947+00:00",
+      "official_search_attempted_at": "2026-12-08T23:15:53.221808+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "deferred",
+      "enrichment_status": "unresolved",
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4470453364",
@@ -104624,7 +104890,7 @@
       "title": "Software Engineer, Backend - Government Products",
       "location": "New York, NY",
       "posted_date": "2026-11-16",
-      "aggregator_posted_date": "2026-11-16",
+      "aggregator_posted_date": "2026-12-08",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-engineer-backend-government-products-at-robinhood-4490146444",
@@ -104635,22 +104901,21 @@
       "first_seen": "2026-11-17T07:53:12.094912+00:00",
       "discovery_queries": {
         "linkedin": [
-          "software engineer",
-          "backend engineer"
+          "software engineer"
         ]
       },
       "recovery_methods": {},
-      "application_url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
-      "official_search_verified": true,
-      "official_jd_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "jd_recovery_at": "2026-11-17T07:53:12.094912+00:00",
-      "enrichment_method": "remote_exact_peer",
+      "enrichment_method": "board_cache",
       "enrichment_status": "resolved",
+      "jd_recovery_at": "2026-11-17T07:53:12.094912+00:00",
       "official_search_status": "resolved",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-08T23:13:45.182161+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "application_url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4463470511",
@@ -108610,7 +108875,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4454797312",
@@ -108635,7 +108900,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4454798332",
@@ -112979,7 +113244,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4453599999",
@@ -123098,7 +123363,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4476248379",
@@ -127682,7 +127947,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4459085377",
@@ -128059,6 +128324,42 @@
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-05T22:04:06.677795+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4499440966",
+      "source": "linkedin",
+      "company": "Venmo",
+      "title": "Software Engineer, Backend Python",
+      "location": "New York, NY",
+      "posted_date": "2026-12-07",
+      "aggregator_posted_date": "2026-12-07",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4499440966",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-08T23:13:45.182161+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "e19415c1d0a02bff74e0",
+          "attempted_at": "2026-12-08T23:13:45.182161+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-08T23:15:53.221808+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "unresolved",
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4465388942",
@@ -135465,7 +135766,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-08T05:55:12.625947+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4490043711",
