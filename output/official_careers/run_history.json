@@ -2,6 +2,1293 @@
   "runs": [
     {
       "pipeline": "official",
+      "run_at": "2026-12-09T15:38:03.051176+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 54,
+      "cache_reused": 310,
+      "peer_reused": 0,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 78,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 38,
+        "material_jd_change": 2,
+        "prior_rule_result_now_eligible_for_llm": 15,
+        "prior_rule_result_recency_gated": 23
+      },
+      "rescored_within_24h": 2,
+      "fallback_count": 0,
+      "rule_count": 2116,
+      "requests": 7,
+      "input_tokens": 53474,
+      "cached_input_tokens": 9150,
+      "output_tokens": 10062,
+      "reasoning_tokens": 5579,
+      "estimated_usd": 0.009554,
+      "latency_seconds": 79.847,
+      "latency_measured": true,
+      "effective_rpm": 5.26,
+      "effective_tpm": 47743.31,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 7,
+      "primary_batches_total": 7,
+      "batches_attempted": 7,
+      "batches_succeeded": 7,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 54,
+      "funnel": {
+        "after_dedup": 13444,
+        "after_company": 13444,
+        "after_hard_filter": 10689,
+        "after_prefilter": 2480,
+        "dropped": 10964
+      },
+      "output": {
+        "tier_a": 7,
+        "tier_b": 47,
+        "shown": 54,
+        "new_jobs": 197,
+        "new_jobs_added": 2
+      },
+      "enrichment": {
+        "discovered": 13514,
+        "needed": 476,
+        "source_jds_available": 13038,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 476
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/126170721620501190-platforms-test-engineer-platforms-infrastructure-engineering",
+              "company": "Google",
+              "title": "Platforms Test Engineer, Platforms Infrastructure Engineering"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698642/ios-software-engineer-health-research",
+              "company": "Apple",
+              "title": "iOS Software Engineer, Health Research"
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4_R1007233-1",
+              "company": "Capital One",
+              "title": "Full-Stack Engineer 4"
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Data-Engineer-4_R1007232",
+              "company": "Capital One",
+              "title": "Data Engineer 4"
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1007305-1",
+              "company": "Capital One",
+              "title": "Full Stack Engineer 4"
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1006587-2",
+              "company": "Capital One",
+              "title": "Full-stack Engineer 5"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200664148/software-engineer-core-os-telemetry-coreos",
+              "company": "Apple",
+              "title": "Software Engineer - Core OS Telemetry, CoreOS"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698235/software-engineer-production-systems",
+              "company": "Apple",
+              "title": "Software Engineer, Production Systems"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353368",
+              "company": "Oracle",
+              "title": "Software Developer 2"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698017/systems-software-engineer-vision-products-team",
+              "company": "Apple",
+              "title": "Systems Software Engineer, Vision Products Team"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 14.256,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 10122,
+            "cached_input_tokens": 0,
+            "output_tokens": 1844,
+            "reasoning_tokens": 1052,
+            "estimated_usd": 0.001934
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/126170721620501190-platforms-test-engineer-platforms-infrastructure-engineering",
+              "match_score": 51.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automated testing",
+                "Infrastructure reliability"
+              ],
+              "main_gaps": [
+                "Embedded systems",
+                "Test methodology experience"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698642/ios-software-engineer-health-research",
+              "match_score": 52.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack software delivery",
+                "Health-data evaluation platform"
+              ],
+              "main_gaps": [
+                "iOS development"
+              ]
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4_R1007233-1",
+              "match_score": 57.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack systems",
+                "Cloud-based services"
+              ],
+              "main_gaps": [
+                "Four years non-internship experience",
+                "Technical leadership"
+              ]
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Data-Engineer-4_R1007232",
+              "match_score": 59.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and Spark pipelines",
+                "Databricks workflows"
+              ],
+              "main_gaps": [
+                "Four years application development",
+                "Distributed data experience"
+              ]
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1007305-1",
+              "match_score": 57.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack systems",
+                "Cloud-based services"
+              ],
+              "main_gaps": [
+                "Four years non-internship experience",
+                "Technical leadership"
+              ]
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1006587-2",
+              "match_score": 42.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems",
+                "Cloud platform experience"
+              ],
+              "main_gaps": [
+                "Six years software engineering",
+                "Multi-team technical leadership"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200664148/software-engineer-core-os-telemetry-coreos",
+              "match_score": 75.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Scalable data services",
+                "Performance and reliability"
+              ],
+              "main_gaps": [
+                "Operating-system telemetry"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698235/software-engineer-production-systems",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed service tooling",
+                "Monitoring and safe deployments"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353368",
+              "match_score": 73.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "REST microservices",
+                "CI/CD and containers"
+              ],
+              "main_gaps": [
+                "Go programming",
+                "Azure and Jenkins"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698017/systems-software-engineer-vision-products-team",
+              "match_score": 59.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Robust software services",
+                "Cross-functional development"
+              ],
+              "main_gaps": [
+                "Systems software experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services",
+              "company": "Apple",
+              "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697748/cloud-infrastructure-software-engineer",
+              "company": "Apple",
+              "title": "Cloud Infrastructure Software Engineer"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/89218059956298438-software-engineer-iii-site-reliability-engineering",
+              "company": "Google",
+              "title": "Software Engineer III, Site Reliability Engineering"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/141544917833786054-network-implementation-engineer-network-delivery-implementation",
+              "company": "Google",
+              "title": "Network Implementation Engineer, Network Delivery Implementation"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/98450659094733510-network-implementation-engineer-network-delivery-implementation",
+              "company": "Google",
+              "title": "Network Implementation Engineer, Network Delivery Implementation"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624153/software-engineer-ii-aws-elastic-block-store-ebs-performance-aws-elastic-block-store-ebs-performance",
+              "company": "Amazon",
+              "title": "Software Engineer II - AWS Elastic Block Store (EBS) Performance, AWS Elastic Block Store (EBS) Performance"
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808804",
+              "company": "JPMorgan Chase",
+              "title": "Software Engineer III - Full Stack"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697800/software-development-engineer-apps-enterprise-technology-services",
+              "company": "Apple",
+              "title": "Software Development Engineer – Apps, Enterprise Technology Services"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698391/hardware-systems-validation-test-automation-engineer",
+              "company": "Apple",
+              "title": "Hardware Systems Validation & Test Automation Engineer"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200694595/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems",
+              "company": "Apple",
+              "title": "Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 13.439,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 6649,
+            "cached_input_tokens": 1851,
+            "output_tokens": 1731,
+            "reasoning_tokens": 977,
+            "estimated_usd": 0.001364
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems",
+                "Production reliability"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697748/cloud-infrastructure-software-engineer",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud infrastructure",
+                "Container deployment"
+              ],
+              "main_gaps": [
+                "Virtualization and distributed storage"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/89218059956298438-software-engineer-iii-site-reliability-engineering",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production reliability",
+                "Distributed systems"
+              ],
+              "main_gaps": [
+                "Large-scale SRE operations"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/141544917833786054-network-implementation-engineer-network-delivery-implementation",
+              "match_score": 28.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Infrastructure deployment"
+              ],
+              "main_gaps": [
+                "Carrier-scale networking",
+                "Field deployment leadership"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/98450659094733510-network-implementation-engineer-network-delivery-implementation",
+              "match_score": 27.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Infrastructure deployment"
+              ],
+              "main_gaps": [
+                "Carrier-scale networking",
+                "Field deployment leadership"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624153/software-engineer-ii-aws-elastic-block-store-ebs-performance-aws-elastic-block-store-ebs-performance",
+              "match_score": 56.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ experience",
+                "Distributed systems"
+              ],
+              "main_gaps": [
+                "Systems-level performance engineering",
+                "Three years non-internship experience"
+              ]
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808804",
+              "match_score": 66.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java and React",
+                "Production application development"
+              ],
+              "main_gaps": [
+                "Three years applied experience",
+                "Enterprise AI development tools"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697800/software-development-engineer-apps-enterprise-technology-services",
+              "match_score": 79.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend service development",
+                "REST and Java"
+              ],
+              "main_gaps": [
+                "Identity and authentication systems"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698391/hardware-systems-validation-test-automation-engineer",
+              "match_score": 38.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automated testing",
+                "Software validation"
+              ],
+              "main_gaps": [
+                "Hardware bring-up and validation"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200694595/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems",
+              "match_score": 62.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software development",
+                "Protocol implementation"
+              ],
+              "main_gaps": [
+                "Bluetooth protocol experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200692732/software-development-engineer-test-retail-marcom-engineering",
+              "company": "Apple",
+              "title": "Software Development Engineer (Test), Retail & Marcom Engineering"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/reddit/jobs/8460679",
+              "company": "Reddit",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698555/cellular-rf-systems-architect-transceiver-and-front-end-architecture",
+              "company": "Apple",
+              "title": "Cellular RF Systems Architect - Transceiver and Front-End Architecture"
+            },
+            {
+              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557113804",
+              "company": "Microsoft",
+              "title": "Security Architect - Partner Channels"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/doordashusa/jobs/8465245",
+              "company": "DoorDash",
+              "title": "Strategic Account Development Executive - Platform Innovation"
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Security-Engineer-5---CORE-Technologies--Enterprise-Platforms--Cloud-Security-_R1007223-1",
+              "company": "Capital One",
+              "title": "Security Engineer 5 - CORE Technologies (Enterprise Platforms, Cloud Security)"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698286/tools-and-automation-engineer-vision-products-software",
+              "company": "Apple",
+              "title": "Tools and Automation Engineer, Vision Products Software"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697260/data-center-capacity-planner-infrastructure-services",
+              "company": "Apple",
+              "title": "Data Center Capacity Planner, Infrastructure Services"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698171/mixed-signal-ip-firmware-engineer",
+              "company": "Apple",
+              "title": "Mixed-Signal IP Firmware Engineer"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios",
+              "company": "Apple",
+              "title": "Software Applications Engineer - User Interface iOS"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 10.902,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 9755,
+            "cached_input_tokens": 1851,
+            "output_tokens": 1303,
+            "reasoning_tokens": 570,
+            "estimated_usd": 0.00146
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200692732/software-development-engineer-test-retail-marcom-engineering",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automated regression testing",
+                "Strong software engineering"
+              ],
+              "main_gaps": [
+                "Application test automation"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/reddit/jobs/8460679",
+              "match_score": 78.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed backend systems",
+                "API and data pipelines"
+              ],
+              "main_gaps": [
+                "Two years’ experience",
+                "Ads product development"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698555/cellular-rf-systems-architect-transceiver-and-front-end-architecture",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Systems thinking"
+              ],
+              "main_gaps": [
+                "RF front-end architecture",
+                "Cellular transceiver systems"
+              ]
+            },
+            {
+              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557113804",
+              "match_score": 25.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "API integration experience",
+                "Terraform experience"
+              ],
+              "main_gaps": [
+                "Microsoft security architecture",
+                "Multi-tenant partner operations"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/doordashusa/jobs/8465245",
+              "match_score": 12.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Platform product familiarity"
+              ],
+              "main_gaps": [
+                "Full-cycle sales experience",
+                "Quota attainment"
+              ]
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Security-Engineer-5---CORE-Technologies--Enterprise-Platforms--Cloud-Security-_R1007223-1",
+              "match_score": 28.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Terraform and cloud experience",
+                "Security automation testing"
+              ],
+              "main_gaps": [
+                "Seven years’ security experience",
+                "Enterprise security architecture"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698286/tools-and-automation-engineer-vision-products-software",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automation tooling",
+                "Regression testing"
+              ],
+              "main_gaps": [
+                "Vision software domain"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697260/data-center-capacity-planner-infrastructure-services",
+              "match_score": 38.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data analysis",
+                "Metrics and benchmarking"
+              ],
+              "main_gaps": [
+                "Data center capacity planning"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698171/mixed-signal-ip-firmware-engineer",
+              "match_score": 20.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "C++ programming"
+              ],
+              "main_gaps": [
+                "Mixed-signal firmware design",
+                "Embedded systems experience"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Frontend application development",
+                "Core data infrastructure"
+              ],
+              "main_gaps": [
+                "iOS development experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 4,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698377/machine-learning-engineer-proactive",
+              "company": "Apple",
+              "title": "Machine Learning Engineer - Proactive"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200628549/machine-learning-research-engineer-vision-language-models",
+              "company": "Apple",
+              "title": "Machine Learning Research Engineer, Vision- Language Models"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+              "company": "Anthropic",
+              "title": "Research Engineer / Scientist, Pretraining Alignment"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 6.441,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 3,
+            "input_tokens": 4168,
+            "cached_input_tokens": 0,
+            "output_tokens": 781,
+            "reasoning_tokens": 539,
+            "estimated_usd": 0.000807
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698377/machine-learning-engineer-proactive",
+              "match_score": 84.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "RAG and semantic retrieval",
+                "LLM fine-tuning and deployment"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200628549/machine-learning-research-engineer-vision-language-models",
+              "match_score": 52.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Multimodal AI exposure",
+                "Model fine-tuning experience"
+              ],
+              "main_gaps": [
+                "VLM research and development",
+                "On-device model deployment"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM evaluation engineering",
+                "Model fine-tuning experience"
+              ],
+              "main_gaps": [
+                "Pretraining alignment research",
+                "Large-scale language-model training"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 5,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/124829042556707526-software-engineer-iii-mobile-android",
+              "company": "Google",
+              "title": "Software Engineer III, Mobile, Android"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/130543204486259398-software-engineer-iii-ai-ml-genai-security",
+              "company": "Google",
+              "title": "Software Engineer III, AI/ML GenAI + Security"
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1",
+              "company": "Capital One",
+              "title": "Full-Stack Engineer 5 (Java, Python, Docker, AI) (Enterprise Platforms Technology)"
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+              "company": "Snowflake",
+              "title": "Senio Software Engineer"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/89183975095837382-software-engineer-iii-full-stack",
+              "company": "Google",
+              "title": "Software Engineer III, Full Stack"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624049/robotics-sde-safe-autonomy-compass",
+              "company": "Amazon",
+              "title": "Robotics SDE, Safe Autonomy, Compass"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624278/software-development-engineer",
+              "company": "Amazon",
+              "title": "Software Development Engineer"
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815256",
+              "company": "JPMorgan Chase",
+              "title": "Software Engineer III-Python/AI"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697776/software-development-engineer-frameworks-ai-ml-wireless-technologies-ecosystems",
+              "company": "Apple",
+              "title": "Software Development Engineer - Frameworks & AI/ML, Wireless Technologies & Ecosystems"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200693630/software-engineer-ai-tools-retail-marcom-engineering",
+              "company": "Apple",
+              "title": "Software Engineer, AI Tools - Retail & Marcom Engineering"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 17.556,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 10153,
+            "cached_input_tokens": 0,
+            "output_tokens": 2320,
+            "reasoning_tokens": 1265,
+            "estimated_usd": 0.002175
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/124829042556707526-software-engineer-iii-mobile-android",
+              "match_score": 48.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java and C++",
+                "Software development experience"
+              ],
+              "main_gaps": [
+                "Android application development",
+                "Two years programming experience"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/130543204486259398-software-engineer-iii-ai-ml-genai-security",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agent and retrieval systems",
+                "LLM evaluation frameworks"
+              ],
+              "main_gaps": [
+                "Two years software development",
+                "Large-scale AI/ML distributed systems"
+              ]
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1",
+              "match_score": 36.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack development",
+                "Cloud-native systems"
+              ],
+              "main_gaps": [
+                "Six years software engineering",
+                "Technical leadership across teams"
+              ]
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+              "match_score": 54.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Cloud and CI/CD"
+              ],
+              "main_gaps": [
+                "Five years experience",
+                "Frontend tooling leadership"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/89183975095837382-software-engineer-iii-full-stack",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack product development",
+                "React and TypeScript"
+              ],
+              "main_gaps": [
+                "Two years programming experience",
+                "Two years full-stack or API development"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624049/robotics-sde-safe-autonomy-compass",
+              "match_score": 39.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ and Python",
+                "Testing and service reliability"
+              ],
+              "main_gaps": [
+                "Robotics safety systems",
+                "Real-time embedded software"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624278/software-development-engineer",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM-powered applications",
+                "Distributed backend systems"
+              ],
+              "main_gaps": [
+                "Three years professional experience",
+                "Two years system design"
+              ]
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815256",
+              "match_score": 59.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and React",
+                "Databricks and AI systems"
+              ],
+              "main_gaps": [
+                "Three years applied experience",
+                "Enterprise-authorized AI coding tools"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200697776/software-development-engineer-frameworks-ai-ml-wireless-technologies-ecosystems",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI/ML engineering",
+                "Software frameworks"
+              ],
+              "main_gaps": [
+                "Wireless technologies"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200693630/software-engineer-ai-tools-retail-marcom-engineering",
+              "match_score": 61.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI engineering experience",
+                "Enterprise software systems"
+              ],
+              "main_gaps": []
+            }
+          ]
+        },
+        {
+          "batch": 6,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+              "company": "Snowflake",
+              "title": "Software Development Engineer"
+            },
+            {
+              "key": "url::https://joinbytedance.com/search/7717152533458979125",
+              "company": "ByteDance",
+              "title": "Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start"
+            },
+            {
+              "key": "url::https://www.mongodb.com/careers/job?gh_jid=8435729",
+              "company": "MongoDB",
+              "title": "Software Engineer 3, Billing Platform"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/125659173835678406-product-data-scientist-android-xr",
+              "company": "Google",
+              "title": "Product Data Scientist, Android XR"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698627/hardware-systems-engineer-multi-physics-iphone-system-technologies",
+              "company": "Apple",
+              "title": "Hardware Systems Engineer, Multi-Physics (iPhone System Technologies)"
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Data-Scientist---Model-Developer_R1005524-1",
+              "company": "Capital One",
+              "title": "Data Scientist - Model Developer"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698293/agentic-memory-tools-engineer-development-experience-pa-t",
+              "company": "Apple",
+              "title": "Agentic Memory Tools Engineer, Development Experience - PA&T"
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/snowflake/b03d6227-9b7e-4159-8aa3-bac14c8eaf73",
+              "company": "Snowflake",
+              "title": "Solutions Architect, AI/ML"
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/snowflake/4869759f-e75d-408b-b747-a81fd48bd898",
+              "company": "Snowflake",
+              "title": "Solution Engineer"
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698329/privacy-preserving-machine-learning-researcher",
+              "company": "Apple",
+              "title": "Privacy-Preserving Machine Learning Researcher"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 12.951,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 9680,
+            "cached_input_tokens": 2724,
+            "output_tokens": 1685,
+            "reasoning_tokens": 869,
+            "estimated_usd": 0.001565
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+              "match_score": 65.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems and pipelines",
+                "SQL and backend engineering"
+              ],
+              "main_gaps": [
+                "Open table formats",
+                "Database internals or data governance"
+              ]
+            },
+            {
+              "key": "url::https://joinbytedance.com/search/7717152533458979125",
+              "match_score": 83.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Graduate-level systems role",
+                "Python and Kubernetes experience"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://www.mongodb.com/careers/job?gh_jid=8435729",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production backend systems",
+                "Database and distributed systems"
+              ],
+              "main_gaps": [
+                "3+ years backend experience"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/125659173835678406-product-data-scientist-android-xr",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Quantitative computing background",
+                "Python and SQL"
+              ],
+              "main_gaps": [
+                "Product analytics and experimentation",
+                "XR or Android product experience"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698627/hardware-systems-engineer-multi-physics-iphone-system-technologies",
+              "match_score": 5.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Cross-functional engineering experience"
+              ],
+              "main_gaps": [
+                "Hardware multi-physics engineering",
+                "EMI simulation and lab validation"
+              ]
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Data-Scientist---Model-Developer_R1005524-1",
+              "match_score": 15.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "non_us",
+              "top_match_reasons": [
+                "Python and machine learning",
+                "Feature engineering experience"
+              ],
+              "main_gaps": [
+                "Model risk management",
+                "Credit underwriting data"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698293/agentic-memory-tools-engineer-development-experience-pa-t",
+              "match_score": 48.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI agent implementation",
+                "C++ and systems background"
+              ],
+              "main_gaps": [
+                "Kernel-to-userspace memory expertise",
+                "Low-level profiling tools"
+              ]
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/snowflake/b03d6227-9b7e-4159-8aa3-bac14c8eaf73",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM and AI systems",
+                "Python, SQL, and cloud"
+              ],
+              "main_gaps": [
+                "Large-scale Snowflake database experience",
+                "Customer-facing enterprise architecture"
+              ]
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/snowflake/4869759f-e75d-408b-b747-a81fd48bd898",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Technical workflow implementation",
+                "Cloud and data engineering"
+              ],
+              "main_gaps": [
+                "5 years progressive experience",
+                "Snowflake and customer presentations"
+              ]
+            },
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698329/privacy-preserving-machine-learning-researcher",
+              "match_score": 51.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Applied ML and model tuning",
+                "Production AI engineering"
+              ],
+              "main_gaps": [
+                "Privacy-preserving ML",
+                "ML research experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 7,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698028/home-system-software-photos-and-intelligence-experiences",
+              "company": "Apple",
+              "title": "Home System Software - Photos and Intelligence Experiences"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.302,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 2947,
+            "cached_input_tokens": 2724,
+            "output_tokens": 398,
+            "reasoning_tokens": 307,
+            "estimated_usd": 0.000249
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.apple.com/en-us/details/200698028/home-system-software-photos-and-intelligence-experiences",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production AI systems",
+                "User-facing software features"
+              ],
+              "main_gaps": [
+                "Apple platform development",
+                "Multi-user privacy"
+              ]
+            }
+          ]
+        }
+      ],
+      "scrape_failure_sources": [
+        "nvidia",
+        "adobe",
+        "meta",
+        "snap",
+        "walmart",
+        "cisco",
+        "hpe",
+        "ebay",
+        "zoom",
+        "dell",
+        "intel",
+        "redhat",
+        "visa",
+        "workday",
+        "zillow",
+        "cvs",
+        "f5",
+        "wells-fargo",
+        "yahoo",
+        "flex",
+        "iqvia",
+        "johnson-johnson",
+        "nasdaq",
+        "stryker",
+        "transunion",
+        "travelers"
+      ],
+      "scrape_failure_causes": {
+        "nvidia": "429",
+        "adobe": "429",
+        "meta": "error",
+        "snap": "403",
+        "walmart": "429",
+        "cisco": "429",
+        "hpe": "429",
+        "ebay": "429",
+        "zoom": "429",
+        "dell": "timeout",
+        "intel": "429",
+        "redhat": "429",
+        "visa": "429",
+        "workday": "429",
+        "zillow": "429",
+        "cvs": "429",
+        "f5": "429",
+        "wells-fargo": "429",
+        "yahoo": "429",
+        "flex": "429",
+        "iqvia": "429",
+        "johnson-johnson": "429",
+        "nasdaq": "429",
+        "stryker": "429",
+        "transunion": "429",
+        "travelers": "429"
+      }
+    },
+    {
+      "pipeline": "official",
       "run_at": "2026-12-09T00:39:17.379139+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -14965,132 +16252,6 @@
       ],
       "scrape_failure_causes": {
         "apple": "timeout",
-        "nvidia": "429",
-        "salesforce": "429",
-        "adobe": "429",
-        "meta": "error",
-        "capitalone": "429",
-        "walmart": "429",
-        "cisco": "429",
-        "hpe": "429",
-        "ebay": "429",
-        "zoom": "429",
-        "expedia": "429",
-        "intel": "429",
-        "redhat": "429",
-        "visa": "429",
-        "workday": "429",
-        "zillow": "429",
-        "cvs": "429",
-        "f5": "429",
-        "wells-fargo": "429",
-        "yahoo": "429",
-        "flex": "429",
-        "iqvia": "429",
-        "johnson-johnson": "429",
-        "nasdaq": "429",
-        "stryker": "429",
-        "transunion": "429",
-        "travelers": "429"
-      }
-    },
-    {
-      "pipeline": "official",
-      "run_at": "2026-11-29T15:37:49.009939+00:00",
-      "mode": "pipeline",
-      "health": "degraded",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 0,
-      "cache_reused": 176,
-      "peer_reused": 0,
-      "same_content_reused": 1,
-      "non_material_change_reused": 0,
-      "new_or_changed": 1,
-      "new_or_changed_reasons": {
-        "prior_rule_result_recency_gated": 1
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2081,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 13660,
-        "after_company": 13660,
-        "after_hard_filter": 10472,
-        "after_prefilter": 2257,
-        "dropped": 11403
-      },
-      "output": {
-        "tier_a": 1,
-        "tier_b": 8,
-        "shown": 9,
-        "new_jobs": 2,
-        "new_jobs_added": 0
-      },
-      "enrichment": {
-        "discovered": 13706,
-        "needed": 285,
-        "source_jds_available": 13421,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 285
-      },
-      "comparison": {},
-      "batches": [],
-      "scrape_failure_sources": [
-        "nvidia",
-        "salesforce",
-        "adobe",
-        "meta",
-        "capitalone",
-        "walmart",
-        "cisco",
-        "hpe",
-        "ebay",
-        "zoom",
-        "expedia",
-        "intel",
-        "redhat",
-        "visa",
-        "workday",
-        "zillow",
-        "cvs",
-        "f5",
-        "wells-fargo",
-        "yahoo",
-        "flex",
-        "iqvia",
-        "johnson-johnson",
-        "nasdaq",
-        "stryker",
-        "transunion",
-        "travelers"
-      ],
-      "scrape_failure_causes": {
         "nvidia": "429",
         "salesforce": "429",
         "adobe": "429",
