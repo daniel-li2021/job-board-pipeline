@@ -2,6 +2,174 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-09T08:11:43.002037+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 2,
+      "cache_reused": 324,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 2,
+      "new_or_changed_reasons": {
+        "prior_rule_result_now_eligible_for_llm": 2
+      },
+      "rescored_within_24h": 1,
+      "fallback_count": 0,
+      "rule_count": 1905,
+      "requests": 1,
+      "input_tokens": 4726,
+      "cached_input_tokens": 0,
+      "output_tokens": 439,
+      "reasoning_tokens": 310,
+      "estimated_usd": 0.000692,
+      "latency_seconds": 5.101,
+      "latency_measured": true,
+      "effective_rpm": 11.76,
+      "effective_tpm": 60752.79,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 2,
+      "funnel": {
+        "after_dedup": 8844,
+        "after_company": 8332,
+        "after_hard_filter": 7699,
+        "after_prefilter": 2606,
+        "official_duplicates_suppressed": 375,
+        "retry_only_carried": 0,
+        "dropped": 6063
+      },
+      "output": {
+        "tier_a": 47,
+        "tier_b": 137,
+        "ab_before_cap": 184,
+        "shown": 184,
+        "new_jobs": 2,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 2,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3544,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 67,
+          "identity_needed": 63,
+          "http_requests": 59,
+          "identities_resolved": 46,
+          "jds_resolved": 15,
+          "direct_http_resolved": 15,
+          "remaining_no_jd": 3544,
+          "failure_reasons": {
+            "linkedin_rate_limited": 4
+          }
+        },
+        "remaining_no_jd": 3509,
+        "failure_reasons": {
+          "no_enrichment_path": 2884,
+          "linkedin_rate_limited": 181,
+          "linkedin_http_429": 8,
+          "official_detail_deferred": 54,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 380
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::linkedin::4499440966",
+              "company": "Venmo",
+              "title": "Software Engineer, Backend Python"
+            },
+            {
+              "key": "id::indeed::in-2cd75f75f484a3f4",
+              "company": "Nature's Way",
+              "title": "Cloud Systems Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.101,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 4726,
+            "cached_input_tokens": 0,
+            "output_tokens": 439,
+            "reasoning_tokens": 310,
+            "estimated_usd": 0.000692
+          },
+          "decisions": [
+            {
+              "key": "id::linkedin::4499440966",
+              "match_score": 89.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python backend services",
+                "Production REST APIs"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-2cd75f75f484a3f4",
+              "match_score": 42.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment experience",
+                "Infrastructure automation"
+              ],
+              "main_gaps": [
+                "Windows Server administration",
+                "Azure infrastructure operations"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-09T01:21:55.851425+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -22701,110 +22869,6 @@
           "no_enrichment_path": 2876,
           "linkedin_rate_limited": 171,
           "linkedin_http_429": 8,
-          "official_detail_deferred": 51,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 380
-        }
-      },
-      "comparison": {},
-      "batches": []
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-04T03:08:55.950463+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 371,
-      "peer_reused": 2,
-      "same_content_reused": 4,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1890,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8876,
-        "after_company": 8363,
-        "after_hard_filter": 7733,
-        "after_prefilter": 2654,
-        "official_duplicates_suppressed": 393,
-        "retry_only_carried": 0,
-        "dropped": 6044
-      },
-      "output": {
-        "tier_a": 45,
-        "tier_b": 153,
-        "ab_before_cap": 198,
-        "shown": 198,
-        "new_jobs": 5,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 5,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3528,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 57,
-          "identity_needed": 57,
-          "http_requests": 48,
-          "identities_resolved": 33,
-          "jds_resolved": 5,
-          "direct_http_resolved": 5,
-          "remaining_no_jd": 3528,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3488,
-        "failure_reasons": {
-          "no_enrichment_path": 2876,
-          "linkedin_rate_limited": 172,
-          "linkedin_http_429": 7,
           "official_detail_deferred": 51,
           "linkedin_http_network_error": 2,
           "glassdoor_detail_http_403_static_card_only": 380
