@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-09 08:21 PST
-- Snapshot (UTC): 2026-12-09T16:21:24.840024+00:00
-- Jobs: 71 (Tier A/B only)
-- Last 24 hours: 47
-- Last 3 days: 71
+- Updated (PT): 2026-12-09 14:33 PST
+- Snapshot (UTC): 2026-12-09T22:33:17.482006+00:00
+- Jobs: 70 (Tier A/B only)
+- Last 24 hours: 46
+- Last 3 days: 70
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -72,7 +72,6 @@ The 7-day dump is `latest.md`.
 | B | 83 | indeed |  | AI Engineer | Remote, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=5e8b58dc671792b1) |
 | B | 84 | indeed | Iowa State University | Software Developer I | Ames, IA, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b063807c9f6571f2) |
 | B | 77 | indeed |  | Applied Interpretability Engineer — Forward Deployed | San Francisco Bay Area, CA, US | 2026-12-09 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=158ff88290565ffc) |
-| B | 75 | linkedin | Humana | Software Engineer | Louisville, KY | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-humana-4496824358) |
 | B | 77 | indeed | General Motors (GM) | Software Engineer, AV Data Collection | Sunnyvale, CA, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e00c93d5e4a42de6) |
 | B | 76 | indeed | Tinder | Machine Learning Engineer II | Los Angeles, CA, US | 2026-12-08 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b3d9c5abf283510f) |
 | B | 77 | indeed | FHLB Des Moines | Developer | Des Moines, IA, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=41cea42bce2f8447) |
