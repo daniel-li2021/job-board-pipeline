@@ -2,6 +2,110 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-10T00:17:31.105831+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 348,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1908,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8929,
+        "after_company": 8424,
+        "after_hard_filter": 7793,
+        "after_prefilter": 2630,
+        "official_duplicates_suppressed": 374,
+        "retry_only_carried": 0,
+        "dropped": 6128
+      },
+      "output": {
+        "tier_a": 48,
+        "tier_b": 139,
+        "ab_before_cap": 187,
+        "shown": 187,
+        "new_jobs": 2,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 2,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3543,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 56,
+          "identity_needed": 56,
+          "http_requests": 56,
+          "identities_resolved": 41,
+          "jds_resolved": 8,
+          "direct_http_resolved": 8,
+          "remaining_no_jd": 3543,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3506,
+        "failure_reasons": {
+          "no_enrichment_path": 2884,
+          "linkedin_rate_limited": 178,
+          "linkedin_http_429": 9,
+          "official_detail_deferred": 54,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-09T22:33:17.482006+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -22651,211 +22755,6 @@
               "main_gaps": [
                 "Excel/VBA development",
                 "FX/Rates desk experience"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-05T00:08:11.604853+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 4,
-      "cache_reused": 365,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 4,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 4
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1904,
-      "requests": 1,
-      "input_tokens": 9759,
-      "cached_input_tokens": 0,
-      "output_tokens": 807,
-      "reasoning_tokens": 508,
-      "estimated_usd": 0.001379,
-      "latency_seconds": 7.092,
-      "latency_measured": true,
-      "effective_rpm": 8.46,
-      "effective_tpm": 89390.86,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 4,
-      "funnel": {
-        "after_dedup": 8916,
-        "after_company": 8397,
-        "after_hard_filter": 7766,
-        "after_prefilter": 2659,
-        "official_duplicates_suppressed": 386,
-        "retry_only_carried": 0,
-        "dropped": 6078
-      },
-      "output": {
-        "tier_a": 41,
-        "tier_b": 150,
-        "ab_before_cap": 191,
-        "shown": 191,
-        "new_jobs": 58,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 58,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3529,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 72,
-          "identity_needed": 72,
-          "http_requests": 62,
-          "identities_resolved": 38,
-          "jds_resolved": 8,
-          "direct_http_resolved": 8,
-          "remaining_no_jd": 3529,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3489,
-        "failure_reasons": {
-          "no_enrichment_path": 2877,
-          "linkedin_rate_limited": 171,
-          "linkedin_http_429": 8,
-          "official_detail_deferred": 51,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 380
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
-              "company": "Anthropic",
-              "title": "Security Software Engineer, Claude Code"
-            },
-            {
-              "key": "url::https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
-              "company": "Coinbase",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5500970008",
-              "company": "Anthropic",
-              "title": "Frontend Chip Design Engineer"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
-              "company": "Anthropic",
-              "title": "Offensive Hardware Security Engineer, Platform Security"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 7.092,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 4,
-            "input_tokens": 9759,
-            "cached_input_tokens": 0,
-            "output_tokens": 807,
-            "reasoning_tokens": 508,
-            "estimated_usd": 0.001379
-          },
-          "decisions": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
-              "match_score": 43.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production software systems",
-                "Strong TypeScript/Python"
-              ],
-              "main_gaps": [
-                "Security architecture and threat modeling",
-                "Sandboxing and isolation"
-              ]
-            },
-            {
-              "key": "url::https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
-              "match_score": 65.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "LLM agents and LangGraph",
-                "Production Python services"
-              ],
-              "main_gaps": [
-                "Vulnerability management fundamentals",
-                "Security engineering experience"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5500970008",
-              "match_score": 5.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AI workload familiarity"
-              ],
-              "main_gaps": [
-                "SystemVerilog and RTL",
-                "Silicon tapeout and bring-up"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
-              "match_score": 7.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python security tooling"
-              ],
-              "main_gaps": [
-                "Secure boot and attestation",
-                "Firmware vulnerability auditing"
               ]
             }
           ]

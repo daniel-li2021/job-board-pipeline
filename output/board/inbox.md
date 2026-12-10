@@ -1,9 +1,9 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-09 14:33 PST
-- Snapshot (UTC): 2026-12-09T22:33:17.482006+00:00
+- Updated (PT): 2026-12-09 16:17 PST
+- Snapshot (UTC): 2026-12-10T00:17:31.105831+00:00
 - Jobs: 70 (Tier A/B only)
-- Last 24 hours: 46
+- Last 24 hours: 44
 - Last 3 days: 70
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
@@ -38,7 +38,7 @@ The 7-day dump is `latest.md`.
 | A | 89 | indeed | Wolters Kluwer | AI Software Engineer | Babylon, NY, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c6b7be7632d82167) |
 | A | 89 | indeed | Merck | Specialist, Software Engineering | Rahway, NJ, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=9a89259a9f9014b4) |
 | A | 87 | indeed | Pathward | Software Engineer I | Sioux Falls, SD, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=9e27151979482a25) |
-| A | 89 | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4499440966) |
+| A | 89 | linkedin | Venmo | Software Engineer, Backend Python | New York, NY | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-python-at-venmo-4499440966) |
 | A | 88 | indeed | FanDuel | Software Engineer | Atlanta, GA, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b394d1fe3d64e1f1) |
 | A | 88 | indeed | GuruSchools | Junior Front-End Developer | New Johnsonville, TN, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c541fd3599cf3935) |
 | A | 88 | indeed | WITHN | AI Developer | Westlake Village, CA, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=0d0438c348d429a7) |
@@ -66,7 +66,7 @@ The 7-day dump is `latest.md`.
 | B | 82 | indeed | Rediantt | Software Engineer | Remote, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=83d1cfab45b62f51) |
 | B | 83 | indeed | Infosys | Java React Developer | Hartford, CT, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b6e4c59e98706ab2) |
 | B | 84 | indeed | BAE Systems USA | Software Engineer II | Rockville, MD, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a651a339eebf05e2) |
-| B | 80 | linkedin | Cox Automotive Inc. | Software Engineer II | Atlanta, GA | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-at-cox-automotive-inc-4499481464) |
+| B | 80 | linkedin | Cox Automotive Inc. | Software Engineer II | Atlanta, GA | 2026-12-08 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-at-cox-automotive-inc-4499481464) |
 | B | 81 | indeed | Voya Financial | Software Engineering Opportunities / AI & Digital Technology | Boston, MA, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ea35b5b0e31227e9) |
 | B | 83 | indeed | Summit Utilities | Data Engineer I | Fort Smith, AR, US | 2026-12-08 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ad05b4f79890b621) |
 | B | 83 | indeed |  | AI Engineer | Remote, US | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=5e8b58dc671792b1) |
