@@ -2,6 +2,932 @@
   "runs": [
     {
       "pipeline": "syncareer",
+      "run_at": "2026-12-10T15:53:25.679958+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 40,
+      "cache_reused": 45,
+      "peer_reused": 3,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 44,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 42,
+        "prior_rule_result_now_eligible_for_llm": 2
+      },
+      "rescored_within_24h": 1,
+      "fallback_count": 0,
+      "rule_count": 1,
+      "requests": 5,
+      "input_tokens": 52658,
+      "cached_input_tokens": 4575,
+      "output_tokens": 8547,
+      "reasoning_tokens": 4134,
+      "estimated_usd": 0.009127,
+      "latency_seconds": 68.622,
+      "latency_measured": true,
+      "effective_rpm": 4.37,
+      "effective_tpm": 53514.91,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 5,
+      "primary_batches_total": 5,
+      "batches_attempted": 5,
+      "batches_succeeded": 5,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 40,
+      "funnel": {
+        "scoring_candidates": 82
+      },
+      "output": {
+        "tier_a": 8,
+        "tier_b": 11,
+        "tier_c": 63,
+        "shown": 19,
+        "new_jobs": 109,
+        "new_jobs_added": 11
+      },
+      "enrichment": {
+        "needed": 10,
+        "detail_api_resolved": 169,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 10
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.citi.com/job/irving/digital-software-engineer-intermediate-analyst-officer/287/104103560208",
+              "company": "Citi",
+              "title": "Digital Software Engineer Intermediate Analyst Officer"
+            },
+            {
+              "key": "url::https://www.tesla.com/careers/search/job/292039",
+              "company": "Tesla",
+              "title": "Network Engineer, IT Infrastructure Engineering"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/mediaalpha/jobs/8974102002",
+              "company": "MediaAlpha",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/chainguard/jobs/4733975006",
+              "company": "Chainguard",
+              "title": "Software Engineer, Sustaining (Temp Employee)"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/natera/jobs/6264933004",
+              "company": "Natera",
+              "title": "Software Quality Assurance Engineer"
+            },
+            {
+              "key": "url::https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Embedded-Software-Engineer_EB00075631?jobFamilyGroup=e6c5fb966d2f103b0676ea35ecdd6a20&jobFamilyGroup=e6c5fb966d2f103b0676e336f0ad6a1a&jobFamilyGroup=e6c5fb966d2f103b0676e7a7eefd6a1e&jobFamilyGroup=e6c5fb966d2f103b06770cb6335d6a3e&jobFamilyGroup=e6c5fb966d2f103b0677107b9fcd6a42&jobFamilyGroup=e6c5fb966d2f103b0676ec44ac856a22&jobFamilyGroup=e6c5fb966d2f103b0676ee7734556a24&jobFamilyGroup=e6c5fb966d2f103b0676f1a5f28d6a26&jobFamilyGroup=e6c5fb966d2f103b0676f3ba5b6d6a28&jobFamilyGroup=e6c5fb966d2f103b0676f6adfcd56a2a&jobFamilyGroup=e6c5fb966d2f103b0676f8a408456a2c&jobFamilyGroup=e6c5fb966d2f103b0676fa985e356a2e&jobFamilyGroup=e6c5fb966d2f103b0676fd67dd9d6a30&jobFamilyGroup=e6c5fb966d2f103b0676ff335a856a32&jobFamilyGroup=e6c5fb966d2f103b067701c115fd6a34&jobFamilyGroup=180b6fafb2db1001509c6fcc34600000&jobFamilyGroup=f115db8178541001505791f32cb20000&jobFamilyGroup=180b6fafb2db100150b9ef4352020000&jobFamilyGroup=e9a1a8d9fc11100150c68ccebb9b0000&jobFamilyGroup=e6c5fb966d2f103b067703d125956a36&jobFamilyGroup=e6c5fb966d2f103b0677059a876d6a38&jobFamilyGroup=e6c5fb966d2f103b067708368f0d6a3a&jobFamilyGroup=e6c5fb966d2f103b06770ead9e5d6a40",
+              "company": "Johnson Controls",
+              "title": "Embedded Software Engineer"
+            },
+            {
+              "key": "url::https://jobs.teradyne.com/Teradyne/job/North-Reading-Embedded-Software-Engineer-%28North-Reading%29-MA/1457173400",
+              "company": "Teradyne",
+              "title": "Embedded Software Engineer (North Reading)"
+            },
+            {
+              "key": "url::https://careers.bankofamerica.com/en-us/job-detail/26045189/information-security-lab-data-center-infrastructure-engineer-ii-chicago-illinois-united-states",
+              "company": "Bank of America",
+              "title": "Information Security Lab Data Center Infrastructure Engineer II"
+            },
+            {
+              "key": "url::https://motionrecruitment.com/tech-jobs/boston/direct-hire/platform-engineer-azure-boston-ma/896312",
+              "company": "Motion Recruitment",
+              "title": "Platform Engineer (Azure) - Boston, Ma"
+            },
+            {
+              "key": "url::https://www.kforce.com/find-work/search-jobs",
+              "company": "Kforce",
+              "title": "GCP Cloud Migration / DevOps Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 17.93,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 11183,
+            "cached_input_tokens": 0,
+            "output_tokens": 2095,
+            "reasoning_tokens": 763,
+            "estimated_usd": 0.002166
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.citi.com/job/irving/digital-software-engineer-intermediate-analyst-officer/287/104103560208",
+              "match_score": 75.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "REST microservices",
+                "Cloud deployment and CI/CD"
+              ],
+              "main_gaps": [
+                "Hands-on Java/Spring Boot"
+              ]
+            },
+            {
+              "key": "url::https://www.tesla.com/careers/search/job/292039",
+              "match_score": 20.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python automation"
+              ],
+              "main_gaps": [
+                "Enterprise network operations",
+                "Routing and switching"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/mediaalpha/jobs/8974102002",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production software systems",
+                "Web APIs and cloud"
+              ],
+              "main_gaps": [
+                "3+ years software development"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/chainguard/jobs/4733975006",
+              "match_score": 48.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Docker and Kubernetes exposure",
+                "Automation and scripting"
+              ],
+              "main_gaps": [
+                "Linux package management",
+                "Container image build debugging"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/natera/jobs/6264933004",
+              "match_score": 27.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software testing experience",
+                "Software lifecycle documentation"
+              ],
+              "main_gaps": [
+                "Software quality compliance",
+                "Validation methodologies"
+              ]
+            },
+            {
+              "key": "url::https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Embedded-Software-Engineer_EB00075631?jobFamilyGroup=e6c5fb966d2f103b0676ea35ecdd6a20&jobFamilyGroup=e6c5fb966d2f103b0676e336f0ad6a1a&jobFamilyGroup=e6c5fb966d2f103b0676e7a7eefd6a1e&jobFamilyGroup=e6c5fb966d2f103b06770cb6335d6a3e&jobFamilyGroup=e6c5fb966d2f103b0677107b9fcd6a42&jobFamilyGroup=e6c5fb966d2f103b0676ec44ac856a22&jobFamilyGroup=e6c5fb966d2f103b0676ee7734556a24&jobFamilyGroup=e6c5fb966d2f103b0676f1a5f28d6a26&jobFamilyGroup=e6c5fb966d2f103b0676f3ba5b6d6a28&jobFamilyGroup=e6c5fb966d2f103b0676f6adfcd56a2a&jobFamilyGroup=e6c5fb966d2f103b0676f8a408456a2c&jobFamilyGroup=e6c5fb966d2f103b0676fa985e356a2e&jobFamilyGroup=e6c5fb966d2f103b0676fd67dd9d6a30&jobFamilyGroup=e6c5fb966d2f103b0676ff335a856a32&jobFamilyGroup=e6c5fb966d2f103b067701c115fd6a34&jobFamilyGroup=180b6fafb2db1001509c6fcc34600000&jobFamilyGroup=f115db8178541001505791f32cb20000&jobFamilyGroup=180b6fafb2db100150b9ef4352020000&jobFamilyGroup=e9a1a8d9fc11100150c68ccebb9b0000&jobFamilyGroup=e6c5fb966d2f103b067703d125956a36&jobFamilyGroup=e6c5fb966d2f103b0677059a876d6a38&jobFamilyGroup=e6c5fb966d2f103b067708368f0d6a3a&jobFamilyGroup=e6c5fb966d2f103b06770ead9e5d6a40",
+              "match_score": 30.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ programming",
+                "Software testing and debugging"
+              ],
+              "main_gaps": [
+                "Embedded firmware development",
+                "Real-time hardware integration"
+              ]
+            },
+            {
+              "key": "url::https://jobs.teradyne.com/Teradyne/job/North-Reading-Embedded-Software-Engineer-%28North-Reading%29-MA/1457173400",
+              "match_score": 36.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ programming",
+                "Python automation"
+              ],
+              "main_gaps": [
+                "Embedded system development",
+                "Hardware communication interfaces"
+              ]
+            },
+            {
+              "key": "url::https://careers.bankofamerica.com/en-us/job-detail/26045189/information-security-lab-data-center-infrastructure-engineer-ii-chicago-illinois-united-states",
+              "match_score": 20.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and Bash scripting",
+                "Linux systems exposure"
+              ],
+              "main_gaps": [
+                "Data center hardware operations",
+                "Server racking and diagnostics"
+              ]
+            },
+            {
+              "key": "url::https://motionrecruitment.com/tech-jobs/boston/direct-hire/platform-engineer-azure-boston-ma/896312",
+              "match_score": 58.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment automation",
+                "Terraform and containers"
+              ],
+              "main_gaps": [
+                "Hands-on Azure platform engineering",
+                "4+ years infrastructure experience"
+              ]
+            },
+            {
+              "key": "url::https://www.kforce.com/find-work/search-jobs",
+              "match_score": 52.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "GCP and Terraform exposure",
+                "CI/CD and Python automation"
+              ],
+              "main_gaps": [
+                "Enterprise cloud migration experience",
+                "GitLab CI/CD pipelines"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://recruiting2.ultipro.com/IVE1000IVEC/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=17fa0856-0ce3-44bd-987a-0033b682e310",
+              "company": "i3 Verticals",
+              "title": "Software Specialist"
+            },
+            {
+              "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=87cba9ac-fb1b-449b-aa0e-61676c679d59",
+              "company": "Thryv",
+              "title": "Outside Software Account Rep - Macon, GA"
+            },
+            {
+              "key": "url::https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74397?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000425727%253B300000000425151%253B300000000425265%253B300000000425079",
+              "company": "Ford Motor Company",
+              "title": "Electrical & Software PVT Engineer"
+            },
+            {
+              "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=e280a823-7084-48a7-b0be-a1601891e336",
+              "company": "Thryv",
+              "title": "Outside Software Account Rep - Springfield, MA"
+            },
+            {
+              "key": "url::https://propetroservices.wd5.myworkdayjobs.com/en-US/ProPetro_Careers/job/Midland-TX/OT-Infrastructure-Specialist_R-101231",
+              "company": "ProPetro",
+              "title": "OT Infrastructure Specialist"
+            },
+            {
+              "key": "url::https://careers.bankofamerica.com/en-us/job-detail/26045210/project-engineer-global-infrastructure-credit-multiple-locations",
+              "company": "Bank of America",
+              "title": "Project Engineer-Global Infrastructure Credit"
+            },
+            {
+              "key": "url::https://aecom.jobs/houston-tx/campus-fiber-infrastructure-compliance-monitor-data-centers/A0047800FFE34A34868F57E70E932480/job",
+              "company": "AECOM",
+              "title": "Campus Fiber Infrastructure Compliance Monitor, Data Centers"
+            },
+            {
+              "key": "url::https://careers-healthequity.icims.com/jobs/8334/site-reliability-engineer/job?in_iframe=1",
+              "company": "HealthEquity Inc.",
+              "title": "Site Reliability Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 15.4,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 8,
+            "input_tokens": 11559,
+            "cached_input_tokens": 1851,
+            "output_tokens": 1940,
+            "reasoning_tokens": 868,
+            "estimated_usd": 0.001959
+          },
+          "decisions": [
+            {
+              "key": "url::https://recruiting2.ultipro.com/IVE1000IVEC/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=17fa0856-0ce3-44bd-987a-0033b682e310",
+              "match_score": 70.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software troubleshooting",
+                "Implementation testing"
+              ],
+              "main_gaps": [
+                "Client implementation tenure"
+              ]
+            },
+            {
+              "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=87cba9ac-fb1b-449b-aa0e-61676c679d59",
+              "match_score": 12.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "SaaS product familiarity"
+              ],
+              "main_gaps": [
+                "Direct sales experience",
+                "Quota-based prospecting"
+              ]
+            },
+            {
+              "key": "url::https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74397?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000425727%253B300000000425151%253B300000000425265%253B300000000425079",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software issue triage"
+              ],
+              "main_gaps": [
+                "Product quality engineering",
+                "Automotive electrical systems"
+              ]
+            },
+            {
+              "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=e280a823-7084-48a7-b0be-a1601891e336",
+              "match_score": 12.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "SaaS product familiarity"
+              ],
+              "main_gaps": [
+                "Direct sales experience",
+                "Quota-based prospecting"
+              ]
+            },
+            {
+              "key": "url::https://propetroservices.wd5.myworkdayjobs.com/en-US/ProPetro_Careers/job/Midland-TX/OT-Infrastructure-Specialist_R-101231",
+              "match_score": 42.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud infrastructure deployment",
+                "Production reliability"
+              ],
+              "main_gaps": [
+                "Network infrastructure troubleshooting",
+                "OT field systems"
+              ]
+            },
+            {
+              "key": "url::https://careers.bankofamerica.com/en-us/job-detail/26045210/project-engineer-global-infrastructure-credit-multiple-locations",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Technical analysis"
+              ],
+              "main_gaps": [
+                "Energy asset engineering",
+                "Construction and operations risk"
+              ]
+            },
+            {
+              "key": "url::https://aecom.jobs/houston-tx/campus-fiber-infrastructure-compliance-monitor-data-centers/A0047800FFE34A34868F57E70E932480/job",
+              "match_score": 10.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Technical documentation"
+              ],
+              "main_gaps": [
+                "Underground construction monitoring",
+                "Telecom drawing interpretation"
+              ]
+            },
+            {
+              "key": "url::https://careers-healthequity.icims.com/jobs/8334/site-reliability-engineer/job?in_iframe=1",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production reliability",
+                "Cloud CI/CD deployment"
+              ],
+              "main_gaps": [
+                "SRE/DevOps tenure",
+                "Scheduled batch processing"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.gsk.com/gb/en/job/452813/AI-ML-Engineer-World-Models",
+              "company": "GSK",
+              "title": "AI/ML Engineer - World Models"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1683780993156127",
+              "company": "Meta",
+              "title": "AI Research Scientist, Robotics - Loco-Manipulation"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.359,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 3677,
+            "cached_input_tokens": 0,
+            "output_tokens": 383,
+            "reasoning_tokens": 221,
+            "estimated_usd": 0.000559
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.gsk.com/gb/en/job/452813/AI-ML-Engineer-World-Models",
+              "match_score": 66.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "ML model evaluation",
+                "Python AI engineering"
+              ],
+              "main_gaps": [
+                "biological data experience",
+                "disease biology"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1683780993156127",
+              "match_score": 32.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "ML experiment evaluation",
+                "maintainable AI software"
+              ],
+              "main_gaps": [
+                "robotics research experience",
+                "robot control and manipulation"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 4,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4-enterprise-technology-aws-java-python-react-agentic-ai/1732/104391394752",
+              "company": "Capital One",
+              "title": "Full Stack Engineer 4 (Enterprise Technology) - AWS, Java, Python, React, Agentic AI"
+            },
+            {
+              "key": "url::https://jobs.smartrecruiters.com/AristaNetworks/744000166023610-full-stack-application-developer",
+              "company": "Arista Networks",
+              "title": "Full Stack Application Developer"
+            },
+            {
+              "key": "url::https://motionrecruitment.com/tech-jobs/boston/direct-hire/full-stack-developer-typescript-react-node/888833",
+              "company": "Motion Recruitment",
+              "title": "Full Stack Developer - TypeScript, React, Node"
+            },
+            {
+              "key": "url::https://www.jobs.sutherlandglobal.com/job-details/quality-assurance-engineer-forward-deployed-agentic-ai-uscan-remote-in-hc-coding-jobs-1826534",
+              "company": "Sutherland",
+              "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) US/CAN REMOTE"
+            },
+            {
+              "key": "url::https://jobs.hexaware.com/",
+              "company": "Hexaware Technologies",
+              "title": "Gen AI Developer Specialist"
+            },
+            {
+              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156810BR",
+              "company": "Infosys",
+              "title": "AI Engineer"
+            },
+            {
+              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156814BR",
+              "company": "Infosys",
+              "title": "AI Engineer"
+            },
+            {
+              "key": "url::https://www.jobs.sutherlandglobal.com/job-details/forward-deployed-engineer-uscan-remote-in-hc-coding-jobs-1826541",
+              "company": "Sutherland",
+              "title": "Forward Deployed Engineer | US/CAN Remote"
+            },
+            {
+              "key": "url::https://creditacceptance.wd5.myworkdayjobs.com/en-US/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II--Data_R14291",
+              "company": "Credit Acceptance",
+              "title": "Software Engineer II, Data"
+            },
+            {
+              "key": "url::https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757?mode=location",
+              "company": "Sinclair Broadcast Group",
+              "title": "Associate Engineer, Software Development"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 13.294,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 13528,
+            "cached_input_tokens": 0,
+            "output_tokens": 1842,
+            "reasoning_tokens": 1023,
+            "estimated_usd": 0.002274
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4-enterprise-technology-aws-java-python-react-agentic-ai/1732/104391394752",
+              "match_score": 42.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack cloud delivery",
+                "Distributed services"
+              ],
+              "main_gaps": [
+                "4 years engineering",
+                "Technical team leadership"
+              ]
+            },
+            {
+              "key": "url::https://jobs.smartrecruiters.com/AristaNetworks/744000166023610-full-stack-application-developer",
+              "match_score": 85.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Cloud deployment"
+              ],
+              "main_gaps": [
+                "Next.js SSR/SSG"
+              ]
+            },
+            {
+              "key": "url::https://motionrecruitment.com/tech-jobs/boston/direct-hire/full-stack-developer-typescript-react-node/888833",
+              "match_score": 70.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React/TypeScript/Node",
+                "Production LLM applications"
+              ],
+              "main_gaps": [
+                "4+ years production software"
+              ]
+            },
+            {
+              "key": "url::https://www.jobs.sutherlandglobal.com/job-details/quality-assurance-engineer-forward-deployed-agentic-ai-uscan-remote-in-hc-coding-jobs-1826534",
+              "match_score": 69.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM and RAG evaluation",
+                "Automated integration testing"
+              ],
+              "main_gaps": [
+                "QA/SDET experience",
+                "Client-facing UAT"
+              ]
+            },
+            {
+              "key": "url::https://jobs.hexaware.com/",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production agentic AI",
+                "RAG and model evaluation"
+              ],
+              "main_gaps": [
+                "4+ years applied AI",
+                "Client AI advisory"
+              ]
+            },
+            {
+              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156810BR",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Generative AI delivery",
+                "LLM fine-tuning and evaluation"
+              ],
+              "main_gaps": [
+                "Deep learning framework depth"
+              ]
+            },
+            {
+              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156814BR",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Generative AI delivery",
+                "LLM fine-tuning and evaluation"
+              ],
+              "main_gaps": [
+                "Deep learning framework depth"
+              ]
+            },
+            {
+              "key": "url::https://www.jobs.sutherlandglobal.com/job-details/forward-deployed-engineer-uscan-remote-in-hc-coding-jobs-1826541",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic AI implementation",
+                "RAG and API integration"
+              ],
+              "main_gaps": [
+                "Client implementation/scoping",
+                "Low-code platform experience"
+              ]
+            },
+            {
+              "key": "url::https://creditacceptance.wd5.myworkdayjobs.com/en-US/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II--Data_R14291",
+              "match_score": 69.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Spark and Databricks pipelines",
+                "AI-enabled engineering"
+              ],
+              "main_gaps": [
+                "Streaming data pipelines",
+                "Semantic layers and BI"
+              ]
+            },
+            {
+              "key": "url::https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757?mode=location",
+              "match_score": 90.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Early-career cloud engineering",
+                "Full-stack and AI projects"
+              ],
+              "main_gaps": []
+            }
+          ]
+        },
+        {
+          "batch": 5,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026",
+              "company": "Caterpillar",
+              "title": "Physical AI and Construction Autonomy: Robotics, Simulation and Software Engineering"
+            },
+            {
+              "key": "url::https://motionrecruitment.com/tech-jobs/boston/contract/machine-learning-engineer-boston-ma/896308",
+              "company": "Motion Recruitment",
+              "title": "Machine Learning Engineer - Boston, MA"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+              "company": "NewsBreak",
+              "title": "Data Infra Engineer, New Grad"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/newsbreak/jobs/4735084006",
+              "company": "NewsBreak",
+              "title": "IT & Internal Systems Engineer (AI-First)"
+            },
+            {
+              "key": "url::https://careers.snowflake.com/us/en/job/SNCOUS8C5CD4D12CA44DD38ED8C02921457F76EXTERNALENUSB03D62279B7E41598AA3BAC14C8EAF73/Solutions-Architect-AI-ML",
+              "company": "Snowflake",
+              "title": "Solutions Architect, AI/ML"
+            },
+            {
+              "key": "url::https://www.tower-research.com/open-positions?gh_jid=8446984",
+              "company": "Tower Research Capital",
+              "title": "AI Data Engineer"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1716372963526911",
+              "company": "Meta",
+              "title": "Research Scientist, Machine Learning for Wearables"
+            },
+            {
+              "key": "url::https://ilitch.wd5.myworkdayjobs.com/en-US/LC/job/Detroit-MI/Scrum-Master--Software-and-AI-Delivery_R9635?jobFamilyGroup=8d74260fa29801f49a6c92f9c7006355&jobFamilyGroup=8d74260fa2980121fde892f9c7006555&jobFamilyGroup=8d74260fa29801a66aa58cf9c7004b55&jobFamilyGroup=8d74260fa2980106d62490f9c7005955&jobFamilyGroup=8d74260fa29801ee110d8df9c7004d55&jobFamilyGroup=8d74260fa2980181f6b38ff9c7005755&jobFamilyGroup=8d74260fa29801f6cb808ef9c7005355&jobFamilyGroup=8d74260fa298019781348af9c7004155",
+              "company": "Ilitch Holdings",
+              "title": "Scrum Master, Software and AI Delivery (hybrid, Detroit)"
+            },
+            {
+              "key": "url::https://ats.comparably.com/api/v2/stash/post/8464189:?gh_jid=8464189",
+              "company": "Stash",
+              "title": "DevOps Engineer 3"
+            },
+            {
+              "key": "url::https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/United-States-Remote/Digital-Workplace-Platform-Administrator_JR00005862",
+              "company": "International Rescue Committee",
+              "title": "Digital Workplace Platform Administrator"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 16.639,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 12711,
+            "cached_input_tokens": 2724,
+            "output_tokens": 2287,
+            "reasoning_tokens": 1259,
+            "estimated_usd": 0.002169
+          },
+          "decisions": [
+            {
+              "key": "url::https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python cloud software",
+                "Production AI systems"
+              ],
+              "main_gaps": [
+                "ROS2/robotics simulation"
+              ]
+            },
+            {
+              "key": "url::https://motionrecruitment.com/tech-jobs/boston/contract/machine-learning-engineer-boston-ma/896308",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production AI deployment",
+                "Python and cloud"
+              ],
+              "main_gaps": [
+                "3+ years ML engineering",
+                "Production classical ML lifecycle"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+              "match_score": 92.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and strong SQL",
+                "Data pipelines and Spark"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/newsbreak/jobs/4735084006",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Internal application development",
+                "AI agents and APIs"
+              ],
+              "main_gaps": [
+                "IT systems administration",
+                "SOC 2 controls"
+              ]
+            },
+            {
+              "key": "url::https://careers.snowflake.com/us/en/job/SNCOUS8C5CD4D12CA44DD38ED8C02921457F76EXTERNALENUSB03D62279B7E41598AA3BAC14C8EAF73/Solutions-Architect-AI-ML",
+              "match_score": 58.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Hands-on AI/ML implementation",
+                "Python SQL and Spark"
+              ],
+              "main_gaps": [
+                "Snowflake experience",
+                "Customer-facing ML architecture"
+              ]
+            },
+            {
+              "key": "url::https://www.tower-research.com/open-positions?gh_jid=8446984",
+              "match_score": 79.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM data workflows",
+                "Python, SQL, and RAG"
+              ],
+              "main_gaps": [
+                "2+ years relevant experience"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1716372963526911",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and PyTorch",
+                "Production AI experience"
+              ],
+              "main_gaps": [
+                "PhD requirement",
+                "Large-scale ML research"
+              ]
+            },
+            {
+              "key": "url::https://ilitch.wd5.myworkdayjobs.com/en-US/LC/job/Detroit-MI/Scrum-Master--Software-and-AI-Delivery_R9635?jobFamilyGroup=8d74260fa29801f49a6c92f9c7006355&jobFamilyGroup=8d74260fa2980121fde892f9c7006555&jobFamilyGroup=8d74260fa29801a66aa58cf9c7004b55&jobFamilyGroup=8d74260fa2980106d62490f9c7005955&jobFamilyGroup=8d74260fa29801ee110d8df9c7004d55&jobFamilyGroup=8d74260fa2980181f6b38ff9c7005755&jobFamilyGroup=8d74260fa29801f6cb808ef9c7005355&jobFamilyGroup=8d74260fa298019781348af9c7004155",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software and AI team context",
+                "Cross-functional engineering experience"
+              ],
+              "main_gaps": [
+                "Scrum Master experience",
+                "Agile delivery leadership"
+              ]
+            },
+            {
+              "key": "url::https://ats.comparably.com/api/v2/stash/post/8464189:?gh_jid=8464189",
+              "match_score": 57.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS and CI/CD experience",
+                "Terraform and Kubernetes familiarity"
+              ],
+              "main_gaps": [
+                "EKS operations",
+                "Production infrastructure security"
+              ]
+            },
+            {
+              "key": "url::https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/United-States-Remote/Digital-Workplace-Platform-Administrator_JR00005862",
+              "match_score": 75.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI integrations and APIs",
+                "RAG pipeline experience"
+              ],
+              "main_gaps": [
+                "AI platform administration",
+                "Access governance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "syncareer",
       "run_at": "2026-12-10T00:53:12.758669+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -9743,69 +10669,6 @@
           ]
         }
       ]
-    },
-    {
-      "pipeline": "syncareer",
-      "run_at": "2026-11-30T15:51:32.301011+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 8,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 0,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "scoring_candidates": 8
-      },
-      "output": {
-        "tier_a": 0,
-        "tier_b": 2,
-        "tier_c": 6,
-        "shown": 2,
-        "new_jobs": 0,
-        "new_jobs_added": 0
-      },
-      "enrichment": {
-        "needed": 0,
-        "detail_api_resolved": 8,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 0
-      },
-      "comparison": {},
-      "batches": []
     }
   ]
 }
