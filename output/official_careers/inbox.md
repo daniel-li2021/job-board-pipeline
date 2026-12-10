@@ -1,10 +1,10 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-09 16:36 PST
-- Snapshot (UTC): 2026-12-10T00:36:59.534005+00:00
-- Jobs: 36 (Tier A/B only)
-- Last 24 hours: 2
-- Last 3 days: 36
+- Updated (PT): 2026-12-10 07:37 PST
+- Snapshot (UTC): 2026-12-10T15:37:38.907727+00:00
+- Jobs: 32 (Tier A/B only)
+- Last 24 hours: 3
+- Last 3 days: 32
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
 
@@ -12,20 +12,17 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | 94 | official | Amazon | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | New York, New York, USA | 2026-12-09 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
 | A | 88 | official | Notion | Research Engineer, Notion Labs | San Francisco, California; San Francisco, California, United States; New York, New York; Remote, United States | 2026-12-09 | 1to3d | - | unreviewed | official_canonical | [open](https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da) |
-| A | 86 | official | Google | Software Engineer, Generative Media AI, Apparel ML | Mountain View, CA, USA; Seattle, WA, USA; New York, NY, USA | 2026-12-08 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/124598213834351302-software-engineer-generative-media-ai-apparel-ml) |
-| B | 81 | official | Apple | Machine Learning Engineer - Advanced Analytics, Sales & Ops Engineerin | Sunnyvale, United States of America | 2026-12-09 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200698021/machine-learning-engineer-advanced-analytics-sales-ops-engineering) |
+| B | 82 | official | Google | Technical Solutions Engineer, Google Home | Mountain View, CA, USA | 2026-12-10 | 3to24h | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/111685892875133638-technical-solutions-engineer-google-home) |
 | B | 84 | official | Microsoft | Site Reliability Engineer | United States, Washington, Redmond | 2026-12-09 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
-| B | 75 | official | Apple | Software Development Engineer - Test | Sunnyvale, United States of America | 2026-12-09 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200688638/software-development-engineer-test) |
 | B | 75 | official | Capital One | Full-stack Engineer 4 (GoLang) | Chicago, IL; McLean, VA | 2026-12-09 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-stack-Engineer-4--GoLang-_R1001278-1) |
+| B | 75 | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-09 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 4 | Richmond, VA | 2026-12-09 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1) |
 | B | 75 | official | Capital One | Full-stack Engineer 5 (Java, Python, AWS) | McLean, VA | 2026-12-09 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Java--Python--AWS-_R1001924-1) |
 | B | 75 | official | Capital One | Full-Stack Engineer 5 (Java, AWS, Kafka) | Riverwoods, IL; McLean, VA; Chicago, IL | 2026-12-09 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-5--Java--AWS--Kafka-_R1001846-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 4 | Plano, TX; New York, NY | 2026-12-09 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1001433-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 4 | Plano, TX; New York, NY | 2026-12-09 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1001431-1) |
 | B | 75 | official | Amazon | Software Engineer I, Ads | San Francisco, California, USA | 2026-12-09 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads) |
-| B | 74 | official | Apple | Software QA Engineer- Siri | Cupertino, United States of America | 2026-12-09 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200698858/software-qa-engineer-siri) |
 | B | 84 | official | Google | Software Engineer III, AI/ML, Search | Mountain View, CA, USA | 2026-12-08 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/100908686058103494-software-engineer-iii-ai-ml-search) |
-| B | 84 | official | Apple | Machine Learning Engineer - Proactive | Cupertino, United States of America | 2026-12-08 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200698377/machine-learning-engineer-proactive) |
 | B | 80 | official | Uber | Machine Learning Engineer I - Semantics, AV Labs | Sunnyvale, CA, United States | 2026-12-08 | 1to3d | Uber | unreviewed | official_canonical | [open](https://jobs.uber.com/en/jobs/305884) |
 | B | 75 | official | Capital One | Full-Stack Engineer 5 (Java, Python, Docker, AI) (Enterprise Platforms | New York, NY | 2026-12-08 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1) |
 | B | 75 | official | Capital One | Full-stack Engineer 4 (Java, Python, Docker, AI) (Enterprise Platforms | New York, NY | 2026-12-08 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001749-1) |
@@ -42,7 +39,6 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 | B | 75 | official | Morgan Stanley | C++ Developer | New York, New York, United States of America | 2026-12-08 | 1to3d | Morgan Stanley | unreviewed | official_canonical | [open](https://morganstanley.eightfold.ai/careers/job/549795237715) |
 | B | 78 | official | Uber | Software Engineer I - AV Labs - Platform | Sunnyvale, CA, United States | 2026-12-08 | 1to3d | Uber | unreviewed | official_canonical | [open](https://jobs.uber.com/en/jobs/305890) |
 | B | 76 | official | Amazon | Software Dev Engineer II - AMZ10564001 | New York, New York, USA | 2026-12-08 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10623412/software-dev-engineer-ii-amz10564001) |
-| B | 75 | official | AMD | Applied AI Engineer, Top Hardware Priorities | Santa Clara, California | 2026-12-08 | 1to3d | AMD | unreviewed | official_canonical | [open](https://careers.amd.com/api/jobs) |
 | B | 72 | official | Coinbase | Software Engineer | Remote - USA; US - Remote Zone 1 (Job Requisitions Only) | 2026-12-08 | 1to3d | - | unreviewed | official_canonical | [open](https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950) |
 | B | 83 | official | ByteDance | Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start | San Jose, California, United States of America | - | newly_discovered | ByteDance | unreviewed | official_canonical | [open](https://joinbytedance.com/search/7717152533458979125) |
 | B | 83 | official | ByteDance | Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start | Seattle, Washington, United States of America | - | newly_discovered | ByteDance | unreviewed | official_canonical | [open](https://joinbytedance.com/search/7717151597931776309) |

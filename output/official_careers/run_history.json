@@ -2,6 +2,617 @@
   "runs": [
     {
       "pipeline": "official",
+      "run_at": "2026-12-10T15:37:38.907727+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 21,
+      "cache_reused": 329,
+      "peer_reused": 0,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 25,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 21,
+        "material_jd_change": 2,
+        "prior_rule_result_recency_gated": 2
+      },
+      "rescored_within_24h": 2,
+      "fallback_count": 0,
+      "rule_count": 2147,
+      "requests": 4,
+      "input_tokens": 32428,
+      "cached_input_tokens": 2724,
+      "output_tokens": 3892,
+      "reasoning_tokens": 1967,
+      "estimated_usd": 0.004943,
+      "latency_seconds": 30.983,
+      "latency_measured": true,
+      "effective_rpm": 7.75,
+      "effective_tpm": 70335.35,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 4,
+      "primary_batches_total": 4,
+      "batches_attempted": 4,
+      "batches_succeeded": 4,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 21,
+      "funnel": {
+        "after_dedup": 13418,
+        "after_company": 13418,
+        "after_hard_filter": 10635,
+        "after_prefilter": 2497,
+        "dropped": 10921
+      },
+      "output": {
+        "tier_a": 3,
+        "tier_b": 36,
+        "shown": 39,
+        "new_jobs": 131,
+        "new_jobs_added": 1
+      },
+      "enrichment": {
+        "discovered": 13418,
+        "needed": 482,
+        "source_jds_available": 12936,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 482
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353524",
+              "company": "Oracle",
+              "title": "Software Developer 3"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353459",
+              "company": "Oracle",
+              "title": "Software Developer 2"
+            },
+            {
+              "key": "url::https://careers.netapp.com/en/job/san-jose/software-engineer/27600/104425582544",
+              "company": "NetApp",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/111685892875133638-technical-solutions-engineer-google-home",
+              "company": "Google",
+              "title": "Technical Solutions Engineer, Google Home"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/doordashusa/jobs/8471550",
+              "company": "DoorDash",
+              "title": "Strategic Account Development Executive - Platform"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 8.46,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 5,
+            "input_tokens": 6026,
+            "cached_input_tokens": 0,
+            "output_tokens": 997,
+            "reasoning_tokens": 512,
+            "estimated_usd": 0.001101
+          },
+          "decisions": [
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353524",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ and Python",
+                "Algorithms and data structures"
+              ],
+              "main_gaps": [
+                "Routing and data-plane networking",
+                "Linux kernel programming"
+              ]
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353459",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java and C++",
+                "Relational databases"
+              ],
+              "main_gaps": [
+                "Operating system security",
+                "Computer architecture"
+              ]
+            },
+            {
+              "key": "url::https://careers.netapp.com/en/job/san-jose/software-engineer/27600/104425582544",
+              "match_score": 63.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud application development",
+                "Automated testing"
+              ],
+              "main_gaps": [
+                "5 years related experience"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/111685892875133638-technical-solutions-engineer-google-home",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "API integration and troubleshooting",
+                "Developer tools and testing"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/doordashusa/jobs/8471550",
+              "match_score": 15.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "B2B SaaS sales",
+                "5+ years closing sales"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10625252/applied-scientist-ii-selling-partner-identification-verification-spiv-science",
+              "company": "Amazon",
+              "title": "Applied Scientist II, Selling Partner Identification Verification (SPIV) Science"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.246,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 2877,
+            "cached_input_tokens": 0,
+            "output_tokens": 497,
+            "reasoning_tokens": 395,
+            "estimated_usd": 0.000536
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10625252/applied-scientist-ii-selling-partner-identification-verification-spiv-science",
+              "match_score": 61.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production agentic AI",
+                "VLM document processing"
+              ],
+              "main_gaps": [
+                "2+ years ML modeling",
+                "Deep learning/computer vision experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/119283518223065798-software-engineer-iii-infrastructure-google-distributed-cloud",
+              "company": "Google",
+              "title": "Software Engineer III, Infrastructure, Google Distributed Cloud"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/91483466226377414-software-engineer-iii-search-ads-generative-and-agentic-content",
+              "company": "Google",
+              "title": "Software Engineer III, Search Ads Generative and Agentic Content"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/139622284313666246-software-engineer-bigquery-core-lakehouse",
+              "company": "Google",
+              "title": "Software Engineer, BigQuery Core Lakehouse"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/73454774065734342-software-engineer-iii-infrastructure-google-distributed-cloud",
+              "company": "Google",
+              "title": "Software Engineer III, Infrastructure, Google Distributed Cloud"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10625210/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10625233/software-dev-engineer-iii-aws-cx-cloudscape",
+              "company": "Amazon",
+              "title": "Software Dev Engineer III, AWS CX - Cloudscape"
+            },
+            {
+              "key": "url::https://jobs.uber.com/en/jobs/305661",
+              "company": "Uber",
+              "title": "Software Engineer II - Graph Platform"
+            },
+            {
+              "key": "url::https://joinbytedance.com/search/7717155407320795397",
+              "company": "ByteDance",
+              "title": "Software Engineer, GPU Resource Efficiency (AI Compute)"
+            },
+            {
+              "key": "id::amd_official_careers::102468",
+              "company": "AMD",
+              "title": "Applied AI Engineer, Top Hardware Priorities"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/gitlab/jobs/8967026002",
+              "company": "GitLab",
+              "title": "Professional Services Technical Architect"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 12.121,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 12719,
+            "cached_input_tokens": 0,
+            "output_tokens": 1742,
+            "reasoning_tokens": 763,
+            "estimated_usd": 0.002143
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/119283518223065798-software-engineer-iii-infrastructure-google-distributed-cloud",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud service deployment",
+                "Distributed backend systems"
+              ],
+              "main_gaps": [
+                "Two years infrastructure experience",
+                "Kubernetes infrastructure depth"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/91483466226377414-software-engineer-iii-search-ads-generative-and-agentic-content",
+              "match_score": 69.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM systems",
+                "End-to-end AI evaluation"
+              ],
+              "main_gaps": [
+                "A/B testing and causal inference"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/139622284313666246-software-engineer-bigquery-core-lakehouse",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed backend services",
+                "Spark and data pipelines"
+              ],
+              "main_gaps": [
+                "Two years large-scale infrastructure",
+                "C++ development experience"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/73454774065734342-software-engineer-iii-infrastructure-google-distributed-cloud",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment experience",
+                "Containerized services"
+              ],
+              "main_gaps": [
+                "Go development experience",
+                "Kubernetes infrastructure experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10625210/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency",
+              "match_score": 48.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend and distributed systems",
+                "Latency optimization experience"
+              ],
+              "main_gaps": [
+                "Three years non-internship experience",
+                "Systems performance profiling"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10625233/software-dev-engineer-iii-aws-cx-cloudscape",
+              "match_score": 31.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack and GenAI systems"
+              ],
+              "main_gaps": [
+                "Five years professional experience",
+                "Engineering team leadership"
+              ]
+            },
+            {
+              "key": "url::https://jobs.uber.com/en/jobs/305661",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend distributed systems",
+                "Spark data processing"
+              ],
+              "main_gaps": [
+                "Three years professional experience",
+                "Graph data modeling"
+              ]
+            },
+            {
+              "key": "url::https://joinbytedance.com/search/7717155407320795397",
+              "match_score": 53.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI platform experience",
+                "Distributed retrieval systems"
+              ],
+              "main_gaps": [
+                "Kubernetes operations evidence",
+                "Cluster scheduling experience"
+              ]
+            },
+            {
+              "key": "id::amd_official_careers::102468",
+              "match_score": 70.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Applied LLM systems",
+                "AI evaluation tooling"
+              ],
+              "main_gaps": [
+                "Chip design and EDA workflows"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/gitlab/jobs/8967026002",
+              "match_score": 24.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "non_us",
+              "top_match_reasons": [
+                "Technical implementation experience"
+              ],
+              "main_gaps": [
+                "GitLab services leadership",
+                "Arabic language"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 4,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8469424",
+              "company": "Pure Storage",
+              "title": "Partner Solutions Architect, Public Sector"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8446890",
+              "company": "Pure Storage",
+              "title": "Regional Partner Solution Architect, West"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8448120",
+              "company": "Pure Storage",
+              "title": "Regional Partner Solutions Architect, Cental"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8457553",
+              "company": "Pure Storage",
+              "title": "Regional Partner Solutions Architect, TOLA"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8442560",
+              "company": "Pure Storage",
+              "title": "Systems Engineer, Public Sector (Turkey)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.156,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 5,
+            "input_tokens": 10806,
+            "cached_input_tokens": 2724,
+            "output_tokens": 656,
+            "reasoning_tokens": 297,
+            "estimated_usd": 0.001163
+          },
+          "decisions": [
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8469424",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems experience",
+                "AI and data platforms"
+              ],
+              "main_gaps": [
+                "Channel sales enablement",
+                "Enterprise storage architectures"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8446890",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems experience",
+                "AI and data platforms"
+              ],
+              "main_gaps": [
+                "Channel sales enablement",
+                "Enterprise storage architectures"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8448120",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems experience",
+                "AI and data platforms"
+              ],
+              "main_gaps": [
+                "Channel sales enablement",
+                "Enterprise storage architectures"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8457553",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems experience",
+                "AI and data platforms"
+              ],
+              "main_gaps": [
+                "Channel sales enablement",
+                "Enterprise storage architectures"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8442560",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "non_us",
+              "top_match_reasons": [
+                "AI infrastructure experience",
+                "Technical solution design"
+              ],
+              "main_gaps": [
+                "Fluent Turkish",
+                "Customer-facing presales track record"
+              ]
+            }
+          ]
+        }
+      ],
+      "scrape_failure_sources": [
+        "apple",
+        "nvidia",
+        "adobe",
+        "meta",
+        "walmart",
+        "cisco",
+        "hpe",
+        "ebay",
+        "zoom",
+        "intel",
+        "redhat",
+        "visa",
+        "workday",
+        "zillow",
+        "cvs",
+        "equinix",
+        "f5",
+        "wells-fargo",
+        "yahoo",
+        "flex",
+        "iqvia",
+        "johnson-johnson",
+        "nasdaq",
+        "stryker",
+        "transunion",
+        "travelers"
+      ],
+      "scrape_failure_causes": {
+        "apple": "timeout",
+        "nvidia": "429",
+        "adobe": "429",
+        "meta": "error",
+        "walmart": "429",
+        "cisco": "429",
+        "hpe": "429",
+        "ebay": "429",
+        "zoom": "429",
+        "intel": "429",
+        "redhat": "429",
+        "visa": "429",
+        "workday": "429",
+        "zillow": "429",
+        "cvs": "429",
+        "equinix": "timeout",
+        "f5": "429",
+        "wells-fargo": "429",
+        "yahoo": "429",
+        "flex": "429",
+        "iqvia": "429",
+        "johnson-johnson": "429",
+        "nasdaq": "429",
+        "stryker": "429",
+        "transunion": "429",
+        "travelers": "429"
+      }
+    },
+    {
+      "pipeline": "official",
       "run_at": "2026-12-10T00:36:59.534005+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -17055,307 +17666,6 @@
         "wells-fargo": "429",
         "yahoo": "429",
         "flex": "429",
-        "iqvia": "429",
-        "johnson-johnson": "429",
-        "nasdaq": "429",
-        "stryker": "429",
-        "transunion": "429",
-        "travelers": "429"
-      }
-    },
-    {
-      "pipeline": "official",
-      "run_at": "2026-11-30T15:38:32.624920+00:00",
-      "mode": "pipeline",
-      "health": "degraded",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 7,
-      "cache_reused": 156,
-      "peer_reused": 0,
-      "same_content_reused": 2,
-      "non_material_change_reused": 0,
-      "new_or_changed": 14,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 9,
-        "prior_rule_result_recency_gated": 5
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2075,
-      "requests": 2,
-      "input_tokens": 9916,
-      "cached_input_tokens": 0,
-      "output_tokens": 1562,
-      "reasoning_tokens": 977,
-      "estimated_usd": 0.001772,
-      "latency_seconds": 16.399,
-      "latency_measured": true,
-      "effective_rpm": 7.32,
-      "effective_tpm": 41995.24,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 7,
-      "funnel": {
-        "after_dedup": 13220,
-        "after_company": 13220,
-        "after_hard_filter": 10052,
-        "after_prefilter": 2238,
-        "dropped": 10982
-      },
-      "output": {
-        "tier_a": 0,
-        "tier_b": 6,
-        "shown": 6,
-        "new_jobs": 53,
-        "new_jobs_added": 0
-      },
-      "enrichment": {
-        "discovered": 13264,
-        "needed": 317,
-        "source_jds_available": 12947,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 317
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/143919373323510470-software-engineer-iii-site-reliability-engineering",
-              "company": "Google",
-              "title": "Software Engineer III, Site Reliability Engineering"
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/120104295063265990-network-implementation-engineer-network-delivery-implementation",
-              "company": "Google",
-              "title": "Network Implementation Engineer, Network Delivery Implementation"
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/142789281528586950-network-implementation-engineer-network-delivery-implementation",
-              "company": "Google",
-              "title": "Network Implementation Engineer, Network Delivery Implementation"
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
-              "company": "Amazon",
-              "title": "Software Development Engineer, AWS Identity"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 10.289,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 4,
-            "input_tokens": 5104,
-            "cached_input_tokens": 0,
-            "output_tokens": 924,
-            "reasoning_tokens": 600,
-            "estimated_usd": 0.000972
-          },
-          "decisions": [
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/143919373323510470-software-engineer-iii-site-reliability-engineering",
-              "match_score": 69.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production reliability engineering",
-                "Distributed backend services"
-              ],
-              "main_gaps": [
-                "2 years software experience",
-                "Large-scale SRE operations"
-              ]
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/120104295063265990-network-implementation-engineer-network-delivery-implementation",
-              "match_score": 16.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Technical implementation experience"
-              ],
-              "main_gaps": [
-                "Carrier WAN infrastructure",
-                "Field deployment oversight"
-              ]
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/142789281528586950-network-implementation-engineer-network-delivery-implementation",
-              "match_score": 16.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Technical implementation experience"
-              ],
-              "main_gaps": [
-                "Carrier WAN infrastructure",
-                "Field deployment oversight"
-              ]
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
-              "match_score": 77.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend service development",
-                "Distributed systems experience"
-              ],
-              "main_gaps": [
-                "Large-scale service ownership"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/100657851378082502-software-engineer-iii-full-stack",
-              "company": "Google",
-              "title": "Software Engineer III, Full Stack"
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation",
-              "company": "Amazon",
-              "title": "Software Development Engineer II, Frontier AI - Data Tranformation"
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/139846782254228166-forward-deployed-engineer-iii-generative-ai-google-cloud",
-              "company": "Google",
-              "title": "Forward Deployed Engineer III, Generative AI, Google Cloud"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 6.11,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 3,
-            "input_tokens": 4812,
-            "cached_input_tokens": 0,
-            "output_tokens": 638,
-            "reasoning_tokens": 377,
-            "estimated_usd": 0.0008
-          },
-          "decisions": [
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/100657851378082502-software-engineer-iii-full-stack",
-              "match_score": 76.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack API development",
-                "Production testing and deployment"
-              ],
-              "main_gaps": [
-                "2 years full-stack experience"
-              ]
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Data ingestion and validation",
-                "Distributed pipeline experience"
-              ],
-              "main_gaps": [
-                "3 years non-internship development",
-                "2 years system architecture"
-              ]
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/139846782254228166-forward-deployed-engineer-iii-generative-ai-google-cloud",
-              "match_score": 56.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production agentic AI systems",
-                "RAG evaluation and observability"
-              ],
-              "main_gaps": [
-                "5 years Python development",
-                "Customer technical discovery"
-              ]
-            }
-          ]
-        }
-      ],
-      "scrape_failure_sources": [
-        "nvidia",
-        "salesforce",
-        "adobe",
-        "meta",
-        "capitalone",
-        "oracle",
-        "walmart",
-        "cisco",
-        "hpe",
-        "ebay",
-        "zoom",
-        "expedia",
-        "intel",
-        "redhat",
-        "visa",
-        "zillow",
-        "cvs",
-        "f5",
-        "wells-fargo",
-        "iqvia",
-        "johnson-johnson",
-        "nasdaq",
-        "stryker",
-        "transunion",
-        "travelers"
-      ],
-      "scrape_failure_causes": {
-        "nvidia": "429",
-        "salesforce": "429",
-        "adobe": "429",
-        "meta": "error",
-        "capitalone": "429",
-        "oracle": "error",
-        "walmart": "429",
-        "cisco": "429",
-        "hpe": "429",
-        "ebay": "429",
-        "zoom": "429",
-        "expedia": "429",
-        "intel": "429",
-        "redhat": "429",
-        "visa": "429",
-        "zillow": "429",
-        "cvs": "429",
-        "f5": "429",
-        "wells-fargo": "429",
         "iqvia": "429",
         "johnson-johnson": "429",
         "nasdaq": "429",
