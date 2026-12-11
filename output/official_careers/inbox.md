@@ -1,10 +1,10 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-10 16:37 PST
-- Snapshot (UTC): 2026-12-11T00:37:07.689333+00:00
-- Jobs: 29 (Tier A/B only)
+- Updated (PT): 2026-12-11 07:37 PST
+- Snapshot (UTC): 2026-12-11T15:37:44.239872+00:00
+- Jobs: 31 (Tier A/B only)
 - Last 24 hours: 1
-- Last 3 days: 29
+- Last 3 days: 31
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
 
@@ -26,6 +26,8 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 | B | 75 | official | Capital One | Full-stack Engineer 4 | McLean, VA; Cambridge, MA; Richmond, VA; New York, NY | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001762-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 5 | Chicago, IL; McLean, VA; Richmond, VA | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-Stack-Engineer-5_R1004161-2) |
 | B | 75 | official | Capital One | Full-stack Engineer 5 (Go, TypeScript and Angular) | Chicago, IL | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-stack-Engineer-5--Go--TypeScript-and-Angular-_R1001271-1) |
+| B | 75 | official | Capital One | Full Stack Engineer 4 | New York, NY | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1001433-1) |
+| B | 75 | official | Capital One | Full Stack Engineer 4 | New York, NY | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1001431-1) |
 | B | 74 | official | Oracle | Application Software Engineer 1 | United States | 2026-12-10 | 1to3d | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351465) |
 | B | 80 | official | Apple | Software QA Engineer- Siri | Cupertino, United States of America | 2026-12-09 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200698858/software-qa-engineer-siri) |
 | B | 84 | official | Microsoft | Site Reliability Engineer | United States, Washington, Redmond | 2026-12-09 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
