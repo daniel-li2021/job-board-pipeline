@@ -1,17 +1,17 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-10 17:21 PST
-- Snapshot (UTC): 2026-12-11T01:21:59.075463+00:00
-- Jobs: 82 (Tier A/B only)
+- Updated (PT): 2026-12-10 22:46 PST
+- Snapshot (UTC): 2026-12-11T06:46:36.734643+00:00
+- Jobs: 81 (Tier A/B only)
 - Last 24 hours: 44
-- Last 3 days: 82
+- Last 3 days: 81
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Recency | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| A | 96 | indeed | Cisco | Software Engineer Full Stack / Backend I (Full Time) - United States | San Jose, California, United States of America | 2026-12-10 | 1to3d | - | unreviewed | official_identity_unmatched | [open](https://careers.cisco.com/global/en/job/2023935) |
+| A | 96 | indeed | Cisco | Software Engineer Full Stack / Backend I (Full Time) - United States | San Jose, California, United States of America; Alpharetta, Georgia, United States of America; Atlanta, Georgia, United States of America; Austin, Texas, United States of America; Boston, Massachusetts, United States of America; Boulder, Colorado, United States of America; Dallas, Texas, United States of America; Fulton, Maryland, United States of America; Hillsboro, Oregon, United States of America; Knoxville, Tennessee, United States of America; Maynard, Massachusetts, United States of America; Milpitas, California, United States of America; Richardson, Texas, United States of America; Research Triangle Park, North Carolina, United States of America | 2026-12-10 | 1to3d | - | unreviewed | official_identity_unmatched | [open](https://careers.cisco.com/global/en/job/2023935) |
 | A | 95 | indeed | Internet Brands | Associate AI Software Engineer | El Segundo, CA, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=569a2e404b6f3f73) |
 | A | 96 | indeed | NA | Applied AI Engineer | Palo Alto, CA, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7ae54c812a0866bc) |
 | A | 96 | indeed |  | Applied AI Engineer I | Detroit, MI, US | 2026-12-08 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1d63b2b49e420729) |
@@ -52,7 +52,6 @@ The 7-day dump is `latest.md`.
 | A | 87 | indeed | Edmentum | Software Engineer I | Bloomington, MN, US | 2026-11-13 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6a2c9bf991ad8229) |
 | A | 86 | indeed | Formlabs | Software Engineer, Form Now | Billerica, MA, US | 2026-12-01 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ad35ad80e5156382) |
 | A | 85 | indeed | ThirdEye Data Inc. | Junior AI Engineer (Part-Time) | Remote, US | 2026-12-09 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=9bdafd5070e2b17b) |
-| A | 88 | linkedin | Perpay Inc. | Software Engineer, New Grad | Philadelphia, PA | 2026-12-07 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-new-grad-at-perpay-inc-4355383969) |
 | B | 86 | indeed | The Home Depot | Machine Learning 2 (Remote) | Baton Rouge, LA, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=9d838839609c9a58) |
 | B | 86 | indeed | ivo | Forward Deployed Engineer | San Francisco, CA, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6f9ee9893292b306) |
 | B | 87 | indeed |  | Developer | Herndon, VA, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a753faf9e0ff0eba) |
@@ -63,13 +62,13 @@ The 7-day dump is `latest.md`.
 | B | 84 | indeed | Cadence Solutions | Software Engineer (All Levels) | Remote, US | 2026-11-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4ecc4b82a6555f6a) |
 | B | 84 | indeed | Upstart | Applied Scientist | Remote, US | 2026-12-09 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7ba97a5d1954c948) |
 | B | 83 | indeed | CarParts.com | AI Engineer | Long Beach, CA, US | 2026-12-09 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=113ea16cccfec208) |
+| B | 84 | linkedin | Cox Automotive Inc. | Software Engineer II | Atlanta, GA | 2026-12-08 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-at-cox-automotive-inc-4499481464) |
 | B | 83 | indeed | Citi | Junior Application Developer | Tampa, FL, US | 2026-12-09 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c07ba60318824dda) |
 | B | 82 | indeed | Murphy USA | AI Cloud Engineer | El Dorado, AR, US | 2026-12-09 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ff64f7b4535093a5) |
 | B | 84 | indeed | Bowdoin College | Applications Programmer II | Brunswick, ME, US | 2026-12-07 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=79d41e8d756a8ebb) |
 | B | 84 | indeed | Ortus Solutions | Software Developer | Remote, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a684cfe8682be769) |
 | B | 84 | indeed | State of South Carolina | AI/ML Engineer | SC, US | 2026-12-08 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=52fbd06d93a4917b) |
 | B | 82 | indeed | Bulloch County Schools | Data Engineer | Statesboro, GA, US | 2026-12-09 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2446136b1dba8c91) |
-| B | 80 | linkedin | Cox Automotive Inc. | Software Engineer II | Atlanta, GA | 2026-12-08 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-at-cox-automotive-inc-4499481464) |
 | B | 84 | indeed | Intermountain Health | AI/ML Engineer 1 | Salt Lake City, UT, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=12a0020b3f4c721c) |
 | B | 83 | indeed |  | Forward Deployed Software Engineer (Early Career) | San Francisco, CA, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=327ce45afe988a8f) |
 | B | 83 | indeed | Open Core Ventures | Full Stack Software Engineer - Open Core Ventures | San Francisco, CA, US | 2026-11-17 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=0746af4b01e3b5bd) |
