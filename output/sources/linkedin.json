@@ -1,49 +1,49 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4379,
+  "count": 4386,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-08T23:13:45.182161+00:00",
+    "scraped_at": "2026-12-12T07:20:19.620841+00:00",
     "collector": {
-      "commit": "1375448e9acb301217d987c3104b2cb0a4a861be",
+      "commit": "13012da40e97e41a05bf33fa97b090b35aa70032",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 31.16,
+    "elapsed_seconds": 64.205,
     "query_stats": [
       {
-        "query": "software engineer",
+        "query": "backend engineer",
         "group": "primary",
-        "page_budget": 5,
+        "page_budget": 2,
         "pages_fetched": 1,
-        "stop_reason": "blocked_http_429",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 10,
-        "unique_jobs": 0,
-        "unique_contribution": 0,
-        "first_pass_survivors": 10,
+        "unique_jobs": 10,
+        "unique_contribution": 9,
+        "first_pass_survivors": 9,
         "original_postings_resolved": 0,
         "jds_resolved": 4,
-        "elapsed_seconds": 11.784,
-        "new_to_ledger": 6,
-        "rediscovered": 4,
+        "elapsed_seconds": 0.641,
+        "new_to_ledger": 8,
+        "rediscovered": 2,
         "page_yields": [
           {
             "page": 0,
             "raw": 10,
-            "new_to_ledger": 6,
-            "known": 4
+            "new_to_ledger": 8,
+            "known": 2
           }
         ]
       },
       {
-        "query": "ai engineer",
+        "query": "software engineer",
         "group": "primary",
-        "page_budget": 3,
+        "page_budget": 5,
         "pages_fetched": 0,
-        "stop_reason": "source_unavailable",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
@@ -53,11 +53,11 @@
         "elapsed_seconds": 0.0
       },
       {
-        "query": "backend engineer",
+        "query": "ai engineer",
         "group": "primary",
-        "page_budget": 2,
+        "page_budget": 3,
         "pages_fetched": 0,
-        "stop_reason": "source_unavailable",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
@@ -69,57 +69,29 @@
     ],
     "search_collection": {
       "cooldown_active": false,
-      "probe": false,
-      "query_cursor": 102,
-      "requests": 2,
-      "responses": 2,
+      "probe": true,
+      "query_cursor": 104,
+      "requests": 1,
+      "responses": 1,
       "pages_fetched": 1,
-      "http_status": 429,
-      "rate_limited": true,
-      "budget_exhausted": false,
-      "rate_limit_event": {
-        "at": "2026-12-08T23:15:19.899479+00:00",
-        "endpoint": "search",
-        "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
-        "query": "software engineer",
-        "page": 1,
-        "retry_after": "",
-        "retry_after_until": "2026-12-08T23:15:19.899479+00:00",
-        "request_ordinal": 2,
-        "endpoint_ordinal": 2,
-        "round_counts": {
-          "search": 2,
-          "detail": 0
-        },
-        "rolling_counts": {
-          "60": {
-            "search": 1,
-            "detail": 0
-          },
-          "3600": {
-            "search": 2,
-            "detail": 0
-          },
-          "86400": {
-            "search": 5,
-            "detail": 2
-          }
-        }
-      },
+      "http_status": 0,
+      "rate_limited": false,
+      "budget_exhausted": true,
+      "rate_limit_event": {},
       "transport_stop_reason": "",
-      "new_to_ledger": 6,
-      "rediscovered": 4,
-      "coverage_limited": false
+      "new_to_ledger": 8,
+      "rediscovered": 2,
+      "coverage_limited": true
     },
     "detail_enrichment": {
-      "eligible": 6,
+      "eligible": 0,
       "cache_reused": 0,
       "requests": 0,
       "responses": 0,
       "successful_responses": 0,
       "attempted_ids": [],
       "http_status_counts": {},
-      "request_limit": 1,
+      "request_limit": 12,
       "budget_deferred": 0,
       "budget_exhausted": false,
       "retry_deferred": 0,
@@ -132,21 +104,32 @@
       "failed": 0,
       "detail_jds_fetched": 0,
       "intentional_skips": 0,
-      "blocked": "rate_limited_no_further_requests",
+      "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 6,
-      "failure_reasons": {
-        "linkedin_rate_limited": 5
-      },
+      "remaining_no_jd": 0,
+      "failure_reasons": {},
       "protected_requests": 0,
       "protected_jds_resolved": 0,
       "protected_deferred": 0,
       "queue": [
         {
-          "job_id": "4499440966",
-          "first_seen": "2026-12-08T23:13:45.182161+00:00",
+          "job_id": "4500545177",
+          "first_seen": "2026-12-12T07:20:19.620841+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": true,
+          "method": "remote_exact_peer",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4492539615",
+          "first_seen": "2026-12-12T07:20:19.620841+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
@@ -154,109 +137,61 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": null,
+          "deferred_reason": "linkedin_detail_triage_unavailable",
           "past_fresh": false
         },
         {
-          "job_id": "4499481464",
-          "first_seen": "2026-12-08T23:13:45.182161+00:00",
+          "job_id": "4492778155",
+          "first_seen": "2026-12-12T07:20:19.620841+00:00",
           "priority": "normal",
           "needs_jd": null,
           "deferred_at": null,
           "attempted_at": null,
           "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
+          "resolved": true,
+          "method": "remote_exact_peer",
           "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4496824358",
-          "first_seen": "2026-12-08T23:13:45.182161+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4500029839",
-          "first_seen": "2026-12-08T23:13:45.182161+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4499876090",
-          "first_seen": "2026-12-08T23:13:45.182161+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4498647333",
-          "first_seen": "2026-12-07T23:49:15.890977+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": null,
-          "attempted_at": "2026-12-08T00:35:03.904275+00:00",
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": false
         }
       ],
       "admission": {
         "candidates": 7,
-        "rules_skipped": 1,
+        "rules_skipped": 4,
         "rule_reasons": {
-          "prefilter:senior": 1
+          "prefilter:senior": 4
         },
         "cache_reused": 0,
-        "non_linkedin_resolved": 0,
-        "worth_detail": 1
+        "non_linkedin_resolved": 2,
+        "triage_evaluated": 1,
+        "triage_deferred": 1,
+        "worth_detail": 0
       },
       "cooldown_active": false,
-      "probe": true,
-      "round_request_limit": 1,
+      "probe": false,
+      "round_request_limit": 12,
       "round_requests": 0,
-      "status": "probe"
+      "status": "active"
     },
     "official_enrichment": {
-      "cache": 4,
+      "exact_indeed_peer": 1,
+      "remote_exact_peer": 2,
+      "cache": 1,
       "dedicated_matches": 1,
       "search_provider_failures": 1,
-      "no_match": 6,
-      "search_requests": 11,
+      "no_match": 1,
+      "search_requests": 2,
       "search_provider": "bing",
-      "official_page_requests": 6,
-      "remaining_no_jd": 6
+      "official_page_requests": 0,
+      "remaining_no_jd": 5
     },
     "partial": true,
-    "blocked_reason": "blocked with HTTP 429",
-    "collected_count": 10,
-    "carried_count": 4369,
+    "blocked_reason": "search page budget exhausted",
+    "collected_count": 9,
+    "carried_count": 4377,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-11T06:45:50.067427+00:00"
+    "jd_recovery_at": "2026-12-12T09:17:38.107315+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4727,7 +4662,14 @@
     "linkedin|id|4483264324": "2026-12-08T23:13:45.182161+00:00",
     "linkedin|id|4496824358": "2026-12-08T23:13:45.182161+00:00",
     "linkedin|id|4500029839": "2026-12-08T23:13:45.182161+00:00",
-    "linkedin|id|4499876090": "2026-12-08T23:13:45.182161+00:00"
+    "linkedin|id|4499876090": "2026-12-08T23:13:45.182161+00:00",
+    "linkedin|id|4501579693": "2026-12-12T07:20:19.620841+00:00",
+    "linkedin|id|4492732575": "2026-12-12T07:20:19.620841+00:00",
+    "linkedin|id|4500545177": "2026-12-12T07:20:19.620841+00:00",
+    "linkedin|id|4492530864": "2026-12-12T07:20:19.620841+00:00",
+    "linkedin|id|4492539615": "2026-12-12T07:20:19.620841+00:00",
+    "linkedin|id|4501398043": "2026-12-12T07:20:19.620841+00:00",
+    "linkedin|id|4492778155": "2026-12-12T07:20:19.620841+00:00"
   },
   "jobs": [
     {
@@ -6314,6 +6256,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4492530864",
+      "source": "linkedin",
+      "company": "Adyen",
+      "title": "Senior Software Engineer (Java) - Banking Network",
+      "location": "Chicago, IL",
+      "posted_date": "2026-12-11",
+      "aggregator_posted_date": "2026-12-11",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-java-banking-network-at-adyen-4492530864",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-12T07:20:19.620841+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4468772768",
       "source": "linkedin",
       "company": "Adyen",
@@ -6341,6 +6309,51 @@
       "enrichment_status": "resolved",
       "source_verified_at": "2026-09-22T18:01:45.946101+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4492539615",
+      "source": "linkedin",
+      "company": "Adyen",
+      "title": "Software Engineer II (Java) - Issuing",
+      "location": "Chicago, IL",
+      "posted_date": "2026-12-11",
+      "aggregator_posted_date": "2026-12-11",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-java-issuing-at-adyen-4492539615",
+      "official_url": "",
+      "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, Issuing Team The Adyen Issuing product is an API-driven product for generating physical and virtual payment cards for business use cases. This enables our customers to benefit from the features of Mastercard and Visa cards such as interchange kickbacks, chargebacks, intelligent transaction declines, etc. B2B card transactions can be a safer and much cheaper alternative to bank or wire transfers. The Chicago Issuing team is currently building a best-in-class dispute case management api. This is particularly interesting to our online travel agency customers who are exposed to risks of airlines and hotels going bankrupt between booking time and services rendered. By using Adyen issued cards, the travel agency can reverse a transaction by raising a dispute via the API. Additionally, as Adyen explores more credit-driven products, the case management API will serve as the main gateway for initiating automated fraud procedures related to charge cards and other financial products. We are building a deceptively simple api that is scheme agnostic, and that hides the huge complexity of getting money back into our customers account. The issuing product has entered a phase of hyper-growth, and many new backend systems are currently being built to accommodate the 100x growth expected over the near term. What You’ll Do Work on complex technical projects from requirements analysis through design, implementation, testing and launch into production. Bring your own point of view on best engineering practices. Be hands-on and contribute to the implementation. Identify and improve parts of the platform to make it more robust and scalable. Your code will be used at scale and you are expected to think in that mindset when building features. We launch fast and iterate often. Concretely, this means that within your first few weeks, you will bring live functionalities that impact many merchants and shoppers. Build APIs and tooling according to quality principles such as performance and code quality. Collaborate across teams and time zones to get projects over the finish line. Who You Are You enjoy seeing the big picture and understanding how your code impacts the business You have experience with Java, Web Services, REST APIs, SQL/PostgreSql, and experience with Kafka and Elasticsearch is a plus You have a good understanding of Software Engineering practices and interest in product knowledge You are familiar with complex large scale distributed systems You value involving other people to hear different perspectives Added bonus- if you have worked in customer developer experience (e.g. tooling, observability) or payment related teams in the past Minimum Qualifications 5+ years of experience in the software development industry Full professional proficiency in English This role is based out of our Chicago office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles. Total Rewards & Compensation The annual base salary range for this role is $154,000 - $200,000. Compensation is based on factors including qualifications, experience, and location. Total compensation package includes equity (RSUs), 401(k), health, dental, vision, and more. In-office expectations This role is based in our Chicago office. We're an office-first company and expect employees to work in-office at least 3 days a week on average. This approach helps strike a balance between bringing people together for in-person collaboration and learning from each other, while also supporting flexibility. Diversity, Equity, and Inclusion at Adyen We actively seek different perspectives to sharpen our ideas. Our unique culture is a product of our diverse backgrounds and experiences. No matter who you are or where you’re from, you’re welcome to be your true self at Adyen. If you need accommodations or support during the recruitment process to perform at your best, you’ll have the opportunity to let our team know in your application. We encourage people from all backgrounds and abilities to apply. What’s next? Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. If you have specific time constraints, please communicate them with your recruiter, and we’ll do our best to accommodate them where possible. EEO statement Adyen is an equal opportunity employer. We do not discriminate based on race, color, ethnicity, ancestry, national origin, religion, sex, gender, gender identity, gender expression, sexual orientation, age, disability, veteran status, genetic information, marital status or any legally protected status. All your information will be kept confidential according to EEO guidelines. Work Eligibility You must be work authorized in the United States without the need for new visa sponsorship. The company can support visa transfers but will not sponsor individuals for H-1B CAP applications.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-12T07:20:19.620841+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "ec0c54f880fb8f9885d0",
+          "attempted_at": "2026-12-12T07:20:19.620841+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-12T09:17:38.107315+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Relevant Java backend role; Engineer II requirements could clarify early-career fit."
+      },
+      "linkedin_detail_triage_hash": "8693ac1d9158e4130d76",
+      "enrichment_status": "resolved",
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true,
+      "linkedin_detail_attempted_at": "2026-12-12T09:38:05.244187+00:00",
+      "linkedin_detail_fetched_at": "2026-12-12T09:38:05.244187+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http"
     },
     {
       "job_id": "4470378803",
@@ -6553,7 +6566,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4485119067",
@@ -7831,6 +7844,40 @@
       "direct_original_fetched_at": "2026-11-11T06:39:54.929424+00:00",
       "source_verified_at": "2026-11-11T06:39:54.929424+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4500545177",
+      "source": "linkedin",
+      "company": "Affirm",
+      "title": "Software Engineer II, Backend",
+      "location": "Salt Lake City, UT",
+      "posted_date": "2026-12-12",
+      "aggregator_posted_date": "2026-12-12",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-affirm-4500545177",
+      "official_url": "",
+      "description": "What you’ll do\nWith the support of your team’s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.\nYou will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.\nYou will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” & on-call efforts.\nYou will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.\nWhat we look for\nYou have a total of 1.5+ years of experience as a software engineer.\nYou have experience designing, developing and launching backend systems and are proficient in one of Python or Kotlin.\nYou are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.\nYou have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.\nYou are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.\nYour experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.\nYou have strong verbal and written communication skills that support effective collaboration with our global engineering team.\nThis position requires either equivalent practical experience or a Bachelor’s degree in a related field.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-12T07:20:19.620841+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8196112003",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-12T07:20:19.620841+00:00",
+      "jd_recovery_at": "2026-12-12T07:20:19.620841+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-12T07:20:19.620841+00:00",
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4474986948",
@@ -12682,7 +12729,7 @@
       "enrichment_status": "unresolved",
       "enrichment_failure_reason": "linkedin_http_429",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
@@ -13631,7 +13678,7 @@
       "official_search_status": "no_match",
       "enrichment_status": "resolved",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
@@ -43372,7 +43419,7 @@
       "official_search_status": "no_match",
       "enrichment_status": "resolved",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
@@ -67641,7 +67688,7 @@
       "official_search_status": "no_match",
       "enrichment_status": "resolved",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
@@ -69479,6 +69526,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4501398043",
+      "source": "linkedin",
+      "company": "Ivo",
+      "title": "Senior Software Engineer, Backend",
+      "location": "San Francisco, CA",
+      "posted_date": "2026-12-11",
+      "aggregator_posted_date": "2026-12-11",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-at-ivo-4501398043",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-12T07:20:19.620841+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4401128372",
       "source": "linkedin",
       "company": "Ivo",
@@ -69590,7 +69663,7 @@
       "title": "Staff Software Engineer, Backend",
       "location": "San Francisco, CA",
       "posted_date": "2026-11-03",
-      "aggregator_posted_date": "2026-11-16",
+      "aggregator_posted_date": "2026-12-11",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/staff-software-engineer-backend-at-ivo-4485370314",
@@ -69606,8 +69679,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4369769068",
@@ -70149,7 +70222,7 @@
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
       "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793180",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4489410685",
@@ -70217,7 +70290,7 @@
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
       "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784713",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4476117968",
@@ -94067,7 +94140,7 @@
       "direct_original_fetched_at": "2026-12-02T01:21:42.713007+00:00",
       "application_url": "https://paypal.eightfold.ai/careers/job/274922260545",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4491113135",
@@ -94153,6 +94226,36 @@
       "direct_original_fetched": true,
       "source_verified_at": "2026-11-04T05:00:14.683323+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4501579693",
+      "source": "linkedin",
+      "company": "Pearl Health",
+      "title": "Senior Software Engineer",
+      "location": "New York, NY",
+      "posted_date": "2026-12-12",
+      "aggregator_posted_date": "2026-12-12",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-pearl-health-4501579693",
+      "official_url": "",
+      "description": "**The Opportunity** Pearl is hiring Senior Software Engineers to build and operate the complex, data\\-heavy services that power our value\\-based care platform. You'll build the data\\-driven systems that connect Pearl with our partners and power our internal teams. You'll also use AI tools and agent workflows to help your team move faster. Your expertise will ensure our systems are scalable, reliable, and directly support our mission of transforming primary care delivery for patients who need it most. **Who We Are** Pearl Health is dedicated to empowering primary care providers, health systems, and physician\\-led networks to succeed in the shift to value\\-based care. Our platform delivers the technology, financial tools, and expert services that enable practices to provide more proactive, effective care to their Medicare patients, ultimately lowering costs and improving health outcomes. Founded in 2020, we are a team of healthcare and technology innovators backed by premier investors like Andreessen Horowitz, Viking Global Investors, and AlleyCorp. We partner with thousands of providers across 44 states to build a more sustainable future for American healthcare. **What You'll Do** You'll own the design, resilience, and operation of services at the heart of Pearl's data platform. You'll partner closely with Product, Data Operations, and fellow engineers to turn ambiguous problems into reliable software. * Design, build, and operate production backend services, including the data storage, retrieval, and transformation that sit behind them, in a distributed AWS environment. * Author clear technical designs that account for failure modes, trade\\-offs, and long\\-term scalability. * Build integrations and data flows that move data reliably between partner systems and Pearl's platform, using batch and event\\-driven patterns. * Take end\\-to\\-end ownership of large, mission\\-critical initiatives and drive them to completion at Pearl's quality bar. * Use and evaluate AI\\-assisted tools across planning, coding, review, testing, and troubleshooting to raise the team's velocity and developer experience. * Mentor other engineers and work across teams as business needs evolve. **What You'll Bring** We're looking for an experienced engineer who has built and run complex services and who is excited about working with AI in their daily workflow. Clinical healthcare experience is welcome but not required. **Must\\-haves** * 8\\+ years of software engineering experience, with a focus on backend services. * Hands\\-on experience designing, building, deploying, debugging, and operating production backend services, and a clear understanding of what keeps them reliable after launch. * Strong understanding of how data is stored, retrieved, and transformed, with experience building data pipelines or data\\-intensive services. * Hands\\-on experience with AWS cloud infrastructure and distributed, event\\-driven systems. * A track record of leading technical projects from ambiguous requirements to production, including writing design docs and mentoring peers. * Enthusiasm for integrating AI tools into your engineering workflow, and curiosity about the evolving AI ecosystem. **Nice\\-to\\-haves** * Experience with third\\-party integrations and agentic API endpoints (webhooks, rate limiting, idempotency, retries, dead\\-letter queues). * Familiarity with clinical interoperability and healthcare data standards (e.g., FHIR, HL7, CMS CCLF, BCDA). * Experience building secure systems in regulated environments (PHI/PII handling, OAuth2/mTLS, HIPAA, SOC 2, HITRUST). * Experience with distributed tracing, alerting hygiene, and automated contract testing. **Our Values** Collaborate to Innovate: We believe the best solutions arise from intelligent teamwork. We trust the expertise of our teammates and pursue opportunities to learn and grow from each other. By embracing diverse perspectives and encouraging authenticity, we create and evangelize groundbreaking health solutions. Trust Through Transparency: We prioritize transparency in all our interactions, ensuring that employees, patients, clinicians and partners have access to the information they need to make informed decisions. Integrity is at the core of how we operate, from building products to fostering relationships, and is crucial to our ability to communicate openly and gain trust. Serious Impact, Big Heart: We go above and beyond with our efforts to empower proactive, patient\\-centered care — and we celebrate every step forward. Humor and positivity fuel our creativity, strengthen relationships, and remind us to acknowledge the journey as much as the destination. *We are an Equal Opportunity Employer on a mission to improve lives. Our strength comes from the diverse backgrounds, experiences, and perspectives of our team. We welcome all candidates and are committed to a fair, inclusive hiring process free from discrimination.* **What We Offer** The expected offer for this role includes the following components: * Base Salary Range: $165,000 \\- $200,000 per year. * Additional Compensation: This role is eligible for a discretionary performance bonus and equity options. * Benefits: We offer a competitive benefits package. More on our careers page. *Final compensation for this role will be determined by a variety of factors, including a candidate's relevant skills, experience, labor market conditions, and location.* **Agency Submissions** We are not currently working with contingency search firms. If a resume is submitted to any Pearl Health employee by a third party without a valid written and signed search agreement, it will become the property of Pearl Health and no fee will be paid, irrespective of whether the candidate is hired. **The Interview Process** While steps may vary by role, you can typically expect: * Recruiter Screen: An intro call to discuss your background and motivations. * Take\\-Home Assignment: A project\\-based exercise where you walk through how you use AI and demonstrate technical design, product sense, and business sense. * Hiring Manager Interview: A one\\-hour system design conversation with your potential manager. * Panel Interviews: A live code review session where you also discuss a project with a staff engineer and meet our head of Engineering * Executive Interview: Final conversation(s) with 1\\-2 of our leaders.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-12T07:20:19.620841+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "jd_recovery_at": "2026-12-12T07:20:19.620841+00:00",
+      "enrichment_method": "exact_indeed_peer",
+      "enrichment_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4474647722",
@@ -103013,6 +103116,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4492732575",
+      "source": "linkedin",
+      "company": "Rippling",
+      "title": "Senior Software Engineer, Backend - Infrastructure",
+      "location": "Seattle, WA",
+      "posted_date": "2026-12-11",
+      "aggregator_posted_date": "2026-12-11",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-infrastructure-at-rippling-4492732575",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-12T07:20:19.620841+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4466488195",
       "source": "linkedin",
       "company": "Rippling",
@@ -104790,7 +104919,7 @@
       "title": "Senior Software Engineer, Web3 Backend",
       "location": "New York, NY",
       "posted_date": "2026-10-07",
-      "aggregator_posted_date": "2026-10-29",
+      "aggregator_posted_date": "2026-12-11",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-web3-backend-at-robinhood-4474441521",
@@ -104813,9 +104942,8 @@
       "official_jd_fetched_at": "2026-10-30T05:09:06.244547+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-10-07T19:00:16.149681+00:00",
-      "application_url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
-      "source_verified_at": "2026-10-30T05:09:06.244547+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4443622465",
@@ -104953,7 +105081,7 @@
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
       "application_url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4463470511",
@@ -125974,6 +126102,40 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4492778155",
+      "source": "linkedin",
+      "company": "Uber",
+      "title": "Software Engineer II - Backend",
+      "location": "Sunnyvale, CA",
+      "posted_date": "2026-12-11",
+      "aggregator_posted_date": "2026-12-11",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-uber-4492778155",
+      "official_url": "",
+      "description": "Overview\nThe Fulfillment Platform supports business verticals at Uber to develop their trip fulfillment flow and seamlessly integrate pricing, matching, dynamics and other marketplace capabilities into their product.\nWe support Uber Rider businesses (pool, airports, hourly rentals, intercity trips, reservations, package delivery, uber health) and Uber Delivery businesses (groceries, uber eats, delivery API).\nWe model the shopping, ordering, matching & dispatching and tracking phases of any business and operate the  life cycles of orders, trips, drivers, eaters and other user sessions when they interact with Uber. These interactions are real-time and high scale when millions of concurrent riders, drivers and eaters are using Uber.\nThis team is part of the Marketplace Org which is the real-time decision-making and systems behind Uber (ex: matching riders/drivers, pricing, fulfillment).",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-12T07:20:19.620841+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "backend engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "application_url": "https://jobs.uber.com/en/jobs/304922",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-12T07:20:19.620841+00:00",
+      "jd_recovery_at": "2026-12-12T07:20:19.620841+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-12T07:20:19.620841+00:00",
+      "source_verified_at": "2026-12-12T07:20:19.620841+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4470233210",
       "source": "linkedin",
       "company": "Uber",
@@ -128396,7 +128558,7 @@
       "official_search_status": "no_match",
       "enrichment_status": "resolved",
       "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
