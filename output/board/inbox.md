@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-11 17:21 PST
-- Snapshot (UTC): 2026-12-12T01:21:46.775794+00:00
+- Updated (PT): 2026-12-12 01:54 PST
+- Snapshot (UTC): 2026-12-12T09:54:21.943302+00:00
 - Jobs: 70 (Tier A/B only)
 - Last 24 hours: 49
 - Last 3 days: 70
@@ -60,7 +60,7 @@ The 7-day dump is `latest.md`.
 | B | 82 | indeed | GuruSchools | Junior Google Kubernetes Engine (GKE) Engineer | New Johnsonville, TN, US | 2026-12-11 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=582c7fe27f644c09) |
 | B | 82 | indeed | Rocket | Software Developer I | Seattle, WA, US | 2026-12-09 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=99b119cf61e27b03) |
 | B | 78 | indeed | Enlight Global Consulting | Computer Programmer | New York, NY, US | 2026-12-11 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f16891dca679d5dc) |
-| B | 75 | indeed | Binary Computer Int'l Corp | Backend Developer (PHP/Laravel) | Remote, US | 2026-12-11 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=729cc7002777c26b) |
+| B | 78 | indeed | Binary Computer Int'l Corp | Backend Developer (PHP/Laravel) | Remote, US | 2026-12-11 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=729cc7002777c26b) |
 | B | 77 | indeed | NiCE | AI Software Engineer | Sandy, UT, US | 2026-12-11 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f5ad17083301170f) |
 | B | 77 | indeed | Relativity | Advanced AI Engineer | Washington, DC, US | 2026-12-10 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=cb3ac435f419b443) |
 | B | 75 | indeed | Alarm.com | Software Engineer | Tysons Corner, VA, US | 2026-12-11 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d0d50c9ad97521fb) |
