@@ -1,7 +1,7 @@
-# Big Tech official careers — 7-day view — 2026-12-13_0038
+# Big Tech official careers — 7-day view — 2026-12-13_1537
 
-- Updated (PT): 2026-12-12 16:40 PST
-- Snapshot (UTC): 2026-12-13T00:40:26.083208+00:00
+- Updated (PT): 2026-12-13 07:39 PST
+- Snapshot (UTC): 2026-12-13T15:39:09.865300+00:00
 - Last 24 hours: 0
 - Last 3 days: 12
 
@@ -9,12 +9,12 @@ Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scori
 
 ## Run stats
 
-- Scraped companies: {'TransUnion': 2, 'Workday': 8, 'Johnson & Johnson': 1, 'IQVIA': 1, 'Travelers': 1, 'Stryker': 3, 'Intel': 2, 'Visa': 2, 'F5': 1, 'eBay': 5, 'CVS Health': 4, 'HPE': 7, 'Walmart Global Tech': 16, 'Google': 239, 'Amazon': 804, 'Apple': 263, 'Microsoft': 204, 'Salesforce': 280, 'TikTok': 682, 'Uber': 236, 'DoorDash': 400, 'Snap': 95, 'Pinterest': 100, 'Snowflake': 298, 'ServiceNow': 1, 'Bloomberg': 64, 'JPMorgan Chase': 619, 'Capital One': 255, 'Oracle': 538, 'Cloudflare': 549, 'Stripe': 392, 'Coinbase': 211, 'Robinhood': 177, 'Figma': 98, 'GitLab': 118, 'Discord': 27, 'Asana': 78, 'Brex': 279, 'Samsara': 268, 'Lyft': 77, 'Ramp': 171, 'Notion': 90, 'Linear': 23, 'Cohere': 90, 'SAP': 52, 'Disney': 116, 'Qualcomm': 116, 'AMD': 453, 'Pure Storage': 270, 'Databricks': 425, 'Roblox': 237, 'Airbnb': 92, 'Anthropic': 718, 'AppLovin': 24, 'ByteDance': 446, 'Chime': 74, 'Dell': 100, 'Dropbox': 75, 'Expedia Group': 44, 'HubSpot': 12, 'Instacart': 96, 'MathWorks': 41, 'MongoDB': 286, 'Morgan Stanley': 121, 'NetApp': 99, 'Netflix': 53, 'OpenAI': 702, 'Palantir': 246, 'PayPal': 94, 'Reddit': 156, 'Roku': 73, 'Block / Square': 171, 'Two Sigma': 46, 'Verkada': 276, 'WeRide': 2, 'Zscaler': 203, 'Chewy': 1, 'Duolingo': 53, 'IXL Learning': 98, 'Ansys': 24, 'PointClickCare': 72, 'Verizon': 12, 'Yext': 18}
-- Funnel: after dedup 13906 -> after company filter 13906 -> after hard filter 11074 -> after role+seniority prefilter 2408 | dropped 11498
-- LLM usage: scored 18 / API requests 2 / cache reused 331 (cross-pipeline 0) / rule fallback 2059
-- LLM cache causes: new 3 / material JD 1 / matching context 0 / prior rule now eligible 17 / non-material reused 0 / same-content reused 2 / rescored <24h 0
-- LLM cost: model gpt-6-luna / API requests 2 / jobs scored 18 / tokens input 30349 (cached 1851) / output 3566 (reasoning 1791) / estimated cost $0.0047
-- New jobs discovered this run: 30
+- Scraped companies: {'TransUnion': 2, 'Workday': 8, 'Johnson & Johnson': 1, 'IQVIA': 1, 'Travelers': 1, 'Stryker': 3, 'Intel': 2, 'Visa': 2, 'F5': 1, 'eBay': 5, 'CVS Health': 4, 'HPE': 7, 'Google': 239, 'Amazon': 803, 'Apple': 263, 'Microsoft': 204, 'Salesforce': 280, 'TikTok': 683, 'Uber': 237, 'DoorDash': 399, 'Snap': 95, 'Pinterest': 100, 'Snowflake': 298, 'ServiceNow': 1, 'Bloomberg': 64, 'JPMorgan Chase': 618, 'Capital One': 255, 'Oracle': 537, 'Cloudflare': 551, 'Stripe': 392, 'Coinbase': 211, 'Robinhood': 177, 'Figma': 98, 'GitLab': 118, 'Discord': 27, 'Asana': 78, 'Brex': 282, 'Samsara': 269, 'Lyft': 77, 'Ramp': 171, 'Notion': 90, 'Linear': 23, 'Cohere': 90, 'SAP': 52, 'Disney': 116, 'Qualcomm': 115, 'AMD': 453, 'Pure Storage': 270, 'Databricks': 425, 'Roblox': 237, 'Airbnb': 92, 'Anthropic': 718, 'AppLovin': 24, 'ByteDance': 446, 'Chime': 74, 'Dell': 101, 'Dropbox': 75, 'Expedia Group': 44, 'HubSpot': 12, 'Instacart': 96, 'MathWorks': 41, 'MongoDB': 286, 'Morgan Stanley': 121, 'NetApp': 98, 'Netflix': 53, 'OpenAI': 702, 'Palantir': 246, 'PayPal': 93, 'Reddit': 156, 'Roku': 73, 'Block / Square': 171, 'Two Sigma': 46, 'Verkada': 276, 'WeRide': 2, 'Zscaler': 203, 'Chewy': 1, 'Duolingo': 53, 'IXL Learning': 98, 'Yahoo': 34, 'Ansys': 24, 'PointClickCare': 72, 'Verizon': 12, 'Yext': 18}
+- Funnel: after dedup 13926 -> after company filter 13926 -> after hard filter 11092 -> after role+seniority prefilter 2390 | dropped 11536
+- LLM usage: scored 3 / API requests 3 / cache reused 343 (cross-pipeline 0) / rule fallback 2044
+- LLM cache causes: new 1 / material JD 0 / matching context 0 / prior rule now eligible 2 / non-material reused 0 / same-content reused 4 / rescored <24h 1
+- LLM cost: model gpt-6-luna / API requests 3 / jobs scored 3 / tokens input 10028 (cached 0) / output 865 (reasoning 555) / estimated cost $0.0014
+- New jobs discovered this run: 11
 - Output: Tier A 4 / Tier B 24 / shown 28
 
 ## Tier A - apply now / referral (4)
