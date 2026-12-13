@@ -1,19 +1,16 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-12 07:37 PST
-- Snapshot (UTC): 2026-12-12T15:37:35.936692+00:00
-- Jobs: 28 (Tier A/B only)
+- Updated (PT): 2026-12-12 16:38 PST
+- Snapshot (UTC): 2026-12-13T00:38:05.494083+00:00
+- Jobs: 12 (Tier A/B only)
 - Last 24 hours: 0
-- Last 3 days: 28
+- Last 3 days: 12
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Recency | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | 87 | official | Apple | AI Software Engineer | Cupertino, United States of America | 2026-12-11 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200698827/ai-software-engineer) |
-| A | 91 | official | Microsoft | Software Engineer (Engineering Operations) | United States, Georgia, Atlanta | 2026-12-10 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557113270) |
-| A | 88 | official | Qualcomm | Associate Data Scientist | San Diego, California, United States of America | 2026-12-10 | 1to3d | Qualcomm | unreviewed | official_canonical | [open](https://careers.qualcomm.com/careers/job/446722543799) |
-| A | 88 | official | PayPal | Software Engineer | Scottsdale, Arizona, United States of America | 2026-12-10 | 1to3d | PayPal | unreviewed | official_canonical | [open](https://paypal.eightfold.ai/careers/job/274923927529) |
 | B | 84 | official | Salesforce | Software Engineer | California - San Francisco | 2026-12-11 | 1to3d | Salesforce | unreviewed | official_canonical | [open](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805) |
 | B | 84 | official | Roblox | Software Engineer, Identity and Access Management | San Mateo, CA, United States | 2026-12-11 | 1to3d | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) |
 | B | 79 | official | Apple | Software Engineer: DevOps/Automation Engineer | Cupertino, United States of America | 2026-12-11 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200698779/software-engineer-devops-automation-engineer) |
@@ -24,17 +21,4 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 | B | 76 | official | PayPal | Backend Engineer, Fraud Protection | San Jose, California, United States of America | 2026-12-11 | 1to3d | PayPal | unreviewed | official_canonical | [open](https://paypal.eightfold.ai/careers/job/274923559064) |
 | B | 74 | official | Apple | Devices HW Tools and AI Engineer | Cupertino, United States of America | 2026-12-11 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200699315/devices-hw-tools-and-ai-engineer) |
 | B | 74 | official | Qualcomm | CAD Software Engineer | San Diego, California, United States of America | 2026-12-11 | 1to3d | Qualcomm | unreviewed | official_canonical | [open](https://careers.qualcomm.com/careers/job/446722648303) |
-| B | 83 | official | Microsoft | Software Engineer II, Foundry Agents - CoreAI | United States, Washington, Redmond; United States, California, Mountain View; United States, New York, New York | 2026-12-10 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556863227) |
-| B | 82 | official | Google | Technical Solutions Engineer, Google Home | Mountain View, CA, USA | 2026-12-10 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/111685892875133638-technical-solutions-engineer-google-home) |
-| B | 81 | official | Microsoft | Software Engineer 2 - CoreAI | United States, Washington, Redmond; United States, California, Mountain View | 2026-12-10 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557132460) |
-| B | 75 | official | Apple | Software Engineer (Platform Software Engineer), G&A Solutions Engineer | Austin Metro Area, United States of America | 2026-12-10 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200693547/software-engineer-platform-software-engineer-g-a-solutions-engineering-gse) |
-| B | 75 | official | Microsoft | Software Engineer II - Perception Red Agent Team | United States, Washington, Redmond | 2026-12-10 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557047398) |
-| B | 75 | official | Capital One | Full-stack Engineer 4 | McLean, VA; Cambridge, MA; Richmond, VA; New York, NY | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001762-1) |
-| B | 75 | official | Capital One | Full Stack Engineer 5 | Chicago, IL; McLean, VA; Richmond, VA | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-Stack-Engineer-5_R1004161-2) |
-| B | 75 | official | Capital One | Full-stack Engineer 5 (Go, TypeScript and Angular) | Chicago, IL | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-stack-Engineer-5--Go--TypeScript-and-Angular-_R1001271-1) |
-| B | 75 | official | Capital One | Full Stack Engineer 4 | New York, NY | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1001433-1) |
-| B | 75 | official | Capital One | Full Stack Engineer 4 | New York, NY | 2026-12-10 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1001431-1) |
-| B | 72 | official | Oracle | Software Developer 2 | Austin, TX, United States | 2026-12-10 | 1to3d | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353590) |
-| B | 83 | official | ByteDance | Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start | San Jose, California, United States of America | - | 1to3d | ByteDance | unreviewed | official_canonical | [open](https://joinbytedance.com/search/7717152533458979125) |
-| B | 83 | official | ByteDance | Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start | Seattle, Washington, United States of America | - | 1to3d | ByteDance | unreviewed | official_canonical | [open](https://joinbytedance.com/search/7717151597931776309) |
 | B | 78 | official | Two Sigma | Software Engineer | United States - NY New York | - | 1to3d | - | unreviewed | official_canonical | [open](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Software-Engineer/14448) |
