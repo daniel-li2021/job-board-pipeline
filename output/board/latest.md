@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-13_1621
+# ATS / LinkedIn board — 7-day view — 2026-12-13_2050
 
-- Updated (PT): 2026-12-13 08:24 PST
-- Snapshot (UTC): 2026-12-13T16:24:00.775860+00:00
+- Updated (PT): 2026-12-13 12:54 PST
+- Snapshot (UTC): 2026-12-13T20:54:10.867900+00:00
 - Last 24 hours: 9
 - Last 3 days: 39
 
@@ -9,15 +9,15 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 ## Run stats
 
-- Source raw: ATS 3045 / Linkedin 4684 / Indeed 441 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8496 -> after company filter 8001 -> after hard filter 7355 -> after role+seniority prefilter 2439 | dropped 5881
-- LLM usage: jobs scored 21 / API requests 3 / cache reused 155 (cross-pipeline 0) / rule fallback+overflow 1897 (thin local cards 1199, recency-gated 0, overflow 0, new/changed 21)
-- LLM cache causes: new 17 / material JD 4 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 0 / rescored <24h 3
-- LLM cost: model gpt-6-luna / API requests 3 / jobs scored 21 / tokens input 28544 (cached 0) / output 4052 (reasoning 2624) / estimated cost $0.0049
-- New jobs discovered this run: 82
+- Source raw: ATS 3038 / Linkedin 4683 / Indeed 441 / Glassdoor 381 (Big Company Official runs separately)
+- Funnel: after dedup 8486 -> after company filter 7995 -> after hard filter 7349 -> after role+seniority prefilter 2434 | dropped 5880
+- LLM usage: jobs scored 0 / API requests 0 / cache reused 176 (cross-pipeline 0) / rule fallback+overflow 1893 (thin local cards 1199, recency-gated 0, overflow 0, new/changed 0)
+- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 1 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
+- New jobs discovered this run: 0
 - Output sizing: Tier A 24 / Tier B 135 / A+B actionable 159 / Shown in latest.md 159 (no hard cap)
-- Recency (kept): <3h 0 / 3-24h 1 / 1-3d 139 / newly-disc 35 / 3-7d 7 / >7d 1891
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3978 of 3979 / Indeed unique 430 of 430
+- Recency (kept): <3h 0 / 3-24h 1 / 1-3d 139 / newly-disc 35 / 3-7d 7 / >7d 1887
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3974 of 3975 / Indeed unique 430 of 430
 - Linkedin top exact-unique queries: software engineer=1487, ai engineer=1042, full-stack engineer=455
 - Indeed top exact-unique queries: software engineer=252, ai engineer=124, platform engineer=67, infrastructure engineer=52, software engineer ii=44
 
@@ -27,10 +27,10 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 95 | cached_llm | indeed | World View | Software Engineer I (Entry Level) | Tucson, AZ, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=78af170d79292af7) |
 | 91 | cached_llm | indeed | Intuit | Software Engineer 1 | Oakland, CA, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=15490f98d54fdff8) |
-| 92 | llm | indeed | CLERA | AI Engineer, Core Product | San Francisco, CA, US | 2026-12-13 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c56e3c6ce912d617) |
+| 92 | cached_llm | indeed | CLERA | AI Engineer, Core Product | San Francisco, CA, US | 2026-12-13 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c56e3c6ce912d617) |
 | 90 | cached_llm | indeed | medosaitech | Generative AI / Agentic AI Engineer | Texas City, TX, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=85318e6a498b6c3d) |
-| 91 | llm | indeed | Deloitte | Applied AI Engineer I | Tampa, FL, US | 2026-12-12 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c821c95ae313e61c) |
-| 88 | llm | indeed | Comcast | Machine Learning Engineer 2 - Freewheel | New York, NY, US | 2026-12-12 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=d6f5ec947698d8c2) |
+| 91 | cached_llm | indeed | Deloitte | Applied AI Engineer I | Tampa, FL, US | 2026-12-12 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c821c95ae313e61c) |
+| 88 | cached_llm | indeed | Comcast | Machine Learning Engineer 2 - Freewheel | New York, NY, US | 2026-12-12 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=d6f5ec947698d8c2) |
 | 89 | cached_llm | indeed | Enclave | AI Solutions Engineer | West Fargo, ND, US | 2026-12-12 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=6507f825277b369a) |
 | 89 | cached_llm | indeed | Franklin University | AI Solutions Engineer | Columbus, OH, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=6ae94b531efdf5c7) |
 | 88 | cached_llm | indeed |  | Application Engineer – Full Stack | Remote, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=77d71f2977d01be1) |
@@ -56,11 +56,11 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 85 | cached_llm | indeed | Bio-Techne | Software Engineer, AI & ML Platforms | San Jose, CA, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=d196a79b85259261) |
 | 86 | cached_llm | indeed | Niagara Bottling | Systems Development Engineer I | Diamond Bar, CA, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=ebd0d44852932a13) |
-| 84 | llm | indeed | Baylor College of Medicine | Artificial Intelligence Engineer I | Houston, TX, US | 2026-12-11 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=bbaea074dca53614) |
+| 84 | cached_llm | indeed | Baylor College of Medicine | Artificial Intelligence Engineer I | Houston, TX, US | 2026-12-11 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=bbaea074dca53614) |
 | 84 | cached_llm | indeed |  | Software Developer | San Francisco, CA, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=5b51a96fa6824ea9) |
 | 84 | cached_llm | indeed | Soren | Backend Developer | Lansing, IL, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=f6d13a979e91e6c3) |
 | 82 | cached_llm | indeed | Soren | Frontend Developer | Portland, IL, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=6950533bf159f707) |
-| 81 | llm | indeed | Capital Insurance Group | Software Developer II | Reno, NV, US | 2026-11-23 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=094c46ed1fcc76bb) |
+| 81 | cached_llm | indeed | Capital Insurance Group | Software Developer II | Reno, NV, US | 2026-11-23 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=094c46ed1fcc76bb) |
 | 80 | rule_fallback | linkedin | Cox Automotive Inc. | Software Engineer II | Overland Park, KS | 2026-12-12 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-at-cox-automotive-inc-4501724126) |
 | 84 | cached_llm | indeed | Unum | Software Engineer I | Columbia, SC, US | 2026-12-11 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=51de5cb2854c5696) |
 | 83 | cached_llm | indeed | Applied Information Sciences | AI Engineer | VA, US | 2026-12-11 | 1to3d | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a8028d7af0f38915) |
