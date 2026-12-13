@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-13_2050
+# ATS / LinkedIn board — 7-day view — 2026-12-13_2100
 
-- Updated (PT): 2026-12-13 12:54 PST
-- Snapshot (UTC): 2026-12-13T20:54:10.867900+00:00
+- Updated (PT): 2026-12-13 13:02 PST
+- Snapshot (UTC): 2026-12-13T21:02:35.897156+00:00
 - Last 24 hours: 9
 - Last 3 days: 39
 
@@ -9,15 +9,15 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 ## Run stats
 
-- Source raw: ATS 3038 / Linkedin 4683 / Indeed 441 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8486 -> after company filter 7995 -> after hard filter 7349 -> after role+seniority prefilter 2434 | dropped 5880
+- Source raw: ATS 3038 / Linkedin 4685 / Indeed 441 / Glassdoor 381 (Big Company Official runs separately)
+- Funnel: after dedup 8489 -> after company filter 7994 -> after hard filter 7348 -> after role+seniority prefilter 2434 | dropped 5879
 - LLM usage: jobs scored 0 / API requests 0 / cache reused 176 (cross-pipeline 0) / rule fallback+overflow 1893 (thin local cards 1199, recency-gated 0, overflow 0, new/changed 0)
-- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 1 / rescored <24h 0
+- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 0 / rescored <24h 0
 - LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
 - New jobs discovered this run: 0
 - Output sizing: Tier A 24 / Tier B 135 / A+B actionable 159 / Shown in latest.md 159 (no hard cap)
 - Recency (kept): <3h 0 / 3-24h 1 / 1-3d 139 / newly-disc 35 / 3-7d 7 / >7d 1887
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3974 of 3975 / Indeed unique 430 of 430
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3977 of 3978 / Indeed unique 430 of 430
 - Linkedin top exact-unique queries: software engineer=1487, ai engineer=1042, full-stack engineer=455
 - Indeed top exact-unique queries: software engineer=252, ai engineer=124, platform engineer=67, infrastructure engineer=52, software engineer ii=44
 
