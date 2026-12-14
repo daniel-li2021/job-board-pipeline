@@ -1,21 +1,21 @@
-# Big Tech official careers — 7-day view — 2026-12-14_0037
+# Big Tech official careers — 7-day view — 2026-12-14_1537
 
-- Updated (PT): 2026-12-13 16:38 PST
-- Snapshot (UTC): 2026-12-14T00:38:50.287202+00:00
-- Last 24 hours: 0
-- Last 3 days: 2
+- Updated (PT): 2026-12-14 07:39 PST
+- Snapshot (UTC): 2026-12-14T15:39:40.260695+00:00
+- Last 24 hours: 1
+- Last 3 days: 3
 
 Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scoring/ranking.
 
 ## Run stats
 
-- Scraped companies: {'JPMorgan Chase': 576, 'Oracle': 486, 'Amazon': 812, 'NetApp': 95, 'TransUnion': 1, 'Apple': 273, 'Qualcomm': 117, 'Google': 245, 'Capital One': 201, 'Workday': 8, 'Johnson & Johnson': 1, 'IQVIA': 1, 'Microsoft': 207, 'Uber': 199, 'Dell': 111, 'Travelers': 1, 'Stryker': 3, 'Intel': 2, 'Visa': 2, 'Salesforce': 171, 'F5': 1, 'eBay': 5, 'CVS Health': 4, 'TikTok': 683, 'DoorDash': 399, 'Snap': 95, 'Pinterest': 100, 'Snowflake': 298, 'ServiceNow': 1, 'Bloomberg': 23, 'Cloudflare': 551, 'Stripe': 391, 'Coinbase': 211, 'Robinhood': 170, 'Figma': 98, 'GitLab': 118, 'Discord': 27, 'Asana': 78, 'Brex': 282, 'Samsara': 269, 'Lyft': 77, 'Ramp': 171, 'Notion': 90, 'Linear': 23, 'Cohere': 90, 'SAP': 52, 'Disney': 116, 'AMD': 453, 'Pure Storage': 270, 'Databricks': 425, 'Roblox': 237, 'Airbnb': 92, 'Anthropic': 718, 'AppLovin': 24, 'ByteDance': 445, 'Chime': 74, 'Dropbox': 73, 'Expedia Group': 45, 'HubSpot': 12, 'Instacart': 96, 'MathWorks': 41, 'MongoDB': 285, 'Morgan Stanley': 121, 'Netflix': 53, 'OpenAI': 702, 'Palantir': 246, 'PayPal': 93, 'Reddit': 156, 'Roku': 73, 'Block / Square': 170, 'Two Sigma': 46, 'Verkada': 276, 'WeRide': 2, 'Zscaler': 203, 'Chewy': 1, 'Duolingo': 53, 'IXL Learning': 98, 'Ansys': 24, 'PointClickCare': 72, 'Verizon': 12, 'Yext': 18}
-- Funnel: after dedup 13574 -> after company filter 13574 -> after hard filter 10779 -> after role+seniority prefilter 2412 | dropped 11162
-- LLM usage: scored 3 / API requests 2 / cache reused 321 (cross-pipeline 0) / rule fallback 2088
-- LLM cache causes: new 3 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 2 / rescored <24h 0
-- LLM cost: model gpt-6-luna / API requests 2 / jobs scored 3 / tokens input 7159 (cached 0) / output 910 (reasoning 646) / estimated cost $0.0012
-- New jobs discovered this run: 13
-- Output: Tier A 3 / Tier B 15 / shown 18
+- Scraped companies: {'JPMorgan Chase': 572, 'Oracle': 484, 'Amazon': 815, 'Google': 246, 'NetApp': 96, 'TransUnion': 1, 'Apple': 274, 'Qualcomm': 119, 'Capital One': 202, 'Workday': 8, 'Uber': 200, 'Johnson & Johnson': 1, 'IQVIA': 1, 'Microsoft': 205, 'Dell': 107, 'Travelers': 1, 'Stryker': 3, 'Intel': 2, 'Visa': 2, 'Salesforce': 170, 'F5': 1, 'eBay': 5, 'CVS Health': 4, 'TikTok': 683, 'DoorDash': 406, 'Snap': 96, 'Pinterest': 101, 'Snowflake': 293, 'ServiceNow': 1, 'Bloomberg': 20, 'Cloudflare': 549, 'Stripe': 393, 'Coinbase': 211, 'Robinhood': 171, 'Figma': 98, 'GitLab': 116, 'Discord': 27, 'Asana': 78, 'Brex': 282, 'Samsara': 267, 'Lyft': 77, 'Ramp': 172, 'Notion': 90, 'Linear': 23, 'Cohere': 87, 'SAP': 52, 'Disney': 116, 'AMD': 451, 'Pure Storage': 270, 'Databricks': 426, 'Roblox': 236, 'Airbnb': 93, 'Anthropic': 720, 'AppLovin': 23, 'ByteDance': 446, 'Chime': 75, 'Dropbox': 74, 'Expedia Group': 41, 'HubSpot': 12, 'Instacart': 96, 'MathWorks': 41, 'MongoDB': 288, 'Morgan Stanley': 121, 'Netflix': 52, 'OpenAI': 700, 'Palantir': 246, 'PayPal': 93, 'Reddit': 156, 'Roku': 74, 'Block / Square': 169, 'Two Sigma': 47, 'Verkada': 276, 'WeRide': 2, 'Zscaler': 204, 'Chewy': 1, 'Duolingo': 52, 'IXL Learning': 98, 'Ansys': 24, 'PointClickCare': 72, 'Verizon': 11, 'Yext': 17}
+- Funnel: after dedup 13565 -> after company filter 13565 -> after hard filter 10767 -> after role+seniority prefilter 2419 | dropped 11146
+- LLM usage: scored 15 / API requests 3 / cache reused 316 (cross-pipeline 0) / rule fallback 2088
+- LLM cache causes: new 19 / material JD 1 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 3 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 3 / jobs scored 15 / tokens input 21038 (cached 0) / output 3069 (reasoning 1760) / estimated cost $0.0036
+- New jobs discovered this run: 95
+- Output: Tier A 3 / Tier B 16 / shown 19
 
 ## Tier A - apply now / referral (3)
 
@@ -25,11 +25,12 @@ Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scori
 | 91 | cached_llm | official | Microsoft | Software Engineer (Engineering Operations) | United States, Georgia, Atlanta | 2026-12-10 | 3to7d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557113270) |
 | 91 | cached_llm | official | Notion | Research Engineer, Notion Labs | San Francisco, California; San Francisco, California, United States; New York, New York; Remote, United States | 2026-12-09 | 3to7d | high | ai | - | unreviewed | official_canonical | [open](https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da) |
 
-## Tier B - worth applying (15)
+## Tier B - worth applying (16)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 87 | llm | official | Microsoft | Software Engineer - Red Team | United States, Washington, Redmond | 2026-12-13 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557136543) |
+| 75 | rule | official | Capital One | Full-stack Engineer 5 (GraphDB & API Platform) (Enterprise Platforms T | Richmond, VA; McLean, VA | 2026-12-14 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-5--GraphDB---API-Platform---Enterprise-Platforms-Technology-_R1001799-1) |
+| 87 | cached_llm | official | Microsoft | Software Engineer - Red Team | United States, Washington, Redmond | 2026-12-13 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557136543) |
 | 75 | rule | official | Qualcomm | Embedded NPU Software Engineer | San Diego, California, United States of America | 2026-12-13 | 1to3d | high | swe | Qualcomm | unreviewed | official_canonical | [open](https://careers.qualcomm.com/careers/job/446721046163) |
 | 88 | cached_llm | official | Qualcomm | Associate Data Scientist | San Diego, California, United States of America | 2026-12-10 | 3to7d | high | ai | Qualcomm | unreviewed | official_canonical | [open](https://careers.qualcomm.com/careers/job/446722543799) |
 | 87 | cached_llm | official | Apple | AI Software Engineer | Cupertino, United States of America | 2026-12-11 | 3to7d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200698827/ai-software-engineer) |
