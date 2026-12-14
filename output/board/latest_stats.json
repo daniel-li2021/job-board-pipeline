@@ -1,73 +1,540 @@
 {
-  "run_at": "2026-12-13T21:00:41.492516+00:00",
-  "elapsed_seconds": 114.366,
+  "run_at": "2026-12-14T01:21:32.464912+00:00",
+  "elapsed_seconds": 189.255,
   "source_raw": {
-    "ats": 3038,
+    "ats": 3032,
     "linkedin": 4685,
-    "indeed": 441,
+    "indeed": 295,
     "glassdoor": 381
   },
-  "remote_elapsed_seconds": 13.508,
+  "remote_elapsed_seconds": 15.315,
   "funnel": {
-    "after_dedup": 8489,
-    "after_company": 7994,
-    "after_hard_filter": 7348,
-    "after_prefilter": 2434,
-    "official_duplicates_suppressed": 365,
+    "after_dedup": 8337,
+    "after_company": 7843,
+    "after_hard_filter": 7197,
+    "after_prefilter": 2352,
+    "official_duplicates_suppressed": 360,
     "retry_only_carried": 0,
-    "dropped": 5879
+    "dropped": 5816
   },
   "llm": {
-    "reused": 176,
-    "llm": 0,
-    "new_or_changed": 0,
-    "rule": 1893,
-    "sent": 0,
-    "api_requests": 0,
+    "reused": 75,
+    "llm": 21,
+    "new_or_changed": 21,
+    "rule": 1896,
+    "sent": 21,
+    "api_requests": 3,
     "recency_skipped": 0,
     "overflow": 0,
     "peer_reused": 0,
-    "thin_source_rule": 1199,
+    "thin_source_rule": 1202,
     "retryable_fallbacks": 0,
     "historical_seen_skipped": 694,
     "historical_llm_retained": 0,
     "non_material_change_reused": 0,
-    "same_content_reused": 0,
-    "rescored_within_24h": 0,
-    "new_or_changed_reasons": {},
+    "same_content_reused": 1,
+    "rescored_within_24h": 1,
+    "new_or_changed_reasons": {
+      "genuinely_new_job": 20,
+      "material_jd_change": 1
+    },
     "batch_size": 10,
-    "primary_batches_total": 0,
-    "batches_total": 0,
-    "batches_succeeded": 0,
-    "batches_attempted": 0,
+    "primary_batches_total": 3,
+    "batches_total": 3,
+    "batches_succeeded": 3,
+    "batches_attempted": 3,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 0.0,
-    "json_results": 0,
-    "batches": [],
+    "latency_seconds": 35.623,
+    "json_results": 21,
+    "batches": [
+      {
+        "batch": 1,
+        "route": "resume_swe",
+        "attempt": "initial",
+        "jobs": [
+          {
+            "key": "id::indeed::in-9ae7cf0776ccb660",
+            "company": "",
+            "title": "Cloud Engineer"
+          },
+          {
+            "key": "id::indeed::in-3fb9389ab03437a2",
+            "company": "CLERA",
+            "title": "Automation Engineer, Dealership Integrations"
+          },
+          {
+            "key": "id::indeed::in-9274396f4d41f80a",
+            "company": "Code360 Inc",
+            "title": "AWS DevOps Engineer"
+          },
+          {
+            "key": "id::indeed::in-fd2601f596f35599",
+            "company": "",
+            "title": "Data Engineer"
+          },
+          {
+            "key": "id::indeed::in-854b8d5f15a19f63",
+            "company": "Guide Engineering",
+            "title": "Industrial PLC/Robot Programmer"
+          },
+          {
+            "key": "id::indeed::in-40fe97c7e199a348",
+            "company": "Innovate! Inc",
+            "title": "Web Developer (Web Designer/Developer III - Drupal)"
+          },
+          {
+            "key": "id::indeed::in-70ec32048aa33aa8",
+            "company": "OSI Digital",
+            "title": "Salesforce Developer"
+          },
+          {
+            "key": "id::indeed::in-bd5a87c690fc39da",
+            "company": "Persona AI",
+            "title": "Engineer I, Perception"
+          },
+          {
+            "key": "id::indeed::in-c4df44f960d36d74",
+            "company": "University of New England",
+            "title": "Information Security Engineer"
+          }
+        ],
+        "model": "gpt-6-luna",
+        "scoring_version": "v7-compact-early-career",
+        "reasoning_effort": "medium",
+        "status": "success",
+        "latency_seconds": 11.153,
+        "usage": {
+          "model": "gpt-6-luna",
+          "api_requests": 1,
+          "jobs_scored": 9,
+          "input_tokens": 9601,
+          "cached_input_tokens": 0,
+          "output_tokens": 1830,
+          "reasoning_tokens": 1024,
+          "estimated_usd": 0.001875
+        },
+        "decisions": [
+          {
+            "key": "id::indeed::in-9ae7cf0776ccb660",
+            "match_score": 67.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "AWS ECS deployment",
+              "CI/CD automation"
+            ],
+            "main_gaps": [
+              "Cloud infrastructure ownership",
+              "IAM and security controls"
+            ]
+          },
+          {
+            "key": "id::indeed::in-3fb9389ab03437a2",
+            "match_score": 83.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production backend reliability",
+              "Integration failure handling"
+            ],
+            "main_gaps": [
+              "Desktop system automation"
+            ]
+          },
+          {
+            "key": "id::indeed::in-9274396f4d41f80a",
+            "match_score": 50.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "citizen_or_clearance",
+            "top_match_reasons": [
+              "AWS and Docker deployment",
+              "CI/CD experience"
+            ],
+            "main_gaps": [
+              "Federal DevSecOps experience",
+              "Cloud security controls"
+            ]
+          },
+          {
+            "key": "id::indeed::in-fd2601f596f35599",
+            "match_score": 76.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "ETL pipeline development",
+              "Spark and Databricks"
+            ],
+            "main_gaps": [
+              "Analytical data modeling",
+              "Data warehouse design"
+            ]
+          },
+          {
+            "key": "id::indeed::in-854b8d5f15a19f63",
+            "match_score": 16.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python and SQL"
+            ],
+            "main_gaps": [
+              "PLC programming",
+              "Industrial robotics"
+            ]
+          },
+          {
+            "key": "id::indeed::in-40fe97c7e199a348",
+            "match_score": 25.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "citizen_or_clearance",
+            "top_match_reasons": [
+              "JavaScript development",
+              "Web application experience"
+            ],
+            "main_gaps": [
+              "Drupal experience",
+              "Four years web development"
+            ]
+          },
+          {
+            "key": "id::indeed::in-70ec32048aa33aa8",
+            "match_score": 22.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Enterprise software development",
+              "REST API experience"
+            ],
+            "main_gaps": [
+              "Salesforce Apex development",
+              "Five years Salesforce experience"
+            ]
+          },
+          {
+            "key": "id::indeed::in-bd5a87c690fc39da",
+            "match_score": 58.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python and C++",
+              "Deep learning exposure"
+            ],
+            "main_gaps": [
+              "Computer vision or sensor processing",
+              "ROS 2 robotics"
+            ]
+          },
+          {
+            "key": "id::indeed::in-c4df44f960d36d74",
+            "match_score": 43.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python scripting",
+              "Cloud deployment experience"
+            ],
+            "main_gaps": [
+              "Hands-on security controls",
+              "Identity or endpoint security"
+            ]
+          }
+        ]
+      },
+      {
+        "batch": 2,
+        "route": "resume_ai",
+        "attempt": "initial",
+        "jobs": [
+          {
+            "key": "id::indeed::in-cfef710d315a2cf9",
+            "company": "Absolute Web",
+            "title": "SEO & LLM Specialist"
+          },
+          {
+            "key": "id::indeed::in-36baa45e77c3d892",
+            "company": "CLERA",
+            "title": "Research Engineer, AI Evals"
+          }
+        ],
+        "model": "gpt-6-luna",
+        "scoring_version": "v7-compact-early-career",
+        "reasoning_effort": "medium",
+        "status": "success",
+        "latency_seconds": 3.781,
+        "usage": {
+          "model": "gpt-6-luna",
+          "api_requests": 1,
+          "jobs_scored": 2,
+          "input_tokens": 3893,
+          "cached_input_tokens": 0,
+          "output_tokens": 463,
+          "reasoning_tokens": 314,
+          "estimated_usd": 0.000621
+        },
+        "decisions": [
+          {
+            "key": "id::indeed::in-cfef710d315a2cf9",
+            "match_score": 32.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "LLM discoverability",
+              "Python/SQL automation"
+            ],
+            "main_gaps": [
+              "Ecommerce technical SEO",
+              "SEO tools and client ownership"
+            ]
+          },
+          {
+            "key": "id::indeed::in-36baa45e77c3d892",
+            "match_score": 90.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "LLM evaluation platform",
+              "Human-subject study design"
+            ],
+            "main_gaps": [
+              "Model cards and evaluation robustness"
+            ]
+          }
+        ]
+      },
+      {
+        "batch": 3,
+        "route": "both",
+        "attempt": "initial",
+        "jobs": [
+          {
+            "key": "url::https://careers.cisco.com/global/en/job/2031439",
+            "company": "Cisco",
+            "title": "Software Engineer"
+          },
+          {
+            "key": "id::indeed::in-755aea256b940e6b",
+            "company": "ITERRA",
+            "title": "RF Engineer — Software-Defined Radio & Sensor Integration"
+          },
+          {
+            "key": "id::indeed::in-f438bab582cbc8a6",
+            "company": "Meta",
+            "title": "Software Engineer, Ads Capacity Management (Technical Leadership)"
+          },
+          {
+            "key": "id::indeed::in-800310009e37ec96",
+            "company": "",
+            "title": "Software Engineer – AI & Agentic Systems"
+          },
+          {
+            "key": "id::indeed::in-fd9f972887513e31",
+            "company": "Axogen",
+            "title": "Azure DevOps AI Infrastructure Engineer"
+          },
+          {
+            "key": "id::indeed::in-75833dcd413c260b",
+            "company": "CLERA",
+            "title": "Founding AI/ML Engineer"
+          },
+          {
+            "key": "id::indeed::in-fef0fe78fd3ed443",
+            "company": "CLERA",
+            "title": "Founding Engineer, AI Platform"
+          },
+          {
+            "key": "id::indeed::in-96da4960a7ccf3e0",
+            "company": "Deloitte",
+            "title": "ServiceNow Developer - Managed Services"
+          },
+          {
+            "key": "id::indeed::in-64807dc7f6a8f8b3",
+            "company": "Spot AI",
+            "title": "Hardware Systems Engineer"
+          },
+          {
+            "key": "id::indeed::in-fa3fcaef828f2c54",
+            "company": "Xplor Technologies",
+            "title": "Marketing Web Developer"
+          }
+        ],
+        "model": "gpt-6-luna",
+        "scoring_version": "v7-compact-early-career",
+        "reasoning_effort": "medium",
+        "status": "success",
+        "latency_seconds": 20.689,
+        "usage": {
+          "model": "gpt-6-luna",
+          "api_requests": 1,
+          "jobs_scored": 10,
+          "input_tokens": 14113,
+          "cached_input_tokens": 0,
+          "output_tokens": 2903,
+          "reasoning_tokens": 2003,
+          "estimated_usd": 0.002863
+        },
+        "decisions": [
+          {
+            "key": "url::https://careers.cisco.com/global/en/job/2031439",
+            "match_score": 45.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python test automation",
+              "Docker and CI/CD"
+            ],
+            "main_gaps": [
+              "networking and routing protocols",
+              "pyATS and scale testing"
+            ]
+          },
+          {
+            "key": "id::indeed::in-755aea256b940e6b",
+            "match_score": 6.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python scripting"
+            ],
+            "main_gaps": [
+              "SDR and GNU Radio",
+              "RF and antenna systems"
+            ]
+          },
+          {
+            "key": "id::indeed::in-f438bab582cbc8a6",
+            "match_score": 4.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Distributed systems experience"
+            ],
+            "main_gaps": [
+              "12+ years engineering leadership",
+              "multi-organization technical direction"
+            ]
+          },
+          {
+            "key": "id::indeed::in-800310009e37ec96",
+            "match_score": 84.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production AI agent systems",
+              "Full-stack software development"
+            ],
+            "main_gaps": []
+          },
+          {
+            "key": "id::indeed::in-fd9f972887513e31",
+            "match_score": 61.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Terraform and CI/CD",
+              "Databricks and AI workloads"
+            ],
+            "main_gaps": [
+              "Azure production deployments",
+              "Azure networking and security"
+            ]
+          },
+          {
+            "key": "id::indeed::in-75833dcd413c260b",
+            "match_score": 48.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production model serving",
+              "QLoRA fine-tuning"
+            ],
+            "main_gaps": [
+              "foundation models from scratch",
+              "RL and distributed training"
+            ]
+          },
+          {
+            "key": "id::indeed::in-fef0fe78fd3ed443",
+            "match_score": 76.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "LLM evaluation and regression",
+              "TypeScript and cloud deployment"
+            ],
+            "main_gaps": [
+              "agent simulation harness",
+              "queues and background jobs"
+            ]
+          },
+          {
+            "key": "id::indeed::in-96da4960a7ccf3e0",
+            "match_score": 5.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "REST API experience"
+            ],
+            "main_gaps": [
+              "ServiceNow development",
+              "CMDB and ITSM leadership"
+            ]
+          },
+          {
+            "key": "id::indeed::in-64807dc7f6a8f8b3",
+            "match_score": 8.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "AI workload familiarity"
+            ],
+            "main_gaps": [
+              "hardware field integration",
+              "compute and networking hardware"
+            ]
+          },
+          {
+            "key": "id::indeed::in-fa3fcaef828f2c54",
+            "match_score": 58.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "React web applications",
+              "Git and deployment workflows"
+            ],
+            "main_gaps": [
+              "custom WordPress development",
+              "A/B testing and GA4"
+            ]
+          }
+        ]
+      }
+    ],
     "model": "gpt-6-luna",
-    "jobs_scored": 0,
-    "input_tokens": 0,
+    "jobs_scored": 21,
+    "input_tokens": 27607,
     "cached_input_tokens": 0,
-    "output_tokens": 0,
-    "reasoning_tokens": 0,
-    "estimated_usd": 0.0,
+    "output_tokens": 5196,
+    "reasoning_tokens": 3341,
+    "estimated_usd": 0.005359,
+    "scoring_version": "v7-compact-early-career",
+    "reasoning_effort": "medium",
     "persisted_retry_jobs": 0,
     "retry_only_carried": 0,
-    "scored": 0,
+    "scored": 21,
     "retryable": 0
   },
   "output": {
-    "tier_a": 24,
-    "tier_b": 135,
-    "ab_before_cap": 159,
-    "shown": 159,
-    "new_jobs": 0,
-    "new_jobs_added": 0,
+    "tier_a": 16,
+    "tier_b": 120,
+    "ab_before_cap": 136,
+    "shown": 136,
+    "new_jobs": 82,
+    "new_jobs_added": 4,
     "new_jobs_by_source": {
       "ats": {
         "found": 0,
@@ -78,8 +545,8 @@
         "added": 0
       },
       "indeed": {
-        "found": 0,
-        "added": 0
+        "found": 82,
+        "added": 4
       },
       "glassdoor": {
         "found": 0,
@@ -88,29 +555,29 @@
     }
   },
   "recency": {
-    "lt3h": 0,
-    "3to24h": 1,
-    "1to3d": 139,
-    "newly_discovered": 35,
+    "lt3h": 1,
+    "3to24h": 0,
+    "1to3d": 61,
+    "newly_discovered": 32,
     "3to7d": 7,
-    "gt7d": 1887
+    "gt7d": 1891
   },
-  "screen_method": "cache",
+  "screen_method": "cache+llm",
   "failures": {
     "discovery": [],
     "llm": []
   },
   "drops": {
-    "company_hidden_external": 188,
-    "company_excluded": 131,
+    "company_hidden_external": 192,
+    "company_excluded": 133,
     "citizen_or_clearance": 352,
     "non_us_location": 55,
     "ineligible_current_student_requirement": 53,
     "ineligible_2027_graduate_requirement": 26,
     "incomplete_jd_clearance_risk": 160,
-    "prefilter:negative_family": 872,
-    "prefilter:senior": 3596,
-    "prefilter:no_positive_family": 399,
+    "prefilter:negative_family": 871,
+    "prefilter:senior": 3520,
+    "prefilter:no_positive_family": 407,
     "prefilter:hardware": 4,
     "prefilter:sales_heavy": 29,
     "prefilter:high_yoe": 14
@@ -127,8 +594,8 @@
         "unique_jobs": 0,
         "unique_contribution": 0,
         "first_pass_survivors": 10,
-        "original_postings_resolved": 84,
-        "jds_resolved": 80,
+        "original_postings_resolved": 80,
+        "jds_resolved": 75,
         "elapsed_seconds": 12.199,
         "new_to_ledger": 5,
         "rediscovered": 5,
@@ -185,36 +652,36 @@
         "group": "primary",
         "page_budget": 3,
         "pages_fetched": 3,
-        "stop_reason": "page_budget",
-        "raw_jobs": 300,
-        "unique_jobs": 300,
-        "unique_contribution": 300,
-        "first_pass_survivors": 257,
-        "original_postings_resolved": 32,
-        "jds_resolved": 32,
-        "elapsed_seconds": 3.184,
+        "stop_reason": "exhausted",
+        "raw_jobs": 271,
+        "unique_jobs": 271,
+        "unique_contribution": 257,
+        "first_pass_survivors": 191,
+        "original_postings_resolved": 47,
+        "jds_resolved": 47,
+        "elapsed_seconds": 2.9,
         "hours_old": 48,
-        "identified_jobs": 252,
+        "identified_jobs": 188,
         "cross_source_overlap": 0,
-        "cross_source_unique": 252
+        "cross_source_unique": 188
       },
       {
         "query": "ai engineer",
         "group": "primary",
         "page_budget": 3,
-        "pages_fetched": 2,
+        "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 159,
-        "unique_jobs": 159,
-        "unique_contribution": 135,
-        "first_pass_survivors": 126,
-        "original_postings_resolved": 16,
-        "jds_resolved": 16,
-        "elapsed_seconds": 1.997,
+        "raw_jobs": 78,
+        "unique_jobs": 78,
+        "unique_contribution": 41,
+        "first_pass_survivors": 58,
+        "original_postings_resolved": 14,
+        "jds_resolved": 14,
+        "elapsed_seconds": 0.947,
         "hours_old": 48,
-        "identified_jobs": 124,
+        "identified_jobs": 57,
         "cross_source_overlap": 0,
-        "cross_source_unique": 124
+        "cross_source_unique": 57
       },
       {
         "query": "software engineer i",
@@ -222,17 +689,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 3,
-        "unique_jobs": 3,
-        "unique_contribution": 2,
-        "first_pass_survivors": 2,
+        "raw_jobs": 5,
+        "unique_jobs": 5,
+        "unique_contribution": 3,
+        "first_pass_survivors": 5,
         "original_postings_resolved": 0,
         "jds_resolved": 0,
-        "elapsed_seconds": 0.224,
+        "elapsed_seconds": 0.235,
         "hours_old": 24,
-        "identified_jobs": 2,
+        "identified_jobs": 5,
         "cross_source_overlap": 0,
-        "cross_source_unique": 2
+        "cross_source_unique": 5
       },
       {
         "query": "software engineer ii",
@@ -240,17 +707,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 70,
-        "unique_jobs": 70,
-        "unique_contribution": 30,
-        "first_pass_survivors": 44,
-        "original_postings_resolved": 7,
-        "jds_resolved": 7,
-        "elapsed_seconds": 0.832,
+        "raw_jobs": 47,
+        "unique_jobs": 47,
+        "unique_contribution": 2,
+        "first_pass_survivors": 32,
+        "original_postings_resolved": 9,
+        "jds_resolved": 9,
+        "elapsed_seconds": 0.567,
         "hours_old": 24,
-        "identified_jobs": 44,
+        "identified_jobs": 29,
         "cross_source_overlap": 0,
-        "cross_source_unique": 44
+        "cross_source_unique": 29
       },
       {
         "query": "associate software engineer",
@@ -258,17 +725,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 70,
-        "unique_jobs": 70,
-        "unique_contribution": 6,
-        "first_pass_survivors": 44,
-        "original_postings_resolved": 7,
-        "jds_resolved": 7,
-        "elapsed_seconds": 0.798,
+        "raw_jobs": 47,
+        "unique_jobs": 47,
+        "unique_contribution": 2,
+        "first_pass_survivors": 32,
+        "original_postings_resolved": 9,
+        "jds_resolved": 9,
+        "elapsed_seconds": 0.573,
         "hours_old": 24,
-        "identified_jobs": 44,
+        "identified_jobs": 29,
         "cross_source_overlap": 0,
-        "cross_source_unique": 44
+        "cross_source_unique": 29
       },
       {
         "query": "new grad software engineer",
@@ -276,17 +743,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 70,
-        "unique_jobs": 70,
-        "unique_contribution": 0,
-        "first_pass_survivors": 44,
-        "original_postings_resolved": 7,
-        "jds_resolved": 7,
-        "elapsed_seconds": 0.879,
+        "raw_jobs": 47,
+        "unique_jobs": 47,
+        "unique_contribution": 1,
+        "first_pass_survivors": 32,
+        "original_postings_resolved": 9,
+        "jds_resolved": 9,
+        "elapsed_seconds": 0.522,
         "hours_old": 24,
-        "identified_jobs": 44,
+        "identified_jobs": 29,
         "cross_source_overlap": 0,
-        "cross_source_unique": 44
+        "cross_source_unique": 29
       },
       {
         "query": "backend engineer",
@@ -294,17 +761,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 12,
-        "unique_jobs": 12,
+        "raw_jobs": 6,
+        "unique_jobs": 6,
         "unique_contribution": 0,
-        "first_pass_survivors": 8,
-        "original_postings_resolved": 1,
-        "jds_resolved": 1,
-        "elapsed_seconds": 0.268,
+        "first_pass_survivors": 2,
+        "original_postings_resolved": 0,
+        "jds_resolved": 0,
+        "elapsed_seconds": 0.211,
         "hours_old": 24,
-        "identified_jobs": 8,
+        "identified_jobs": 2,
         "cross_source_overlap": 0,
-        "cross_source_unique": 8
+        "cross_source_unique": 2
       },
       {
         "query": "full stack engineer",
@@ -312,35 +779,35 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 10,
-        "unique_jobs": 10,
+        "raw_jobs": 8,
+        "unique_jobs": 8,
         "unique_contribution": 0,
-        "first_pass_survivors": 5,
+        "first_pass_survivors": 3,
         "original_postings_resolved": 1,
         "jds_resolved": 1,
-        "elapsed_seconds": 0.279,
+        "elapsed_seconds": 0.253,
         "hours_old": 24,
-        "identified_jobs": 5,
+        "identified_jobs": 2,
         "cross_source_overlap": 0,
-        "cross_source_unique": 5
+        "cross_source_unique": 2
       },
       {
         "query": "platform engineer",
         "group": "secondary",
         "page_budget": 1,
         "pages_fetched": 1,
-        "stop_reason": "page_budget",
-        "raw_jobs": 100,
-        "unique_jobs": 100,
-        "unique_contribution": 57,
-        "first_pass_survivors": 69,
+        "stop_reason": "exhausted",
+        "raw_jobs": 89,
+        "unique_jobs": 89,
+        "unique_contribution": 55,
+        "first_pass_survivors": 66,
         "original_postings_resolved": 8,
         "jds_resolved": 8,
-        "elapsed_seconds": 1.04,
+        "elapsed_seconds": 0.988,
         "hours_old": 24,
-        "identified_jobs": 67,
+        "identified_jobs": 60,
         "cross_source_overlap": 0,
-        "cross_source_unique": 67
+        "cross_source_unique": 60
       },
       {
         "query": "applied ai engineer",
@@ -348,17 +815,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 33,
-        "unique_jobs": 33,
-        "unique_contribution": 8,
-        "first_pass_survivors": 19,
+        "raw_jobs": 20,
+        "unique_jobs": 20,
+        "unique_contribution": 3,
+        "first_pass_survivors": 15,
         "original_postings_resolved": 5,
         "jds_resolved": 5,
-        "elapsed_seconds": 0.559,
+        "elapsed_seconds": 0.352,
         "hours_old": 24,
-        "identified_jobs": 19,
+        "identified_jobs": 14,
         "cross_source_overlap": 0,
-        "cross_source_unique": 19
+        "cross_source_unique": 14
       },
       {
         "query": "machine learning engineer",
@@ -366,17 +833,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 34,
-        "unique_jobs": 34,
-        "unique_contribution": 9,
-        "first_pass_survivors": 23,
-        "original_postings_resolved": 1,
-        "jds_resolved": 1,
-        "elapsed_seconds": 0.521,
+        "raw_jobs": 21,
+        "unique_jobs": 21,
+        "unique_contribution": 6,
+        "first_pass_survivors": 18,
+        "original_postings_resolved": 2,
+        "jds_resolved": 2,
+        "elapsed_seconds": 0.339,
         "hours_old": 24,
-        "identified_jobs": 23,
+        "identified_jobs": 17,
         "cross_source_overlap": 0,
-        "cross_source_unique": 23
+        "cross_source_unique": 17
       },
       {
         "query": "ml engineer",
@@ -384,17 +851,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 13,
-        "unique_jobs": 13,
+        "raw_jobs": 7,
+        "unique_jobs": 7,
         "unique_contribution": 0,
-        "first_pass_survivors": 7,
+        "first_pass_survivors": 3,
         "original_postings_resolved": 1,
         "jds_resolved": 1,
-        "elapsed_seconds": 0.303,
+        "elapsed_seconds": 0.236,
         "hours_old": 24,
-        "identified_jobs": 7,
+        "identified_jobs": 3,
         "cross_source_overlap": 0,
-        "cross_source_unique": 7
+        "cross_source_unique": 3
       },
       {
         "query": "llm engineer",
@@ -402,13 +869,13 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 13,
-        "unique_jobs": 13,
+        "raw_jobs": 12,
+        "unique_jobs": 12,
         "unique_contribution": 1,
         "first_pass_survivors": 7,
-        "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 0.334,
+        "original_postings_resolved": 1,
+        "jds_resolved": 1,
+        "elapsed_seconds": 0.285,
         "hours_old": 24,
         "identified_jobs": 7,
         "cross_source_overlap": 0,
@@ -419,32 +886,32 @@
         "group": "specialty",
         "page_budget": 1,
         "pages_fetched": 1,
-        "stop_reason": "page_budget",
-        "raw_jobs": 100,
-        "unique_jobs": 100,
-        "unique_contribution": 37,
-        "first_pass_survivors": 54,
-        "original_postings_resolved": 6,
-        "jds_resolved": 6,
-        "elapsed_seconds": 1.196,
+        "stop_reason": "exhausted",
+        "raw_jobs": 54,
+        "unique_jobs": 54,
+        "unique_contribution": 16,
+        "first_pass_survivors": 40,
+        "original_postings_resolved": 7,
+        "jds_resolved": 7,
+        "elapsed_seconds": 0.646,
         "hours_old": 24,
-        "identified_jobs": 52,
+        "identified_jobs": 36,
         "cross_source_overlap": 0,
-        "cross_source_unique": 52
+        "cross_source_unique": 36
       },
       {
         "query": "site reliability engineer",
         "group": "specialty",
         "page_budget": 1,
         "pages_fetched": 1,
-        "stop_reason": "exhausted",
-        "raw_jobs": 1,
-        "unique_jobs": 1,
+        "stop_reason": "empty_unverified",
+        "raw_jobs": 0,
+        "unique_jobs": 0,
         "unique_contribution": 0,
         "first_pass_survivors": 0,
         "original_postings_resolved": 0,
         "jds_resolved": 0,
-        "elapsed_seconds": 0.172,
+        "elapsed_seconds": 0.125,
         "hours_old": 24
       },
       {
@@ -455,11 +922,11 @@
         "stop_reason": "exhausted",
         "raw_jobs": 2,
         "unique_jobs": 2,
-        "unique_contribution": 0,
+        "unique_contribution": 2,
         "first_pass_survivors": 2,
         "original_postings_resolved": 0,
         "jds_resolved": 0,
-        "elapsed_seconds": 0.178,
+        "elapsed_seconds": 0.165,
         "hours_old": 24,
         "identified_jobs": 2,
         "cross_source_overlap": 0,
@@ -471,17 +938,17 @@
         "page_budget": 1,
         "pages_fetched": 1,
         "stop_reason": "exhausted",
-        "raw_jobs": 7,
-        "unique_jobs": 7,
-        "unique_contribution": 0,
+        "raw_jobs": 5,
+        "unique_jobs": 5,
+        "unique_contribution": 1,
         "first_pass_survivors": 4,
-        "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 0.23,
+        "original_postings_resolved": 1,
+        "jds_resolved": 1,
+        "elapsed_seconds": 0.227,
         "hours_old": 24,
-        "identified_jobs": 4,
+        "identified_jobs": 3,
         "cross_source_overlap": 0,
-        "cross_source_unique": 4
+        "cross_source_unique": 3
       }
     ],
     "glassdoor": [
@@ -820,8 +1287,8 @@
         "unique_contribution": 3977
       },
       "indeed": {
-        "identified_jobs": 430,
-        "unique_contribution": 430
+        "identified_jobs": 288,
+        "unique_contribution": 288
       },
       "glassdoor": {
         "identified_jobs": 373,
@@ -830,10 +1297,25 @@
     },
     "queries": {
       "linkedin": {
-        "data engineer": {
-          "identified_jobs": 37,
+        "ai engineer": {
+          "identified_jobs": 1043,
+          "cross_source_overlap": 1,
+          "cross_source_unique": 1042
+        },
+        "software engineer": {
+          "identified_jobs": 1487,
           "cross_source_overlap": 0,
-          "cross_source_unique": 37
+          "cross_source_unique": 1487
+        },
+        "associate software engineer": {
+          "identified_jobs": 31,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 31
+        },
+        "backend engineer": {
+          "identified_jobs": 542,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 542
         },
         "site reliability engineer": {
           "identified_jobs": 40,
@@ -845,99 +1327,79 @@
           "cross_source_overlap": 0,
           "cross_source_unique": 25
         },
-        "associate software engineer": {
-          "identified_jobs": 31,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 31
-        },
-        "software engineer ii": {
-          "identified_jobs": 77,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 77
-        },
-        "software engineer i": {
-          "identified_jobs": 65,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 65
-        },
-        "forward deployed engineer": {
-          "identified_jobs": 32,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 32
-        },
-        "platform engineer": {
-          "identified_jobs": 115,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 115
-        },
-        "new grad software engineer": {
-          "identified_jobs": 50,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 50
-        },
-        "backend engineer": {
-          "identified_jobs": 542,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 542
-        },
         "full-stack engineer": {
           "identified_jobs": 455,
           "cross_source_overlap": 0,
           "cross_source_unique": 455
         },
-        "full stack engineer": {
-          "identified_jobs": 85,
+        "data engineer": {
+          "identified_jobs": 37,
           "cross_source_overlap": 0,
-          "cross_source_unique": 85
+          "cross_source_unique": 37
         },
         "llm engineer": {
           "identified_jobs": 70,
           "cross_source_overlap": 0,
           "cross_source_unique": 70
         },
-        "software engineer": {
-          "identified_jobs": 1487,
+        "forward deployed engineer": {
+          "identified_jobs": 32,
           "cross_source_overlap": 0,
-          "cross_source_unique": 1487
+          "cross_source_unique": 32
         },
-        "infrastructure engineer": {
-          "identified_jobs": 38,
+        "software engineer i": {
+          "identified_jobs": 65,
           "cross_source_overlap": 0,
-          "cross_source_unique": 38
-        },
-        "ai engineer": {
-          "identified_jobs": 1043,
-          "cross_source_overlap": 1,
-          "cross_source_unique": 1042
+          "cross_source_unique": 65
         },
         "machine learning engineer": {
           "identified_jobs": 111,
           "cross_source_overlap": 0,
           "cross_source_unique": 111
         },
+        "full stack engineer": {
+          "identified_jobs": 85,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 85
+        },
+        "platform engineer": {
+          "identified_jobs": 115,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 115
+        },
+        "infrastructure engineer": {
+          "identified_jobs": 38,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 38
+        },
+        "new grad software engineer": {
+          "identified_jobs": 50,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 50
+        },
         "ml engineer": {
           "identified_jobs": 7,
           "cross_source_overlap": 0,
           "cross_source_unique": 7
+        },
+        "software engineer ii": {
+          "identified_jobs": 77,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 77
         }
       },
       "indeed": {
-        "data engineer": {
-          "identified_jobs": 4,
+        "ai engineer": {
+          "identified_jobs": 57,
           "cross_source_overlap": 0,
-          "cross_source_unique": 4
+          "cross_source_unique": 57
         },
-        "applied ai engineer": {
-          "identified_jobs": 19,
+        "software engineer": {
+          "identified_jobs": 188,
           "cross_source_overlap": 0,
-          "cross_source_unique": 19
+          "cross_source_unique": 188
         },
-        "associate software engineer": {
-          "identified_jobs": 44,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 44
-        },
-        "software engineer i": {
+        "backend engineer": {
           "identified_jobs": 2,
           "cross_source_overlap": 0,
           "cross_source_unique": 2
@@ -947,64 +1409,89 @@
           "cross_source_overlap": 0,
           "cross_source_unique": 2
         },
-        "platform engineer": {
-          "identified_jobs": 67,
+        "applied ai engineer": {
+          "identified_jobs": 14,
           "cross_source_overlap": 0,
-          "cross_source_unique": 67
+          "cross_source_unique": 14
         },
-        "backend engineer": {
-          "identified_jobs": 8,
+        "data engineer": {
+          "identified_jobs": 3,
           "cross_source_overlap": 0,
-          "cross_source_unique": 8
+          "cross_source_unique": 3
         },
         "llm engineer": {
           "identified_jobs": 7,
           "cross_source_overlap": 0,
           "cross_source_unique": 7
         },
-        "infrastructure engineer": {
-          "identified_jobs": 52,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 52
-        },
-        "new grad software engineer": {
-          "identified_jobs": 44,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 44
-        },
-        "software engineer": {
-          "identified_jobs": 252,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 252
-        },
-        "software engineer ii": {
-          "identified_jobs": 44,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 44
-        },
-        "ai engineer": {
-          "identified_jobs": 124,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 124
-        },
-        "full stack engineer": {
+        "software engineer i": {
           "identified_jobs": 5,
           "cross_source_overlap": 0,
           "cross_source_unique": 5
         },
         "machine learning engineer": {
-          "identified_jobs": 23,
+          "identified_jobs": 17,
           "cross_source_overlap": 0,
-          "cross_source_unique": 23
+          "cross_source_unique": 17
+        },
+        "platform engineer": {
+          "identified_jobs": 60,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 60
+        },
+        "associate software engineer": {
+          "identified_jobs": 29,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 29
+        },
+        "infrastructure engineer": {
+          "identified_jobs": 36,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 36
+        },
+        "new grad software engineer": {
+          "identified_jobs": 29,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 29
+        },
+        "full stack engineer": {
+          "identified_jobs": 2,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 2
         },
         "ml engineer": {
-          "identified_jobs": 7,
+          "identified_jobs": 3,
           "cross_source_overlap": 0,
-          "cross_source_unique": 7
+          "cross_source_unique": 3
+        },
+        "software engineer ii": {
+          "identified_jobs": 29,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 29
         }
       },
       "glassdoor": {
-        "data engineer": {
+        "ai engineer": {
+          "identified_jobs": 27,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 27
+        },
+        "software engineer": {
+          "identified_jobs": 28,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 28
+        },
+        "backend engineer": {
+          "identified_jobs": 29,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 29
+        },
+        "forward deployed engineer": {
+          "identified_jobs": 28,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 28
+        },
+        "applied ai engineer": {
           "identified_jobs": 27,
           "cross_source_overlap": 0,
           "cross_source_unique": 27
@@ -1014,40 +1501,35 @@
           "cross_source_overlap": 0,
           "cross_source_unique": 22
         },
-        "applied ai engineer": {
+        "data engineer": {
           "identified_jobs": 27,
           "cross_source_overlap": 0,
           "cross_source_unique": 27
         },
-        "associate software engineer": {
-          "identified_jobs": 26,
+        "llm engineer": {
+          "identified_jobs": 22,
           "cross_source_overlap": 0,
-          "cross_source_unique": 26
+          "cross_source_unique": 22
         },
         "software engineer i": {
           "identified_jobs": 30,
           "cross_source_overlap": 0,
           "cross_source_unique": 30
         },
-        "forward deployed engineer": {
-          "identified_jobs": 28,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 28
+        "machine learning engineer": {
+          "identified_jobs": 26,
+          "cross_source_overlap": 1,
+          "cross_source_unique": 25
         },
         "platform engineer": {
           "identified_jobs": 29,
           "cross_source_overlap": 0,
           "cross_source_unique": 29
         },
-        "backend engineer": {
-          "identified_jobs": 29,
+        "associate software engineer": {
+          "identified_jobs": 26,
           "cross_source_overlap": 0,
-          "cross_source_unique": 29
-        },
-        "llm engineer": {
-          "identified_jobs": 22,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 22
+          "cross_source_unique": 26
         },
         "infrastructure engineer": {
           "identified_jobs": 28,
@@ -1059,35 +1541,20 @@
           "cross_source_overlap": 0,
           "cross_source_unique": 28
         },
-        "software engineer": {
-          "identified_jobs": 28,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 28
-        },
-        "software engineer ii": {
-          "identified_jobs": 29,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 29
-        },
-        "ai engineer": {
-          "identified_jobs": 27,
-          "cross_source_overlap": 0,
-          "cross_source_unique": 27
-        },
         "full stack engineer": {
           "identified_jobs": 22,
           "cross_source_overlap": 0,
           "cross_source_unique": 22
         },
-        "machine learning engineer": {
-          "identified_jobs": 26,
-          "cross_source_overlap": 1,
-          "cross_source_unique": 25
-        },
         "ml engineer": {
           "identified_jobs": 23,
           "cross_source_overlap": 0,
           "cross_source_unique": 23
+        },
+        "software engineer ii": {
+          "identified_jobs": 29,
+          "cross_source_overlap": 0,
+          "cross_source_unique": 29
         }
       }
     }
@@ -1097,12 +1564,12 @@
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
     "direct": {
-      "needed": 14,
-      "identity_needed": 12,
-      "http_requests": 8,
-      "identities_resolved": 3,
-      "jds_resolved": 2,
-      "direct_http_resolved": 2,
+      "needed": 15,
+      "identity_needed": 13,
+      "http_requests": 12,
+      "identities_resolved": 7,
+      "jds_resolved": 6,
+      "direct_http_resolved": 6,
       "remaining_no_jd": 3550,
       "failure_reasons": {
         "linkedin_rate_limited": 2
@@ -1118,11 +1585,11 @@
       "glassdoor_detail_http_403_static_card_only": 379
     }
   },
-  "direct_original_attempts": 8,
+  "direct_original_attempts": 12,
   "peer_jds_resolved": 0,
   "online_recovery": {
-    "jobs_processed": 12,
-    "jds_recovered": 25,
+    "jobs_processed": 13,
+    "jds_recovered": 24,
     "search_requests": 0,
     "page_requests": 0,
     "search_limit": 100,
