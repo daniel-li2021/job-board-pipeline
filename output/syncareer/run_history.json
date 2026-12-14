@@ -2,6 +2,344 @@
   "runs": [
     {
       "pipeline": "syncareer",
+      "run_at": "2026-12-14T00:52:29.861037+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 11,
+      "cache_reused": 80,
+      "peer_reused": 5,
+      "same_content_reused": 1,
+      "non_material_change_reused": 0,
+      "new_or_changed": 14,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 11,
+        "prior_rule_result_now_eligible_for_llm": 3
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 3,
+      "requests": 3,
+      "input_tokens": 19301,
+      "cached_input_tokens": 0,
+      "output_tokens": 3272,
+      "reasoning_tokens": 2213,
+      "estimated_usd": 0.003566,
+      "latency_seconds": 21.244,
+      "latency_measured": true,
+      "effective_rpm": 8.47,
+      "effective_tpm": 63753.53,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 11,
+      "funnel": {
+        "scoring_candidates": 88
+      },
+      "output": {
+        "tier_a": 1,
+        "tier_b": 14,
+        "tier_c": 73,
+        "shown": 15,
+        "new_jobs": 25,
+        "new_jobs_added": 2
+      },
+      "enrichment": {
+        "needed": 11,
+        "detail_api_resolved": 127,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 11
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Software-Development-Intern_JR11267?locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+              "company": "Veradigm",
+              "title": "Software Development Intern"
+            },
+            {
+              "key": "url::https://boards.greenhouse.io/neuralink/jobs/6584996003?gh_jid=6584996003",
+              "company": "Neuralink",
+              "title": "Software Engineer, Infrastructure"
+            },
+            {
+              "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Software-Engineer-II-Consultant/378182",
+              "company": "Deloitte",
+              "title": "Software Engineer II, Consultant"
+            },
+            {
+              "key": "url::https://join.cnh.com/job/Software-Engineer-II/6637-en_US",
+              "company": "CNH Industrial",
+              "title": "Software Engineer II"
+            },
+            {
+              "key": "url::https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Raleigh/Site-Reliability-Engineer_R-061050?a=bc33aa3152ec42d4995f4791a106ed09&a=80938777cac5440fab50d729f9634969&a=d903bb3fedad45039383f6de334ad4db&a=29247e57dbaf46fb855b224e03170bc7&a=55273a1b49934d97ae15342ef51f6b95&a=a30a87ed25634629aa6c3958aa2b91ea&a=a4e08b475d6a4176853c9d1cb9854e02",
+              "company": "Red Hat",
+              "title": "Site Reliability Engineer"
+            },
+            {
+              "key": "url::https://www.kforce.com/find-work/search-jobs",
+              "company": "Kforce",
+              "title": "DevOps Engineer"
+            },
+            {
+              "key": "url::https://aecom.jobs/fresno-ca/project-coordinator-infrastructure/4FBB5321F35F4D94816713B480B3DBF9/job",
+              "company": "AECOM",
+              "title": "Project Coordinator – Infrastructure"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 12.263,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 7,
+            "input_tokens": 9221,
+            "cached_input_tokens": 0,
+            "output_tokens": 1991,
+            "reasoning_tokens": 1286,
+            "estimated_usd": 0.001918
+          },
+          "decisions": [
+            {
+              "key": "url::https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Software-Development-Intern_JR11267?locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+              "match_score": 68.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production software development",
+                "Testable, maintainable code"
+              ],
+              "main_gaps": [
+                "Graduation-date eligibility"
+              ]
+            },
+            {
+              "key": "url::https://boards.greenhouse.io/neuralink/jobs/6584996003?gh_jid=6584996003",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Terraform and cloud deployment",
+                "Kubernetes and CI/CD"
+              ],
+              "main_gaps": [
+                "Linux systems administration",
+                "Networking and authentication"
+              ]
+            },
+            {
+              "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Software-Engineer-II-Consultant/378182",
+              "match_score": 69.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python backend services",
+                "AWS ECS deployment"
+              ],
+              "main_gaps": [
+                "Django and DRF",
+                "Distributed task queues"
+              ]
+            },
+            {
+              "key": "url::https://join.cnh.com/job/Software-Engineer-II/6637-en_US",
+              "match_score": 62.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ and object-oriented programming",
+                "Linux and software testing"
+              ],
+              "main_gaps": [
+                "Demonstrated C++ experience"
+              ]
+            },
+            {
+              "key": "url::https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Raleigh/Site-Reliability-Engineer_R-061050?a=bc33aa3152ec42d4995f4791a106ed09&a=80938777cac5440fab50d729f9634969&a=d903bb3fedad45039383f6de334ad4db&a=29247e57dbaf46fb855b224e03170bc7&a=55273a1b49934d97ae15342ef51f6b95&a=a30a87ed25634629aa6c3958aa2b91ea&a=a4e08b475d6a4176853c9d1cb9854e02",
+              "match_score": 54.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment experience",
+                "Kubernetes and container exposure"
+              ],
+              "main_gaps": [
+                "Three years SRE experience",
+                "Enterprise monitoring experience"
+              ]
+            },
+            {
+              "key": "url::https://www.kforce.com/find-work/search-jobs",
+              "match_score": 64.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS and Terraform exposure",
+                "CI/CD and Docker deployment"
+              ],
+              "main_gaps": [
+                "Three years DevOps experience",
+                "Infrastructure operations depth"
+              ]
+            },
+            {
+              "key": "url::https://aecom.jobs/fresno-ca/project-coordinator-infrastructure/4FBB5321F35F4D94816713B480B3DBF9/job",
+              "match_score": 8.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Administrative project coordination"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://careers.crocs.com/jobs/applied-ai-intern-broomfield-co-us-80021-18928-jobs--broomfield--",
+              "company": "Crocs",
+              "title": "Applied AI Intern"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 2.398,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 3071,
+            "cached_input_tokens": 0,
+            "output_tokens": 246,
+            "reasoning_tokens": 151,
+            "estimated_usd": 0.00043
+          },
+          "decisions": [
+            {
+              "key": "url::https://careers.crocs.com/jobs/applied-ai-intern-broomfield-co-us-80021-18928-jobs--broomfield--",
+              "match_score": 93.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production AI agents and RAG",
+                "Agent evaluation and workflow automation"
+              ],
+              "main_gaps": []
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://fortive.eightfold.ai/careers/job/893399068916?domain=fortive.com&triggerGoButton=false",
+              "company": "Fortive",
+              "title": "Associate Software Engineer"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/twilio/jobs/8476924",
+              "company": "Twilio",
+              "title": "Software Engineer (L2)"
+            },
+            {
+              "key": "url::https://guardianlife.wd5.myworkdayjobs.com/en-US/Guardian-Life-Careers/job/New-York/Ai-Engineer-M365---Power-Platform--Digital-Workplace_R000110641",
+              "company": "Guardian Life",
+              "title": "Ai Engineer M365 & Power Platform– Digital Workplace"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 6.583,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 3,
+            "input_tokens": 7009,
+            "cached_input_tokens": 0,
+            "output_tokens": 1035,
+            "reasoning_tokens": 776,
+            "estimated_usd": 0.001218
+          },
+          "decisions": [
+            {
+              "key": "url::https://fortive.eightfold.ai/careers/job/893399068916?domain=fortive.com&triggerGoButton=false",
+              "match_score": 77.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production SaaS engineering",
+                "Testing and CI/CD"
+              ],
+              "main_gaps": [
+                "AI coding tools"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/twilio/jobs/8476924",
+              "match_score": 71.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM evaluation platform",
+                "Production AI systems"
+              ],
+              "main_gaps": [
+                "4+ years experience",
+                "Multi-tenant ML data storage"
+              ]
+            },
+            {
+              "key": "url::https://guardianlife.wd5.myworkdayjobs.com/en-US/Guardian-Life-Careers/job/New-York/Ai-Engineer-M365---Power-Platform--Digital-Workplace_R000110641",
+              "match_score": 43.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "API integrations",
+                "AI-enabled workflows"
+              ],
+              "main_gaps": [
+                "Power Platform development",
+                "M365 governance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "syncareer",
       "run_at": "2026-12-13T15:53:00.295520+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -11876,660 +12214,6 @@
               "main_gaps": [
                 "GAMP 5 and eQMS experience",
                 "Regulated software compliance"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "syncareer",
-      "run_at": "2026-12-04T00:53:01.988187+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 27,
-      "cache_reused": 61,
-      "peer_reused": 5,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 28,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 26,
-        "prior_rule_result_now_eligible_for_llm": 2
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 4,
-      "requests": 4,
-      "input_tokens": 37590,
-      "cached_input_tokens": 1851,
-      "output_tokens": 5897,
-      "reasoning_tokens": 3483,
-      "estimated_usd": 0.006541,
-      "latency_seconds": 42.673,
-      "latency_measured": true,
-      "effective_rpm": 5.62,
-      "effective_tpm": 61144.52,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 4,
-      "primary_batches_total": 4,
-      "batches_attempted": 4,
-      "batches_succeeded": 4,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 27,
-      "funnel": {
-        "scoring_candidates": 84
-      },
-      "output": {
-        "tier_a": 3,
-        "tier_b": 11,
-        "tier_c": 70,
-        "shown": 14,
-        "new_jobs": 59,
-        "new_jobs_added": 5
-      },
-      "enrichment": {
-        "needed": 11,
-        "detail_api_resolved": 142,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 11
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://www.metacareers.com/profile/job_details/1363855972571235",
-              "company": "Meta",
-              "title": "Software Engineer, Product"
-            },
-            {
-              "key": "url::https://jobs.statefarm.com/main/jobs/53916?lang=en-us",
-              "company": "State Farm",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://www.tylertech.com/careers/job-listings/software-engineer-26-25619-01",
-              "company": "Tyler Technologies",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://join.cnh.com/job/Software-Engineer/6324-en_US",
-              "company": "CNH Industrial",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://careers.evercommerce.com/us/en/job/R-106729/EverPro-Software-Engineer-II-PaySimple",
-              "company": "EverCommerce",
-              "title": "EverPro - Software Engineer II, PaySimple"
-            },
-            {
-              "key": "url::https://careers.bakerhughes.com/global/en/job/R171142/Embedded-Software-Engineer",
-              "company": "Baker Hughes",
-              "title": "Embedded Software Engineer"
-            },
-            {
-              "key": "url::https://www.kforce.com/find-work/search-jobs",
-              "company": "Kforce",
-              "title": "Full Stack Engineer"
-            },
-            {
-              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156325BR",
-              "company": "Infosys",
-              "title": "Java Full Stack Engineer with Python and AWS"
-            },
-            {
-              "key": "url::https://careers.rentokil-initial.com/job/it-infrastructure-engineer-in-san-francisco-ca-jid-55488",
-              "company": "Rentokil Initial",
-              "title": "IT Infrastructure Engineer"
-            },
-            {
-              "key": "url::https://careers.dteenergy.com/job/Detroit-IT-Software-Developer-MI-48201/1455139500",
-              "company": "DTE Energy",
-              "title": "IT Software Developer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 15.927,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 11472,
-            "cached_input_tokens": 0,
-            "output_tokens": 2361,
-            "reasoning_tokens": 1402,
-            "estimated_usd": 0.002328
-          },
-          "decisions": [
-            {
-              "key": "url::https://www.metacareers.com/profile/job_details/1363855972571235",
-              "match_score": 49.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python web applications",
-                "SQL and JavaScript"
-              ],
-              "main_gaps": [
-                "C# development",
-                "Data-platform ingestion infrastructure"
-              ]
-            },
-            {
-              "key": "url::https://jobs.statefarm.com/main/jobs/53916?lang=en-us",
-              "match_score": 84.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python full-stack development",
-                "AWS deployment and CI/CD"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://www.tylertech.com/careers/job-listings/software-engineer-26-25619-01",
-              "match_score": 74.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "REST APIs and SQL",
-                "Full-stack product development"
-              ],
-              "main_gaps": [
-                "NET and C# development"
-              ]
-            },
-            {
-              "key": "url::https://join.cnh.com/job/Software-Engineer/6324-en_US",
-              "match_score": 48.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Linux and C++ familiarity",
-                "Software testing and support"
-              ],
-              "main_gaps": [
-                "Embedded Linux development",
-                "Yocto or BSP experience"
-              ]
-            },
-            {
-              "key": "url::https://careers.evercommerce.com/us/en/job/R-106729/EverPro-Software-Engineer-II-PaySimple",
-              "match_score": 69.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "REST APIs and TypeScript",
-                "Relational databases and CI/CD"
-              ],
-              "main_gaps": [
-                "C# application development"
-              ]
-            },
-            {
-              "key": "url::https://careers.bakerhughes.com/global/en/job/R171142/Embedded-Software-Engineer",
-              "match_score": 41.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "C++ programming",
-                "Testing and debugging experience"
-              ],
-              "main_gaps": [
-                "Embedded software experience",
-                "RTOS and hardware integration"
-              ]
-            },
-            {
-              "key": "url::https://www.kforce.com/find-work/search-jobs",
-              "match_score": 58.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "REST APIs and cloud deployment",
-                "Java and full-stack experience"
-              ],
-              "main_gaps": [
-                "Kafka event integrations",
-                "Oracle database experience"
-              ]
-            },
-            {
-              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156325BR",
-              "match_score": 77.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Java, Python, and Angular",
-                "Spring Boot and AWS deployment"
-              ],
-              "main_gaps": [
-                "AWS core-services experience"
-              ]
-            },
-            {
-              "key": "url::https://careers.rentokil-initial.com/job/it-infrastructure-engineer-in-san-francisco-ca-jid-55488",
-              "match_score": 33.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Linux and cloud infrastructure",
-                "Production monitoring experience"
-              ],
-              "main_gaps": [
-                "VMware and storage operations",
-                "IT infrastructure incident management"
-              ]
-            },
-            {
-              "key": "url::https://careers.dteenergy.com/job/Detroit-IT-Software-Developer-MI-48201/1455139500",
-              "match_score": 82.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Application development and testing",
-                "Production support and collaboration"
-              ],
-              "main_gaps": []
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://www.kforce.com/find-work/search-jobs",
-              "company": "Kforce",
-              "title": "Software Systems Engineer"
-            },
-            {
-              "key": "url::https://recruiting2.ultipro.com/IVE1000IVEC/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=ffe6d83e-ba94-44e8-897e-44ee54f43913",
-              "company": "i3 Verticals",
-              "title": "Software Support Analyst I"
-            },
-            {
-              "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=e1318591-77ad-491d-bf18-552e0871b955",
-              "company": "Thryv",
-              "title": "Outside Software Account Rep"
-            },
-            {
-              "key": "url::https://careers.bakerhughes.com/global/en/job/R173112/Sourcing-Specialist-Software-Digital-Technology",
-              "company": "Baker Hughes",
-              "title": "Sourcing Specialist – Software & Digital Technology"
-            },
-            {
-              "key": "url::https://www.tylertech.com/careers/job-listings/software-support-specialist-26-25882-01",
-              "company": "Tyler Technologies",
-              "title": "Software Support Specialist"
-            },
-            {
-              "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/DevOps-Engineer-III/377121",
-              "company": "Deloitte",
-              "title": "DevOps Engineer III"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 8.062,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 6,
-            "input_tokens": 7242,
-            "cached_input_tokens": 1851,
-            "output_tokens": 1050,
-            "reasoning_tokens": 521,
-            "estimated_usd": 0.001083
-          },
-          "decisions": [
-            {
-              "key": "url::https://www.kforce.com/find-work/search-jobs",
-              "match_score": 44.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Software requirements",
-                "Cloud systems experience"
-              ],
-              "main_gaps": [
-                "Regulated product requirements",
-                "ALM traceability tools"
-              ]
-            },
-            {
-              "key": "url::https://recruiting2.ultipro.com/IVE1000IVEC/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=ffe6d83e-ba94-44e8-897e-44ee54f43913",
-              "match_score": 58.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Technical troubleshooting",
-                "Software implementation experience"
-              ],
-              "main_gaps": [
-                "Front-line client support"
-              ]
-            },
-            {
-              "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=e1318591-77ad-491d-bf18-552e0871b955",
-              "match_score": 20.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "Quota-carrying sales experience"
-              ]
-            },
-            {
-              "key": "url::https://careers.bakerhughes.com/global/en/job/R173112/Sourcing-Specialist-Software-Digital-Technology",
-              "match_score": 17.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "Software procurement experience",
-                "Supplier negotiations"
-              ]
-            },
-            {
-              "key": "url::https://www.tylertech.com/careers/job-listings/software-support-specialist-26-25882-01",
-              "match_score": 63.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "SQL and database knowledge",
-                "Technical troubleshooting"
-              ],
-              "main_gaps": [
-                "Software support experience"
-              ]
-            },
-            {
-              "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/DevOps-Engineer-III/377121",
-              "match_score": 54.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AWS deployments",
-                "CI/CD and production testing"
-              ],
-              "main_gaps": [
-                "VMware Tanzu and OpenShift",
-                "Required DevOps toolchain"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 3,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=156fff27-4d19-4dda-828c-39084c525291",
-              "company": "Milliman",
-              "title": "AI Engineer (Internal Only)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 5.089,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3282,
-            "cached_input_tokens": 0,
-            "output_tokens": 474,
-            "reasoning_tokens": 334,
-            "estimated_usd": 0.000565
-          },
-          "decisions": [
-            {
-              "key": "url::https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=156fff27-4d19-4dda-828c-39084c525291",
-              "match_score": 50.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "Applied AI and data pipelines",
-                "Python, SQL, quantitative master's"
-              ],
-              "main_gaps": [
-                "SOA exams and actuarial concepts",
-                "Internal-only eligibility"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 4,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://a16z.com/about/jobs?gh_jid=7606019003",
-              "company": "Andreessen Horowitz",
-              "title": "Partner 16, Software Engineer, Forward Deployed Engineer (Growth)"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/twilio/jobs/8405803",
-              "company": "Twilio",
-              "title": "Software Development Engineer 3"
-            },
-            {
-              "key": "url::https://jobs.statefarm.com/main/jobs/53784?lang=en-us",
-              "company": "State Farm",
-              "title": "Software Engineer (SDET – Quality Engineering & Automation)"
-            },
-            {
-              "key": "url::https://jobs.ashbyhq.com/Hippocratic%20AI/9b5f6c02-2e3a-4b74-9416-2a59a598b84b",
-              "company": "Hippocratic AI",
-              "title": "Forward Deployed Engineer (Charolotte, NC)"
-            },
-            {
-              "key": "url::https://www.tylertech.com/careers/job-listings/ml-ai-data-and-cloud-engineer-26-obqjafw4-01",
-              "company": "Tyler Technologies",
-              "title": "ML/AI Data and Cloud Engineer"
-            },
-            {
-              "key": "url::https://jobs.lever.co/pattern/d279e13a-8afd-4a49-a865-62d729a85f78",
-              "company": "Pattern",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://jobs.constellationenergy.com/careers-home/jobs/143645?lang=en-us",
-              "company": "Constellation Energy",
-              "title": "Software Engineer, AI"
-            },
-            {
-              "key": "url::https://jobs.dayforcehcm.com/en-US/acv/CANDIDATEPORTAL/jobs/41456",
-              "company": "ACV Auctions",
-              "title": "Software Developer III"
-            },
-            {
-              "key": "url::https://careers.gene.com/us/en/job/202611-130270/Data-Engineer",
-              "company": "Genentech",
-              "title": "Data Engineer"
-            },
-            {
-              "key": "url::https://wd1.myworkdaysite.com/en-US/recruiting/ssctech/SSCTechnologies/job/Jacksonville-FL/Salesforce-Implementation-Consultant---Platform-Administrator_R46751-1",
-              "company": "SS&C Technologies",
-              "title": "Salesforce Implementation Consultant & Platform Administrator"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 13.595,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 15594,
-            "cached_input_tokens": 0,
-            "output_tokens": 2012,
-            "reasoning_tokens": 1226,
-            "estimated_usd": 0.002565
-          },
-          "decisions": [
-            {
-              "key": "url::https://a16z.com/about/jobs?gh_jid=7606019003",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack AI workflows",
-                "Production cloud deployment"
-              ],
-              "main_gaps": [
-                "4+ years experience"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/twilio/jobs/8405803",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Distributed services and APIs",
-                "Cloud and container deployment"
-              ],
-              "main_gaps": [
-                "4+ years experience",
-                "Java/Spring depth"
-              ]
-            },
-            {
-              "key": "url::https://jobs.statefarm.com/main/jobs/53784?lang=en-us",
-              "match_score": 75.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Unit and integration testing",
-                "CI/CD and automation"
-              ],
-              "main_gaps": [
-                "Test-management tooling"
-              ]
-            },
-            {
-              "key": "url::https://jobs.ashbyhq.com/Hippocratic%20AI/9b5f6c02-2e3a-4b74-9416-2a59a598b84b",
-              "match_score": 78.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production RAG and agents",
-                "MCP tool integrations"
-              ],
-              "main_gaps": [
-                "3+ years experience"
-              ]
-            },
-            {
-              "key": "url::https://www.tylertech.com/careers/job-listings/ml-ai-data-and-cloud-engineer-26-obqjafw4-01",
-              "match_score": 69.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud data pipelines",
-                "Python and distributed systems"
-              ],
-              "main_gaps": [
-                "3+ years experience",
-                "Production model monitoring"
-              ]
-            },
-            {
-              "key": "url::https://jobs.lever.co/pattern/d279e13a-8afd-4a49-a865-62d729a85f78",
-              "match_score": 72.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend APIs and integrations",
-                "Production reliability practices"
-              ],
-              "main_gaps": [
-                "3+ years backend experience",
-                "Queues and webhooks"
-              ]
-            },
-            {
-              "key": "url::https://jobs.constellationenergy.com/careers-home/jobs/143645?lang=en-us",
-              "match_score": 78.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AI-enabled production applications",
-                "Cloud APIs and testing"
-              ],
-              "main_gaps": [
-                "AI-assisted coding tools"
-              ]
-            },
-            {
-              "key": "url::https://jobs.dayforcehcm.com/en-US/acv/CANDIDATEPORTAL/jobs/41456",
-              "match_score": 68.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python backend APIs",
-                "Redis and data pipelines"
-              ],
-              "main_gaps": [
-                "3+ years experience",
-                "Kafka event streaming"
-              ]
-            },
-            {
-              "key": "url::https://careers.gene.com/us/en/job/202611-130270/Data-Engineer",
-              "match_score": 73.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python data pipelines",
-                "Production data quality"
-              ],
-              "main_gaps": [
-                "3+ years data engineering",
-                "Cloud data modeling"
-              ]
-            },
-            {
-              "key": "url::https://wd1.myworkdaysite.com/en-US/recruiting/ssctech/SSCTechnologies/job/Jacksonville-FL/Salesforce-Implementation-Consultant---Platform-Administrator_R46751-1",
-              "match_score": 28.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Requirements translation",
-                "Technical integration experience"
-              ],
-              "main_gaps": [
-                "Salesforce administration",
-                "Client implementation leadership"
               ]
             }
           ]
