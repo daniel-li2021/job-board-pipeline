@@ -3,33 +3,6 @@
   "events": [
     {
       "pipeline": "official",
-      "stamp": "2026-11-29_1537",
-      "emitted_at": "2026-11-29T15:39:07.926604+00:00",
-      "event_kind": "new_or_promoted_ab",
-      "count": 1,
-      "jobs": [
-        {
-          "canonical_job_key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021",
-          "job_id": "210803021",
-          "tier": "B",
-          "match_score": 78.0,
-          "company": "JPMorgan Chase",
-          "title": "Software Engineer I-Java/Springboot/SQL",
-          "location": "Newark, DE, United States",
-          "posted_date": "2026-11-24",
-          "date_confidence": "high",
-          "first_seen": "2026-11-29T00:38:55.490926+00:00",
-          "referral_name": "J.P. Morgan",
-          "review_status": "unreviewed",
-          "official_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021",
-          "source_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021",
-          "source": "jpmorgan_chase_official_careers",
-          "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021"
-        }
-      ]
-    },
-    {
-      "pipeline": "official",
       "stamp": "2026-12-01_0039",
       "emitted_at": "2026-12-01T00:42:11.764525+00:00",
       "event_kind": "new_or_promoted_ab",
@@ -1494,6 +1467,33 @@
           "source_url": "https://careers.qualcomm.com/careers/job/446722648303",
           "source": "qualcomm_official_careers",
           "url": "https://careers.qualcomm.com/careers/job/446722648303"
+        }
+      ]
+    },
+    {
+      "pipeline": "official",
+      "stamp": "2026-12-14_0037",
+      "emitted_at": "2026-12-14T00:38:50.303559+00:00",
+      "event_kind": "new_or_promoted_ab",
+      "count": 1,
+      "jobs": [
+        {
+          "canonical_job_key": "url::https://apply.careers.microsoft.com/careers/job/1970393557136543",
+          "job_id": "200070968",
+          "tier": "B",
+          "match_score": 87.0,
+          "company": "Microsoft",
+          "title": "Software Engineer - Red Team",
+          "location": "United States, Washington, Redmond",
+          "posted_date": "2026-12-13",
+          "date_confidence": "high",
+          "first_seen": "2026-12-14T00:37:15.643063+00:00",
+          "referral_name": "Microsoft",
+          "review_status": "unreviewed",
+          "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557136543",
+          "source_url": "https://apply.careers.microsoft.com/careers/job/1970393557136543",
+          "source": "microsoft_official_careers",
+          "url": "https://apply.careers.microsoft.com/careers/job/1970393557136543"
         }
       ]
     }
