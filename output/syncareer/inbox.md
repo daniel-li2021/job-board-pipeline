@@ -1,15 +1,19 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-14 16:51 PST
-- Snapshot (UTC): 2026-12-15T00:51:58.616672+00:00
-- Jobs: 18
-- Last 24 hours: 0
-- Last 3 days: 18
+- Updated (PT): 2026-12-15 07:52 PST
+- Snapshot (UTC): 2026-12-15T15:52:52.474422+00:00
+- Jobs: 13
+- Last 24 hours: 4
+- Last 3 days: 13
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| B | 77.0 | Syncareer | Oak Ridge National Laboratory | Software Engineer | Oak Ridge, Tennessee, United States | 2026-12-14 | No sponsor | - | unreviewed | not_dedicated | [open](https://jobs.ornl.gov/job/Oak-Ridge-Software-Engineer-TN-37830/1458422100/) |
+| B | 77.0 | Syncareer | Interclypse | DevOps Engineer | Annapolis Junction, Maryland, United States | 2026-12-14 | Sponsor | - | unreviewed | not_dedicated | [open](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730686) |
+| B | 84.0 | Syncareer | Ford Motor Company | Data Engineer | Dearborn, Michigan, United States | 2026-12-14 | No sponsor | - | unreviewed | not_dedicated | [open](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75038/?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000425727%253B300000000425151%253B300000000425265%253B300000000425079) |
+| B | 77.0 | Syncareer | Starbucks | data engineer II, Starbucks Technology (Nashville, TN) | Nashville, Tennessee, United States | 2026-12-14 | Sponsor | - | unreviewed | not_dedicated | [open](https://apply.starbucks.com/careers/job/481082419962) |
 | B | 77.0 | Syncareer | Fortive | Associate Software Engineer | Austin, Texas, United States | 2026-12-12 | Sponsor | - | unreviewed | not_dedicated | [open](https://fortive.eightfold.ai/careers/job/893399068916?domain=fortive.com&triggerGoButton=false) |
 | B | 93.0 | Syncareer | Crocs | Applied AI Intern | Broomfield, Colorado, United States | 2026-12-12 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.crocs.com/jobs/applied-ai-intern-broomfield-co-us-80021-18928-jobs--broomfield--) |
 | B | 77.0 | Syncareer | Intelex Technologies | Associate Software Engineer | Austin, Texas, United States | 2026-12-12 | Sponsor | - | unreviewed | not_dedicated | [open](https://fortive.eightfold.ai/careers/job/893399068916?domain=fortive.com) |
@@ -19,12 +23,3 @@ If you check every 1–2 days, **only open this file**. Dated run files are in `
 | B | 81.0 | Syncareer | Wingstop | AI Engineer | Dallas, Texas, United States | 2026-12-11 | Sponsor | - | unreviewed | not_dedicated | [open](https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop-GSC/job/1175/?mode=location) |
 | B | 81.0 | Syncareer | Epic | Software Developer - Machine Learning Research | Madison, Wisconsin, United States | 2026-12-11 | No sponsor | - | unreviewed | not_dedicated | [open](https://epic.avature.net/Careers/FolderDetail/Software-Developer---Machine-Learning-Research/33537) |
 | B | 89.0 | Syncareer | Cisco | Software Engineer Full Stack / Backend I (Full Time) - United States | San Jose, California, United States | 2026-12-11 | Sponsor | - | unreviewed | official_identity_unmatched | [open](https://careers.cisco.com/global/en/job/2023935/Software-Engineer-Full-Stack-Backend-I-Full-Time-United-States) |
-| B | 78.0 | Syncareer | Entrust | Software Developer I | Shakopee, Minnesota, United States | 2026-12-11 | Sponsor | - | unreviewed | not_dedicated | [open](https://entrust.wd1.myworkdayjobs.com/en-US/EntrustCareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509?locationCountry=bc33aa3152ec42d4995f4791a106ed09&locationCountry=29247e57dbaf46fb855b224e03170bc7&locationCountry=a30a87ed25634629aa6c3958aa2b91ea) |
-| B | 84.0 | Syncareer | ASML | Software QA Engineer - Platform | San Jose, California, United States | 2026-12-11 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.asml.com/en/careers/find-your-job/software-qa-engineer-platform-j00360730) |
-| A | 90.0 | Syncareer | Cohere Health | AI Engineer II | United States | 2026-12-11 | Sponsor | - | unreviewed | official_identity_unmatched | [open](https://job-boards.greenhouse.io/coherehealth/jobs/8225778003) |
-| A | 86.0 | Syncareer | Susquehanna International Group | Associate Linux/Windows Engineer - New Grad | Bala Cynwyd, Pennsylvania, United States | 2026-12-10 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.sig.com/jobs/15677?lang=en-us) |
-| B | 86.0 | Syncareer | SPS Commerce | Software Engineer | Rogers, Arkansas, United States | 2026-12-10 | Sponsor | - | unreviewed | not_dedicated | [open](https://spscommerce.wd108.myworkdayjobs.com/en-US/SPS/job/US-AR-Rogers-Office/Software-Engineer_R-001541) |
-| B | 78.0 | Syncareer | Choice Hotels | Data Engineer 1 | Scottsdale, Arizona, United States | 2026-12-10 | No sponsor | - | unreviewed | not_dedicated | [open](https://choicehotels.wd5.myworkdayjobs.com/en-US/External/job/Scottsdale-AZ---SkyTouch-Technology/Data-Engineer-1_R22306) |
-| B | 83.0 | Syncareer | Enova | Software Engineer - Product Consumer (Hybrid) | Chicago, Illinois, United States | 2026-12-10 | Sponsor | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/enova/jobs/8469643) |
-| B | 77.0 | Syncareer | NXP Semiconductors | Entry Level HPC/Linux DevOps Engineer | Austin, Texas, United States | 2026-12-10 | Sponsor | - | unreviewed | not_dedicated | [open](https://nxp.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433) |
-| B | 89.0 | Syncareer | Intel Corporation | Software Application Development Engineer | Hillsboro, Oregon, United States | 2026-12-10 | Sponsor | YES (Intel) | unreviewed | official_identity_unmatched | [open](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887?locations=1e4a4eb3adf10174f0548376bf811bcf&locations=1e4a4eb3adf101fa2a777d76bf8116cf&locations=1e4a4eb3adf1016541777876bf8111cf&locations=1e4a4eb3adf1011246675c76bf81f8ce&locations=1e4a4eb3adf10146fd5c5276bf81eece&locations=da6b8032b879100204a63a809f6c0000&locations=1e4a4eb3adf101989587fd77bf8176d0&locations=1e4a4eb3adf10118b1dfe877bf8162d0&locations=1e4a4eb3adf10129d05fe377bf815dd0&locations=1e4a4eb3adf1018c4bf78f77bf8112d0&locations=1e4a4eb3adf101b8aec18a77bf810dd0&locations=1e4a4eb3adf101a35ab0bc75bf8188ce&locations=1e4a4eb3adf101e2d0f3b175bf817ece&locations=1e4a4eb3adf10124b3604375bf811ace&locations=1e4a4eb3adf1018866765f74bf8157cd&locations=1e4a4eb3adf1017ae1675974bf8152cd&locations=1e4a4eb3adf101274b92fb75bf81c2ce&locations=1e4a4eb3adf101888ff41a77bf81a2cf) |

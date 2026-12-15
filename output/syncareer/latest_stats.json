@@ -1,21 +1,21 @@
 {
-  "run_at": "2026-12-15T00:51:57.766403+00:00",
-  "elapsed_seconds": 42.607,
-  "remote_elapsed_seconds": 28.848,
+  "run_at": "2026-12-15T15:52:51.018745+00:00",
+  "elapsed_seconds": 90.842,
+  "remote_elapsed_seconds": 26.377,
   "funnel": {
     "scoring_candidates": 38
   },
   "llm": {
-    "reused": 36,
-    "llm": 3,
-    "new_or_changed": 4,
-    "rule": 3,
-    "sent": 3,
-    "api_requests": 2,
+    "reused": 15,
+    "llm": 22,
+    "new_or_changed": 23,
+    "rule": 1,
+    "sent": 22,
+    "api_requests": 4,
     "recency_skipped": 1,
     "overflow": 0,
-    "peer_reused": 2,
-    "thin_source_rule": 2,
+    "peer_reused": 0,
+    "thin_source_rule": 0,
     "retryable_fallbacks": 0,
     "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
@@ -23,22 +23,22 @@
     "same_content_reused": 0,
     "rescored_within_24h": 0,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 3,
+      "genuinely_new_job": 22,
       "prior_rule_result_recency_gated": 1
     },
     "batch_size": 10,
-    "primary_batches_total": 2,
-    "batches_total": 2,
-    "batches_succeeded": 2,
-    "batches_attempted": 2,
+    "primary_batches_total": 4,
+    "batches_total": 4,
+    "batches_succeeded": 4,
+    "batches_attempted": 4,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 6.566,
-    "json_results": 3,
+    "latency_seconds": 60.79,
+    "json_results": 22,
     "batches": [
       {
         "batch": 1,
@@ -46,124 +46,515 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137483701899&sort_by=relevance",
-            "company": "John Deere",
-            "title": "Engineer, Software"
+            "key": "url::https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4-risk-tech/1732/104620105696",
+            "company": "Capital One",
+            "title": "Full-stack Engineer 4 (Risk Tech)"
+          },
+          {
+            "key": "url::https://careers-turn5.icims.com/jobs/3519/software-developer/job?in_iframe=1",
+            "company": "Turn5",
+            "title": "Software Developer"
+          },
+          {
+            "key": "url::https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631230?lastSelectedFacet=LOCATIONS&mode=location&selectedCategoriesFacet=300000128388587%253B300000128388642%253B300000128388599%253B300000128388636%253B300000128388575%253B300000128388618%253B300000128388593%253B300000128388660%253B300000128388666%253B300000128388606&selectedLocationsFacet=300000000296420%253B300000000294958%253B300000000294874",
+            "company": "Sherwin-Williams",
+            "title": "SCADA Full Stack Application Developer - Industrial Automation"
+          },
+          {
+            "key": "url::https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75173?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000425727%253B300000000425151%253B300000000425265%253B300000000425079",
+            "company": "Ford Motor Company",
+            "title": "Client Platform & M365 Systems Engineer, Ford Energy"
+          },
+          {
+            "key": "url::https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75038?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000425727%253B300000000425151%253B300000000425265%253B300000000425079",
+            "company": "Ford Motor Company",
+            "title": "Data Engineer"
+          },
+          {
+            "key": "url::https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Allen-TX-TX139/Software-Engineer--PTT_R71278",
+            "company": "Motorola Solutions",
+            "title": "Software Engineer, PTT"
+          },
+          {
+            "key": "url::https://jobs.ornl.gov/job/Oak-Ridge-Software-Engineer-TN-37830/1458422100",
+            "company": "Oak Ridge National Laboratory",
+            "title": "Software Engineer"
+          },
+          {
+            "key": "url::https://jobs.siemens.com/en_US/externaljobs/JobDetail/532869",
+            "company": "Siemens",
+            "title": "Software Engineer – Computational Geometry"
+          },
+          {
+            "key": "url::https://apply.workable.com/payabli/j/2AFA1BE05D",
+            "company": "Payabli",
+            "title": "Forward Deployed Engineer"
+          },
+          {
+            "key": "url::https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineer--Site-Reliability-Engineering_R122860?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=80938777cac5440fab50d729f9634969&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=d903bb3fedad45039383f6de334ad4db",
+            "company": "Samsung Electronics",
+            "title": "Engineer, Site Reliability Engineering"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 2.387,
+        "latency_seconds": 20.392,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 1,
-          "input_tokens": 2580,
+          "jobs_scored": 10,
+          "input_tokens": 14265,
           "cached_input_tokens": 0,
-          "output_tokens": 304,
-          "reasoning_tokens": 186,
-          "estimated_usd": 0.00041
+          "output_tokens": 2719,
+          "reasoning_tokens": 1616,
+          "estimated_usd": 0.002786
         },
         "decisions": [
           {
-            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137483701899&sort_by=relevance",
-            "match_score": 56.0,
+            "key": "url::https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4-risk-tech/1732/104620105696",
+            "match_score": 38.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Full-stack production systems",
+              "Cloud deployment and reliability"
+            ],
+            "main_gaps": [
+              "4 years non-internship experience",
+              "Technical team leadership"
+            ]
+          },
+          {
+            "key": "url::https://careers-turn5.icims.com/jobs/3519/software-developer/job?in_iframe=1",
+            "match_score": 67.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Software product development",
-              "Automated testing and CI"
+              "React and TypeScript",
+              "Full-stack application delivery"
             ],
             "main_gaps": [
-              "MATLAB Simulink and embedded C",
-              "Control systems and HIL/SIL"
+              "NET MVC backend"
+            ]
+          },
+          {
+            "key": "url::https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631230?lastSelectedFacet=LOCATIONS&mode=location&selectedCategoriesFacet=300000128388587%253B300000128388642%253B300000128388599%253B300000128388636%253B300000128388575%253B300000128388618%253B300000128388593%253B300000128388660%253B300000128388666%253B300000128388606&selectedLocationsFacet=300000000296420%253B300000000294958%253B300000000294874",
+            "match_score": 68.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Application development",
+              "Cross-functional delivery"
+            ],
+            "main_gaps": [
+              "2 years application development"
+            ]
+          },
+          {
+            "key": "url::https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75173?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000425727%253B300000000425151%253B300000000425265%253B300000000425079",
+            "match_score": 20.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python scripting",
+              "Cloud systems exposure"
+            ],
+            "main_gaps": [
+              "Intune and M365 administration",
+              "Jamf fleet management"
+            ]
+          },
+          {
+            "key": "url::https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75038?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000425727%253B300000000425151%253B300000000425265%253B300000000425079",
+            "match_score": 84.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production data ingestion",
+              "Spark and Databricks"
+            ],
+            "main_gaps": []
+          },
+          {
+            "key": "url::https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Allen-TX-TX139/Software-Engineer--PTT_R71278",
+            "match_score": 70.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production reliability practices",
+              "Cloud application troubleshooting"
+            ],
+            "main_gaps": [
+              "24x7 incident response",
+              "OS and network troubleshooting"
+            ]
+          },
+          {
+            "key": "url::https://jobs.ornl.gov/job/Oak-Ridge-Software-Engineer-TN-37830/1458422100",
+            "match_score": 77.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "React user interfaces",
+              "Cross-platform software development"
+            ],
+            "main_gaps": []
+          },
+          {
+            "key": "url::https://jobs.siemens.com/en_US/externaljobs/JobDetail/532869",
+            "match_score": 54.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "C++ programming foundation",
+              "Software engineering experience"
+            ],
+            "main_gaps": [
+              "Computational geometry"
+            ]
+          },
+          {
+            "key": "url::https://apply.workable.com/payabli/j/2AFA1BE05D",
+            "match_score": 71.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "REST API integrations",
+              "Production debugging and delivery"
+            ],
+            "main_gaps": [
+              "4 years software engineering"
+            ]
+          },
+          {
+            "key": "url::https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineer--Site-Reliability-Engineering_R122860?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=80938777cac5440fab50d729f9634969&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=d903bb3fedad45039383f6de334ad4db",
+            "match_score": 58.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python and Docker",
+              "Production reliability experience"
+            ],
+            "main_gaps": [
+              "Linux and Kubernetes operations",
+              "Flask and GitHub administration"
             ]
           }
         ]
       },
       {
         "batch": 2,
-        "route": "both",
+        "route": "resume_swe",
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Agentic-Delivery-Software-Engineer-III/378139",
-            "company": "Deloitte",
-            "title": "Agentic Delivery Software Engineer III"
+            "key": "url::https://www.tesla.com/careers/search/job/292796",
+            "company": "Tesla",
+            "title": "Procurement Specialist, Infrastructure Instrumentation & Controls"
           },
           {
-            "key": "url::https://www.axogeninc.com/about-axogen/careers?gh_jid=8958934002",
-            "company": "Axogen",
-            "title": "Azure DevOps AI Infrastructure Engineer"
+            "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=23d567ec-e634-4a8c-8745-693bef6c7b1c",
+            "company": "Thryv",
+            "title": "Outside Software Account Representative - Louisville, KY"
+          },
+          {
+            "key": "url::https://careers-rmrgroup.icims.com/jobs/3346/proptech-infrastructure-technician/job?in_iframe=1",
+            "company": "The RMR Group",
+            "title": "Proptech Infrastructure Technician"
+          },
+          {
+            "key": "url::https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730686",
+            "company": "Interclypse",
+            "title": "DevOps Engineer"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 4.179,
+        "latency_seconds": 8.817,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 2,
-          "input_tokens": 5206,
-          "cached_input_tokens": 0,
-          "output_tokens": 500,
-          "reasoning_tokens": 318,
-          "estimated_usd": 0.000771
+          "jobs_scored": 4,
+          "input_tokens": 6655,
+          "cached_input_tokens": 1851,
+          "output_tokens": 867,
+          "reasoning_tokens": 512,
+          "estimated_usd": 0.000932
         },
         "decisions": [
           {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Agentic-Delivery-Software-Engineer-III/378139",
-            "match_score": 56.0,
+            "key": "url::https://www.tesla.com/careers/search/job/292796",
+            "match_score": 5.0,
             "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production AI agents and MCP",
-              "Software delivery and cloud deployment"
-            ],
+            "top_match_reasons": [],
             "main_gaps": [
-              "4+ years software delivery",
-              "AI-assisted development lifecycle experience"
+              "industrial procurement experience",
+              "5+ years buying experience"
             ]
           },
           {
-            "key": "url::https://www.axogeninc.com/about-axogen/careers?gh_jid=8958934002",
-            "match_score": 48.0,
+            "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=23d567ec-e634-4a8c-8745-693bef6c7b1c",
+            "match_score": 5.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [],
+            "main_gaps": [
+              "SaaS sales experience",
+              "outbound sales experience"
+            ]
+          },
+          {
+            "key": "url::https://careers-rmrgroup.icims.com/jobs/3346/proptech-infrastructure-technician/job?in_iframe=1",
+            "match_score": 43.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "cloud deployment",
+              "production troubleshooting"
+            ],
+            "main_gaps": [
+              "PropTech deployment and support",
+              "infrastructure-level support experience"
+            ]
+          },
+          {
+            "key": "url::https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730686",
+            "match_score": 77.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Terraform and AWS deployment",
+              "GitHub Actions CI/CD"
+            ],
+            "main_gaps": [
+              "Ansible playbooks and roles",
+              "AWS IAM/VPC/EC2/S3"
+            ]
+          }
+        ]
+      },
+      {
+        "batch": 3,
+        "route": "resume_ai",
+        "attempt": "initial",
+        "jobs": [
+          {
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26017810?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "company": "American Express",
+            "title": "AI Engineer III"
+          }
+        ],
+        "model": "gpt-6-luna",
+        "scoring_version": "v7-compact-early-career",
+        "reasoning_effort": "medium",
+        "status": "success",
+        "latency_seconds": 4.495,
+        "usage": {
+          "model": "gpt-6-luna",
+          "api_requests": 1,
+          "jobs_scored": 1,
+          "input_tokens": 3487,
+          "cached_input_tokens": 0,
+          "output_tokens": 372,
+          "reasoning_tokens": 252,
+          "estimated_usd": 0.000535
+        },
+        "decisions": [
+          {
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26017810?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "match_score": 74.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production agentic AI systems",
+              "RAG and evaluation infrastructure"
+            ],
+            "main_gaps": [
+              "3+ years production software experience"
+            ]
+          }
+        ]
+      },
+      {
+        "batch": 4,
+        "route": "both",
+        "attempt": "initial",
+        "jobs": [
+          {
+            "key": "url::https://www.capitalonecareers.com/job/chicago/data-engineer-4/1732/104613599616",
+            "company": "Capital One",
+            "title": "Data Engineer 4"
+          },
+          {
+            "key": "url::https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Boston/Software-Engineer_R-061086?a=bc33aa3152ec42d4995f4791a106ed09&a=80938777cac5440fab50d729f9634969&a=d903bb3fedad45039383f6de334ad4db&a=29247e57dbaf46fb855b224e03170bc7&a=55273a1b49934d97ae15342ef51f6b95&a=a30a87ed25634629aa6c3958aa2b91ea&a=a4e08b475d6a4176853c9d1cb9854e02",
+            "company": "Red Hat",
+            "title": "Software Engineer"
+          },
+          {
+            "key": "url::https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Aliso-Viejo-Lab/Lab-Systems-Engineer_JR202601323",
+            "company": "Tempus AI",
+            "title": "Lab Systems Engineer"
+          },
+          {
+            "key": "url::https://ameriprise.wd5.myworkdayjobs.com/en-US/Ameriprise/job/Boston-Massachusetts/Distribution---Analytics-GenAI-Forward-Deployed-Engineer_R26_4808-1",
+            "company": "Ameriprise",
+            "title": "Distribution & Analytics GenAI Forward Deployed Engineer"
+          },
+          {
+            "key": "url::https://unum.wd1.myworkdayjobs.com/en-US/External/job/Chattanooga-Tennessee-USA/Software-Engineer-II---AI-Products_836695?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7",
+            "company": "Unum",
+            "title": "Software Engineer II - AI Products"
+          },
+          {
+            "key": "url::https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/software-engineer-agentic-platform/JR105493",
+            "company": "PEAK6",
+            "title": "Software Engineer - Agentic Platform"
+          },
+          {
+            "key": "url::https://apply.starbucks.com/careers/job/481082419962",
+            "company": "Starbucks",
+            "title": "data engineer II, Starbucks Technology (Nashville, TN)"
+          }
+        ],
+        "model": "gpt-6-luna",
+        "scoring_version": "v7-compact-early-career",
+        "reasoning_effort": "medium",
+        "status": "success",
+        "latency_seconds": 27.086,
+        "usage": {
+          "model": "gpt-6-luna",
+          "api_requests": 1,
+          "jobs_scored": 7,
+          "input_tokens": 11564,
+          "cached_input_tokens": 0,
+          "output_tokens": 2402,
+          "reasoning_tokens": 1449,
+          "estimated_usd": 0.002357
+        },
+        "decisions": [
+          {
+            "key": "url::https://www.capitalonecareers.com/job/chicago/data-engineer-4/1732/104613599616",
+            "match_score": 46.0,
             "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "AWS cloud deployment and CI/CD",
-              "Data and AI workload support"
+              "Python/Spark data work",
+              "Data pipeline experience"
             ],
             "main_gaps": [
-              "Production Azure infrastructure",
-              "Azure networking and security"
+              "4 years application development",
+              "Independent data platform leadership"
+            ]
+          },
+          {
+            "key": "url::https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Boston/Software-Engineer_R-061086?a=bc33aa3152ec42d4995f4791a106ed09&a=80938777cac5440fab50d729f9634969&a=d903bb3fedad45039383f6de334ad4db&a=29247e57dbaf46fb855b224e03170bc7&a=55273a1b49934d97ae15342ef51f6b95&a=a30a87ed25634629aa6c3958aa2b91ea&a=a4e08b475d6a4176853c9d1cb9854e02",
+            "match_score": 66.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Full-stack Python development",
+              "RAG and MCP experience"
+            ],
+            "main_gaps": [
+              "Argo CD and Tekton",
+              "Enterprise open-source contributions"
+            ]
+          },
+          {
+            "key": "url::https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Aliso-Viejo-Lab/Lab-Systems-Engineer_JR202601323",
+            "match_score": 24.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python scripting",
+              "Research environment exposure"
+            ],
+            "main_gaps": [
+              "Endpoint management and EDR",
+              "Active Directory and VMware"
+            ]
+          },
+          {
+            "key": "url::https://ameriprise.wd5.myworkdayjobs.com/en-US/Ameriprise/job/Boston-Massachusetts/Distribution---Analytics-GenAI-Forward-Deployed-Engineer_R26_4808-1",
+            "match_score": 68.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production LLM and RAG",
+              "Cloud data pipelines"
+            ],
+            "main_gaps": [
+              "Snowflake or Redshift",
+              "Salesforce data integration"
+            ]
+          },
+          {
+            "key": "url::https://unum.wd1.myworkdayjobs.com/en-US/External/job/Chattanooga-Tennessee-USA/Software-Engineer-II---AI-Products_836695?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7",
+            "match_score": 76.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production software delivery",
+              "AI prototyping and evaluation"
+            ],
+            "main_gaps": [
+              "4 years software development"
+            ]
+          },
+          {
+            "key": "url::https://careers.peak6.com/jobs/technology/austin-texas-united-states-of-america/software-engineer-agentic-platform/JR105493",
+            "match_score": 71.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production AI systems",
+              "Python and ML deployment"
+            ],
+            "main_gaps": [
+              "3 years software engineering",
+              "2 years ML or deep learning"
+            ]
+          },
+          {
+            "key": "url::https://apply.starbucks.com/careers/job/481082419962",
+            "match_score": 77.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Spark data pipelines",
+              "Python and SQL engineering"
+            ],
+            "main_gaps": [
+              "Databricks Unity Catalog",
+              "Genie or natural-language SQL"
             ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 3,
-    "input_tokens": 7786,
-    "cached_input_tokens": 0,
-    "output_tokens": 804,
-    "reasoning_tokens": 504,
-    "estimated_usd": 0.001181,
+    "jobs_scored": 22,
+    "input_tokens": 35971,
+    "cached_input_tokens": 1851,
+    "output_tokens": 6360,
+    "reasoning_tokens": 3829,
+    "estimated_usd": 0.00661,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 3
+    "scored": 22
   },
   "output": {
     "tier_a": 0,
-    "tier_b": 5,
-    "tier_c": 33,
-    "shown": 5,
-    "new_jobs": 4,
-    "new_jobs_added": 0
+    "tier_b": 6,
+    "tier_c": 32,
+    "shown": 6,
+    "new_jobs": 59,
+    "new_jobs_added": 4
   },
   "screen_method": "cache+llm",
   "failures": {
@@ -176,13 +567,13 @@
       "page_budget": 6,
       "pages_fetched": 4,
       "stop_reason": "empty_page",
-      "raw_jobs": 42,
-      "unique_jobs": 42,
-      "unique_contribution": 42,
-      "first_pass_survivors": 29,
-      "original_postings_resolved": 8,
-      "jds_resolved": 8,
-      "elapsed_seconds": 2.312
+      "raw_jobs": 45,
+      "unique_jobs": 45,
+      "unique_contribution": 45,
+      "first_pass_survivors": 38,
+      "original_postings_resolved": 19,
+      "jds_resolved": 19,
+      "elapsed_seconds": 1.498
     },
     {
       "query": "Full Stack",
@@ -190,13 +581,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 1,
-      "first_pass_survivors": 2,
-      "original_postings_resolved": 0,
-      "jds_resolved": 0,
-      "elapsed_seconds": 0.748
+      "raw_jobs": 7,
+      "unique_jobs": 7,
+      "unique_contribution": 4,
+      "first_pass_survivors": 4,
+      "original_postings_resolved": 2,
+      "jds_resolved": 2,
+      "elapsed_seconds": 0.523
     },
     {
       "query": "AI",
@@ -206,11 +597,11 @@
       "stop_reason": "empty_page",
       "raw_jobs": 21,
       "unique_jobs": 21,
-      "unique_contribution": 16,
-      "first_pass_survivors": 9,
-      "original_postings_resolved": 3,
-      "jds_resolved": 3,
-      "elapsed_seconds": 1.154
+      "unique_contribution": 19,
+      "first_pass_survivors": 7,
+      "original_postings_resolved": 1,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.891
     },
     {
       "query": "Machine Learning",
@@ -218,13 +609,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 4,
-      "unique_jobs": 4,
-      "unique_contribution": 4,
-      "first_pass_survivors": 1,
-      "original_postings_resolved": 0,
-      "jds_resolved": 0,
-      "elapsed_seconds": 0.878
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 2,
+      "first_pass_survivors": 2,
+      "original_postings_resolved": 2,
+      "jds_resolved": 2,
+      "elapsed_seconds": 0.496
     },
     {
       "query": "Infrastructure",
@@ -232,13 +623,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 9,
-      "unique_jobs": 9,
-      "unique_contribution": 7,
-      "first_pass_survivors": 7,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.646
+      "raw_jobs": 10,
+      "unique_jobs": 10,
+      "unique_contribution": 6,
+      "first_pass_survivors": 8,
+      "original_postings_resolved": 2,
+      "jds_resolved": 2,
+      "elapsed_seconds": 0.536
     },
     {
       "query": "Forward Deployed",
@@ -252,7 +643,7 @@
       "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.707
+      "elapsed_seconds": 0.467
     },
     {
       "query": "DevOps",
@@ -262,42 +653,14 @@
       "stop_reason": "empty_page",
       "raw_jobs": 4,
       "unique_jobs": 4,
-      "unique_contribution": 2,
-      "first_pass_survivors": 4,
+      "unique_contribution": 3,
+      "first_pass_survivors": 3,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.706
+      "elapsed_seconds": 0.485
     },
     {
       "query": "Backend",
-      "group": "syncareer",
-      "page_budget": 6,
-      "pages_fetched": 2,
-      "stop_reason": "empty_page",
-      "raw_jobs": 1,
-      "unique_jobs": 1,
-      "unique_contribution": 1,
-      "first_pass_survivors": 1,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.673
-    },
-    {
-      "query": "Platform",
-      "group": "syncareer",
-      "page_budget": 6,
-      "pages_fetched": 2,
-      "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 1,
-      "first_pass_survivors": 3,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.637
-    },
-    {
-      "query": "New Grad",
       "group": "syncareer",
       "page_budget": 6,
       "pages_fetched": 1,
@@ -308,21 +671,49 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.15
+      "elapsed_seconds": 0.09
     },
     {
-      "query": "LLM",
+      "query": "Platform",
+      "group": "syncareer",
+      "page_budget": 6,
+      "pages_fetched": 2,
+      "stop_reason": "empty_page",
+      "raw_jobs": 4,
+      "unique_jobs": 4,
+      "unique_contribution": 2,
+      "first_pass_survivors": 4,
+      "original_postings_resolved": 1,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.472
+    },
+    {
+      "query": "New Grad",
       "group": "syncareer",
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
       "raw_jobs": 1,
       "unique_jobs": 1,
-      "unique_contribution": 0,
-      "first_pass_survivors": 1,
+      "unique_contribution": 1,
+      "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.631
+      "elapsed_seconds": 0.482
+    },
+    {
+      "query": "LLM",
+      "group": "syncareer",
+      "page_budget": 6,
+      "pages_fetched": 1,
+      "stop_reason": "empty_page",
+      "raw_jobs": 0,
+      "unique_jobs": 0,
+      "unique_contribution": 0,
+      "first_pass_survivors": 0,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.066
     },
     {
       "query": "Data Engineer",
@@ -330,13 +721,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 2,
-      "first_pass_survivors": 1,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.64
+      "raw_jobs": 4,
+      "unique_jobs": 4,
+      "unique_contribution": 4,
+      "first_pass_survivors": 3,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.468
     },
     {
       "query": "Site Reliability",
@@ -350,14 +741,14 @@
       "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.65
+      "elapsed_seconds": 0.47
     }
   ],
   "enrichment": {
-    "needed": 2,
-    "detail_api_resolved": 51,
+    "needed": 0,
+    "detail_api_resolved": 80,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 2
+    "remaining_no_jd": 0
   }
 }
