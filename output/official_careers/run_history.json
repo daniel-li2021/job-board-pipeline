@@ -2,6 +2,1235 @@
   "runs": [
     {
       "pipeline": "official",
+      "run_at": "2026-12-15T15:38:09.196847+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 51,
+      "cache_reused": 254,
+      "peer_reused": 1,
+      "same_content_reused": 1,
+      "non_material_change_reused": 0,
+      "new_or_changed": 149,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 38,
+        "material_jd_change": 5,
+        "prior_rule_result_now_eligible_for_llm": 9,
+        "prior_rule_result_recency_gated": 97
+      },
+      "rescored_within_24h": 4,
+      "fallback_count": 0,
+      "rule_count": 2110,
+      "requests": 6,
+      "input_tokens": 67471,
+      "cached_input_tokens": 7299,
+      "output_tokens": 11002,
+      "reasoning_tokens": 6600,
+      "estimated_usd": 0.011592,
+      "latency_seconds": 90.316,
+      "latency_measured": true,
+      "effective_rpm": 3.99,
+      "effective_tpm": 52132.29,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 6,
+      "primary_batches_total": 6,
+      "batches_attempted": 6,
+      "batches_succeeded": 6,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 51,
+      "funnel": {
+        "after_dedup": 13539,
+        "after_company": 13539,
+        "after_hard_filter": 10755,
+        "after_prefilter": 2415,
+        "dropped": 11124
+      },
+      "output": {
+        "tier_a": 4,
+        "tier_b": 25,
+        "shown": 29,
+        "new_jobs": 178,
+        "new_jobs_added": 0
+      },
+      "enrichment": {
+        "discovered": 13604,
+        "needed": 318,
+        "source_jds_available": 13286,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 318
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354065",
+              "company": "Oracle",
+              "title": "Software Developer 3"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353899",
+              "company": "Oracle",
+              "title": "Software Developer 3"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353882",
+              "company": "Oracle",
+              "title": "Software Developer 2"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353897",
+              "company": "Oracle",
+              "title": "Software Developer 3"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353873",
+              "company": "Oracle",
+              "title": "Software Developer 2"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627022/data-engineer",
+              "company": "Amazon",
+              "title": "Data Engineer"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624937/software-dev-engineer-iii-amz10618419-api-gateway-workflows-team",
+              "company": "Amazon",
+              "title": "Software Dev Engineer III - AMZ10618419, API Gateway Workflows Team"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624933/front-end-engineer-ii-amz10587263",
+              "company": "Amazon",
+              "title": "Front-End Engineer II - AMZ10587263"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628909/software-development-engineer-tax-and-account-compliance-tech",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Tax and Account Compliance Tech"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628771/software-development-engineer-cloudtrail",
+              "company": "Amazon",
+              "title": "Software Development Engineer, CloudTrail"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 15.972,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 10299,
+            "cached_input_tokens": 0,
+            "output_tokens": 1930,
+            "reasoning_tokens": 1144,
+            "estimated_usd": 0.001995
+          },
+          "decisions": [
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354065",
+              "match_score": 48.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python backend services",
+                "Docker and CI/CD"
+              ],
+              "main_gaps": [
+                "4 years experience",
+                "ETL and SQL tuning"
+              ]
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353899",
+              "match_score": 49.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "REST and microservices",
+                "Cloud-native development"
+              ],
+              "main_gaps": [
+                "4 years experience",
+                "Kafka or streaming pipelines"
+              ]
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353882",
+              "match_score": 70.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java and REST APIs",
+                "Cloud deployment and testing"
+              ],
+              "main_gaps": [
+                "2 years experience",
+                "Jenkins and Bitbucket"
+              ]
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353897",
+              "match_score": 54.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production backend systems",
+                "SQL and caching"
+              ],
+              "main_gaps": [
+                "3 years experience",
+                "Linux and fault tolerance"
+              ]
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353873",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed retrieval pipelines",
+                "Docker and search ranking"
+              ],
+              "main_gaps": [
+                "QEMU and kernel security",
+                "Predictive modeling"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627022/data-engineer",
+              "match_score": 61.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and Spark pipelines",
+                "Data quality automation"
+              ],
+              "main_gaps": [
+                "4 years data engineering",
+                "Data warehousing and modeling"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624937/software-dev-engineer-iii-amz10618419-api-gateway-workflows-team",
+              "match_score": 52.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed services experience",
+                "Java and C++ listed"
+              ],
+              "main_gaps": [
+                "Technical leadership scope",
+                "Large-scale Java or C++ systems"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624933/front-end-engineer-ii-amz10587263",
+              "match_score": 74.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Full-stack web development"
+              ],
+              "main_gaps": [
+                "Cross-browser HTML and CSS",
+                "Design-to-HTML templates"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628909/software-development-engineer-tax-and-account-compliance-tech",
+              "match_score": 53.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed backend services",
+                "Production software lifecycle"
+              ],
+              "main_gaps": [
+                "3 years non-internship experience",
+                "Large-scale Java or C++ systems"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628771/software-development-engineer-cloudtrail",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud production systems",
+                "Reliability and testing"
+              ],
+              "main_gaps": [
+                "3 years non-internship experience",
+                "2 years design and architecture"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628469/software-development-engineer-ii-cls-infrastructure-and-product-security",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, CLS Infrastructure and Product Security"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628471/software-development-engineer-ii-cls-infrastructure-and-product-security",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, CLS Infrastructure and Product Security"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628705/software-development-engineer-ii-last-mile-utx",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, Last Mile - UTX"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+              "company": "Amazon",
+              "title": "Software Engineer I, Ads"
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+              "company": "OpenAI",
+              "title": "Data Engineer, Capacity Analysis & Tooling"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628371/solutions-architect-iii-amz9441980",
+              "company": "Amazon",
+              "title": "Solutions Architect III - AMZ9441980"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628704/data-engineer-ii-amz10553490",
+              "company": "Amazon",
+              "title": "Data Engineer II - AMZ10553490"
+            },
+            {
+              "key": "url::https://stripe.com/jobs/search?gh_jid=8467496",
+              "company": "Stripe",
+              "title": "Specialist Solutions Architect, Money Management"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10629324/software-dev-engineer-ii-amz005918",
+              "company": "Amazon",
+              "title": "Software Dev Engineer II – AMZ005918"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628915/controls-integration-engineer-one-mhs-systems-integration-and-flow",
+              "company": "Amazon",
+              "title": "Controls Integration Engineer, One MHS | Systems Integration and Flow"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 13.738,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 12533,
+            "cached_input_tokens": 1851,
+            "output_tokens": 1804,
+            "reasoning_tokens": 1024,
+            "estimated_usd": 0.001989
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628469/software-development-engineer-ii-cls-infrastructure-and-product-security",
+              "match_score": 56.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production service ownership",
+                "Distributed systems experience"
+              ],
+              "main_gaps": [
+                "3+ years non-internship experience",
+                "Security services experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628471/software-development-engineer-ii-cls-infrastructure-and-product-security",
+              "match_score": 56.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production service ownership",
+                "Distributed systems experience"
+              ],
+              "main_gaps": [
+                "3+ years non-internship experience",
+                "Security services experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628705/software-development-engineer-ii-last-mile-utx",
+              "match_score": 59.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "End-to-end software delivery",
+                "Scalable backend systems"
+              ],
+              "main_gaps": [
+                "3+ years non-internship experience",
+                "2+ years system design"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+              "match_score": 76.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production software services",
+                "TypeScript and React"
+              ],
+              "main_gaps": [
+                "Consumer products at scale"
+              ]
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+              "match_score": 52.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and SQL pipelines",
+                "Databricks and Spark"
+              ],
+              "main_gaps": [
+                "5+ years production data platforms",
+                "Capacity and cost attribution"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628371/solutions-architect-iii-amz9441980",
+              "match_score": 43.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS application deployment",
+                "Distributed systems"
+              ],
+              "main_gaps": [
+                "5+ years solutions architecture",
+                "Customer-facing cloud consulting"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628704/data-engineer-ii-amz10553490",
+              "match_score": 53.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data pipelines and modeling",
+                "SQL and Databricks"
+              ],
+              "main_gaps": [
+                "Oracle and OLAP technologies",
+                "3+ years data engineering"
+              ]
+            },
+            {
+              "key": "url::https://stripe.com/jobs/search?gh_jid=8467496",
+              "match_score": 24.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "REST API integration",
+                "Software architecture experience"
+              ],
+              "main_gaps": [
+                "Technical sales or presales",
+                "Embedded finance experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10629324/software-dev-engineer-ii-amz005918",
+              "match_score": 78.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed software development",
+                "Full lifecycle delivery"
+              ],
+              "main_gaps": [
+                "Object-oriented design experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628915/controls-integration-engineer-one-mhs-systems-integration-and-flow",
+              "match_score": 24.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Linux and deployment experience",
+                "Root-cause troubleshooting"
+              ],
+              "main_gaps": [
+                "Industrial controls commissioning",
+                "Industrial networking protocols"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10629028/applied-scientist-ii-sponsored-products-global-optimization",
+              "company": "Amazon",
+              "title": "Applied Scientist II, Sponsored Products Global Optimization"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628747/applied-scientist-ii-reinforcement-learning",
+              "company": "Amazon",
+              "title": "Applied Scientist II, Reinforcement Learning"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627520/data-scientist-central-data-engineering-and-analytics-na-stores",
+              "company": "Amazon",
+              "title": "Data Scientist, Central Data Engineering and Analytics, NA Stores"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 6.201,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 3,
+            "input_tokens": 5397,
+            "cached_input_tokens": 0,
+            "output_tokens": 635,
+            "reasoning_tokens": 385,
+            "estimated_usd": 0.000857
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10629028/applied-scientist-ii-sponsored-products-global-optimization",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic AI systems",
+                "Fine-tuning and evaluation"
+              ],
+              "main_gaps": [
+                "4+ years relevant experience",
+                "Global-scale optimization models"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628747/applied-scientist-ii-reinforcement-learning",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and machine learning"
+              ],
+              "main_gaps": [
+                "Robotics control and motion planning",
+                "Whole-body reinforcement learning"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627520/data-scientist-central-data-engineering-and-analytics-na-stores",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "RAG and retrieval evaluation",
+                "Production AI and analytics"
+              ],
+              "main_gaps": [
+                "3+ years data science experience",
+                "Researcher coaching and publications"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 4,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10629022/software-development-engineer-ii-amazon-security-data-engineering",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, Amazon Security Data Engineering"
+            },
+            {
+              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557136407",
+              "company": "Microsoft",
+              "title": "​​Software Engineer II​"
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411",
+              "company": "OpenAI",
+              "title": "Software Engineer, API SDK"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/120080062857781958-security-engineer-enterprise-infrastructure",
+              "company": "Google",
+              "title": "Security Engineer, Enterprise Infrastructure"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628697/software-development-engineer-aws-neuron-annapurna-labs",
+              "company": "Amazon",
+              "title": "Software Development Engineer, AWS Neuron, Annapurna Labs"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
+              "company": "Amazon",
+              "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10626512/software-development-engineer",
+              "company": "Amazon",
+              "title": "Software Development Engineer"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624586/software-development-engineer-l5-veritas",
+              "company": "Amazon",
+              "title": "Software Development Engineer (L5), Veritas"
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Shopping-Tech_R1007390-1",
+              "company": "Capital One",
+              "title": "Full-stack Engineer 5, Shopping Tech"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Ads AI Core Infra"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 23.108,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 14742,
+            "cached_input_tokens": 0,
+            "output_tokens": 3019,
+            "reasoning_tokens": 1997,
+            "estimated_usd": 0.002984
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10629022/software-development-engineer-ii-amazon-security-data-engineering",
+              "match_score": 65.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed backend systems",
+                "Search and data pipelines"
+              ],
+              "main_gaps": [
+                "3+ years professional experience",
+                "Petabyte-scale Iceberg operations"
+              ]
+            },
+            {
+              "key": "url::https://apply.careers.microsoft.com/careers/job/1970393557136407",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud service deployment",
+                "Reliability and monitoring"
+              ],
+              "main_gaps": [
+                "Production on-call operations"
+              ]
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic AI systems",
+                "Developer-facing software"
+              ],
+              "main_gaps": [
+                "7+ years engineering experience",
+                "OpenAI API and SDK experience"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/120080062857781958-security-engineer-enterprise-infrastructure",
+              "match_score": 43.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Security automation tooling",
+                "AI integration experience"
+              ],
+              "main_gaps": [
+                "Security threat modeling",
+                "Security control design"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628697/software-development-engineer-aws-neuron-annapurna-labs",
+              "match_score": 56.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "ML systems experience",
+                "Software optimization work"
+              ],
+              "main_gaps": [
+                "3+ years professional experience",
+                "Compiler development experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
+              "match_score": 91.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production generative AI",
+                "Cloud deployment experience"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10626512/software-development-engineer",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Search and retrieval systems",
+                "Scalable backend services"
+              ],
+              "main_gaps": [
+                "3+ years professional experience",
+                "5 years full SDLC experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10624586/software-development-engineer-l5-veritas",
+              "match_score": 52.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development",
+                "Security data systems"
+              ],
+              "main_gaps": [
+                "3+ years professional experience",
+                "Graph database operations"
+              ]
+            },
+            {
+              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Shopping-Tech_R1007390-1",
+              "match_score": 55.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack search experience",
+                "Production ML retrieval"
+              ],
+              "main_gaps": [
+                "6+ years engineering experience",
+                "Technical leadership and mentorship"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data platform engineering",
+                "AI agents and MCP"
+              ],
+              "main_gaps": [
+                "3+ years professional experience",
+                "Java distributed services"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 5,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628748/software-development-engineer-fauna",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Fauna"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628810/software-development-engineer-quick",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Quick"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627376/software-development-engineer-amazon-quick-suite",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Amazon Quick Suite"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628821/software-development-engineer-ii-amazon-foundational-security-services",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, Amazon Foundational Security Services"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628219/software-development-engineer-ii-aws-guardduty",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, AWS GuardDuty"
+            },
+            {
+              "key": "url::https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
+              "company": "Dropbox",
+              "title": "Backend Product Software Engineer, Product Trust"
+            },
+            {
+              "key": "url::https://careers.netapp.com/en/job/morrisville/software-engineer/27600/104627155696",
+              "company": "NetApp",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+              "company": "Amazon",
+              "title": "Systems Development Engineer, Early Career – 2027 (US)"
+            },
+            {
+              "key": "url::https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
+              "company": "Palantir",
+              "title": "Full Stack Software Engineer - Sovereign AI Platform"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/77203301262598854-network-security-engineer-google-enterprise-network",
+              "company": "Google",
+              "title": "Network Security Engineer, Google Enterprise Network"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 18.103,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 14313,
+            "cached_input_tokens": 2724,
+            "output_tokens": 2124,
+            "reasoning_tokens": 1348,
+            "estimated_usd": 0.002248
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628748/software-development-engineer-fauna",
+              "match_score": 49.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS service deployment",
+                "Production backend services"
+              ],
+              "main_gaps": [
+                "IoT fleet connectivity",
+                "Device telemetry and OTA"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628810/software-development-engineer-quick",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack feature delivery",
+                "Production software lifecycle"
+              ],
+              "main_gaps": [
+                "3+ years professional experience",
+                "Large-scale Java or C++ experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627376/software-development-engineer-amazon-quick-suite",
+              "match_score": 73.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agent tool calling",
+                "Distributed backend services"
+              ],
+              "main_gaps": [
+                "3+ years professional experience",
+                "Large-scale Java or C++ experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628821/software-development-engineer-ii-amazon-foundational-security-services",
+              "match_score": 57.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend service ownership",
+                "Reliability and testing"
+              ],
+              "main_gaps": [
+                "Identity federation protocols",
+                "3+ years professional experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628219/software-development-engineer-ii-aws-guardduty",
+              "match_score": 61.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS production systems",
+                "Distributed backend services"
+              ],
+              "main_gaps": [
+                "Cloud security platforms",
+                "3+ years professional experience"
+              ]
+            },
+            {
+              "key": "url::https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend production ownership",
+                "ML evaluation workflows"
+              ],
+              "main_gaps": [
+                "Abuse detection systems",
+                "Security mitigation experience"
+              ]
+            },
+            {
+              "key": "url::https://careers.netapp.com/en/job/morrisville/software-engineer/27600/104627155696",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment automation",
+                "Python and Kubernetes"
+              ],
+              "main_gaps": [
+                "Golang experience",
+                "4+ years relevant experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+              "match_score": 77.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Early-career fit",
+                "Automation and distributed systems"
+              ],
+              "main_gaps": [
+                "Network protocol fundamentals"
+              ]
+            },
+            {
+              "key": "url::https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
+              "match_score": 69.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Production agentic AI"
+              ],
+              "main_gaps": [
+                "2+ years frontend experience",
+                "Complex UX design"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/77203301262598854-network-security-engineer-google-enterprise-network",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud infrastructure exposure",
+                "Cross-functional engineering"
+              ],
+              "main_gaps": [
+                "Routing and network equipment",
+                "Network security assessments"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 6,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/134024962674434758-customer-solutions-engineer-ai-infrastructure-google-cloud",
+              "company": "Google",
+              "title": "Customer Solutions Engineer, AI Infrastructure, Google Cloud"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628418/solutions-architect-strategic-accounts",
+              "company": "Amazon",
+              "title": "Solutions Architect, Strategic Accounts"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8484652",
+              "company": "Pure Storage",
+              "title": "Data Engineer for AI"
+            },
+            {
+              "key": "id::amd_official_careers::111935",
+              "company": "AMD",
+              "title": "ROCM Software Architecture and Hardware/Software Codesign Engineer"
+            },
+            {
+              "key": "id::amd_official_careers::111905",
+              "company": "AMD",
+              "title": "ROCM Software Architecture and Hardware/Software Codesign Engineer"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/98551419027497670-research-scientist-neutral-atoms-quantum-ai",
+              "company": "Google",
+              "title": "Research Scientist, Neutral Atoms, Quantum AI"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627307/software-dev-engineer-ii-amazon-documentdb",
+              "company": "Amazon",
+              "title": "Software Dev Engineer II, Amazon DocumentDB"
+            },
+            {
+              "key": "url::https://lifeattiktok.com/search/7719464497761831221",
+              "company": "TikTok",
+              "title": "Platform Operation Specialist, Trust & Safety"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 13.194,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 8,
+            "input_tokens": 10187,
+            "cached_input_tokens": 2724,
+            "output_tokens": 1490,
+            "reasoning_tokens": 702,
+            "estimated_usd": 0.001519
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/134024962674434758-customer-solutions-engineer-ai-infrastructure-google-cloud",
+              "match_score": 61.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI workload deployment",
+                "Production debugging and tooling"
+              ],
+              "main_gaps": [
+                "Linux system administration",
+                "Hardware/software boundary debugging"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10628418/solutions-architect-strategic-accounts",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "GenAI implementation",
+                "AWS production deployment"
+              ],
+              "main_gaps": [
+                "10+ years experience",
+                "Strategic-account architecture"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/purestorage/jobs/8484652",
+              "match_score": 58.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "non_us",
+              "top_match_reasons": [
+                "Python data pipelines",
+                "AI workflow prototyping"
+              ],
+              "main_gaps": [
+                "Airflow/dbt orchestration",
+                "Data governance ownership"
+              ]
+            },
+            {
+              "key": "id::amd_official_careers::111935",
+              "match_score": 27.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ programming",
+                "AI/ML workload experience"
+              ],
+              "main_gaps": [
+                "GPU programming and microarchitecture",
+                "Hardware/software codesign leadership"
+              ]
+            },
+            {
+              "key": "id::amd_official_careers::111905",
+              "match_score": 27.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ programming",
+                "AI/ML workload experience"
+              ],
+              "main_gaps": [
+                "GPU programming and microarchitecture",
+                "Hardware/software codesign leadership"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/98551419027497670-research-scientist-neutral-atoms-quantum-ai",
+              "match_score": 10.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Computer science background",
+                "Experimental prototyping experience"
+              ],
+              "main_gaps": [
+                "PhD in physics or EE",
+                "Quantum research publications"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10627307/software-dev-engineer-ii-amazon-documentdb",
+              "match_score": 59.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend and distributed systems",
+                "Production software lifecycle"
+              ],
+              "main_gaps": [
+                "3+ years non-internship experience",
+                "Database internals"
+              ]
+            },
+            {
+              "key": "url::https://lifeattiktok.com/search/7719464497761831221",
+              "match_score": 34.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Workflow automation",
+                "Cross-functional technical delivery"
+              ],
+              "main_gaps": [
+                "3+ years product/project management",
+                "Workforce planning systems"
+              ]
+            }
+          ]
+        }
+      ],
+      "scrape_failure_sources": [
+        "nvidia",
+        "adobe",
+        "meta",
+        "walmart",
+        "cisco",
+        "hpe",
+        "ebay",
+        "zoom",
+        "intel",
+        "redhat",
+        "visa",
+        "workday",
+        "zillow",
+        "cvs",
+        "f5",
+        "wells-fargo",
+        "yahoo",
+        "flex",
+        "iqvia",
+        "johnson-johnson",
+        "nasdaq",
+        "stryker",
+        "transunion",
+        "travelers"
+      ],
+      "scrape_failure_causes": {
+        "nvidia": "429",
+        "adobe": "429",
+        "meta": "error",
+        "walmart": "429",
+        "cisco": "429",
+        "hpe": "429",
+        "ebay": "429",
+        "zoom": "429",
+        "intel": "429",
+        "redhat": "429",
+        "visa": "429",
+        "workday": "429",
+        "zillow": "429",
+        "cvs": "429",
+        "f5": "429",
+        "wells-fargo": "429",
+        "yahoo": "429",
+        "flex": "429",
+        "iqvia": "429",
+        "johnson-johnson": "429",
+        "nasdaq": "429",
+        "stryker": "429",
+        "transunion": "429",
+        "travelers": "429"
+      }
+    },
+    {
+      "pipeline": "official",
       "run_at": "2026-12-15T00:38:00.642845+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -15132,1000 +16361,6 @@
         "johnson-johnson": "429",
         "stryker": "429",
         "transunion": "429",
-        "travelers": "429"
-      }
-    },
-    {
-      "pipeline": "official",
-      "run_at": "2026-12-05T15:37:39.159141+00:00",
-      "mode": "pipeline",
-      "health": "degraded",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 39,
-      "cache_reused": 290,
-      "peer_reused": 0,
-      "same_content_reused": 5,
-      "non_material_change_reused": 0,
-      "new_or_changed": 67,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 54,
-        "material_jd_change": 1,
-        "prior_rule_result_now_eligible_for_llm": 2,
-        "prior_rule_result_recency_gated": 10
-      },
-      "rescored_within_24h": 1,
-      "fallback_count": 0,
-      "rule_count": 2121,
-      "requests": 6,
-      "input_tokens": 66466,
-      "cached_input_tokens": 6426,
-      "output_tokens": 9141,
-      "reasoning_tokens": 5266,
-      "estimated_usd": 0.010638,
-      "latency_seconds": 59.175,
-      "latency_measured": true,
-      "effective_rpm": 6.08,
-      "effective_tpm": 76661.09,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 6,
-      "primary_batches_total": 6,
-      "batches_attempted": 6,
-      "batches_succeeded": 6,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 39,
-      "funnel": {
-        "after_dedup": 13808,
-        "after_company": 13808,
-        "after_hard_filter": 10969,
-        "after_prefilter": 2450,
-        "dropped": 11358
-      },
-      "output": {
-        "tier_a": 6,
-        "tier_b": 26,
-        "shown": 32,
-        "new_jobs": 274,
-        "new_jobs_added": 1
-      },
-      "enrichment": {
-        "discovered": 13880,
-        "needed": 347,
-        "source_jds_available": 13533,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 347
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200698017/systems-software-engineer-vision-products-team",
-              "company": "Apple",
-              "title": "Systems Software Engineer, Vision Products Team"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005930-1",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1006441-1",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 4"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 5 (Go, AWS)"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006840-2",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-5--Debit--Global-Payment-Network-_R1006881-1",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 5, Debit (Global Payment Network)"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--AWS--Java--Python--Go-_R1006765-2",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 4 (AWS, Java, Python, Go)"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1006844-1",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 4 (Global Payment Network)"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--AWS-_R1005728-1",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 4 (Java, Python, AWS)"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006450-1",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 16.152,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 15552,
-            "cached_input_tokens": 0,
-            "output_tokens": 2694,
-            "reasoning_tokens": 1767,
-            "estimated_usd": 0.002902
-          },
-          "decisions": [
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200698017/systems-software-engineer-vision-products-team",
-              "match_score": 63.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "production software services",
-                "cross-functional engineering"
-              ],
-              "main_gaps": [
-                "platform systems development"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005930-1",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "full-stack services",
-                "cloud deployment"
-              ],
-              "main_gaps": [
-                "4+ years software engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1006441-1",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "full-stack services",
-                "cloud deployment"
-              ],
-              "main_gaps": [
-                "4+ years software engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548",
-              "match_score": 47.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "distributed systems",
-                "cloud-native services"
-              ],
-              "main_gaps": [
-                "6+ years software engineering",
-                "multi-team technical leadership"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006840-2",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "full-stack services",
-                "cloud deployment"
-              ],
-              "main_gaps": [
-                "4+ years software engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-5--Debit--Global-Payment-Network-_R1006881-1",
-              "match_score": 46.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "distributed systems",
-                "full-stack services"
-              ],
-              "main_gaps": [
-                "6+ years software engineering",
-                "multi-team technical leadership"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--AWS--Java--Python--Go-_R1006765-2",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "backend APIs",
-                "cloud deployment"
-              ],
-              "main_gaps": [
-                "4+ years software engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1006844-1",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "full-stack services",
-                "distributed systems"
-              ],
-              "main_gaps": [
-                "4+ years software engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--AWS-_R1005728-1",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "backend APIs",
-                "AWS deployment"
-              ],
-              "main_gaps": [
-                "4+ years software engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006450-1",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "production RAG systems",
-                "full-stack GenAI integration"
-              ],
-              "main_gaps": [
-                "4+ years software engineering",
-                "2+ years public cloud"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 5"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006732-1",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006754-1",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4 (Java, Python, AWS)"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006490-1",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Cloud-Operations-Resilience-Engineering-_R1006547-1",
-              "company": "Capital One",
-              "title": "Full-Stack Engineer 4 (Cloud Operations Resilience Engineering)"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006653-1",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4 (Java, Python, AWS)"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
-              "company": "DoorDash",
-              "title": "Software Engineer, Compute"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1006933-2",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4"
-            },
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin/Network-Software-Engineer---Driver-Firmware_1206736-2",
-              "company": "HPE",
-              "title": "Network Software Engineer - Driver Firmware"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 10.982,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 17545,
-            "cached_input_tokens": 1851,
-            "output_tokens": 1989,
-            "reasoning_tokens": 822,
-            "estimated_usd": 0.002582
-          },
-          "decisions": [
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1",
-              "match_score": 36.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack delivery",
-                "Cloud-native services"
-              ],
-              "main_gaps": [
-                "6+ years engineering",
-                "Portfolio-level technical leadership"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006732-1",
-              "match_score": 47.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack delivery",
-                "Cloud-based solutions"
-              ],
-              "main_gaps": [
-                "4+ years non-internship engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006754-1",
-              "match_score": 47.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack delivery",
-                "AWS and Python services"
-              ],
-              "main_gaps": [
-                "4+ years non-internship engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1",
-              "match_score": 47.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack delivery",
-                "Cloud-based solutions"
-              ],
-              "main_gaps": [
-                "4+ years non-internship engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006490-1",
-              "match_score": 47.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack delivery",
-                "Cloud-based solutions"
-              ],
-              "main_gaps": [
-                "4+ years non-internship engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Cloud-Operations-Resilience-Engineering-_R1006547-1",
-              "match_score": 48.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud deployment",
-                "Reliability and observability"
-              ],
-              "main_gaps": [
-                "4+ years non-internship engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006653-1",
-              "match_score": 47.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack delivery",
-                "AWS and Python services"
-              ],
-              "main_gaps": [
-                "4+ years non-internship engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
-              "match_score": 65.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud platform deployment",
-                "Reliability-focused backend"
-              ],
-              "main_gaps": [
-                "Production Kubernetes operations",
-                "Linux internals and networking"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1006933-2",
-              "match_score": 47.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack delivery",
-                "End-to-end cloud deployment"
-              ],
-              "main_gaps": [
-                "4+ years non-internship engineering",
-                "2+ years public cloud"
-              ]
-            },
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin/Network-Software-Engineer---Driver-Firmware_1206736-2",
-              "match_score": 22.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Systems software",
-                "Network platform focus"
-              ],
-              "main_gaps": [
-                "5+ years Linux kernel programming",
-                "Network OS expertise"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 3,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496",
-              "company": "HPE",
-              "title": "Software Engineer (HPC High Speed Fabric Options Qualification)"
-            },
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214972-1",
-              "company": "HPE",
-              "title": "Systems / Software Engineer I Graduate"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1",
-              "company": "Capital One",
-              "title": "Data Engineer 4, Auto Data Platforms"
-            },
-            {
-              "key": "url::https://paypal.eightfold.ai/careers/job/274923559018",
-              "company": "PayPal",
-              "title": "Software Engineer, Backend Python"
-            },
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200698030/graphics-gpu-driver-development-engineer",
-              "company": "Apple",
-              "title": "Graphics (GPU) Driver Development Engineer"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Security-Engineer-4---Akamai_R1006879-1",
-              "company": "Capital One",
-              "title": "Security Engineer 4 - Akamai"
-            },
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/HPC-GPU-Options-Qualification-Engineer_1218494-2",
-              "company": "HPE",
-              "title": "HPC GPU Options Qualification Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 10.278,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 7,
-            "input_tokens": 10444,
-            "cached_input_tokens": 1851,
-            "output_tokens": 1375,
-            "reasoning_tokens": 750,
-            "estimated_usd": 0.001565
-          },
-          "decisions": [
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496",
-              "match_score": 71.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Software testing and debugging",
-                "Systems software development"
-              ],
-              "main_gaps": [
-                "HPC fabric experience"
-              ]
-            },
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214972-1",
-              "match_score": 69.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Graduate-level software engineering",
-                "Python and C++ programming"
-              ],
-              "main_gaps": [
-                "Kernel and secure-boot experience",
-                "TPM 2.0 security"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1",
-              "match_score": 48.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Spark and Databricks workflows",
-                "Data pipeline development"
-              ],
-              "main_gaps": [
-                "Four years application development",
-                "Senior data-platform ownership"
-              ]
-            },
-            {
-              "key": "url::https://paypal.eightfold.ai/careers/job/274923559018",
-              "match_score": 89.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python backend and REST APIs",
-                "Production services and testing"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200698030/graphics-gpu-driver-development-engineer",
-              "match_score": 53.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "C++ programming",
-                "Software testing experience"
-              ],
-              "main_gaps": [
-                "GPU driver development"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Security-Engineer-4---Akamai_R1006879-1",
-              "match_score": 38.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud deployment experience",
-                "Terraform and CI/CD exposure"
-              ],
-              "main_gaps": [
-                "Five years cybersecurity or IT",
-                "Cloud security engineering"
-              ]
-            },
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/HPC-GPU-Options-Qualification-Engineer_1218494-2",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Software testing and debugging",
-                "Systems software development"
-              ],
-              "main_gaps": [
-                "HPC GPU qualification experience"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 4,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111567",
-              "company": "Expedia Group",
-              "title": "Machine Learning Engineer III"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.865,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3341,
-            "cached_input_tokens": 0,
-            "output_tokens": 342,
-            "reasoning_tokens": 236,
-            "estimated_usd": 0.000505
-          },
-          "decisions": [
-            {
-              "key": "url::https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111567",
-              "match_score": 58.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "ML pipeline experience",
-                "Spark/Databricks exposure"
-              ],
-              "main_gaps": [
-                "3+ years professional experience",
-                "Large-scale batch scoring pipelines"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 5,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 4 (Full Stack Engineer 4 (Angular, React, AI tools)"
-            },
-            {
-              "key": "url::https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
-              "company": "Salesforce",
-              "title": "Software Engineering MTS- Public Cloud"
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10621617/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency",
-              "company": "Amazon",
-              "title": "Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency"
-            },
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200697971/software-engineer-applied-ml-connected-experiences-sensing-connectivity",
-              "company": "Apple",
-              "title": "Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity"
-            },
-            {
-              "key": "url::https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
-              "company": "Salesforce",
-              "title": "Software Engineering MTS"
-            },
-            {
-              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813707",
-              "company": "JPMorgan Chase",
-              "title": "Software Engineer III (Java)"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-inference-_R1007022-1",
-              "company": "Capital One",
-              "title": "AI Engineer 5 (FM Hosting, LLM inference)"
-            },
-            {
-              "key": "url::https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111493",
-              "company": "Expedia Group",
-              "title": "Software Development Engineer III"
-            },
-            {
-              "key": "url::https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Research-Systems-Architect_JR369871",
-              "company": "Salesforce",
-              "title": "Research Systems Architect"
-            },
-            {
-              "key": "url::https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Security-Automation-Engineer_19043675",
-              "company": "TransUnion",
-              "title": "Security Automation Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 15.914,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 15434,
-            "cached_input_tokens": 0,
-            "output_tokens": 2347,
-            "reasoning_tokens": 1412,
-            "estimated_usd": 0.002717
-          },
-          "decisions": [
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1",
-              "match_score": 42.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack production systems",
-                "AWS and React experience"
-              ],
-              "main_gaps": [
-                "4+ years non-internship experience",
-                "Technical leadership and mentoring"
-              ]
-            },
-            {
-              "key": "url::https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
-              "match_score": 65.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud deployment and IaC",
-                "Backend services and reliability"
-              ],
-              "main_gaps": [
-                "3+ years backend experience",
-                "Critical service operations at scale"
-              ]
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10621617/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency",
-              "match_score": 64.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Retrieval performance optimization",
-                "LLM fine-tuning and serving"
-              ],
-              "main_gaps": [
-                "3+ years non-internship experience",
-                "Performance and parallel-computing depth"
-              ]
-            },
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200697971/software-engineer-applied-ml-connected-experiences-sensing-connectivity",
-              "match_score": 75.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Applied ML systems",
-                "End-to-end product delivery"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
-              "match_score": 50.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Distributed systems fundamentals",
-                "Cloud and backend experience"
-              ],
-              "main_gaps": [
-                "Transaction management and concurrency control",
-                "Production-scale distributed databases"
-              ]
-            },
-            {
-              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813707",
-              "match_score": 52.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Java and React development",
-                "Testing and production services"
-              ],
-              "main_gaps": [
-                "3+ years applied experience",
-                "Kafka, TDD, and AI coding tools"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-inference-_R1007022-1",
-              "match_score": 45.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "LLM inference optimization",
-                "Production AI infrastructure"
-              ],
-              "main_gaps": [
-                "4–6+ years AI engineering",
-                "Organizational technical leadership"
-              ]
-            },
-            {
-              "key": "url::https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111493",
-              "match_score": 57.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Agentic systems and APIs",
-                "Cloud service operations"
-              ],
-              "main_gaps": [
-                "5+ years professional experience"
-              ]
-            },
-            {
-              "key": "url::https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Research-Systems-Architect_JR369871",
-              "match_score": 36.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Evidence retrieval and data modeling",
-                "LLM system fluency"
-              ],
-              "main_gaps": [
-                "10+ years architecture experience",
-                "Cross-team platform ownership"
-              ]
-            },
-            {
-              "key": "url::https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Security-Automation-Engineer_19043675",
-              "match_score": 35.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python APIs and agent workflows",
-                "LLM evaluation and guardrails"
-              ],
-              "main_gaps": [
-                "10+ years security engineering",
-                "SOAR and SOC operations"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 6,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068-1",
-              "company": "HPE",
-              "title": "AI Automation Engineer Graduate"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.984,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 4150,
-            "cached_input_tokens": 2724,
-            "output_tokens": 394,
-            "reasoning_tokens": 279,
-            "estimated_usd": 0.000367
-          },
-          "decisions": [
-            {
-              "key": "url::https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068-1",
-              "match_score": 83.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Agentic workflow development",
-                "RAG and evaluation"
-              ],
-              "main_gaps": [
-                "HPC/server troubleshooting",
-                "BMC/iLO diagnostics"
-              ]
-            }
-          ]
-        }
-      ],
-      "scrape_failure_sources": [
-        "nvidia",
-        "adobe",
-        "meta",
-        "walmart",
-        "cisco",
-        "ebay",
-        "zoom",
-        "intel",
-        "redhat",
-        "visa",
-        "workday",
-        "zillow",
-        "cvs",
-        "f5",
-        "wells-fargo",
-        "yahoo",
-        "flex",
-        "iqvia",
-        "johnson-johnson",
-        "nasdaq",
-        "stryker",
-        "travelers"
-      ],
-      "scrape_failure_causes": {
-        "nvidia": "429",
-        "adobe": "429",
-        "meta": "error",
-        "walmart": "429",
-        "cisco": "429",
-        "ebay": "429",
-        "zoom": "429",
-        "intel": "429",
-        "redhat": "429",
-        "visa": "429",
-        "workday": "429",
-        "zillow": "429",
-        "cvs": "429",
-        "f5": "429",
-        "wells-fargo": "429",
-        "yahoo": "429",
-        "flex": "429",
-        "iqvia": "429",
-        "johnson-johnson": "429",
-        "nasdaq": "429",
-        "stryker": "429",
         "travelers": "429"
       }
     }

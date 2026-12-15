@@ -1,9 +1,9 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-14 16:38 PST
-- Snapshot (UTC): 2026-12-15T00:38:00.642845+00:00
+- Updated (PT): 2026-12-15 07:38 PST
+- Snapshot (UTC): 2026-12-15T15:38:09.196847+00:00
 - Jobs: 14 (Tier A/B only)
-- Last 24 hours: 0
+- Last 24 hours: 1
 - Last 3 days: 14
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
@@ -12,7 +12,7 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | 88 | official | Apple | Finance Software Engineer | Austin, United States of America | 2026-12-14 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200699584/finance-software-engineer) |
 | A | 86 | official | Expedia Group | Software Development Engineer II - Marketplace Technology | Washington - Seattle Campus | 2026-12-14 | 1to3d | - | unreviewed | official_canonical | [open](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891) |
-| B | 84 | official | Oracle | Software Developer 2 | Seattle, WA, United States | 2026-12-14 | 1to3d | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353882) |
+| B | 75 | official | Capital One | Full-stack Engineer 4 | McLean, VA; Richmond, VA | 2026-12-15 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001256-1) |
 | B | 81 | official | Apple | Finance Data Engineer | Cupertino, United States of America | 2026-12-14 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200697969/finance-data-engineer) |
 | B | 75 | official | OpenAI | Software Engineer, Model Serving Platform (Performance) | San Francisco; San Francisco, California, United States; Remote, United States | 2026-12-14 | 1to3d | OpenAI | unreviewed | official_canonical | [open](https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09) |
 | B | 75 | official | Capital One | Full-stack Engineer 4 (Backend)(Global Payment Network) | Riverwoods, IL | 2026-12-14 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005594-1) |
