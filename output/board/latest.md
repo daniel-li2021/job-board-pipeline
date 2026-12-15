@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-15_0929
+# ATS / LinkedIn board — 7-day view — 2026-12-15_0940
 
-- Updated (PT): 2026-12-15 01:32 PST
-- Snapshot (UTC): 2026-12-15T09:32:44.910057+00:00
+- Updated (PT): 2026-12-15 01:43 PST
+- Snapshot (UTC): 2026-12-15T09:43:04.464695+00:00
 - Last 24 hours: 35
 - Last 3 days: 39
 
@@ -9,15 +9,15 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 ## Run stats
 
-- Source raw: ATS 3009 / Linkedin 4681 / Indeed 659 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8674 -> after company filter 8193 -> after hard filter 7537 -> after role+seniority prefilter 2497 | dropped 6013
-- LLM usage: jobs scored 4 / API requests 2 / cache reused 238 (cross-pipeline 0) / rule fallback+overflow 1904 (thin local cards 1202, recency-gated 0, overflow 0, new/changed 4)
-- LLM cache causes: new 3 / material JD 0 / matching context 0 / prior rule now eligible 1 / non-material reused 0 / same-content reused 0 / rescored <24h 1
-- LLM cost: model gpt-6-luna / API requests 2 / jobs scored 4 / tokens input 10756 (cached 0) / output 1104 (reasoning 696) / estimated cost $0.0016
-- New jobs discovered this run: 10
+- Source raw: ATS 3009 / Linkedin 4681 / Indeed 659 / Glassdoor 380 (Big Company Official runs separately)
+- Funnel: after dedup 8675 -> after company filter 8192 -> after hard filter 7536 -> after role+seniority prefilter 2497 | dropped 6012
+- LLM usage: jobs scored 0 / API requests 0 / cache reused 242 (cross-pipeline 0) / rule fallback+overflow 1904 (thin local cards 1202, recency-gated 0, overflow 0, new/changed 0)
+- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 0 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
+- New jobs discovered this run: 0
 - Output sizing: Tier A 27 / Tier B 132 / A+B actionable 159 / Shown in latest.md 159 (no hard cap)
 - Recency (kept): <3h 0 / 3-24h 1 / 1-3d 15 / newly-disc 223 / 3-7d 5 / >7d 1902
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3973 of 3974 / Indeed unique 633 of 633
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3975 of 3976 / Indeed unique 633 of 633
 - Linkedin top exact-unique queries: software engineer=1487, ai engineer=1042, full-stack engineer=455
 - Indeed top exact-unique queries: software engineer=227, ai engineer=110, llm engineer=85, software engineer ii=82, machine learning engineer=81
 
