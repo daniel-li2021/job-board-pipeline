@@ -2,6 +2,178 @@
   "runs": [
     {
       "pipeline": "syncareer",
+      "run_at": "2026-12-15T00:51:57.766403+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 3,
+      "cache_reused": 36,
+      "peer_reused": 2,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 4,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 3,
+        "prior_rule_result_recency_gated": 1
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 3,
+      "requests": 2,
+      "input_tokens": 7786,
+      "cached_input_tokens": 0,
+      "output_tokens": 804,
+      "reasoning_tokens": 504,
+      "estimated_usd": 0.001181,
+      "latency_seconds": 6.566,
+      "latency_measured": true,
+      "effective_rpm": 18.28,
+      "effective_tpm": 78495.28,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 2,
+      "primary_batches_total": 2,
+      "batches_attempted": 2,
+      "batches_succeeded": 2,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 3,
+      "funnel": {
+        "scoring_candidates": 38
+      },
+      "output": {
+        "tier_a": 0,
+        "tier_b": 5,
+        "tier_c": 33,
+        "shown": 5,
+        "new_jobs": 4,
+        "new_jobs_added": 0
+      },
+      "enrichment": {
+        "needed": 2,
+        "detail_api_resolved": 51,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 2
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137483701899&sort_by=relevance",
+              "company": "John Deere",
+              "title": "Engineer, Software"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 2.387,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 2580,
+            "cached_input_tokens": 0,
+            "output_tokens": 304,
+            "reasoning_tokens": 186,
+            "estimated_usd": 0.00041
+          },
+          "decisions": [
+            {
+              "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137483701899&sort_by=relevance",
+              "match_score": 56.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software product development",
+                "Automated testing and CI"
+              ],
+              "main_gaps": [
+                "MATLAB Simulink and embedded C",
+                "Control systems and HIL/SIL"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Agentic-Delivery-Software-Engineer-III/378139",
+              "company": "Deloitte",
+              "title": "Agentic Delivery Software Engineer III"
+            },
+            {
+              "key": "url::https://www.axogeninc.com/about-axogen/careers?gh_jid=8958934002",
+              "company": "Axogen",
+              "title": "Azure DevOps AI Infrastructure Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.179,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 5206,
+            "cached_input_tokens": 0,
+            "output_tokens": 500,
+            "reasoning_tokens": 318,
+            "estimated_usd": 0.000771
+          },
+          "decisions": [
+            {
+              "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Agentic-Delivery-Software-Engineer-III/378139",
+              "match_score": 56.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production AI agents and MCP",
+                "Software delivery and cloud deployment"
+              ],
+              "main_gaps": [
+                "4+ years software delivery",
+                "AI-assisted development lifecycle experience"
+              ]
+            },
+            {
+              "key": "url::https://www.axogeninc.com/about-axogen/careers?gh_jid=8958934002",
+              "match_score": 48.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS cloud deployment and CI/CD",
+                "Data and AI workload support"
+              ],
+              "main_gaps": [
+                "Production Azure infrastructure",
+                "Azure networking and security"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "syncareer",
       "run_at": "2026-12-14T15:52:01.233124+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -10935,663 +11107,6 @@
               "main_gaps": [
                 "DevSecOps tooling and methodologies",
                 "Client roadmaps and tool architecture"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "syncareer",
-      "run_at": "2026-12-05T00:53:18.090984+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 27,
-      "cache_reused": 66,
-      "peer_reused": 10,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 29,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 27,
-        "prior_rule_result_recency_gated": 2
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 4,
-      "requests": 4,
-      "input_tokens": 38967,
-      "cached_input_tokens": 1851,
-      "output_tokens": 8897,
-      "reasoning_tokens": 5986,
-      "estimated_usd": 0.008179,
-      "latency_seconds": 53.847,
-      "latency_measured": true,
-      "effective_rpm": 4.46,
-      "effective_tpm": 53333.33,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 4,
-      "primary_batches_total": 4,
-      "batches_attempted": 4,
-      "batches_succeeded": 4,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 27,
-      "funnel": {
-        "scoring_candidates": 85
-      },
-      "output": {
-        "tier_a": 6,
-        "tier_b": 6,
-        "tier_c": 73,
-        "shown": 12,
-        "new_jobs": 62,
-        "new_jobs_added": 3
-      },
-      "enrichment": {
-        "needed": 17,
-        "detail_api_resolved": 151,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 17
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://careers.nike.com/software-engineer-i/job/R-97300",
-              "company": "Nike",
-              "title": "Software Engineer I"
-            },
-            {
-              "key": "url::https://careers.heb.com/careers-home/jobs/238494?lang=en-us&previousLocale=en-US",
-              "company": "H-E-B Grocery Company",
-              "title": "Software Engineer II- Storage"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/twilio/jobs/8419044",
-              "company": "Twilio",
-              "title": "Software Engineer Platform Access L3"
-            },
-            {
-              "key": "url::https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Specialist--Software-Engineer---Salesforce_100962",
-              "company": "Nationwide",
-              "title": "Specialist, Software Engineer - Salesforce"
-            },
-            {
-              "key": "url::https://www.metacareers.com/profile/job_details/1037179879398665",
-              "company": "Meta",
-              "title": "Software Engineer, Systems"
-            },
-            {
-              "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-Software-Engineering-Solutions/377254",
-              "company": "Deloitte",
-              "title": "Delivery Consultant, Software Engineering Solutions"
-            },
-            {
-              "key": "url::https://careers.etsy.com/jobs/software-engineer-ii-seller-promotions-brooklyn-new-york-united-states",
-              "company": "Etsy",
-              "title": "Software Engineer II, Seller Promotions"
-            },
-            {
-              "key": "url::https://jobs.gartner.com/jobs/job/114447-software-engineer-react-python",
-              "company": "Gartner",
-              "title": "Software Engineer (React/Python)"
-            },
-            {
-              "key": "url::https://careers.garmin.com/jobs/23237?lang=en-us&previousLocale=en-US",
-              "company": "Garmin",
-              "title": "Software Engineer 1"
-            },
-            {
-              "key": "url::https://careers.pipercompanies.com/details/5569/vulnerability_remediation_platform_engineer",
-              "company": "Piper Companies",
-              "title": "Vulnerability Remediation Platform Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 15.823,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 12136,
-            "cached_input_tokens": 0,
-            "output_tokens": 2484,
-            "reasoning_tokens": 1497,
-            "estimated_usd": 0.002456
-          },
-          "decisions": [
-            {
-              "key": "url::https://careers.nike.com/software-engineer-i/job/R-97300",
-              "match_score": 97.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Early-career software role",
-                "Full-stack cloud delivery"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://careers.heb.com/careers-home/jobs/238494?lang=en-us&previousLocale=en-US",
-              "match_score": 42.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python automation",
-                "Production reliability experience"
-              ],
-              "main_gaps": [
-                "Enterprise storage platforms",
-                "Storage networking protocols"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/twilio/jobs/8419044",
-              "match_score": 42.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud platform engineering",
-                "Terraform and Python"
-              ],
-              "main_gaps": [
-                "AWS multi-account IAM",
-                "Identity federation protocols"
-              ]
-            },
-            {
-              "key": "url::https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Specialist--Software-Engineer---Salesforce_100962",
-              "match_score": 37.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python ETL experience",
-                "Kubernetes and CI/CD familiarity"
-              ],
-              "main_gaps": [
-                "Salesforce development experience",
-                "Apex and SOQL"
-              ]
-            },
-            {
-              "key": "url::https://www.metacareers.com/profile/job_details/1037179879398665",
-              "match_score": 58.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Distributed systems foundation",
-                "C++ and SQL skills"
-              ],
-              "main_gaps": [
-                "Two years relevant experience",
-                "Operating-systems-level development"
-              ]
-            },
-            {
-              "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-Software-Engineering-Solutions/377254",
-              "match_score": 68.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Java and React full-stack",
-                "Cloud and REST APIs"
-              ],
-              "main_gaps": [
-                "Spring JPA implementation",
-                "JUnit and Mockito"
-              ]
-            },
-            {
-              "key": "url::https://careers.etsy.com/jobs/software-engineer-ii-seller-promotions-brooklyn-new-york-united-states",
-              "match_score": 77.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack web product experience",
-                "TypeScript, React, and APIs"
-              ],
-              "main_gaps": [
-                "Two years shipped software"
-              ]
-            },
-            {
-              "key": "url::https://jobs.gartner.com/jobs/job/114447-software-engineer-react-python",
-              "match_score": 78.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "React and Python full-stack",
-                "AWS production deployment"
-              ],
-              "main_gaps": [
-                "Two to four years experience"
-              ]
-            },
-            {
-              "key": "url::https://careers.garmin.com/jobs/23237?lang=en-us&previousLocale=en-US",
-              "match_score": 86.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Software Engineer 1 seniority",
-                "Production software and testing"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://careers.pipercompanies.com/details/5569/vulnerability_remediation_platform_engineer",
-              "match_score": 39.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Kubernetes and Terraform familiarity",
-                "Cloud deployment experience"
-              ],
-              "main_gaps": [
-                "Cloud security remediation",
-                "EKS RBAC and compliance"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://epic.avature.net/Careers/FolderDetail/Software-Development-Trainer/11212",
-              "company": "Epic",
-              "title": "Software Development Trainer"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/alarmcom/jobs/8936184002",
-              "company": "Alarm.com",
-              "title": "DevOps Engineer"
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/115104214396347078-associate-corporate-counsel-technical-infrastructure-energy",
-              "company": "Google",
-              "title": "Associate Corporate Counsel, Technical Infrastructure, Energy"
-            },
-            {
-              "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=03f105b1-3c57-41f7-b3d9-6c794e3f2e1d",
-              "company": "Thryv",
-              "title": "Outside Software Account Rep - Washington, DC"
-            },
-            {
-              "key": "url::https://careers.clarkassociatesinc.biz/careerdetail?id=104732",
-              "company": "Clark Associates",
-              "title": "Platform Internship (Summer 2027)"
-            },
-            {
-              "key": "url::https://wd5.myworkdaysite.com/en-US/recruiting/microchiphr/External/job/CA---San-Jose---3870-N-First-St/Engineer-II---Software_R5039-26?locationCountry=80938777cac5440fab50d729f9634969&locationCountry=29247e57dbaf46fb855b224e03170bc7&locationCountry=a4e08b475d6a4176853c9d1cb9854e02&locationCountry=6cb77610a8a543aea2d6bc10457e35d4&locationCountry=d4afdeb461d446e4babd204bd102dba8&locationCountry=bc33aa3152ec42d4995f4791a106ed09&locationCountry=a30a87ed25634629aa6c3958aa2b91ea",
-              "company": "Microchip Technology",
-              "title": "Engineer II - Software"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 12.371,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 6,
-            "input_tokens": 9044,
-            "cached_input_tokens": 1851,
-            "output_tokens": 2111,
-            "reasoning_tokens": 1307,
-            "estimated_usd": 0.001793
-          },
-          "decisions": [
-            {
-              "key": "url::https://epic.avature.net/Careers/FolderDetail/Software-Development-Trainer/11212",
-              "match_score": 65.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Software development background",
-                "Computer science degree"
-              ],
-              "main_gaps": [
-                "Technical instruction experience"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/alarmcom/jobs/8936184002",
-              "match_score": 72.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "CI/CD and AWS",
-                "Infrastructure automation"
-              ],
-              "main_gaps": [
-                "3–5 years DevOps experience",
-                "Production infrastructure ownership"
-              ]
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/115104214396347078-associate-corporate-counsel-technical-infrastructure-energy",
-              "match_score": 0.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "Law degree and bar admission",
-                "Attorney-level experience"
-              ]
-            },
-            {
-              "key": "url::https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=03f105b1-3c57-41f7-b3d9-6c794e3f2e1d",
-              "match_score": 3.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "Direct sales experience",
-                "Quota-carrying sales"
-              ]
-            },
-            {
-              "key": "url::https://careers.clarkassociatesinc.biz/careerdetail?id=104732",
-              "match_score": 56.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Platform improvement experience",
-                "Cross-functional collaboration"
-              ],
-              "main_gaps": [
-                "UX and product analysis"
-              ]
-            },
-            {
-              "key": "url::https://wd5.myworkdaysite.com/en-US/recruiting/microchiphr/External/job/CA---San-Jose---3870-N-First-St/Engineer-II---Software_R5039-26?locationCountry=80938777cac5440fab50d729f9634969&locationCountry=29247e57dbaf46fb855b224e03170bc7&locationCountry=a4e08b475d6a4176853c9d1cb9854e02&locationCountry=6cb77610a8a543aea2d6bc10457e35d4&locationCountry=d4afdeb461d446e4babd204bd102dba8&locationCountry=bc33aa3152ec42d4995f4791a106ed09&locationCountry=a30a87ed25634629aa6c3958aa2b91ea",
-              "match_score": 38.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "C++ programming",
-                "Software testing experience"
-              ],
-              "main_gaps": [
-                "Embedded firmware and RTOS",
-                "Hardware-level debugging"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 3,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://careers.nrgenergy.com/nrg/job/Princeton-ML-AI-Engineer-NJ-08540/1455700600",
-              "company": "NRG Energy",
-              "title": "ML / AI Engineer"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/archer56/jobs/7798880003",
-              "company": "Archer",
-              "title": "AI Research Engineer"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/predictiveindex/jobs/8962511002",
-              "company": "The Predictive Index",
-              "title": "AI Operations Engineer (Agentic Workflows)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 9.829,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 3,
-            "input_tokens": 5702,
-            "cached_input_tokens": 0,
-            "output_tokens": 1599,
-            "reasoning_tokens": 1336,
-            "estimated_usd": 0.00137
-          },
-          "decisions": [
-            {
-              "key": "url::https://careers.nrgenergy.com/nrg/job/Princeton-ML-AI-Engineer-NJ-08540/1455700600",
-              "match_score": 75.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production RAG and agent systems",
-                "Spark, Databricks, and ML evaluation"
-              ],
-              "main_gaps": [
-                "2+ years relevant experience",
-                "Customer lifecycle modeling"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/archer56/jobs/7798880003",
-              "match_score": 61.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "LLM fine-tuning and evaluation",
-                "AI system deployment"
-              ],
-              "main_gaps": [
-                "PyTorch or JAX depth",
-                "Novel deep-learning research"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/predictiveindex/jobs/8962511002",
-              "match_score": 78.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production agent workflows",
-                "LLM evals and guardrails"
-              ],
-              "main_gaps": [
-                "1+ year production agents"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 4,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://www.virtusa.com/careers/job-search/global/en/job/P-107316/AI-Engineer",
-              "company": "Virtusa",
-              "title": "AI Engineer"
-            },
-            {
-              "key": "url::https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Specialist--Data-Engineer---Snowflake-and-Python_100959-1",
-              "company": "Nationwide",
-              "title": "Specialist, Data Engineer - Snowflake and Python"
-            },
-            {
-              "key": "url::https://careers.chewy.com/us/en/job/R31415/Software-Engineer-II-AI-Applications-and-Platforms",
-              "company": "Chewy",
-              "title": "Software Engineer II, AI Applications and Platforms"
-            },
-            {
-              "key": "url::https://jobs.intuit.com/job/new-york/full-stack-software-engineer-2-mid-market/27595/103941323296",
-              "company": "Intuit",
-              "title": "Full Stack Software Engineer 2 - Mid Market"
-            },
-            {
-              "key": "url::https://careers.teradata.com/jobs/221098/ai-engineer?j_idx=2",
-              "company": "Teradata",
-              "title": "AI Engineer - 221098"
-            },
-            {
-              "key": "url::https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers/job/US---GA---Atlanta/Data-Engineer-I_R-149380",
-              "company": "The Coca-Cola Company",
-              "title": "Data Engineer I"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002",
-              "company": "Flagship Pioneering",
-              "title": "Scientist, Mass Spectrometry Data Science and Machine Learning"
-            },
-            {
-              "key": "url::https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
-              "company": "Empire State Realty Trust",
-              "title": "Network & Infrastructure Intern"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 15.824,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 8,
-            "input_tokens": 12085,
-            "cached_input_tokens": 0,
-            "output_tokens": 2703,
-            "reasoning_tokens": 1846,
-            "estimated_usd": 0.00256
-          },
-          "decisions": [
-            {
-              "key": "url::https://www.virtusa.com/careers/job-search/global/en/job/P-107316/AI-Engineer",
-              "match_score": 78.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production agentic AI",
-                "Spark data pipelines"
-              ],
-              "main_gaps": [
-                "2+ years experience"
-              ]
-            },
-            {
-              "key": "url::https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Specialist--Data-Engineer---Snowflake-and-Python_100959-1",
-              "match_score": 77.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python data pipelines",
-                "Production data quality"
-              ],
-              "main_gaps": [
-                "Snowflake"
-              ]
-            },
-            {
-              "key": "url::https://careers.chewy.com/us/en/job/R31415/Software-Engineer-II-AI-Applications-and-Platforms",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack AI applications",
-                "Production RAG systems"
-              ],
-              "main_gaps": [
-                "4+ years experience",
-                "AI-assisted development"
-              ]
-            },
-            {
-              "key": "url::https://jobs.intuit.com/job/new-york/full-stack-software-engineer-2-mid-market/27595/103941323296",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack AI products",
-                "Distributed systems"
-              ],
-              "main_gaps": [
-                "2+ years experience",
-                "Complex system design"
-              ]
-            },
-            {
-              "key": "url::https://careers.teradata.com/jobs/221098/ai-engineer?j_idx=2",
-              "match_score": 58.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Agentic AI systems",
-                "LLM observability and evaluation"
-              ],
-              "main_gaps": [
-                "Agent access governance",
-                "Enterprise-scale agent leadership"
-              ]
-            },
-            {
-              "key": "url::https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers/job/US---GA---Atlanta/Data-Engineer-I_R-149380",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Data and ML pipelines",
-                "Production AI services"
-              ],
-              "main_gaps": [
-                "Production ML model deployment",
-                "Azure data platform"
-              ]
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002",
-              "match_score": 24.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python data workflows",
-                "Automated pipelines"
-              ],
-              "main_gaps": [
-                "Mass spectrometry expertise",
-                "8+ years experience"
-              ]
-            },
-            {
-              "key": "url::https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
-              "match_score": 32.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Technical documentation",
-                "Technology problem-solving"
-              ],
-              "main_gaps": [
-                "Enterprise networking",
-                "Network administration"
               ]
             }
           ]

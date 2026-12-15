@@ -1,21 +1,21 @@
 {
-  "run_at": "2026-12-14T15:52:01.233124+00:00",
-  "elapsed_seconds": 45.887,
-  "remote_elapsed_seconds": 34.68,
+  "run_at": "2026-12-15T00:51:57.766403+00:00",
+  "elapsed_seconds": 42.607,
+  "remote_elapsed_seconds": 28.848,
   "funnel": {
-    "scoring_candidates": 62
+    "scoring_candidates": 38
   },
   "llm": {
-    "reused": 60,
-    "llm": 2,
+    "reused": 36,
+    "llm": 3,
     "new_or_changed": 4,
-    "rule": 2,
-    "sent": 2,
-    "api_requests": 1,
-    "recency_skipped": 2,
+    "rule": 3,
+    "sent": 3,
+    "api_requests": 2,
+    "recency_skipped": 1,
     "overflow": 0,
     "peer_reused": 2,
-    "thin_source_rule": 0,
+    "thin_source_rule": 2,
     "retryable_fallbacks": 0,
     "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
@@ -23,22 +23,22 @@
     "same_content_reused": 0,
     "rescored_within_24h": 0,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 1,
-      "prior_rule_result_now_eligible_for_llm": 3
+      "genuinely_new_job": 3,
+      "prior_rule_result_recency_gated": 1
     },
     "batch_size": 10,
-    "primary_batches_total": 1,
-    "batches_total": 1,
-    "batches_succeeded": 1,
-    "batches_attempted": 1,
+    "primary_batches_total": 2,
+    "batches_total": 2,
+    "batches_succeeded": 2,
+    "batches_attempted": 2,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 5.731,
-    "json_results": 2,
+    "latency_seconds": 6.566,
+    "json_results": 3,
     "batches": [
       {
         "batch": 1,
@@ -46,80 +46,123 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Electrical-and-Software-Engineer-%28Compute-Test%2C-Agoura-Hills%2C-CA%29-CA-91301/1441017800",
-            "company": "Teradyne",
-            "title": "Electrical and Software Engineer (Compute Test, Agoura Hills, CA)"
-          },
-          {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "company": "Kforce",
-            "title": "DevOps Engineer"
+            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137483701899&sort_by=relevance",
+            "company": "John Deere",
+            "title": "Engineer, Software"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 5.731,
+        "latency_seconds": 2.387,
+        "usage": {
+          "model": "gpt-6-luna",
+          "api_requests": 1,
+          "jobs_scored": 1,
+          "input_tokens": 2580,
+          "cached_input_tokens": 0,
+          "output_tokens": 304,
+          "reasoning_tokens": 186,
+          "estimated_usd": 0.00041
+        },
+        "decisions": [
+          {
+            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137483701899&sort_by=relevance",
+            "match_score": 56.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Software product development",
+              "Automated testing and CI"
+            ],
+            "main_gaps": [
+              "MATLAB Simulink and embedded C",
+              "Control systems and HIL/SIL"
+            ]
+          }
+        ]
+      },
+      {
+        "batch": 2,
+        "route": "both",
+        "attempt": "initial",
+        "jobs": [
+          {
+            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Agentic-Delivery-Software-Engineer-III/378139",
+            "company": "Deloitte",
+            "title": "Agentic Delivery Software Engineer III"
+          },
+          {
+            "key": "url::https://www.axogeninc.com/about-axogen/careers?gh_jid=8958934002",
+            "company": "Axogen",
+            "title": "Azure DevOps AI Infrastructure Engineer"
+          }
+        ],
+        "model": "gpt-6-luna",
+        "scoring_version": "v7-compact-early-career",
+        "reasoning_effort": "medium",
+        "status": "success",
+        "latency_seconds": 4.179,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
           "jobs_scored": 2,
-          "input_tokens": 4070,
-          "cached_input_tokens": 1851,
-          "output_tokens": 619,
-          "reasoning_tokens": 430,
-          "estimated_usd": 0.00055
+          "input_tokens": 5206,
+          "cached_input_tokens": 0,
+          "output_tokens": 500,
+          "reasoning_tokens": 318,
+          "estimated_usd": 0.000771
         },
         "decisions": [
           {
-            "key": "url::https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Electrical-and-Software-Engineer-%28Compute-Test%2C-Agoura-Hills%2C-CA%29-CA-91301/1441017800",
-            "match_score": 35.0,
-            "seniority_fit": "stretch",
+            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Agentic-Delivery-Software-Engineer-III/378139",
+            "match_score": 56.0,
+            "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Production software development",
-              "Python and C++"
+              "Production AI agents and MCP",
+              "Software delivery and cloud deployment"
             ],
             "main_gaps": [
-              "Measurement fundamentals",
-              "Schematics and lab equipment"
+              "4+ years software delivery",
+              "AI-assisted development lifecycle experience"
             ]
           },
           {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "match_score": 74.0,
-            "seniority_fit": "stretch",
+            "key": "url::https://www.axogeninc.com/about-axogen/careers?gh_jid=8958934002",
+            "match_score": 48.0,
+            "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "AWS and container deployments",
-              "CI/CD and automation"
+              "AWS cloud deployment and CI/CD",
+              "Data and AI workload support"
             ],
             "main_gaps": [
-              "3+ years DevOps experience",
-              "Infrastructure as Code implementation"
+              "Production Azure infrastructure",
+              "Azure networking and security"
             ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 2,
-    "input_tokens": 4070,
-    "cached_input_tokens": 1851,
-    "output_tokens": 619,
-    "reasoning_tokens": 430,
-    "estimated_usd": 0.00055,
+    "jobs_scored": 3,
+    "input_tokens": 7786,
+    "cached_input_tokens": 0,
+    "output_tokens": 804,
+    "reasoning_tokens": 504,
+    "estimated_usd": 0.001181,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 2
+    "scored": 3
   },
   "output": {
     "tier_a": 0,
-    "tier_b": 12,
-    "tier_c": 50,
-    "shown": 12,
-    "new_jobs": 5,
+    "tier_b": 5,
+    "tier_c": 33,
+    "shown": 5,
+    "new_jobs": 4,
     "new_jobs_added": 0
   },
   "screen_method": "cache+llm",
@@ -131,15 +174,15 @@
       "query": "Software",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 6,
-      "stop_reason": "page_budget",
-      "raw_jobs": 78,
-      "unique_jobs": 78,
-      "unique_contribution": 78,
-      "first_pass_survivors": 51,
-      "original_postings_resolved": 17,
-      "jds_resolved": 11,
-      "elapsed_seconds": 4.32
+      "pages_fetched": 4,
+      "stop_reason": "empty_page",
+      "raw_jobs": 42,
+      "unique_jobs": 42,
+      "unique_contribution": 42,
+      "first_pass_survivors": 29,
+      "original_postings_resolved": 8,
+      "jds_resolved": 8,
+      "elapsed_seconds": 2.312
     },
     {
       "query": "Full Stack",
@@ -147,27 +190,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 11,
-      "unique_jobs": 11,
-      "unique_contribution": 4,
-      "first_pass_survivors": 9,
-      "original_postings_resolved": 3,
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 1,
+      "first_pass_survivors": 2,
+      "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.686
+      "elapsed_seconds": 0.748
     },
     {
       "query": "AI",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 4,
+      "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 31,
-      "unique_jobs": 31,
-      "unique_contribution": 23,
-      "first_pass_survivors": 11,
+      "raw_jobs": 21,
+      "unique_jobs": 21,
+      "unique_contribution": 16,
+      "first_pass_survivors": 9,
       "original_postings_resolved": 3,
       "jds_resolved": 3,
-      "elapsed_seconds": 1.493
+      "elapsed_seconds": 1.154
     },
     {
       "query": "Machine Learning",
@@ -175,13 +218,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 9,
-      "unique_jobs": 9,
-      "unique_contribution": 8,
-      "first_pass_survivors": 3,
+      "raw_jobs": 4,
+      "unique_jobs": 4,
+      "unique_contribution": 4,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.578
+      "elapsed_seconds": 0.878
     },
     {
       "query": "Infrastructure",
@@ -192,10 +235,10 @@
       "raw_jobs": 9,
       "unique_jobs": 9,
       "unique_contribution": 7,
-      "first_pass_survivors": 6,
+      "first_pass_survivors": 7,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.56
+      "elapsed_seconds": 0.646
     },
     {
       "query": "Forward Deployed",
@@ -203,13 +246,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 6,
-      "unique_jobs": 6,
-      "unique_contribution": 5,
-      "first_pass_survivors": 5,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.53
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 2,
+      "first_pass_survivors": 2,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.707
     },
     {
       "query": "DevOps",
@@ -219,42 +262,14 @@
       "stop_reason": "empty_page",
       "raw_jobs": 4,
       "unique_jobs": 4,
-      "unique_contribution": 3,
+      "unique_contribution": 2,
       "first_pass_survivors": 4,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.526
+      "elapsed_seconds": 0.706
     },
     {
       "query": "Backend",
-      "group": "syncareer",
-      "page_budget": 6,
-      "pages_fetched": 2,
-      "stop_reason": "empty_page",
-      "raw_jobs": 2,
-      "unique_jobs": 2,
-      "unique_contribution": 1,
-      "first_pass_survivors": 2,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.535
-    },
-    {
-      "query": "Platform",
-      "group": "syncareer",
-      "page_budget": 6,
-      "pages_fetched": 2,
-      "stop_reason": "empty_page",
-      "raw_jobs": 10,
-      "unique_jobs": 10,
-      "unique_contribution": 4,
-      "first_pass_survivors": 8,
-      "original_postings_resolved": 3,
-      "jds_resolved": 2,
-      "elapsed_seconds": 0.532
-    },
-    {
-      "query": "New Grad",
       "group": "syncareer",
       "page_budget": 6,
       "pages_fetched": 2,
@@ -263,9 +278,37 @@
       "unique_jobs": 1,
       "unique_contribution": 1,
       "first_pass_survivors": 1,
+      "original_postings_resolved": 1,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.673
+    },
+    {
+      "query": "Platform",
+      "group": "syncareer",
+      "page_budget": 6,
+      "pages_fetched": 2,
+      "stop_reason": "empty_page",
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 1,
+      "first_pass_survivors": 3,
+      "original_postings_resolved": 1,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.637
+    },
+    {
+      "query": "New Grad",
+      "group": "syncareer",
+      "page_budget": 6,
+      "pages_fetched": 1,
+      "stop_reason": "empty_page",
+      "raw_jobs": 0,
+      "unique_jobs": 0,
+      "unique_contribution": 0,
+      "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.551
+      "elapsed_seconds": 0.15
     },
     {
       "query": "LLM",
@@ -279,7 +322,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.531
+      "elapsed_seconds": 0.631
     },
     {
       "query": "Data Engineer",
@@ -293,7 +336,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.531
+      "elapsed_seconds": 0.64
     },
     {
       "query": "Site Reliability",
@@ -301,20 +344,20 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 3,
-      "first_pass_survivors": 3,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 2,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.545
+      "elapsed_seconds": 0.65
     }
   ],
   "enrichment": {
-    "needed": 12,
-    "detail_api_resolved": 85,
+    "needed": 2,
+    "detail_api_resolved": 51,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 12
+    "remaining_no_jd": 2
   }
 }
