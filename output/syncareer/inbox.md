@@ -1,25 +1,26 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-15 07:52 PST
-- Snapshot (UTC): 2026-12-15T15:52:52.474422+00:00
-- Jobs: 13
-- Last 24 hours: 4
-- Last 3 days: 13
+- Updated (PT): 2026-12-15 16:53 PST
+- Snapshot (UTC): 2026-12-16T00:53:02.997456+00:00
+- Jobs: 14
+- Last 24 hours: 9
+- Last 3 days: 14
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| B | 77.0 | Syncareer | Oak Ridge National Laboratory | Software Engineer | Oak Ridge, Tennessee, United States | 2026-12-14 | No sponsor | - | unreviewed | not_dedicated | [open](https://jobs.ornl.gov/job/Oak-Ridge-Software-Engineer-TN-37830/1458422100/) |
-| B | 77.0 | Syncareer | Interclypse | DevOps Engineer | Annapolis Junction, Maryland, United States | 2026-12-14 | Sponsor | - | unreviewed | not_dedicated | [open](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730686) |
 | B | 84.0 | Syncareer | Ford Motor Company | Data Engineer | Dearborn, Michigan, United States | 2026-12-14 | No sponsor | - | unreviewed | not_dedicated | [open](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75038/?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000425727%253B300000000425151%253B300000000425265%253B300000000425079) |
 | B | 77.0 | Syncareer | Starbucks | data engineer II, Starbucks Technology (Nashville, TN) | Nashville, Tennessee, United States | 2026-12-14 | Sponsor | - | unreviewed | not_dedicated | [open](https://apply.starbucks.com/careers/job/481082419962) |
+| B | 77.0 | Syncareer | Interclypse | DevOps Engineer | Annapolis Junction, Maryland, United States | 2026-12-14 | Sponsor | - | unreviewed | not_dedicated | [open](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730686) |
+| B | 77.0 | Syncareer | Oak Ridge National Laboratory | Software Engineer | Oak Ridge, Tennessee, United States | 2026-12-14 | No sponsor | - | unreviewed | not_dedicated | [open](https://jobs.ornl.gov/job/Oak-Ridge-Software-Engineer-TN-37830/1458422100/) |
+| B | 83.0 | Syncareer | Motorola Solutions | Software Engineer | Plantation, Florida, United States | 2026-12-14 | Sponsor | - | unreviewed | not_dedicated | [open](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Software-Engineer_R71281-1) |
+| A | 88.0 | Syncareer | Rocket | Software Engineer I | Detroit, Michigan, United States | 2026-12-14 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.rocket.com/us/en/job/R-083858/Software-Engineer-I) |
+| B | 83.0 | Syncareer | Conagra Brands | Associate Automation & AI Engineer | Omaha, Nebraska, United States | 2026-12-14 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.conagrabrands.com/us/en/job/Req-041581/Associate-Automation-AI-Engineer) |
+| B | 82.0 | Syncareer | CPI Card Group | DevOps Engineer I | Nashville, Tennessee, United States | 2026-12-14 | No sponsor | - | unreviewed | not_dedicated | [open](https://careers-cpicardgroup.icims.com/jobs/11619/devops-engineer-i/job?in_iframe=1) |
 | B | 77.0 | Syncareer | Fortive | Associate Software Engineer | Austin, Texas, United States | 2026-12-12 | Sponsor | - | unreviewed | not_dedicated | [open](https://fortive.eightfold.ai/careers/job/893399068916?domain=fortive.com&triggerGoButton=false) |
 | B | 93.0 | Syncareer | Crocs | Applied AI Intern | Broomfield, Colorado, United States | 2026-12-12 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.crocs.com/jobs/applied-ai-intern-broomfield-co-us-80021-18928-jobs--broomfield--) |
 | B | 77.0 | Syncareer | Intelex Technologies | Associate Software Engineer | Austin, Texas, United States | 2026-12-12 | Sponsor | - | unreviewed | not_dedicated | [open](https://fortive.eightfold.ai/careers/job/893399068916?domain=fortive.com) |
 | B | 79.0 | Syncareer | Unum | Software Engineer I - AWS and hands-on .NET development is required | Chattanooga, Tennessee, United States | 2026-12-12 | Sponsor | - | unreviewed | not_dedicated | [open](https://unum.wd1.myworkdayjobs.com/en-US/External/job/Chattanooga-Tennessee-USA/Software-Engineer-I----AWS-and-hands-on-NET-development-is-required_836885?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7) |
 | B | 80.0 | Syncareer | Unum | Software Engineer I | Columbia, South Carolina, United States | 2026-12-12 | Sponsor | - | unreviewed | not_dedicated | [open](https://unum.wd1.myworkdayjobs.com/en-US/External/job/Columbia-South-Carolina-USA/Software-Engineer-I_836662?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7) |
-| B | 84.0 | Syncareer | Capital Insurance Group | Software Developer II | Reno, Nevada, United States | 2026-12-11 | No sponsor | - | unreviewed | not_dedicated | [open](https://apply.clearcompany.com/ciginsurance?noheader=False&source=JB-1025&jobId=5ef94d77-8b96-95e8-8283-cb8eeef9bdca) |
-| B | 81.0 | Syncareer | Wingstop | AI Engineer | Dallas, Texas, United States | 2026-12-11 | Sponsor | - | unreviewed | not_dedicated | [open](https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop-GSC/job/1175/?mode=location) |
-| B | 81.0 | Syncareer | Epic | Software Developer - Machine Learning Research | Madison, Wisconsin, United States | 2026-12-11 | No sponsor | - | unreviewed | not_dedicated | [open](https://epic.avature.net/Careers/FolderDetail/Software-Developer---Machine-Learning-Research/33537) |
-| B | 89.0 | Syncareer | Cisco | Software Engineer Full Stack / Backend I (Full Time) - United States | San Jose, California, United States | 2026-12-11 | Sponsor | - | unreviewed | official_identity_unmatched | [open](https://careers.cisco.com/global/en/job/2023935/Software-Engineer-Full-Stack-Backend-I-Full-Time-United-States) |
+| B | 87.0 | Syncareer | Intel Corporation | Software Engineer Undergraduate Intern | Hillsboro, Oregon, United States | 2026-12-14 | No sponsor | YES (Intel) | unreviewed | official_identity_unmatched | [open](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009?locations=1e4a4eb3adf10174f0548376bf811bcf&locations=1e4a4eb3adf101fa2a777d76bf8116cf&locations=1e4a4eb3adf1016541777876bf8111cf&locations=1e4a4eb3adf1011246675c76bf81f8ce&locations=1e4a4eb3adf10146fd5c5276bf81eece&locations=da6b8032b879100204a63a809f6c0000&locations=1e4a4eb3adf101989587fd77bf8176d0&locations=1e4a4eb3adf10118b1dfe877bf8162d0&locations=1e4a4eb3adf10129d05fe377bf815dd0&locations=1e4a4eb3adf1018c4bf78f77bf8112d0&locations=1e4a4eb3adf101b8aec18a77bf810dd0&locations=1e4a4eb3adf101a35ab0bc75bf8188ce&locations=1e4a4eb3adf101e2d0f3b175bf817ece&locations=1e4a4eb3adf10124b3604375bf811ace&locations=1e4a4eb3adf1018866765f74bf8157cd&locations=1e4a4eb3adf1017ae1675974bf8152cd&locations=1e4a4eb3adf101274b92fb75bf81c2ce&locations=1e4a4eb3adf101888ff41a77bf81a2cf) |
