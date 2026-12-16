@@ -1,47 +1,51 @@
-# Big Tech official careers — 7-day view — 2026-12-16_0037
+# Big Tech official careers — 7-day view — 2026-12-16_1537
 
-- Updated (PT): 2026-12-15 16:42 PST
-- Snapshot (UTC): 2026-12-16T00:42:09.890493+00:00
-- Last 24 hours: 0
-- Last 3 days: 24
+- Updated (PT): 2026-12-16 07:41 PST
+- Snapshot (UTC): 2026-12-16T15:41:04.067056+00:00
+- Last 24 hours: 2
+- Last 3 days: 28
 
 Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scoring/ranking.
 
 ## Run stats
 
-- Scraped companies: {'Disney': 124, 'Amazon': 830, 'JPMorgan Chase': 573, 'Flex': 3, 'Oracle': 470, 'Qualcomm': 125, 'Expedia Group': 51, 'Google': 239, 'Apple': 293, 'Capital One': 189, 'Microsoft': 197, 'NetApp': 94, 'TransUnion': 1, 'Salesforce': 170, 'Workday': 8, 'Uber': 204, 'Johnson & Johnson': 1, 'IQVIA': 1, 'Dell': 118, 'PayPal': 104, 'TikTok': 685, 'DoorDash': 393, 'Snap': 96, 'Pinterest': 110, 'Snowflake': 295, 'ServiceNow': 1, 'Bloomberg': 20, 'Cloudflare': 552, 'Stripe': 390, 'Coinbase': 193, 'Robinhood': 175, 'Figma': 102, 'GitLab': 118, 'Discord': 26, 'Asana': 79, 'Brex': 274, 'Samsara': 259, 'Lyft': 77, 'Ramp': 169, 'Notion': 89, 'Linear': 25, 'Cohere': 91, 'SAP': 52, 'AMD': 449, 'Pure Storage': 277, 'Databricks': 419, 'Roblox': 236, 'Airbnb': 88, 'Anthropic': 722, 'AppLovin': 23, 'ByteDance': 448, 'Chime': 76, 'Dropbox': 67, 'HubSpot': 11, 'Instacart': 91, 'MathWorks': 41, 'MongoDB': 289, 'Morgan Stanley': 121, 'Netflix': 52, 'OpenAI': 697, 'Palantir': 248, 'Reddit': 155, 'Roku': 71, 'Block / Square': 162, 'Two Sigma': 46, 'Verkada': 279, 'WeRide': 2, 'Zscaler': 209, 'Chewy': 4, 'Duolingo': 51, 'IXL Learning': 99, 'Ansys': 23, 'PointClickCare': 69, 'Verizon': 10, 'Yext': 17}
-- Funnel: after dedup 13550 -> after company filter 13550 -> after hard filter 10794 -> after role+seniority prefilter 2432 | dropped 11118
-- LLM usage: scored 55 / API requests 7 / cache reused 270 (cross-pipeline 0) / rule fallback 2107
-- LLM cache causes: new 57 / material JD 2 / matching context 0 / prior rule now eligible 2 / non-material reused 0 / same-content reused 5 / rescored <24h 3
-- LLM cost: model gpt-6-luna / API requests 7 / jobs scored 55 / tokens input 71641 (cached 9150) / output 11417 (reasoning 6913) / estimated cost $0.0120
-- New jobs discovered this run: 296
-- Output: Tier A 6 / Tier B 32 / shown 38
+- Scraped companies: {'Google': 238, 'Disney': 127, 'Amazon': 828, 'Expedia Group': 51, 'JPMorgan Chase': 563, 'Flex': 3, 'Salesforce': 169, 'Oracle': 458, 'Qualcomm': 123, 'ByteDance': 449, 'Apple': 295, 'Capital One': 187, 'Microsoft': 193, 'NetApp': 92, 'TransUnion': 1, 'Workday': 8, 'Uber': 206, 'Johnson & Johnson': 1, 'IQVIA': 1, 'Dell': 114, 'TikTok': 685, 'DoorDash': 401, 'Snap': 97, 'Pinterest': 109, 'Snowflake': 298, 'Bloomberg': 20, 'Cloudflare': 551, 'Stripe': 393, 'Coinbase': 193, 'Robinhood': 174, 'Figma': 102, 'GitLab': 115, 'Discord': 26, 'Asana': 78, 'Brex': 266, 'Samsara': 260, 'Lyft': 77, 'Ramp': 170, 'Notion': 89, 'Linear': 25, 'Cohere': 91, 'SAP': 50, 'AMD': 452, 'Pure Storage': 270, 'Databricks': 414, 'Roblox': 237, 'Airbnb': 87, 'Anthropic': 715, 'AppLovin': 23, 'Chime': 76, 'Dropbox': 67, 'HubSpot': 11, 'Instacart': 87, 'MathWorks': 41, 'MongoDB': 287, 'Morgan Stanley': 120, 'Netflix': 52, 'OpenAI': 700, 'Palantir': 247, 'PayPal': 102, 'Reddit': 152, 'Roku': 73, 'Block / Square': 160, 'Two Sigma': 46, 'Verkada': 279, 'WeRide': 2, 'Zscaler': 205, 'Chewy': 4, 'Duolingo': 51, 'IXL Learning': 99, 'Ansys': 23, 'PointClickCare': 70, 'Verizon': 10, 'Yext': 17}
+- Funnel: after dedup 13487 -> after company filter 13487 -> after hard filter 10746 -> after role+seniority prefilter 2412 | dropped 11075
+- LLM usage: scored 21 / API requests 4 / cache reused 313 (cross-pipeline 1) / rule fallback 2078
+- LLM cache causes: new 20 / material JD 2 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 3 / rescored <24h 1
+- LLM cost: model gpt-6-luna / API requests 4 / jobs scored 21 / tokens input 32982 (cached 2724) / output 5916 (reasoning 3878) / estimated cost $0.0060
+- New jobs discovered this run: 120
+- Output: Tier A 7 / Tier B 35 / shown 42
 
-## Tier A - apply now / referral (6)
+## Tier A - apply now / referral (7)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 87 | llm | official | Apple | Software Data Engineer, Sensing & Connectivity | Cupertino, United States of America | 2026-12-15 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200699081/software-data-engineer-sensing-connectivity) |
-| 89 | llm | official | Roblox | [2027] Machine Learning Engineer, Early Career | San Mateo, CA, United States | 2026-12-15 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
+| 87 | cached_llm | official | Apple | Software Data Engineer, Sensing & Connectivity | Cupertino, United States of America | 2026-12-15 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200699081/software-data-engineer-sensing-connectivity) |
+| 89 | cached_llm | official | Roblox | [2027] Machine Learning Engineer, Early Career | San Mateo, CA, United States | 2026-12-15 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
+| 87 | llm | official | Expedia Group | Software Development Engineer II | Washington - Seattle Campus | 2026-12-15 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927) |
 | 88 | cached_llm | official | Apple | Finance Software Engineer | Cupertino, United States of America | 2026-12-14 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200699584/finance-software-engineer) |
-| 85 | llm | official | Amazon | Software Dev Engineer II - AMZ10563993 | Seattle, Washington, USA | 2026-12-14 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10628823/software-dev-engineer-ii-amz10563993) |
+| 85 | cached_llm | official | Amazon | Software Dev Engineer II - AMZ10563993 | Seattle, Washington, USA | 2026-12-14 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10628823/software-dev-engineer-ii-amz10563993) |
 | 86 | cached_llm | official | Expedia Group | Software Development Engineer II - Marketplace Technology | Washington - Seattle Campus | 2026-12-14 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891) |
 | 91 | cached_llm | official | Amazon | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | New York, New York, USA | 2026-12-09 | gt7d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
 
-## Tier B - worth applying (32)
+## Tier B - worth applying (35)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 82 | llm | official | Amazon | Software Dev Engineer II - AMZ10593773 | Boston, Massachusetts, USA | 2026-12-15 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10629477/software-dev-engineer-ii-amz10593773) |
-| 82 | llm | official | Amazon | Software Dev Engineer II - AMZ10617562 | Atlanta, Georgia, USA | 2026-12-15 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10629473/software-dev-engineer-ii-amz10617562) |
-| 82 | llm | official | Qualcomm | #Software Engineer – EDA Automation and Machine Learning | San Diego, California, United States of America | 2026-12-15 | 1to3d | high | swe | Qualcomm | unreviewed | official_canonical | [open](https://careers.qualcomm.com/careers/job/446722648310) |
+| 75 | rule | official | Microsoft | Software Engineer 2 - CoreAI | United States, Washington, Redmond | 2026-12-16 | 3to24h | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557054056) |
+| 77 | llm | official | Amazon | Software Dev Engineer II – AMZ004768 | Minneapolis, Minnesota, USA | 2026-12-16 | 3to24h | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768) |
+| 82 | cached_llm | official | Amazon | Software Dev Engineer II - AMZ10593773 | Boston, Massachusetts, USA | 2026-12-15 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10629477/software-dev-engineer-ii-amz10593773) |
+| 82 | cached_llm | official | Amazon | Software Dev Engineer II - AMZ10617562 | Atlanta, Georgia, USA | 2026-12-15 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10629473/software-dev-engineer-ii-amz10617562) |
+| 82 | cached_llm | official | Qualcomm | #Software Engineer – EDA Automation and Machine Learning | San Diego, California, United States of America | 2026-12-15 | 1to3d | high | swe | Qualcomm | unreviewed | official_canonical | [open](https://careers.qualcomm.com/careers/job/446722648310) |
+| 75 | rule | official | Salesforce | Software Engineer Infrastructure and Distributed Systems | California - San Francisco | 2026-12-15 | 1to3d | high | swe | Salesforce | unreviewed | official_canonical | [open](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687) |
 | 75 | rule | official | JPMorgan Chase | Site Reliability Engineer II | Chicago, IL, United States | 2026-12-15 | 1to3d | high | swe | J.P. Morgan | unreviewed | official_canonical | [open](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210747513) |
 | 75 | rule | official | Capital One | Full-stack Engineer 5 | McLean, VA | 2026-12-15 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Sr-Manager-IC-_R1001484-1) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 | McLean, VA; Richmond, VA | 2026-12-15 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001256-1) |
-| 78 | llm | official | Roblox | [2027] Frontend Software Engineer, Early Career | San Mateo, CA, United States | 2026-12-15 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
-| 75 | llm | official | Apple | Embedded Runtimes Quality Engineer, Core OS | Austin, United States of America | 2026-12-15 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200699700/embedded-runtimes-quality-engineer-core-os) |
-| 74 | llm | official | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | New York City; New York, NY, United States | 2026-12-15 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
-| 83 | llm | official | Amazon | Software Dev Engineer II - AMZ10563933 | Seattle, Washington, USA | 2026-12-14 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10628822/software-dev-engineer-ii-amz10563933) |
+| 78 | cached_llm | official | Roblox | [2027] Frontend Software Engineer, Early Career | San Mateo, CA, United States | 2026-12-15 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
+| 75 | cached_llm | official | Apple | Embedded Runtimes Quality Engineer, Core OS | Austin, United States of America | 2026-12-15 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200699700/embedded-runtimes-quality-engineer-core-os) |
+| 74 | cached_llm | official | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | New York City; New York, NY, United States | 2026-12-15 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
+| 83 | cached_llm | official | Amazon | Software Dev Engineer II - AMZ10563933 | Seattle, Washington, USA | 2026-12-14 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10628822/software-dev-engineer-ii-amz10563933) |
 | 81 | cached_llm | official | Apple | Finance Data Engineer | Cupertino, United States of America | 2026-12-14 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200697969/finance-data-engineer) |
 | 75 | rule | official | OpenAI | Software Engineer, Model Serving Platform (Performance) | San Francisco; San Francisco, California, United States; Remote, United States | 2026-12-14 | 1to3d | high | swe | OpenAI | unreviewed | official_canonical | [open](https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 (Backend)(Global Payment Network) | Riverwoods, IL | 2026-12-14 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005594-1) |

@@ -3,33 +3,6 @@
   "events": [
     {
       "pipeline": "official",
-      "stamp": "2026-12-02_1538",
-      "emitted_at": "2026-12-02T15:40:31.359502+00:00",
-      "event_kind": "new_or_promoted_ab",
-      "count": 1,
-      "jobs": [
-        {
-          "canonical_job_key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352259",
-          "job_id": "352259",
-          "tier": "A",
-          "match_score": 86.0,
-          "company": "Oracle",
-          "title": "[Remote] Machine Learning Engineer",
-          "location": "United States",
-          "posted_date": "2026-12-01",
-          "date_confidence": "high",
-          "first_seen": "2026-12-02T15:38:10.071073+00:00",
-          "referral_name": "Oracle",
-          "review_status": "unreviewed",
-          "official_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352259",
-          "source_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352259",
-          "source": "oracle_official_careers",
-          "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352259"
-        }
-      ]
-    },
-    {
-      "pipeline": "official",
       "stamp": "2026-12-03_1539",
       "emitted_at": "2026-12-03T15:41:37.386574+00:00",
       "event_kind": "new_or_promoted_ab",
@@ -1652,6 +1625,50 @@
           "source_url": "https://www.amazon.jobs/en/jobs/10628822/software-dev-engineer-ii-amz10563933",
           "source": "amazon_official_careers",
           "url": "https://www.amazon.jobs/en/jobs/10628822/software-dev-engineer-ii-amz10563933"
+        }
+      ]
+    },
+    {
+      "pipeline": "official",
+      "stamp": "2026-12-16_1537",
+      "emitted_at": "2026-12-16T15:41:04.088100+00:00",
+      "event_kind": "new_or_promoted_ab",
+      "count": 2,
+      "jobs": [
+        {
+          "canonical_job_key": "url::https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927",
+          "job_id": "R-111927",
+          "tier": "A",
+          "match_score": 87.0,
+          "company": "Expedia Group",
+          "title": "Software Development Engineer II",
+          "location": "Washington - Seattle Campus",
+          "posted_date": "2026-12-15",
+          "date_confidence": "high",
+          "first_seen": "2026-12-16T15:37:54.250010+00:00",
+          "review_status": "unreviewed",
+          "official_url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927",
+          "source_url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927",
+          "source": "expedia_group_official_careers",
+          "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927"
+        },
+        {
+          "canonical_job_key": "url::https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768",
+          "job_id": "10630783",
+          "tier": "B",
+          "match_score": 77.0,
+          "company": "Amazon",
+          "title": "Software Dev Engineer II – AMZ004768",
+          "location": "Minneapolis, Minnesota, USA",
+          "posted_date": "2026-12-16",
+          "date_confidence": "high",
+          "first_seen": "2026-12-16T15:37:54.250010+00:00",
+          "referral_name": "Amazon",
+          "review_status": "unreviewed",
+          "official_url": "https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768",
+          "source_url": "https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768",
+          "source": "amazon_official_careers",
+          "url": "https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768"
         }
       ]
     }
