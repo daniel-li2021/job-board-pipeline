@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-16_0501
+# ATS / LinkedIn board — 7-day view — 2026-12-16_0516
 
-- Updated (PT): 2026-12-15 21:05 PST
-- Snapshot (UTC): 2026-12-16T05:05:05.209002+00:00
+- Updated (PT): 2026-12-15 21:19 PST
+- Snapshot (UTC): 2026-12-16T05:19:51.570158+00:00
 - Last 24 hours: 65
 - Last 3 days: 86
 
@@ -9,15 +9,15 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 ## Run stats
 
-- Source raw: ATS 3006 / Linkedin 4703 / Indeed 969 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 9003 -> after company filter 8474 -> after hard filter 7828 -> after role+seniority prefilter 2638 | dropped 6176
+- Source raw: ATS 3006 / Linkedin 4702 / Indeed 969 / Glassdoor 381 (Big Company Official runs separately)
+- Funnel: after dedup 9001 -> after company filter 8475 -> after hard filter 7829 -> after role+seniority prefilter 2638 | dropped 6177
 - LLM usage: jobs scored 2 / API requests 1 / cache reused 350 (cross-pipeline 0) / rule fallback+overflow 1912 (thin local cards 1209, recency-gated 0, overflow 0, new/changed 2)
 - LLM cache causes: new 0 / material JD 2 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 0 / rescored <24h 2
-- LLM cost: model gpt-6-luna / API requests 1 / jobs scored 2 / tokens input 5417 (cached 0) / output 369 (reasoning 212) / estimated cost $0.0007
-- New jobs discovered this run: 2
+- LLM cost: model gpt-6-luna / API requests 1 / jobs scored 2 / tokens input 5417 (cached 0) / output 528 (reasoning 369) / estimated cost $0.0008
+- New jobs discovered this run: 0
 - Output sizing: Tier A 44 / Tier B 160 / A+B actionable 204 / Shown in latest.md 204 (no hard cap)
 - Recency (kept): <3h 0 / 3-24h 0 / 1-3d 72 / newly-disc 282 / 3-7d 3 / >7d 1907
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3987 of 3988 / Indeed unique 853 of 853
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3985 of 3986 / Indeed unique 853 of 853
 - Linkedin top exact-unique queries: software engineer=1487, ai engineer=1042, backend engineer=554
 - Indeed top exact-unique queries: software engineer=222, ai engineer=221, platform engineer=92, llm engineer=92, applied ai engineer=91
 
@@ -94,17 +94,17 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 83 | cached_llm | indeed | DuCharme, McMillen & Associates, Inc. | AI Software Engineer | Indianapolis, IN, US | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=f98e9e79d5965516) |
 | 83 | cached_llm | indeed | IGT | SQA Engineer 1 | Reno, NV, US | 2026-12-14 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=5050ffd4fc8f6654) |
 | 82 | cached_llm | indeed | Gorbel Inc | Software Engineer | Victor, NY, US | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=27b63fd275c7b4c1) |
-| 80 | rule_fallback | linkedin | Tinder | Software Engineer II, Backend | Los Angeles, CA | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-tinder-4494000664) |
-| 80 | rule_fallback | linkedin | Tinder | Software Engineer II, Backend | San Francisco, CA | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-tinder-4494014173) |
+| 81 | metadata_ai_fallback | linkedin | Tinder | Software Engineer II, Backend | Los Angeles, CA | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-tinder-4494000664) |
+| 81 | metadata_ai_fallback | linkedin | Tinder | Software Engineer II, Backend | San Francisco, CA | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-tinder-4494014173) |
 | 80 | rule_fallback | linkedin | Cox Automotive Inc. | Software Engineer II | Overland Park, KS | 2026-12-12 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-at-cox-automotive-inc-4501724126) |
 | 82 | cached_llm | indeed | Visa | Data Engineer | Foster City, CA, US | 2026-12-15 | newly_discovered | low | swe | Visa | unreviewed | official_identity_unmatched | - | [open](https://www.indeed.com/viewjob?jk=ebf8c55bf7f230bb) |
 | 84 | cached_llm | indeed | Ampcus Inc | Software Engineer | Plano, TX, US | 2025-09-11 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=8ee5fbae0d20e0ad) |
 | 84 | cached_llm | indeed | Picnic Delivery | Backend Engineer | Mountain View, CA, US | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=61280f092a27406f) |
 | 84 | cached_llm | indeed |  | Full Stack Developer | Annapolis Junction, MD, US | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=bac63d9f85857a26) |
-| 75 | rule_fallback | linkedin | Bloom | Software Engineer (Procore Technologies) | Austin, TX | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-procore-technologies-at-bloom-4501828267) |
-| 75 | rule_fallback | linkedin | Clerkie | Backend Engineer | San Francisco, CA | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361) |
-| 75 | rule_fallback | linkedin | Picnic | Backend Engineer | Mountain View, CA | 2026-12-16 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-picnic-4501861394) |
-| 75 | rule_fallback | linkedin | Premier Global Links LLC | Backend Software Engineer | New York, NY | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-software-engineer-at-premier-global-links-llc-4501842403) |
+| 79 | metadata_ai_fallback | linkedin | Bloom | Software Engineer (Procore Technologies) | Austin, TX | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-procore-technologies-at-bloom-4501828267) |
+| 79 | metadata_ai_fallback | linkedin | Clerkie | Backend Engineer | San Francisco, CA | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361) |
+| 79 | metadata_ai_fallback | linkedin | Picnic | Backend Engineer | Mountain View, CA | 2026-12-16 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-picnic-4501861394) |
+| 79 | metadata_ai_fallback | linkedin | Premier Global Links LLC | Backend Software Engineer | New York, NY | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-software-engineer-at-premier-global-links-llc-4501842403) |
 | 79 | cached_llm | indeed | John Deere | Software Engineer | Johnston, IA, US | 2026-11-18 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=481e19a82e3c423c) |
 | 76 | cached_llm | indeed | New York Life | Associate - Workforce Data & AI Engineer | New York, NY, US | 2026-09-08 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=b13bbf9ba2fb0985) |
 | 78 | cached_llm | indeed | Starbucks | data engineer II, Starbucks Technology (Nashville, TN) | Nashville, TN, US | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=d781deffa29feb9e) |
