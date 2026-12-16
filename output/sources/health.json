@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T01:21:56.866173+00:00",
+  "generated_at": "2026-12-16T04:00:27.368015+00:00",
   "collector": {
-    "commit": "c9ec48ffe7092c9526efe896b483a85a3819c342",
+    "commit": "570cd4b3cc555a18b97538cac93ecb957f9a6556",
     "dirty": false
   },
   "sources": {
     "linkedin": {
       "required": true,
       "healthy": false,
-      "status": "cooldown",
-      "reason": "global_429_pause",
-      "last_attempt_at": "2026-12-15T09:39:27.710125+00:00",
+      "status": "partial",
+      "reason": "focused query coverage",
+      "last_attempt_at": "2026-12-16T03:59:54.518114+00:00",
       "last_success_at": "2026-09-22T18:01:45.946101+00:00",
-      "last_partial_at": "2026-12-13T08:26:52.646726+00:00",
-      "partial_collected_count": 10,
-      "partial_fresh_kept": 10,
-      "partial_carried_count": 4381,
+      "last_partial_at": "2026-12-16T03:59:54.518114+00:00",
+      "partial_collected_count": 20,
+      "partial_fresh_kept": 19,
+      "partial_carried_count": 4389,
       "last_attempt_collector": {
-        "commit": "1d35f5dbe50fe80c610cce59bb1a4724cf60ed36",
+        "commit": "570cd4b3cc555a18b97538cac93ecb957f9a6556",
         "dirty": false
       },
       "last_success_collector": {
@@ -31,30 +31,308 @@
       "last_success_source_provenance": {
         "implementation": "sources.linkedin_local"
       },
-      "last_attempt_count": 0,
+      "last_attempt_count": 19,
       "consecutive_failures": 0,
-      "query_stats": [],
-      "detail_enrichment": {},
-      "last_good_count": 4391,
-      "detail_last_attempt_at": "2026-12-15T01:27:38.812539+00:00",
-      "detail_429_streak": 1,
-      "detail_cooldown_until": "2026-12-15T13:27:38.812539+00:00",
-      "official_enrichment": {},
+      "query_stats": [
+        {
+          "query": "backend engineer",
+          "group": "primary",
+          "page_budget": 2,
+          "pages_fetched": 2,
+          "stop_reason": "page_budget",
+          "raw_jobs": 20,
+          "unique_jobs": 20,
+          "unique_contribution": 20,
+          "first_pass_survivors": 19,
+          "original_postings_resolved": 0,
+          "jds_resolved": 6,
+          "elapsed_seconds": 12.885,
+          "new_to_ledger": 18,
+          "rediscovered": 2,
+          "page_yields": [
+            {
+              "page": 0,
+              "raw": 10,
+              "new_to_ledger": 9,
+              "known": 1
+            },
+            {
+              "page": 1,
+              "raw": 10,
+              "new_to_ledger": 9,
+              "known": 1
+            }
+          ]
+        },
+        {
+          "query": "software engineer",
+          "group": "primary",
+          "page_budget": 5,
+          "pages_fetched": 0,
+          "stop_reason": "recovery_search_budget",
+          "raw_jobs": 0,
+          "unique_jobs": 0,
+          "unique_contribution": 0,
+          "first_pass_survivors": 0,
+          "original_postings_resolved": 0,
+          "jds_resolved": 0,
+          "elapsed_seconds": 0.0,
+          "new_to_ledger": 0,
+          "rediscovered": 0,
+          "page_yields": []
+        },
+        {
+          "query": "ai engineer",
+          "group": "primary",
+          "page_budget": 3,
+          "pages_fetched": 0,
+          "stop_reason": "recovery_search_budget",
+          "raw_jobs": 0,
+          "unique_jobs": 0,
+          "unique_contribution": 0,
+          "first_pass_survivors": 0,
+          "original_postings_resolved": 0,
+          "jds_resolved": 0,
+          "elapsed_seconds": 0.0,
+          "new_to_ledger": 0,
+          "rediscovered": 0,
+          "page_yields": []
+        }
+      ],
+      "detail_enrichment": {
+        "eligible": 6,
+        "cache_reused": 0,
+        "requests": 1,
+        "responses": 1,
+        "successful_responses": 0,
+        "attempted_ids": [
+          "4494000664"
+        ],
+        "http_status_counts": {
+          "429": 1
+        },
+        "request_limit": 1,
+        "budget_deferred": 0,
+        "budget_exhausted": false,
+        "retry_deferred": 0,
+        "retry_attempts": 0,
+        "exact_official": 0,
+        "official_deferred": 0,
+        "rate_limited": true,
+        "jds_resolved": 0,
+        "external_apply_urls": 0,
+        "failed": 0,
+        "detail_jds_fetched": 0,
+        "intentional_skips": 0,
+        "blocked": "blocked with HTTP 429",
+        "scrapling_requests": 0,
+        "scrapling_jds_resolved": 0,
+        "scrapling_error": "",
+        "remaining_no_jd": 6,
+        "failure_reasons": {
+          "linkedin_http_429": 1,
+          "no_description": 5
+        },
+        "rate_limit_event": {
+          "at": "2026-12-16T04:00:26.604698+00:00",
+          "endpoint": "detail",
+          "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494000664",
+          "query": "Software Engineer II, Backend",
+          "page": null,
+          "retry_after": "",
+          "retry_after_until": "2026-12-16T04:00:26.604698+00:00",
+          "request_ordinal": 3,
+          "endpoint_ordinal": 1,
+          "round_counts": {
+            "search": 2,
+            "detail": 1
+          },
+          "rolling_counts": {
+            "60": {
+              "search": 2,
+              "detail": 1
+            },
+            "3600": {
+              "search": 2,
+              "detail": 1
+            },
+            "86400": {
+              "search": 3,
+              "detail": 1
+            }
+          }
+        },
+        "protected_requests": 0,
+        "protected_jds_resolved": 0,
+        "protected_deferred": 5,
+        "queue": [
+          {
+            "job_id": "4501861394",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4494014173",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4503009481",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": null,
+            "deferred_at": null,
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": true,
+            "method": "remote_exact_peer",
+            "deferred_reason": null,
+            "past_fresh": false
+          },
+          {
+            "job_id": "4494000664",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": null,
+            "attempted_at": "2026-12-16T04:00:26.268447+00:00",
+            "attempted_this_phase": true,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": null,
+            "past_fresh": false
+          },
+          {
+            "job_id": "4501443123",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": null,
+            "deferred_at": null,
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": true,
+            "method": "remote_exact_peer",
+            "deferred_reason": null,
+            "past_fresh": false
+          },
+          {
+            "job_id": "4503018204",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": null,
+            "deferred_at": null,
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": true,
+            "method": "remote_exact_peer",
+            "deferred_reason": null,
+            "past_fresh": false
+          },
+          {
+            "job_id": "4502786361",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4501842403",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4501828267",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          }
+        ],
+        "admission": {
+          "candidates": 18,
+          "rules_skipped": 9,
+          "rule_reasons": {
+            "prefilter:senior": 8,
+            "citizen_or_clearance": 1
+          },
+          "cache_reused": 0,
+          "non_linkedin_resolved": 3,
+          "triage_evaluated": 6,
+          "triage_deferred": 0,
+          "worth_detail": 6
+        },
+        "cooldown_active": false,
+        "probe": true,
+        "round_request_limit": 1,
+        "round_requests": 1,
+        "status": "cooldown"
+      },
+      "last_good_count": 4408,
+      "detail_last_attempt_at": "2026-12-16T03:59:54.518114+00:00",
+      "detail_429_streak": 2,
+      "detail_cooldown_until": "2026-12-16T15:59:54.518114+00:00",
+      "official_enrichment": {
+        "dedicated_matches": 5,
+        "exact_indeed_peer": 1,
+        "remote_exact_peer": 5,
+        "search_provider_failures": 1,
+        "no_match": 6,
+        "search_requests": 9,
+        "search_provider": "bing",
+        "official_page_requests": 2,
+        "remaining_no_jd": 14
+      },
       "search_collection": {
-        "cooldown_active": true,
+        "cooldown_active": false,
         "probe": false,
         "query_cursor": 110,
-        "requests": 0,
-        "responses": 0,
-        "pages_fetched": 0,
+        "requests": 2,
+        "responses": 2,
+        "pages_fetched": 2,
         "http_status": 0,
         "rate_limited": false,
         "budget_exhausted": false,
         "rate_limit_event": {},
-        "transport_stop_reason": "global_429_pause",
-        "new_to_ledger": 0,
-        "rediscovered": 0,
-        "coverage_limited": false
+        "transport_stop_reason": "",
+        "new_to_ledger": 18,
+        "rediscovered": 2,
+        "coverage_limited": true
       },
       "search_last_attempt_at": "2026-09-26T00:21:43.068211+00:00",
       "search_query_cursor": 8,
@@ -64,29 +342,29 @@
       "detail_status": "cooldown",
       "runner_states": {
         "mac": {
-          "search_last_attempt_at": "2026-12-15T09:29:11.482793+00:00",
-          "search_429_streak": 1,
-          "search_cooldown_until": "2026-12-15T09:29:11.861564+00:00",
+          "search_last_attempt_at": "2026-12-16T03:59:54.518114+00:00",
+          "search_429_streak": 0,
+          "search_cooldown_until": "",
           "detail_status": "cooldown",
-          "detail_last_attempt_at": "2026-12-15T01:27:38.812539+00:00",
-          "detail_429_streak": 1,
-          "detail_cooldown_until": "2026-12-15T13:27:38.812539+00:00",
+          "detail_last_attempt_at": "2026-12-16T03:59:54.518114+00:00",
+          "detail_429_streak": 2,
+          "detail_cooldown_until": "2026-12-16T15:59:54.518114+00:00",
           "detail_cooldown_reason": "HTTP 429",
-          "search_query_cursor": 110,
-          "detail_retry_after_until": "2026-12-15T03:05:12.754202+00:00"
+          "search_query_cursor": 111,
+          "detail_retry_after_until": "2026-12-16T04:00:26.604698+00:00"
         }
       },
-      "last_attempt_elapsed_seconds": 0.162,
+      "last_attempt_elapsed_seconds": 32.211,
       "failure_cause": "",
       "previous_failure": {
         "cause": "429",
-        "count": 3
+        "count": 1
       },
       "queries_total": 0,
       "queries_succeeded": 0,
       "queries_failed": 0,
       "queries_not_run": 0,
-      "detail_retry_after_until": "2026-12-15T03:05:12.754202+00:00"
+      "detail_retry_after_until": "2026-12-16T04:00:26.604698+00:00"
     },
     "indeed": {
       "required": true,
@@ -451,6 +729,23 @@
     }
   },
   "run_history": [
+    {
+      "source": "linkedin",
+      "run_at": "2026-12-16T03:59:54.518114+00:00",
+      "status": "partial",
+      "new": 17,
+      "pass": null,
+      "new_ab": null,
+      "failure": true,
+      "reason": "focused query coverage",
+      "search_429": false,
+      "detail_429": true,
+      "elapsed_seconds": 32.211,
+      "search_requests": 2,
+      "initial_detail_requests": 1,
+      "new_to_ledger": 18,
+      "rediscovered": 2
+    },
     {
       "source": "indeed",
       "run_at": "2026-12-16T01:21:32.680965+00:00",
@@ -2473,40 +2768,23 @@
       "initial_detail_requests": 0,
       "new_to_ledger": 0,
       "rediscovered": 0
-    },
-    {
-      "source": "glassdoor",
-      "run_at": "2026-11-20T09:09:07.070250+00:00",
-      "status": "skipped_unavailable",
-      "new": 0,
-      "pass": null,
-      "new_ab": null,
-      "failure": true,
-      "reason": "GlassdoorException: homepage HTTP 403",
-      "search_429": false,
-      "detail_429": false,
-      "elapsed_seconds": 1.173,
-      "search_requests": null,
-      "initial_detail_requests": null,
-      "new_to_ledger": null,
-      "rediscovered": null
     }
   ],
   "local_recovery": {
-    "run_at": "2026-12-15T09:39:28.038496+00:00",
-    "elapsed_seconds": 1.952,
+    "run_at": "2026-12-16T04:00:27.438947+00:00",
+    "elapsed_seconds": 13.718,
     "official_jds_recovered": 0,
     "linkedin_detail_recoveries": 0,
-    "post_429_jds_recovered": null,
+    "post_429_jds_recovered": 0,
     "targeted_linkedin_search_requests": 0,
     "targeted_linkedin_detail_jds": 0,
     "targeted_linkedin_rate_limited": false,
-    "generic_jobs_processed": 0,
-    "search_requests": 0,
-    "official_page_requests": 0,
-    "linkedin_rate_limited": false,
+    "generic_jobs_processed": 9,
+    "search_requests": 7,
+    "official_page_requests": 10,
+    "linkedin_rate_limited": true,
     "linkedin_detail": {
-      "eligible": 0,
+      "eligible": 6,
       "cache_reused": 0,
       "requests": 0,
       "responses": 0,
@@ -2525,43 +2803,124 @@
       "external_apply_urls": 0,
       "failed": 0,
       "detail_jds_fetched": 0,
-      "intentional_skips": 0,
+      "intentional_skips": 6,
       "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 0,
+      "remaining_no_jd": 6,
       "failure_reasons": {},
       "protected_requests": 0,
       "protected_jds_resolved": 0,
-      "protected_deferred": 0,
-      "queue": [],
+      "protected_deferred": 5,
+      "queue": [
+        {
+          "job_id": "4501828267",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4502786361",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4501861394",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4501842403",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4494000664",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": null,
+          "attempted_at": "2026-12-16T04:00:26.268447+00:00",
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4494014173",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        }
+      ],
       "admission": {
-        "candidates": 0,
-        "rules_skipped": 0,
-        "rule_reasons": {},
+        "candidates": 11,
+        "rules_skipped": 5,
+        "rule_reasons": {
+          "prefilter:senior": 5
+        },
         "cache_reused": 0,
         "non_linkedin_resolved": 0,
-        "worth_detail": 0
+        "worth_detail": 6
       },
       "cooldown_active": true,
       "probe": false,
-      "round_request_limit": 0,
-      "round_requests": 0,
+      "round_request_limit": 1,
+      "round_requests": 1,
       "status": "cooldown",
-      "cooldown_until": "2026-12-15T13:27:38.812539+00:00"
+      "cooldown_until": "2026-12-16T15:59:54.518114+00:00"
     },
     "linkedin_transport": {
-      "requests": 0,
+      "requests": 3,
       "endpoint_counts": {
-        "search": 0,
-        "detail": 0
+        "search": 2,
+        "detail": 1
       },
       "spacing_seconds_min": 10.0,
       "spacing_seconds_max": 15.0,
       "recovery": {
-        "triggered_at": "2026-12-15T09:29:11.861564+00:00",
-        "updated_at": "2026-12-15T09:29:11.861564+00:00",
+        "triggered_at": "2026-12-16T04:00:26.604698+00:00",
+        "updated_at": "2026-12-16T04:00:26.604698+00:00",
         "clean_rounds": 0
       },
       "recovery_limits": {
@@ -2576,50 +2935,21 @@
       "day_detail_limit": 36,
       "rolling_counts": {
         "60": {
-          "search": 0,
-          "detail": 0
+          "search": 2,
+          "detail": 1
         },
         "3600": {
-          "search": 1,
-          "detail": 0
+          "search": 2,
+          "detail": 1
         },
         "86400": {
-          "search": 6,
-          "detail": 3
+          "search": 3,
+          "detail": 1
         }
       },
-      "stop_reason": "global_429_pause",
-      "blocked_until": "2026-12-15T10:29:11.861564+00:00",
+      "stop_reason": "",
+      "blocked_until": "2026-12-16T05:00:26.604698+00:00",
       "rate_limits": [
-        {
-          "at": "2026-11-27T05:00:11.887395+00:00",
-          "endpoint": "search",
-          "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
-          "query": "ai engineer",
-          "page": 0,
-          "retry_after": "",
-          "retry_after_until": "2026-11-27T05:00:11.887395+00:00",
-          "request_ordinal": 1,
-          "endpoint_ordinal": 1,
-          "round_counts": {
-            "search": 1,
-            "detail": 0
-          },
-          "rolling_counts": {
-            "60": {
-              "search": 1,
-              "detail": 0
-            },
-            "3600": {
-              "search": 1,
-              "detail": 0
-            },
-            "86400": {
-              "search": 8,
-              "detail": 3
-            }
-          }
-        },
         {
           "at": "2026-11-28T22:14:05.849688+00:00",
           "endpoint": "search",
@@ -3170,10 +3500,242 @@
               "detail": 3
             }
           }
+        },
+        {
+          "at": "2026-12-16T04:00:26.604698+00:00",
+          "endpoint": "detail",
+          "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494000664",
+          "query": "Software Engineer II, Backend",
+          "page": null,
+          "retry_after": "",
+          "retry_after_until": "2026-12-16T04:00:26.604698+00:00",
+          "request_ordinal": 3,
+          "endpoint_ordinal": 1,
+          "round_counts": {
+            "search": 2,
+            "detail": 1
+          },
+          "rolling_counts": {
+            "60": {
+              "search": 2,
+              "detail": 1
+            },
+            "3600": {
+              "search": 2,
+              "detail": 1
+            },
+            "86400": {
+              "search": 3,
+              "detail": 1
+            }
+          }
         }
       ]
     },
-    "initial_detail": {},
+    "initial_detail": {
+      "eligible": 6,
+      "cache_reused": 0,
+      "requests": 1,
+      "responses": 1,
+      "successful_responses": 0,
+      "attempted_ids": [
+        "4494000664"
+      ],
+      "http_status_counts": {
+        "429": 1
+      },
+      "request_limit": 1,
+      "budget_deferred": 0,
+      "budget_exhausted": false,
+      "retry_deferred": 0,
+      "retry_attempts": 0,
+      "exact_official": 0,
+      "official_deferred": 0,
+      "rate_limited": true,
+      "jds_resolved": 0,
+      "external_apply_urls": 0,
+      "failed": 0,
+      "detail_jds_fetched": 0,
+      "intentional_skips": 0,
+      "blocked": "blocked with HTTP 429",
+      "scrapling_requests": 0,
+      "scrapling_jds_resolved": 0,
+      "scrapling_error": "",
+      "remaining_no_jd": 6,
+      "failure_reasons": {
+        "linkedin_http_429": 1,
+        "no_description": 5
+      },
+      "rate_limit_event": {
+        "at": "2026-12-16T04:00:26.604698+00:00",
+        "endpoint": "detail",
+        "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494000664",
+        "query": "Software Engineer II, Backend",
+        "page": null,
+        "retry_after": "",
+        "retry_after_until": "2026-12-16T04:00:26.604698+00:00",
+        "request_ordinal": 3,
+        "endpoint_ordinal": 1,
+        "round_counts": {
+          "search": 2,
+          "detail": 1
+        },
+        "rolling_counts": {
+          "60": {
+            "search": 2,
+            "detail": 1
+          },
+          "3600": {
+            "search": 2,
+            "detail": 1
+          },
+          "86400": {
+            "search": 3,
+            "detail": 1
+          }
+        }
+      },
+      "protected_requests": 0,
+      "protected_jds_resolved": 0,
+      "protected_deferred": 5,
+      "queue": [
+        {
+          "job_id": "4501861394",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4494014173",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4503009481",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": true,
+          "method": "remote_exact_peer",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4494000664",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": null,
+          "attempted_at": "2026-12-16T04:00:26.268447+00:00",
+          "attempted_this_phase": true,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4501443123",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": true,
+          "method": "remote_exact_peer",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4503018204",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": true,
+          "method": "remote_exact_peer",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4502786361",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4501842403",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4501828267",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        }
+      ],
+      "admission": {
+        "candidates": 18,
+        "rules_skipped": 9,
+        "rule_reasons": {
+          "prefilter:senior": 8,
+          "citizen_or_clearance": 1
+        },
+        "cache_reused": 0,
+        "non_linkedin_resolved": 3,
+        "triage_evaluated": 6,
+        "triage_deferred": 0,
+        "worth_detail": 6
+      },
+      "cooldown_active": false,
+      "probe": true,
+      "round_request_limit": 1,
+      "round_requests": 1,
+      "status": "cooldown"
+    },
     "queue_expired_without_attempt": [
       "4461665785",
       "4476882191",
@@ -3291,24 +3853,26 @@
       "4476854489"
     ],
     "methods": {
-      "dedicated_matches": 10
+      "dedicated_matches": 13,
+      "search_provider_failures": 1,
+      "no_match": 9
     },
     "cheap_matches": {},
     "generic_jobs_deferred": 0,
-    "search_provider": "duckduckgo"
+    "search_provider": "bing"
   },
-  "mac_last_completed_at": "2026-12-15T09:39:30.134654+00:00",
+  "mac_last_completed_at": "2026-12-16T04:00:41.329361+00:00",
   "linkedin_transport": {
-    "requests": 1,
+    "requests": 3,
     "endpoint_counts": {
-      "search": 1,
-      "detail": 0
+      "search": 2,
+      "detail": 1
     },
     "spacing_seconds_min": 10.0,
     "spacing_seconds_max": 15.0,
     "recovery": {
-      "triggered_at": "2026-12-15T09:29:11.861564+00:00",
-      "updated_at": "2026-12-15T09:29:11.861564+00:00",
+      "triggered_at": "2026-12-16T04:00:26.604698+00:00",
+      "updated_at": "2026-12-16T04:00:26.604698+00:00",
       "clean_rounds": 0
     },
     "recovery_limits": {
@@ -3323,50 +3887,21 @@
     "day_detail_limit": 36,
     "rolling_counts": {
       "60": {
-        "search": 1,
-        "detail": 0
+        "search": 2,
+        "detail": 1
       },
       "3600": {
-        "search": 1,
-        "detail": 0
+        "search": 2,
+        "detail": 1
       },
       "86400": {
-        "search": 6,
-        "detail": 3
+        "search": 3,
+        "detail": 1
       }
     },
     "stop_reason": "",
-    "blocked_until": "2026-12-15T10:29:11.861564+00:00",
+    "blocked_until": "2026-12-16T05:00:26.604698+00:00",
     "rate_limits": [
-      {
-        "at": "2026-11-27T05:00:11.887395+00:00",
-        "endpoint": "search",
-        "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
-        "query": "ai engineer",
-        "page": 0,
-        "retry_after": "",
-        "retry_after_until": "2026-11-27T05:00:11.887395+00:00",
-        "request_ordinal": 1,
-        "endpoint_ordinal": 1,
-        "round_counts": {
-          "search": 1,
-          "detail": 0
-        },
-        "rolling_counts": {
-          "60": {
-            "search": 1,
-            "detail": 0
-          },
-          "3600": {
-            "search": 1,
-            "detail": 0
-          },
-          "86400": {
-            "search": 8,
-            "detail": 3
-          }
-        }
-      },
       {
         "at": "2026-11-28T22:14:05.849688+00:00",
         "endpoint": "search",
@@ -3917,1020 +4452,57 @@
             "detail": 3
           }
         }
+      },
+      {
+        "at": "2026-12-16T04:00:26.604698+00:00",
+        "endpoint": "detail",
+        "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494000664",
+        "query": "Software Engineer II, Backend",
+        "page": null,
+        "retry_after": "",
+        "retry_after_until": "2026-12-16T04:00:26.604698+00:00",
+        "request_ordinal": 3,
+        "endpoint_ordinal": 1,
+        "round_counts": {
+          "search": 2,
+          "detail": 1
+        },
+        "rolling_counts": {
+          "60": {
+            "search": 2,
+            "detail": 1
+          },
+          "3600": {
+            "search": 2,
+            "detail": 1
+          },
+          "86400": {
+            "search": 3,
+            "detail": 1
+          }
+        }
       }
     ],
     "events": [
       {
-        "at": "2026-12-14T23:22:37.888884+00:00",
-        "endpoint": "search"
-      },
-      {
-        "at": "2026-12-15T01:26:54.031686+00:00",
-        "endpoint": "detail"
-      },
-      {
-        "at": "2026-12-15T01:27:07.173901+00:00",
-        "endpoint": "detail"
-      },
-      {
-        "at": "2026-12-15T01:27:38.911436+00:00",
-        "endpoint": "search"
-      },
-      {
-        "at": "2026-12-15T01:28:00.781433+00:00",
-        "endpoint": "search"
-      },
-      {
-        "at": "2026-12-15T01:29:10.905793+00:00",
-        "endpoint": "search"
-      },
-      {
-        "at": "2026-12-15T01:30:01.253790+00:00",
-        "endpoint": "search"
-      },
-      {
-        "at": "2026-12-15T03:05:12.312120+00:00",
-        "endpoint": "detail"
-      },
-      {
         "at": "2026-12-15T09:29:11.594423+00:00",
         "endpoint": "search"
+      },
+      {
+        "at": "2026-12-16T03:59:54.603040+00:00",
+        "endpoint": "search"
+      },
+      {
+        "at": "2026-12-16T04:00:07.056949+00:00",
+        "endpoint": "search"
+      },
+      {
+        "at": "2026-12-16T04:00:26.272330+00:00",
+        "endpoint": "detail"
       }
     ]
   },
   "local_recovery_history": [
-    {
-      "run_at": "2026-10-08T22:55:27.515357+00:00",
-      "elapsed_seconds": 10.022,
-      "official_jds_recovered": 0,
-      "linkedin_detail_recoveries": 0,
-      "post_429_jds_recovered": null,
-      "targeted_linkedin_search_requests": 0,
-      "targeted_linkedin_detail_jds": 0,
-      "targeted_linkedin_rate_limited": false,
-      "generic_jobs_processed": 24,
-      "search_requests": 6,
-      "official_page_requests": 5,
-      "linkedin_rate_limited": false,
-      "linkedin_detail": {
-        "eligible": 0,
-        "cache_reused": 0,
-        "requests": 0,
-        "responses": 0,
-        "successful_responses": 0,
-        "attempted_ids": [],
-        "http_status_counts": {},
-        "request_limit": 0,
-        "budget_deferred": 20,
-        "budget_exhausted": true,
-        "retry_deferred": 0,
-        "retry_attempts": 0,
-        "exact_official": 0,
-        "official_deferred": 0,
-        "rate_limited": false,
-        "jds_resolved": 0,
-        "external_apply_urls": 0,
-        "failed": 0,
-        "detail_jds_fetched": 0,
-        "intentional_skips": 0,
-        "blocked": "rate_limited_no_further_requests",
-        "scrapling_requests": 0,
-        "scrapling_jds_resolved": 0,
-        "scrapling_error": "",
-        "remaining_no_jd": 0,
-        "failure_reasons": {},
-        "transport_stop_reason": "linkedin_detail_round_budget",
-        "queue": [
-          {
-            "job_id": "4474466353",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4477456600",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477459436",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475139608",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4475145374",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4448396529",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4448611192",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4476734086",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4474471279",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474482918",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477419341",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474831670",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474838389",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475975133",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477427268",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4449442307",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4448666881",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4467932914",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4475977018",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477152649",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          }
-        ],
-        "admission": {
-          "candidates": 46,
-          "rules_skipped": 26,
-          "rule_reasons": {
-            "prefilter:senior": 23,
-            "company_excluded": 3
-          },
-          "cache_reused": 0,
-          "non_linkedin_resolved": 0,
-          "worth_detail": 20
-        },
-        "cooldown_active": false,
-        "probe": false,
-        "round_request_limit": 12,
-        "round_requests": 12,
-        "status": "active"
-      },
-      "linkedin_transport": {
-        "requests": 19,
-        "endpoint_counts": {
-          "search": 7,
-          "detail": 12
-        },
-        "round_limit": 22,
-        "detail_limit": 12,
-        "day_limit": 72,
-        "hour_limit": 22,
-        "hour_detail_limit": 12,
-        "day_detail_limit": 36,
-        "rolling_counts": {
-          "60": {
-            "search": 0,
-            "detail": 12
-          },
-          "3600": {
-            "search": 7,
-            "detail": 12
-          },
-          "86400": {
-            "search": 27,
-            "detail": 29
-          }
-        },
-        "stop_reason": "",
-        "blocked_until": "2026-10-08T07:34:00.347210+00:00",
-        "rate_limits": [
-          {
-            "at": "2026-10-08T06:34:00.347210+00:00",
-            "endpoint": "detail",
-            "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4448392703",
-            "query": "Full Stack Developer 729",
-            "page": null,
-            "retry_after": "",
-            "retry_after_until": "2026-10-08T06:34:00.347210+00:00",
-            "request_ordinal": 19,
-            "endpoint_ordinal": 9,
-            "round_counts": {
-              "search": 10,
-              "detail": 9
-            },
-            "rolling_counts": {
-              "60": {
-                "search": 3,
-                "detail": 9
-              },
-              "3600": {
-                "search": 10,
-                "detail": 9
-              },
-              "86400": {
-                "search": 26,
-                "detail": 33
-              }
-            }
-          }
-        ]
-      },
-      "initial_detail": {
-        "eligible": 32,
-        "cache_reused": 1,
-        "requests": 12,
-        "responses": 12,
-        "successful_responses": 12,
-        "attempted_ids": [
-          "4474467522",
-          "4475446861",
-          "4475716889",
-          "4475717338",
-          "4476986093",
-          "4430893797",
-          "4475760887",
-          "4475962246",
-          "4476957782",
-          "4476982356",
-          "4477128361",
-          "4470979111"
-        ],
-        "http_status_counts": {
-          "200": 12
-        },
-        "request_limit": 12,
-        "budget_deferred": 20,
-        "budget_exhausted": true,
-        "retry_deferred": 0,
-        "retry_attempts": 0,
-        "exact_official": 0,
-        "official_deferred": 0,
-        "rate_limited": false,
-        "jds_resolved": 12,
-        "external_apply_urls": 0,
-        "failed": 0,
-        "detail_jds_fetched": 12,
-        "intentional_skips": 0,
-        "blocked": "",
-        "scrapling_requests": 0,
-        "scrapling_jds_resolved": 0,
-        "scrapling_error": "",
-        "remaining_no_jd": 20,
-        "failure_reasons": {
-          "no_description": 20
-        },
-        "queue": [
-          {
-            "job_id": "4476983365",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "normal",
-            "needs_jd": null,
-            "deferred_at": null,
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": true,
-            "method": "official_cache",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474838389",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474831670",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474485936",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": null,
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": true,
-            "method": "exact_indeed_peer",
-            "deferred_reason": "linkedin_detail_cooldown",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475718272",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": null,
-            "attempted_at": "2026-10-08T06:33:37.168630+00:00",
-            "attempted_this_phase": false,
-            "resolved": true,
-            "method": "linkedin_cache",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477459436",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477456600",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477193223",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": null,
-            "deferred_at": null,
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": true,
-            "method": "official_cache",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4476984167",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": null,
-            "deferred_at": null,
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": true,
-            "method": "official_cache",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477196192",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": null,
-            "deferred_at": null,
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": true,
-            "method": "official_cache",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4470979111",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": null,
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4476982356",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477152649",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477419341",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475959299",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "normal",
-            "needs_jd": null,
-            "deferred_at": null,
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": true,
-            "method": "exact_indeed_peer",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475977018",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4449442307",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475716889",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475975133",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477427268",
-            "first_seen": "2026-10-08T22:54:18.708488+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T22:54:18.708488+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475760887",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474466353",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4474467522",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475446861",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4430893797",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4476986093",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475717338",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475139608",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4475145374",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4448396529",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4448611192",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4476734086",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4476957782",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4477128361",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474471279",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4474482918",
-            "first_seen": "2026-10-08T06:32:40.181551+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": false
-          },
-          {
-            "job_id": "4475962246",
-            "first_seen": "2026-10-08T19:14:45.024824+00:00",
-            "priority": "high",
-            "needs_jd": true,
-            "deferred_at": "2026-10-08T19:14:45.024824+00:00",
-            "attempted_at": "2026-10-08T22:54:54.799888+00:00",
-            "attempted_this_phase": true,
-            "resolved": true,
-            "method": "linkedin_http",
-            "deferred_reason": null,
-            "past_fresh": false
-          },
-          {
-            "job_id": "4448666881",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          },
-          {
-            "job_id": "4467932914",
-            "first_seen": "2026-10-07T19:00:16.149681+00:00",
-            "priority": "normal",
-            "needs_jd": true,
-            "deferred_at": "2026-10-07T19:00:16.149681+00:00",
-            "attempted_at": null,
-            "attempted_this_phase": false,
-            "resolved": false,
-            "method": null,
-            "deferred_reason": "linkedin_detail_round_budget",
-            "past_fresh": true
-          }
-        ],
-        "admission": {
-          "candidates": 61,
-          "rules_skipped": 22,
-          "rule_reasons": {
-            "prefilter:senior": 17,
-            "citizen_or_clearance": 4,
-            "company_excluded": 1
-          },
-          "cache_reused": 1,
-          "non_linkedin_resolved": 6,
-          "triage_evaluated": 8,
-          "triage_deferred": 0,
-          "worth_detail": 32
-        },
-        "cooldown_active": false,
-        "probe": false,
-        "round_request_limit": 12,
-        "round_requests": 12,
-        "status": "active"
-      },
-      "queue_expired_without_attempt": [
-        "4473159456",
-        "4474599498",
-        "4474706198",
-        "4473197371",
-        "4472847721",
-        "4472855479",
-        "4473364054"
-      ],
-      "methods": {
-        "dedicated_matches": 292,
-        "search_provider_failures": 1,
-        "deferred": 5,
-        "no_match": 17
-      },
-      "cheap_matches": {},
-      "generic_jobs_deferred": 0,
-      "search_provider": "bing"
-    },
     {
       "run_at": "2026-10-09T04:44:21.917468+00:00",
       "elapsed_seconds": 30.898,
@@ -122951,6 +122523,1097 @@
       "cheap_matches": {},
       "generic_jobs_deferred": 0,
       "search_provider": "duckduckgo"
+    },
+    {
+      "run_at": "2026-12-16T04:00:27.438947+00:00",
+      "elapsed_seconds": 13.718,
+      "official_jds_recovered": 0,
+      "linkedin_detail_recoveries": 0,
+      "post_429_jds_recovered": 0,
+      "targeted_linkedin_search_requests": 0,
+      "targeted_linkedin_detail_jds": 0,
+      "targeted_linkedin_rate_limited": false,
+      "generic_jobs_processed": 9,
+      "search_requests": 7,
+      "official_page_requests": 10,
+      "linkedin_rate_limited": true,
+      "linkedin_detail": {
+        "eligible": 6,
+        "cache_reused": 0,
+        "requests": 0,
+        "responses": 0,
+        "successful_responses": 0,
+        "attempted_ids": [],
+        "http_status_counts": {},
+        "request_limit": 0,
+        "budget_deferred": 0,
+        "budget_exhausted": false,
+        "retry_deferred": 0,
+        "retry_attempts": 0,
+        "exact_official": 0,
+        "official_deferred": 0,
+        "rate_limited": false,
+        "jds_resolved": 0,
+        "external_apply_urls": 0,
+        "failed": 0,
+        "detail_jds_fetched": 0,
+        "intentional_skips": 6,
+        "blocked": "",
+        "scrapling_requests": 0,
+        "scrapling_jds_resolved": 0,
+        "scrapling_error": "",
+        "remaining_no_jd": 6,
+        "failure_reasons": {},
+        "protected_requests": 0,
+        "protected_jds_resolved": 0,
+        "protected_deferred": 5,
+        "queue": [
+          {
+            "job_id": "4501828267",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_detail_cooldown",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4502786361",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_detail_cooldown",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4501861394",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_detail_cooldown",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4501842403",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_detail_cooldown",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4494000664",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": null,
+            "attempted_at": "2026-12-16T04:00:26.268447+00:00",
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_detail_cooldown",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4494014173",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_detail_cooldown",
+            "past_fresh": false
+          }
+        ],
+        "admission": {
+          "candidates": 11,
+          "rules_skipped": 5,
+          "rule_reasons": {
+            "prefilter:senior": 5
+          },
+          "cache_reused": 0,
+          "non_linkedin_resolved": 0,
+          "worth_detail": 6
+        },
+        "cooldown_active": true,
+        "probe": false,
+        "round_request_limit": 1,
+        "round_requests": 1,
+        "status": "cooldown",
+        "cooldown_until": "2026-12-16T15:59:54.518114+00:00"
+      },
+      "linkedin_transport": {
+        "requests": 3,
+        "endpoint_counts": {
+          "search": 2,
+          "detail": 1
+        },
+        "spacing_seconds_min": 10.0,
+        "spacing_seconds_max": 15.0,
+        "recovery": {
+          "triggered_at": "2026-12-16T04:00:26.604698+00:00",
+          "updated_at": "2026-12-16T04:00:26.604698+00:00",
+          "clean_rounds": 0
+        },
+        "recovery_limits": {
+          "search": 2,
+          "detail": 2
+        },
+        "round_limit": 22,
+        "detail_limit": 12,
+        "day_limit": 72,
+        "hour_limit": 22,
+        "hour_detail_limit": 12,
+        "day_detail_limit": 36,
+        "rolling_counts": {
+          "60": {
+            "search": 2,
+            "detail": 1
+          },
+          "3600": {
+            "search": 2,
+            "detail": 1
+          },
+          "86400": {
+            "search": 3,
+            "detail": 1
+          }
+        },
+        "stop_reason": "",
+        "blocked_until": "2026-12-16T05:00:26.604698+00:00",
+        "rate_limits": [
+          {
+            "at": "2026-11-28T22:14:05.849688+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "software engineer",
+            "page": 0,
+            "retry_after": "",
+            "retry_after_until": "2026-11-28T22:14:05.849688+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 1,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 1,
+                "detail": 0
+              },
+              "3600": {
+                "search": 1,
+                "detail": 0
+              },
+              "86400": {
+                "search": 3,
+                "detail": 1
+              }
+            }
+          },
+          {
+            "at": "2026-11-29T21:06:50.926143+00:00",
+            "endpoint": "detail",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4479222074",
+            "query": "AI Engineer - Graduate",
+            "page": null,
+            "retry_after": "",
+            "retry_after_until": "2026-11-29T21:06:50.926143+00:00",
+            "request_ordinal": 4,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 2,
+              "detail": 2
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 2,
+                "detail": 2
+              },
+              "3600": {
+                "search": 2,
+                "detail": 2
+              },
+              "86400": {
+                "search": 3,
+                "detail": 2
+              }
+            }
+          },
+          {
+            "at": "2026-11-30T21:19:29.781158+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "software engineer",
+            "page": 0,
+            "retry_after": "",
+            "retry_after_until": "2026-11-30T21:19:29.781158+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 1,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 1,
+                "detail": 0
+              },
+              "3600": {
+                "search": 2,
+                "detail": 1
+              },
+              "86400": {
+                "search": 3,
+                "detail": 1
+              }
+            }
+          },
+          {
+            "at": "2026-12-01T05:00:36.032959+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "backend engineer",
+            "page": 1,
+            "retry_after": "",
+            "retry_after_until": "2026-12-01T05:00:36.032959+00:00",
+            "request_ordinal": 2,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 2,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 2,
+                "detail": 0
+              },
+              "3600": {
+                "search": 2,
+                "detail": 0
+              },
+              "86400": {
+                "search": 7,
+                "detail": 3
+              }
+            }
+          },
+          {
+            "at": "2026-12-02T08:41:29.957813+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "software engineer",
+            "page": 1,
+            "retry_after": "",
+            "retry_after_until": "2026-12-02T08:41:29.957813+00:00",
+            "request_ordinal": 2,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 2,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 2,
+                "detail": 0
+              },
+              "3600": {
+                "search": 2,
+                "detail": 0
+              },
+              "86400": {
+                "search": 2,
+                "detail": 0
+              }
+            }
+          },
+          {
+            "at": "2026-12-03T08:21:50.918643+00:00",
+            "endpoint": "detail",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4497217261",
+            "query": "Software Engineer 2 (Java Spring Boot React)",
+            "page": null,
+            "retry_after": "",
+            "retry_after_until": "2026-12-03T08:21:50.918643+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 0,
+              "detail": 1
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 0,
+                "detail": 1
+              },
+              "3600": {
+                "search": 0,
+                "detail": 1
+              },
+              "86400": {
+                "search": 2,
+                "detail": 1
+              }
+            }
+          },
+          {
+            "at": "2026-12-03T23:31:33.907877+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "full-stack engineer",
+            "page": 0,
+            "retry_after": "",
+            "retry_after_until": "2026-12-03T23:31:33.907877+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 1,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 1,
+                "detail": 0
+              },
+              "3600": {
+                "search": 1,
+                "detail": 0
+              },
+              "86400": {
+                "search": 2,
+                "detail": 2
+              }
+            }
+          },
+          {
+            "at": "2026-12-04T05:18:11.839385+00:00",
+            "endpoint": "detail",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494849028",
+            "query": "Software Engineer",
+            "page": null,
+            "retry_after": "",
+            "retry_after_until": "2026-12-04T05:18:11.839385+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 0,
+              "detail": 1
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 0,
+                "detail": 1
+              },
+              "3600": {
+                "search": 0,
+                "detail": 1
+              },
+              "86400": {
+                "search": 2,
+                "detail": 5
+              }
+            }
+          },
+          {
+            "at": "2026-12-05T22:04:19.925661+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "backend engineer",
+            "page": 1,
+            "retry_after": "",
+            "retry_after_until": "2026-12-05T22:04:19.925661+00:00",
+            "request_ordinal": 2,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 2,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 2,
+                "detail": 0
+              },
+              "3600": {
+                "search": 2,
+                "detail": 0
+              },
+              "86400": {
+                "search": 4,
+                "detail": 1
+              }
+            }
+          },
+          {
+            "at": "2026-12-06T21:54:29.660960+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "software engineer",
+            "page": 0,
+            "retry_after": "",
+            "retry_after_until": "2026-12-06T21:54:29.660960+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 1,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 1,
+                "detail": 0
+              },
+              "3600": {
+                "search": 1,
+                "detail": 0
+              },
+              "86400": {
+                "search": 3,
+                "detail": 0
+              }
+            }
+          },
+          {
+            "at": "2026-12-08T00:36:29.800258+00:00",
+            "endpoint": "detail",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4498647333",
+            "query": "Junior Software Engineer",
+            "page": null,
+            "retry_after": "",
+            "retry_after_until": "2026-12-08T00:36:29.800258+00:00",
+            "request_ordinal": 3,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 1,
+              "detail": 2
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 0,
+                "detail": 1
+              },
+              "3600": {
+                "search": 1,
+                "detail": 2
+              },
+              "86400": {
+                "search": 1,
+                "detail": 2
+              }
+            }
+          },
+          {
+            "at": "2026-12-08T05:55:23.943117+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "full-stack engineer",
+            "page": 1,
+            "retry_after": "",
+            "retry_after_until": "2026-12-08T05:55:23.943117+00:00",
+            "request_ordinal": 2,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 2,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 2,
+                "detail": 0
+              },
+              "3600": {
+                "search": 2,
+                "detail": 0
+              },
+              "86400": {
+                "search": 3,
+                "detail": 2
+              }
+            }
+          },
+          {
+            "at": "2026-12-08T23:15:19.899479+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "software engineer",
+            "page": 1,
+            "retry_after": "",
+            "retry_after_until": "2026-12-08T23:15:19.899479+00:00",
+            "request_ordinal": 2,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 2,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 1,
+                "detail": 0
+              },
+              "3600": {
+                "search": 2,
+                "detail": 0
+              },
+              "86400": {
+                "search": 5,
+                "detail": 2
+              }
+            }
+          },
+          {
+            "at": "2026-12-09T22:32:37.938625+00:00",
+            "endpoint": "detail",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499876090",
+            "query": "Software Development Engineer, US ADC Security",
+            "page": null,
+            "retry_after": "",
+            "retry_after_until": "2026-12-09T22:32:37.938625+00:00",
+            "request_ordinal": 2,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 0,
+              "detail": 2
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 0,
+                "detail": 2
+              },
+              "3600": {
+                "search": 0,
+                "detail": 2
+              },
+              "86400": {
+                "search": 2,
+                "detail": 3
+              }
+            }
+          },
+          {
+            "at": "2026-12-10T06:49:50.925636+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "ai engineer",
+            "page": 0,
+            "retry_after": "",
+            "retry_after_until": "2026-12-10T06:49:50.925636+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 1,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 1,
+                "detail": 0
+              },
+              "3600": {
+                "search": 1,
+                "detail": 0
+              },
+              "86400": {
+                "search": 1,
+                "detail": 3
+              }
+            }
+          },
+          {
+            "at": "2026-12-13T08:27:04.820493+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "software engineer",
+            "page": 1,
+            "retry_after": "",
+            "retry_after_until": "2026-12-13T08:27:04.820493+00:00",
+            "request_ordinal": 2,
+            "endpoint_ordinal": 2,
+            "round_counts": {
+              "search": 2,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 2,
+                "detail": 0
+              },
+              "3600": {
+                "search": 2,
+                "detail": 0
+              },
+              "86400": {
+                "search": 2,
+                "detail": 1
+              }
+            }
+          },
+          {
+            "at": "2026-12-13T20:49:38.731212+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "ai engineer",
+            "page": 0,
+            "retry_after": "",
+            "retry_after_until": "2026-12-13T20:49:38.731212+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 1,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 1,
+                "detail": 0
+              },
+              "3600": {
+                "search": 1,
+                "detail": 0
+              },
+              "86400": {
+                "search": 3,
+                "detail": 0
+              }
+            }
+          },
+          {
+            "at": "2026-12-15T03:05:12.754202+00:00",
+            "endpoint": "detail",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4476871702",
+            "query": "Software Engineer II, Fullstack (Ads Platform)",
+            "page": null,
+            "retry_after": "",
+            "retry_after_until": "2026-12-15T03:05:12.754202+00:00",
+            "request_ordinal": 5,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 4,
+              "detail": 1
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 0,
+                "detail": 1
+              },
+              "3600": {
+                "search": 0,
+                "detail": 1
+              },
+              "86400": {
+                "search": 5,
+                "detail": 3
+              }
+            }
+          },
+          {
+            "at": "2026-12-15T09:29:11.861564+00:00",
+            "endpoint": "search",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+            "query": "ai engineer",
+            "page": 0,
+            "retry_after": "",
+            "retry_after_until": "2026-12-15T09:29:11.861564+00:00",
+            "request_ordinal": 1,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 1,
+              "detail": 0
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 1,
+                "detail": 0
+              },
+              "3600": {
+                "search": 1,
+                "detail": 0
+              },
+              "86400": {
+                "search": 6,
+                "detail": 3
+              }
+            }
+          },
+          {
+            "at": "2026-12-16T04:00:26.604698+00:00",
+            "endpoint": "detail",
+            "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494000664",
+            "query": "Software Engineer II, Backend",
+            "page": null,
+            "retry_after": "",
+            "retry_after_until": "2026-12-16T04:00:26.604698+00:00",
+            "request_ordinal": 3,
+            "endpoint_ordinal": 1,
+            "round_counts": {
+              "search": 2,
+              "detail": 1
+            },
+            "rolling_counts": {
+              "60": {
+                "search": 2,
+                "detail": 1
+              },
+              "3600": {
+                "search": 2,
+                "detail": 1
+              },
+              "86400": {
+                "search": 3,
+                "detail": 1
+              }
+            }
+          }
+        ]
+      },
+      "initial_detail": {
+        "eligible": 6,
+        "cache_reused": 0,
+        "requests": 1,
+        "responses": 1,
+        "successful_responses": 0,
+        "attempted_ids": [
+          "4494000664"
+        ],
+        "http_status_counts": {
+          "429": 1
+        },
+        "request_limit": 1,
+        "budget_deferred": 0,
+        "budget_exhausted": false,
+        "retry_deferred": 0,
+        "retry_attempts": 0,
+        "exact_official": 0,
+        "official_deferred": 0,
+        "rate_limited": true,
+        "jds_resolved": 0,
+        "external_apply_urls": 0,
+        "failed": 0,
+        "detail_jds_fetched": 0,
+        "intentional_skips": 0,
+        "blocked": "blocked with HTTP 429",
+        "scrapling_requests": 0,
+        "scrapling_jds_resolved": 0,
+        "scrapling_error": "",
+        "remaining_no_jd": 6,
+        "failure_reasons": {
+          "linkedin_http_429": 1,
+          "no_description": 5
+        },
+        "rate_limit_event": {
+          "at": "2026-12-16T04:00:26.604698+00:00",
+          "endpoint": "detail",
+          "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494000664",
+          "query": "Software Engineer II, Backend",
+          "page": null,
+          "retry_after": "",
+          "retry_after_until": "2026-12-16T04:00:26.604698+00:00",
+          "request_ordinal": 3,
+          "endpoint_ordinal": 1,
+          "round_counts": {
+            "search": 2,
+            "detail": 1
+          },
+          "rolling_counts": {
+            "60": {
+              "search": 2,
+              "detail": 1
+            },
+            "3600": {
+              "search": 2,
+              "detail": 1
+            },
+            "86400": {
+              "search": 3,
+              "detail": 1
+            }
+          }
+        },
+        "protected_requests": 0,
+        "protected_jds_resolved": 0,
+        "protected_deferred": 5,
+        "queue": [
+          {
+            "job_id": "4501861394",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4494014173",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4503009481",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": null,
+            "deferred_at": null,
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": true,
+            "method": "remote_exact_peer",
+            "deferred_reason": null,
+            "past_fresh": false
+          },
+          {
+            "job_id": "4494000664",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": null,
+            "attempted_at": "2026-12-16T04:00:26.268447+00:00",
+            "attempted_this_phase": true,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": null,
+            "past_fresh": false
+          },
+          {
+            "job_id": "4501443123",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": null,
+            "deferred_at": null,
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": true,
+            "method": "remote_exact_peer",
+            "deferred_reason": null,
+            "past_fresh": false
+          },
+          {
+            "job_id": "4503018204",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": null,
+            "deferred_at": null,
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": true,
+            "method": "remote_exact_peer",
+            "deferred_reason": null,
+            "past_fresh": false
+          },
+          {
+            "job_id": "4502786361",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "high",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4501842403",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          },
+          {
+            "job_id": "4501828267",
+            "first_seen": "2026-12-16T03:59:54.518114+00:00",
+            "priority": "normal",
+            "needs_jd": true,
+            "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+            "attempted_at": null,
+            "attempted_this_phase": false,
+            "resolved": false,
+            "method": null,
+            "deferred_reason": "linkedin_rate_limited",
+            "past_fresh": false
+          }
+        ],
+        "admission": {
+          "candidates": 18,
+          "rules_skipped": 9,
+          "rule_reasons": {
+            "prefilter:senior": 8,
+            "citizen_or_clearance": 1
+          },
+          "cache_reused": 0,
+          "non_linkedin_resolved": 3,
+          "triage_evaluated": 6,
+          "triage_deferred": 0,
+          "worth_detail": 6
+        },
+        "cooldown_active": false,
+        "probe": true,
+        "round_request_limit": 1,
+        "round_requests": 1,
+        "status": "cooldown"
+      },
+      "queue_expired_without_attempt": [
+        "4461665785",
+        "4476882191",
+        "4476889058",
+        "4485658082",
+        "4487751501",
+        "4495501038",
+        "4479716886",
+        "4481234836",
+        "4479572498",
+        "4485397503",
+        "4481192629",
+        "4490808576",
+        "4482672622",
+        "4471012607",
+        "4471019245",
+        "4484868228",
+        "4473159456",
+        "4449436493",
+        "4487775578",
+        "4485255242",
+        "4489382522",
+        "4478576870",
+        "4482615100",
+        "4485815431",
+        "4493813393",
+        "4491030182",
+        "4480845436",
+        "4487562409",
+        "4475260915",
+        "4481055232",
+        "4480856774",
+        "4481603392",
+        "4491429718",
+        "4489597016",
+        "4495999062",
+        "4495035380",
+        "4478229554",
+        "4481300867",
+        "4418057161",
+        "4435104557",
+        "4474599498",
+        "4474706198",
+        "4474709089",
+        "4484864133",
+        "4489595513",
+        "4486756418",
+        "4495967929",
+        "4491246905",
+        "4491408375",
+        "4495622432",
+        "4490246260",
+        "4486687460",
+        "4479885494",
+        "4482791859",
+        "4487590667",
+        "4477507021",
+        "4487542608",
+        "4487548382",
+        "4486597702",
+        "4478545786",
+        "4488486882",
+        "4473197371",
+        "4473183815",
+        "4487100444",
+        "4488955203",
+        "4473401171",
+        "4480174295",
+        "4477587830",
+        "4483922008",
+        "4471173820",
+        "4495077406",
+        "4490220933",
+        "4480277814",
+        "4486502853",
+        "4434055995",
+        "4434079004",
+        "4476005404",
+        "4488922800",
+        "4476606049",
+        "4473760956",
+        "4491176386",
+        "4476026071",
+        "4486768944",
+        "4484487870",
+        "4470646327",
+        "4460741206",
+        "4483163180",
+        "4495892309",
+        "4463057377",
+        "4463054409",
+        "4488142498",
+        "4487749143",
+        "4487744537",
+        "4495881952",
+        "4472847721",
+        "4472855479",
+        "4485591612",
+        "4483182157",
+        "4452632459",
+        "4454389173",
+        "4491211678",
+        "4473364054",
+        "4480406560",
+        "4478573082",
+        "4480859864",
+        "4480873365",
+        "4477850675",
+        "4485289348",
+        "4485289350",
+        "4485546249",
+        "4481007074",
+        "4473970583",
+        "4485365737",
+        "4476854489"
+      ],
+      "methods": {
+        "dedicated_matches": 13,
+        "search_provider_failures": 1,
+        "no_match": 9
+      },
+      "cheap_matches": {},
+      "generic_jobs_deferred": 0,
+      "search_provider": "bing"
     }
   ]
 }
