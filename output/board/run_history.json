@@ -2,6 +2,179 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-16T05:01:33.804385+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 2,
+      "cache_reused": 350,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 2,
+      "new_or_changed_reasons": {
+        "material_jd_change": 2
+      },
+      "rescored_within_24h": 2,
+      "fallback_count": 0,
+      "rule_count": 1912,
+      "requests": 1,
+      "input_tokens": 5417,
+      "cached_input_tokens": 0,
+      "output_tokens": 369,
+      "reasoning_tokens": 212,
+      "estimated_usd": 0.000726,
+      "latency_seconds": 2.941,
+      "latency_measured": true,
+      "effective_rpm": 20.4,
+      "effective_tpm": 118041.48,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 2,
+      "funnel": {
+        "after_dedup": 9003,
+        "after_company": 8474,
+        "after_hard_filter": 7828,
+        "after_prefilter": 2638,
+        "official_duplicates_suppressed": 374,
+        "retry_only_carried": 0,
+        "dropped": 6176
+      },
+      "output": {
+        "tier_a": 44,
+        "tier_b": 160,
+        "ab_before_cap": 204,
+        "shown": 204,
+        "new_jobs": 2,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 2,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3559,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 66,
+          "identity_needed": 60,
+          "identities_resolved": 38,
+          "cache_reused": 2,
+          "http_requests": 54,
+          "jds_resolved": 9,
+          "direct_http_resolved": 9,
+          "remaining_no_jd": 3559,
+          "failure_reasons": {
+            "no_direct_or_official_url": 6
+          }
+        },
+        "remaining_no_jd": 3523,
+        "failure_reasons": {
+          "no_enrichment_path": 2893,
+          "linkedin_rate_limited": 179,
+          "linkedin_http_429": 9,
+          "official_detail_deferred": 55,
+          "no_direct_or_official_url": 6,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://careers.cisco.com/global/en/job/2031667",
+              "company": "Cisco",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://careers.cisco.com/global/en/job/2031663",
+              "company": "Cisco",
+              "title": "Software Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 2.941,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 5417,
+            "cached_input_tokens": 0,
+            "output_tokens": 369,
+            "reasoning_tokens": 212,
+            "estimated_usd": 0.000726
+          },
+          "decisions": [
+            {
+              "key": "url::https://careers.cisco.com/global/en/job/2031667",
+              "match_score": 32.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python backend development",
+                "Dockerized production services"
+              ],
+              "main_gaps": [
+                "8+ years enterprise experience",
+                "Oracle AI and agentic workflows"
+              ]
+            },
+            {
+              "key": "url::https://careers.cisco.com/global/en/job/2031663",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python backend development",
+                "Dockerized production services"
+              ],
+              "main_gaps": [
+                "5+ years enterprise experience",
+                "Oracle AI and agentic workflows"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-16T04:01:19.264823+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -28045,196 +28218,6 @@
               "main_gaps": [
                 "Lakehouse architecture",
                 "Pipeline orchestration"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-10T23:04:23.476768+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 2,
-      "cache_reused": 439,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 2,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1,
-        "prior_rule_result_now_eligible_for_llm": 1
-      },
-      "rescored_within_24h": 1,
-      "fallback_count": 0,
-      "rule_count": 1910,
-      "requests": 2,
-      "input_tokens": 7054,
-      "cached_input_tokens": 0,
-      "output_tokens": 326,
-      "reasoning_tokens": 164,
-      "estimated_usd": 0.000868,
-      "latency_seconds": 5.416,
-      "latency_measured": true,
-      "effective_rpm": 22.16,
-      "effective_tpm": 81757.75,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 2,
-      "funnel": {
-        "after_dedup": 9145,
-        "after_company": 8565,
-        "after_hard_filter": 7925,
-        "after_prefilter": 2721,
-        "official_duplicates_suppressed": 370,
-        "retry_only_carried": 0,
-        "dropped": 6148
-      },
-      "output": {
-        "tier_a": 50,
-        "tier_b": 159,
-        "ab_before_cap": 209,
-        "shown": 209,
-        "new_jobs": 31,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 31,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3540,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 67,
-          "identity_needed": 67,
-          "http_requests": 63,
-          "identities_resolved": 53,
-          "jds_resolved": 3,
-          "direct_http_resolved": 3,
-          "remaining_no_jd": 3540,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3504,
-        "failure_reasons": {
-          "no_enrichment_path": 2883,
-          "linkedin_rate_limited": 178,
-          "linkedin_http_429": 9,
-          "official_detail_deferred": 54,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 378
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-5092e3b20c6f6f8e",
-              "company": "PEAK TECHNOLOGIES",
-              "title": "Automation Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.529,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2688,
-            "cached_input_tokens": 0,
-            "output_tokens": 139,
-            "reasoning_tokens": 55,
-            "estimated_usd": 0.000338
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-5092e3b20c6f6f8e",
-              "match_score": 12.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "Software engineering background"
-              ],
-              "main_gaps": [
-                "PLC and HMI programming",
-                "Controls hardware and commissioning"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5504676008",
-              "company": "Anthropic",
-              "title": "Compute & Infrastructure Counsel, Regulatory Compliance"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.887,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 4366,
-            "cached_input_tokens": 0,
-            "output_tokens": 187,
-            "reasoning_tokens": 109,
-            "estimated_usd": 0.00053
-          },
-          "decisions": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5504676008",
-              "match_score": 5.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "Law degree and licensing",
-                "Regulatory compliance experience"
               ]
             }
           ]
