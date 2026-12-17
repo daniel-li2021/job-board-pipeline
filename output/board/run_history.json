@@ -2,6 +2,2072 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-17T16:21:13.652489+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 91,
+      "cache_reused": 231,
+      "peer_reused": 0,
+      "same_content_reused": 7,
+      "non_material_change_reused": 0,
+      "new_or_changed": 97,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 94,
+        "material_jd_change": 3
+      },
+      "rescored_within_24h": 3,
+      "fallback_count": 4,
+      "rule_count": 1936,
+      "requests": 11,
+      "input_tokens": 121074,
+      "cached_input_tokens": 17427,
+      "output_tokens": 18419,
+      "reasoning_tokens": 11143,
+      "estimated_usd": 0.019749,
+      "latency_seconds": 176.186,
+      "latency_measured": true,
+      "effective_rpm": 3.75,
+      "effective_tpm": 47504.23,
+      "json_reliability": 0.9579,
+      "json_reliability_measured": true,
+      "batches_total": 11,
+      "primary_batches_total": 11,
+      "batches_attempted": 11,
+      "batches_succeeded": 10,
+      "batches_failed": 1,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 91,
+      "funnel": {
+        "after_dedup": 8959,
+        "after_company": 8423,
+        "after_hard_filter": 7777,
+        "after_prefilter": 2628,
+        "official_duplicates_suppressed": 370,
+        "retry_only_carried": 0,
+        "dropped": 6147
+      },
+      "output": {
+        "tier_a": 43,
+        "tier_b": 149,
+        "ab_before_cap": 192,
+        "shown": 192,
+        "new_jobs": 332,
+        "new_jobs_added": 13,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 6,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 327,
+            "added": 13
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3559,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 75,
+          "identity_needed": 75,
+          "http_requests": 67,
+          "identities_resolved": 50,
+          "jds_resolved": 8,
+          "direct_http_resolved": 8,
+          "remaining_no_jd": 3559,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3519,
+        "failure_reasons": {
+          "no_enrichment_path": 2893,
+          "linkedin_rate_limited": 180,
+          "linkedin_http_429": 10,
+          "official_detail_deferred": 55,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-93adffd036bf4e78",
+              "company": "CVS Health",
+              "title": "Software Development Engineer"
+            },
+            {
+              "key": "id::indeed::in-c6e16db703aa95a6",
+              "company": "Concentrix",
+              "title": "Full-Stack .NET / React Developer — Routing & Schedule Optimization"
+            },
+            {
+              "key": "id::indeed::in-caf1c8cfeff2a0a9",
+              "company": "Concentrix",
+              "title": "Full-Stack .NET Developer with IBM Maximo"
+            },
+            {
+              "key": "id::indeed::in-5fbff0ca232b292a",
+              "company": "Entelyst Enterprises",
+              "title": "Android Developer"
+            },
+            {
+              "key": "id::indeed::in-69efb3fb72ded6e0",
+              "company": "KFORM",
+              "title": "OT/IT Systems Engineer II"
+            },
+            {
+              "key": "id::indeed::in-04aa54ba910df5a4",
+              "company": "PIONEER CONSULTING SERVICES",
+              "title": "Junior JAVA Developer"
+            },
+            {
+              "key": "id::indeed::in-7d50d37177a33fd7",
+              "company": "Walgreens",
+              "title": "Data Engineer II"
+            },
+            {
+              "key": "url::https://jobs.ebayinc.com/us/en/job/R0078082",
+              "company": "eBay",
+              "title": "Software Engineer 3"
+            },
+            {
+              "key": "id::indeed::in-d5dd0737543f4814",
+              "company": "NVIDIA",
+              "title": "Systems Software Engineer - Autonomous Vehicles"
+            },
+            {
+              "key": "id::indeed::in-f501367e88070108",
+              "company": "",
+              "title": "Software Engineer (Full-Stack)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 30.683,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 11510,
+            "cached_input_tokens": 1851,
+            "output_tokens": 2370,
+            "reasoning_tokens": 1476,
+            "estimated_usd": 0.002169
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-93adffd036bf4e78",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "data ingestion pipelines",
+                "REST and cloud deployment"
+              ],
+              "main_gaps": [
+                "Kafka messaging",
+                "3+ years engineering"
+              ]
+            },
+            {
+              "key": "id::indeed::in-c6e16db703aa95a6",
+              "match_score": 44.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React full-stack development",
+                "API and backend services"
+              ],
+              "main_gaps": [
+                "NET development",
+                "vehicle routing optimization"
+              ]
+            },
+            {
+              "key": "id::indeed::in-caf1c8cfeff2a0a9",
+              "match_score": 35.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "full-stack application development",
+                "REST API integration"
+              ],
+              "main_gaps": [
+                "NET development",
+                "IBM Maximo integration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-5fbff0ca232b292a",
+              "match_score": 28.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java programming",
+                "asynchronous programming"
+              ],
+              "main_gaps": [
+                "Android SDK and Kotlin",
+                "Jetpack Compose"
+              ]
+            },
+            {
+              "key": "id::indeed::in-69efb3fb72ded6e0",
+              "match_score": 37.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Terraform and automation",
+                "cloud infrastructure experience"
+              ],
+              "main_gaps": [
+                "network administration",
+                "OT and device integration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-04aa54ba910df5a4",
+              "match_score": 83.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java backend skills",
+                "REST APIs and SQL"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-7d50d37177a33fd7",
+              "match_score": 54.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "data pipeline experience",
+                "automated evaluation and testing"
+              ],
+              "main_gaps": [
+                "4 years related experience",
+                "automated test frameworks"
+              ]
+            },
+            {
+              "key": "url::https://jobs.ebayinc.com/us/en/job/R0078082",
+              "match_score": 25.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "distributed systems fundamentals",
+                "Python and data processing"
+              ],
+              "main_gaps": [
+                "5+ years experience",
+                "Airflow platform customization"
+              ]
+            },
+            {
+              "key": "id::indeed::in-d5dd0737543f4814",
+              "match_score": 53.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "systems and concurrency fundamentals",
+                "C++ and Python skills"
+              ],
+              "main_gaps": [
+                "system software experience",
+                "AV or HIL integration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-f501367e88070108",
+              "match_score": 79.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "shipped full-stack applications",
+                "React, Node, and PostgreSQL"
+              ],
+              "main_gaps": [
+                "AI coding tools"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-3c841b00e96da1f9",
+              "company": "Adrian Steel",
+              "title": "Associate Infrastructure Engineer"
+            },
+            {
+              "key": "id::indeed::in-59c2526645fdc5e4",
+              "company": "Adrian Steel",
+              "title": "Infrastructure Engineer"
+            },
+            {
+              "key": "id::indeed::in-730e091e3852acc0",
+              "company": "Algoworks",
+              "title": "Wireless Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-031bfcf46f38e0ad",
+              "company": "Cinter Networks",
+              "title": "Infrastructure Engineer (Korean Bilingual)"
+            },
+            {
+              "key": "id::indeed::in-dcb5ad4d1419fa20",
+              "company": "Concentrix",
+              "title": ".Net Engineer – Full Stack / Integrations, Software"
+            },
+            {
+              "key": "id::indeed::in-254673ab2a2bda27",
+              "company": "Concentrix",
+              "title": "Software Engineer – Frontend"
+            },
+            {
+              "key": "id::indeed::in-6ccddcd3b06ef5a5",
+              "company": "Concentrix",
+              "title": "Software Engineer – Integrations"
+            },
+            {
+              "key": "id::indeed::in-610066d41fc2af78",
+              "company": "Concentrix",
+              "title": "Software Engineer – Mobile"
+            },
+            {
+              "key": "id::indeed::in-57fc100b65afc579",
+              "company": "Concentrix",
+              "title": "Software Engineer, .NET Backend"
+            },
+            {
+              "key": "id::indeed::in-455eba884583d8b7",
+              "company": "Eagle Wireless",
+              "title": "Infrastructure Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 17.321,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 12824,
+            "cached_input_tokens": 1851,
+            "output_tokens": 1428,
+            "reasoning_tokens": 722,
+            "estimated_usd": 0.00183
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-3c841b00e96da1f9",
+              "match_score": 43.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "CS education",
+                "Cloud deployment experience"
+              ],
+              "main_gaps": [
+                "Windows Server and Active Directory",
+                "Networking and hardware administration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-59c2526645fdc5e4",
+              "match_score": 35.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS infrastructure exposure",
+                "Automation and reliability"
+              ],
+              "main_gaps": [
+                "Windows Server and Active Directory",
+                "Virtualization and networking administration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-730e091e3852acc0",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "citizen_or_clearance",
+              "top_match_reasons": [
+                "C++ and Python",
+                "Linux experience"
+              ],
+              "main_gaps": [
+                "5G protocol-stack development",
+                "6+ years wireless experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-031bfcf46f38e0ad",
+              "match_score": 20.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "CS degree",
+                "Python scripting"
+              ],
+              "main_gaps": [
+                "Korean fluency",
+                "Enterprise virtualization and storage"
+              ]
+            },
+            {
+              "key": "id::indeed::in-dcb5ad4d1419fa20",
+              "match_score": 39.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application experience",
+                "React and API integration"
+              ],
+              "main_gaps": [
+                "8+ years senior experience",
+                "NET and routing optimization"
+              ]
+            },
+            {
+              "key": "id::indeed::in-254673ab2a2bda27",
+              "match_score": 64.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Frontend application development"
+              ],
+              "main_gaps": [
+                "5+ years frontend experience",
+                "Storybook and frontend testing stack"
+              ]
+            },
+            {
+              "key": "id::indeed::in-6ccddcd3b06ef5a5",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "REST API development",
+                "Reliability and observability"
+              ],
+              "main_gaps": [
+                "8+ years integration experience",
+                "NET and Azure messaging"
+              ]
+            },
+            {
+              "key": "id::indeed::in-610066d41fc2af78",
+              "match_score": 34.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Cross-functional software delivery"
+              ],
+              "main_gaps": [
+                "NET MAUI and C#",
+                "Offline mobile and Esri mapping"
+              ]
+            },
+            {
+              "key": "id::indeed::in-57fc100b65afc579",
+              "match_score": 46.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend APIs",
+                "PostgreSQL experience"
+              ],
+              "main_gaps": [
+                "C# and ASP.NET Core",
+                "Azure cloud services"
+              ]
+            },
+            {
+              "key": "id::indeed::in-455eba884583d8b7",
+              "match_score": 38.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS deployment experience",
+                "Python scripting"
+              ],
+              "main_gaps": [
+                "Linux and Windows server administration",
+                "Virtualization and backup operations"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-24eb198d898e6e7b",
+              "company": "Fidelity Investments",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-7631e8b4e7b4b13f",
+              "company": "Goldman Sachs",
+              "title": "GBM - Public Dept-New York-Associate-Software Engineering"
+            },
+            {
+              "key": "id::indeed::in-27480239f7b2e266",
+              "company": "HCLTech",
+              "title": "Group Technical Architect"
+            },
+            {
+              "key": "id::indeed::in-ab3a58c05d17442e",
+              "company": "Holiday Builders",
+              "title": "Software Engineer Req# 2593"
+            },
+            {
+              "key": "id::indeed::in-80d587a1aa94859d",
+              "company": "Inabia Software & Consulting Inc.",
+              "title": "Data Infrastructure Engineer – Flink / ClickHouse"
+            },
+            {
+              "key": "id::indeed::in-203ac2d5219a4ef2",
+              "company": "KeyBank",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-76caef615a04cf56",
+              "company": "RWE",
+              "title": "Software Engineer II"
+            },
+            {
+              "key": "id::indeed::in-85dcb203b0c97ea3",
+              "company": "RWE",
+              "title": "Software Engineer II"
+            },
+            {
+              "key": "id::indeed::in-8dca4d2b094fa86b",
+              "company": "Truist",
+              "title": "Software Engineer III"
+            },
+            {
+              "key": "id::indeed::in-1a84945a9a05a823",
+              "company": "UKG",
+              "title": "Mgr. Software Engineering"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 18.832,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 13644,
+            "cached_input_tokens": 1851,
+            "output_tokens": 1656,
+            "reasoning_tokens": 981,
+            "estimated_usd": 0.002026
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-24eb198d898e6e7b",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java and REST APIs",
+                "AWS deployment experience"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-7631e8b4e7b4b13f",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend software engineering",
+                "Distributed systems foundations"
+              ],
+              "main_gaps": [
+                "3+ years professional experience",
+                "AI-assisted engineering tools"
+              ]
+            },
+            {
+              "key": "id::indeed::in-27480239f7b2e266",
+              "match_score": 25.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "JavaScript and React experience"
+              ],
+              "main_gaps": [
+                "SFCC/SFRA expertise",
+                "12+ years experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-ab3a58c05d17442e",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and full-stack delivery",
+                "AI/search product experience"
+              ],
+              "main_gaps": [
+                "2+ years corporate web development"
+              ]
+            },
+            {
+              "key": "id::indeed::in-80d587a1aa94859d",
+              "match_score": 30.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "citizen_or_clearance",
+              "top_match_reasons": [
+                "Backend and data pipeline experience"
+              ],
+              "main_gaps": [
+                "Flink or ClickHouse experience",
+                "3+ years professional experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-203ac2d5219a4ef2",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production software engineering",
+                "Testing and reliability practices"
+              ],
+              "main_gaps": [
+                "3+ years relevant experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-76caef615a04cf56",
+              "match_score": 55.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud data platform experience",
+                "CI/CD and API integration"
+              ],
+              "main_gaps": [
+                "5+ years professional experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-85dcb203b0c97ea3",
+              "match_score": 55.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud data platform experience",
+                "CI/CD and API integration"
+              ],
+              "main_gaps": [
+                "5+ years professional experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-8dca4d2b094fa86b",
+              "match_score": 25.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "REST and service architecture"
+              ],
+              "main_gaps": [
+                "6+ years experience",
+                "Mobile development stack"
+              ]
+            },
+            {
+              "key": "id::indeed::in-1a84945a9a05a823",
+              "match_score": 20.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Web and backend engineering"
+              ],
+              "main_gaps": [
+                "Lead engineering experience",
+                "COBOL and Java enterprise stack"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 4,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-bcc2c589edaf4be5",
+              "company": "merican Inc",
+              "title": "Infrastructure Engineering Engineer"
+            },
+            {
+              "key": "id::indeed::in-cc2d29f7cd1f08f1",
+              "company": "wedü",
+              "title": "Full Stack Developer"
+            },
+            {
+              "key": "id::indeed::in-06d7f02dab4eef24",
+              "company": "",
+              "title": "Enterprise Platform Architect APIs and Integration"
+            },
+            {
+              "key": "id::indeed::in-612308ba335cd865",
+              "company": "ACCELQ Software Solutions",
+              "title": "Software Developer"
+            },
+            {
+              "key": "id::indeed::in-72e13a84cae56f0b",
+              "company": "Baylor College of Medicine",
+              "title": "Scientific Programmer I"
+            },
+            {
+              "key": "id::indeed::in-780d27ad09029a63",
+              "company": "Bon Secours Mercy Health",
+              "title": "Genesys Solutions Engineer - Work at Home"
+            },
+            {
+              "key": "id::indeed::in-9a2edfabcc07bacb",
+              "company": "City National Bank of Florida",
+              "title": "Data Engineer"
+            },
+            {
+              "key": "id::indeed::in-0e76bbf9717996d0",
+              "company": "Digital Realty",
+              "title": "Solutions Engineer"
+            },
+            {
+              "key": "id::indeed::in-9729f60389bc712c",
+              "company": "HEB",
+              "title": "Systems Developer II - San Antonio, TX"
+            },
+            {
+              "key": "id::indeed::in-a17f641685c923dd",
+              "company": "Nitka Technologies",
+              "title": "Fullstack Python Developer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 17.225,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 10012,
+            "cached_input_tokens": 1851,
+            "output_tokens": 1689,
+            "reasoning_tokens": 1024,
+            "estimated_usd": 0.001679
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-bcc2c589edaf4be5",
+              "match_score": 22.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python automation",
+                "Infrastructure as Code"
+              ],
+              "main_gaps": [
+                "10+ years IT experience",
+                "x86 hardware lifecycle"
+              ]
+            },
+            {
+              "key": "id::indeed::in-cc2d29f7cd1f08f1",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Full-stack production apps"
+              ],
+              "main_gaps": [
+                "3+ years production web",
+                "Custom e-commerce workflows"
+              ]
+            },
+            {
+              "key": "id::indeed::in-06d7f02dab4eef24",
+              "match_score": 30.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "API design",
+                "Systems integration"
+              ],
+              "main_gaps": [
+                "Enterprise architecture leadership",
+                "Telecommunications infrastructure"
+              ]
+            },
+            {
+              "key": "id::indeed::in-612308ba335cd865",
+              "match_score": 70.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software development",
+                "Testing and documentation"
+              ],
+              "main_gaps": [
+                "24 months experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-72e13a84cae56f0b",
+              "match_score": 86.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and TypeScript",
+                "Research software and data"
+              ],
+              "main_gaps": [
+                "Embedded device deployment"
+              ]
+            },
+            {
+              "key": "id::indeed::in-780d27ad09029a63",
+              "match_score": 19.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Technical solution delivery"
+              ],
+              "main_gaps": [
+                "Genesys Cloud experience",
+                "Genesys Admin Certification"
+              ]
+            },
+            {
+              "key": "id::indeed::in-9a2edfabcc07bacb",
+              "match_score": 69.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data pipeline development",
+                "SQL and data testing"
+              ],
+              "main_gaps": [
+                "3 years ETL experience",
+                "Azure Data Factory or SSIS"
+              ]
+            },
+            {
+              "key": "id::indeed::in-0e76bbf9717996d0",
+              "match_score": 28.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Technical customer collaboration",
+                "Infrastructure solution design"
+              ],
+              "main_gaps": [
+                "Data center design experience",
+                "Power and cooling systems"
+              ]
+            },
+            {
+              "key": "id::indeed::in-9729f60389bc712c",
+              "match_score": 71.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "System integration and support",
+                "Application development"
+              ],
+              "main_gaps": [
+                "COTS/SaaS product configuration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-a17f641685c923dd",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and FastAPI",
+                "Cloud-backed full-stack work"
+              ],
+              "main_gaps": [
+                "5+ years Python development",
+                "High-load systems operation"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 5,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-830bb663e2e44196",
+              "company": "Onboardworks",
+              "title": "Web Developer- fresher"
+            },
+            {
+              "key": "id::indeed::in-0984cdacbb58614c",
+              "company": "R.E. Michel Company",
+              "title": "Software Developer- IT Dept"
+            },
+            {
+              "key": "id::indeed::in-396d3e598ecba625",
+              "company": "Samsung Electronics",
+              "title": "Engineer, Site Reliability Engineering"
+            },
+            {
+              "key": "id::indeed::in-db17ccef0861411f",
+              "company": "Taylor Corporation",
+              "title": "Inspire Process Automation Developer"
+            },
+            {
+              "key": "id::indeed::in-566ce5d616add890",
+              "company": "Texas Health and Human Services Commission",
+              "title": "Programmer IV"
+            },
+            {
+              "key": "id::indeed::in-0dac384057048225",
+              "company": "Arcwood Environmental",
+              "title": "DevOps Engineer"
+            },
+            {
+              "key": "id::indeed::in-758d103ce8bb444d",
+              "company": "Black & Veatch",
+              "title": "Graduate Engineer, Mechanical - Data Centers"
+            },
+            {
+              "key": "id::indeed::in-e100c6d473577ec9",
+              "company": "Ford Motor Company",
+              "title": "Consulting Architect - Product Development Systems"
+            },
+            {
+              "key": "id::indeed::in-400526d1ff099941",
+              "company": "Harman",
+              "title": "Junior In-car Test Engineer"
+            },
+            {
+              "key": "id::indeed::in-9de7539b82f42bff",
+              "company": "Offchain Labs",
+              "title": "Quality Engineer, Platform"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 21.401,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 13576,
+            "cached_input_tokens": 1851,
+            "output_tokens": 2254,
+            "reasoning_tokens": 1365,
+            "estimated_usd": 0.002318
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-830bb663e2e44196",
+              "match_score": 91.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack web development",
+                "REST APIs and CI/CD"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-0984cdacbb58614c",
+              "match_score": 39.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development",
+                "REST services"
+              ],
+              "main_gaps": [
+                "6+ years development experience",
+                "NET/C# development"
+              ]
+            },
+            {
+              "key": "id::indeed::in-396d3e598ecba625",
+              "match_score": 62.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and SQL",
+                "Docker and Kubernetes"
+              ],
+              "main_gaps": [
+                "24 months related experience",
+                "Flask and systems administration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-db17ccef0861411f",
+              "match_score": 53.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data integration and processing",
+                "Production workflow reliability"
+              ],
+              "main_gaps": [
+                "Quadient Inspire workflows",
+                "Document-composition production"
+              ]
+            },
+            {
+              "key": "id::indeed::in-566ce5d616add890",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Application development",
+                "Distributed systems"
+              ],
+              "main_gaps": [
+                "5+ years Java/J2EE",
+                "Technical leadership and oversight"
+              ]
+            },
+            {
+              "key": "id::indeed::in-0dac384057048225",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Infrastructure as code",
+                "CI/CD and deployments"
+              ],
+              "main_gaps": [
+                "4+ years DevOps experience",
+                "Microsoft Azure"
+              ]
+            },
+            {
+              "key": "id::indeed::in-758d103ce8bb444d",
+              "match_score": 12.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Mechanical engineering degree",
+                "HVAC design"
+              ]
+            },
+            {
+              "key": "id::indeed::in-e100c6d473577ec9",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud and platform exposure",
+                "AI-enabled systems experience"
+              ],
+              "main_gaps": [
+                "Enterprise architecture leadership",
+                "Automotive product-development experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-400526d1ff099941",
+              "match_score": 42.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "non_us",
+              "top_match_reasons": [
+                "Software testing",
+                "Reproducible defect validation"
+              ],
+              "main_gaps": [
+                "Embedded infotainment testing",
+                "Automotive test experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-9de7539b82f42bff",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automated testing and CI/CD",
+                "Cloud platform deployment"
+              ],
+              "main_gaps": [
+                "Go or Rust",
+                "Fuzzing and property-based testing"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 6,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-0bef96c51009ede3",
+              "company": "Schneider Electric",
+              "title": "Manufacturing Engineer I"
+            },
+            {
+              "key": "id::indeed::in-916a486363a24a75",
+              "company": "USAA",
+              "title": "Infrastructure Support Engineer, Intermediate Level"
+            },
+            {
+              "key": "id::indeed::in-23f8eb054c19c807",
+              "company": "rocky Mountain protective service Inc",
+              "title": "Network Engineer I"
+            },
+            {
+              "key": "id::indeed::in-83ab8c836e97570b",
+              "company": "Nexzentek",
+              "title": "Data Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "failed",
+          "latency_seconds": 0.484,
+          "error": {
+            "type": "HTTPError",
+            "status_code": 503,
+            "api_type": "service_unavailable_error",
+            "api_code": "server_is_overloaded",
+            "message": "The server is overloaded or not ready yet. Please try again later.",
+            "request_id": "req_4e1de1354f3e413ab18dbb038f9cc05f",
+            "remaining_requests": "9999",
+            "remaining_tokens": "9993168",
+            "reset_requests": "6ms",
+            "reset_tokens": "40ms",
+            "summary": "HTTP 503: server_is_overloaded"
+          }
+        },
+        {
+          "batch": 7,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-1962d7ba8d817031",
+              "company": "Campos",
+              "title": "Machine Learning Engineer"
+            },
+            {
+              "key": "id::indeed::in-697c156ec2338d10",
+              "company": "MORRIS COUNTY VOCATIONAL SCHOOL DISTRICT",
+              "title": "Teacher of Artificial Intelligence and Robotics Engineering (Anticipated Opening) 2027-2028 School Y"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 3.98,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 2730,
+            "cached_input_tokens": 0,
+            "output_tokens": 394,
+            "reasoning_tokens": 255,
+            "estimated_usd": 0.00047
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-1962d7ba8d817031",
+              "match_score": 76.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Predictive ML pipeline",
+                "Scalable AI systems"
+              ],
+              "main_gaps": [
+                "Statistical modeling depth"
+              ]
+            },
+            {
+              "key": "id::indeed::in-697c156ec2338d10",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI subject knowledge"
+              ],
+              "main_gaps": [
+                "Engineering teaching certification",
+                "Classroom teaching experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 8,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-b9c6e141a54d22ce",
+              "company": "Xlysi",
+              "title": "AI Data Engineer | USC Only"
+            },
+            {
+              "key": "id::indeed::in-686680b5018d6b5e",
+              "company": "Avature",
+              "title": "Early Career Consult Program - Associate AI Engineer"
+            },
+            {
+              "key": "id::indeed::in-cd062ca2a402d493",
+              "company": "CDW",
+              "title": "AI Forward Deployed Engineer - Managing Consultant - Customer Pod"
+            },
+            {
+              "key": "id::indeed::in-d15b64aadb79195f",
+              "company": "Capgemini",
+              "title": "Associate Agentic Systems Engineer"
+            },
+            {
+              "key": "id::indeed::in-c24999450311147e",
+              "company": "Cognizant",
+              "title": "Frontier Engineer – Agentic AI (Google Cloud / Gemini Enterprise)"
+            },
+            {
+              "key": "id::indeed::in-38d8b6d145bab7ad",
+              "company": "Dimensional Fund Advisors",
+              "title": "Full Stack Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-1cee254029c0be53",
+              "company": "MARQUIS SOFTWARE SOLUTIONS INC",
+              "title": "AVP, JUNIOR SOFTWARE ENGINEER"
+            },
+            {
+              "key": "id::indeed::in-abab9ea0ff367def",
+              "company": "NTT DATA",
+              "title": "AI Ops / DevOps Engineer"
+            },
+            {
+              "key": "id::indeed::in-051bba5398ec9f14",
+              "company": "Nabors Industries",
+              "title": "ACE - Software Developer (IT AI Center of Excellence)"
+            },
+            {
+              "key": "id::indeed::in-951eb60513f77e3f",
+              "company": "United Nations Office for Project Services",
+              "title": "Full-Stack Web Developer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 13.462,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 15416,
+            "cached_input_tokens": 0,
+            "output_tokens": 1843,
+            "reasoning_tokens": 1161,
+            "estimated_usd": 0.002463
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-b9c6e141a54d22ce",
+              "match_score": 52.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "citizen_or_clearance",
+              "top_match_reasons": [
+                "Agentic AI and MCP",
+                "LLM evaluation frameworks"
+              ],
+              "main_gaps": [
+                "AWS Glue/Athena data engineering",
+                "7+ years senior scope"
+              ]
+            },
+            {
+              "key": "id::indeed::in-686680b5018d6b5e",
+              "match_score": 91.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Early-career AI engineering",
+                "Production RAG and agents"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-cd062ca2a402d493",
+              "match_score": 51.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production AI applications",
+                "Agentic workflows and RAG"
+              ],
+              "main_gaps": [
+                "7+ years technical leadership",
+                "Customer-facing delivery ownership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-d15b64aadb79195f",
+              "match_score": 95.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic AI development",
+                "MCP and API integrations"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-c24999450311147e",
+              "match_score": 31.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agent orchestration and RAG",
+                "LLM evaluation experience"
+              ],
+              "main_gaps": [
+                "12+ years engineering experience",
+                "Google ADK and Vertex AI"
+              ]
+            },
+            {
+              "key": "id::indeed::in-38d8b6d145bab7ad",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development",
+                "Python and data pipelines"
+              ],
+              "main_gaps": [
+                "5+ years software development"
+              ]
+            },
+            {
+              "key": "id::indeed::in-1cee254029c0be53",
+              "match_score": 90.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Junior software development",
+                "SQL, testing, and Git"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-abab9ea0ff367def",
+              "match_score": 43.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and CI/CD",
+                "AI agents and MCP"
+              ],
+              "main_gaps": [
+                "7+ years DevOps experience",
+                "Production Kubernetes and IaC"
+              ]
+            },
+            {
+              "key": "id::indeed::in-051bba5398ec9f14",
+              "match_score": 97.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Early-career AI software",
+                "RAG and full-stack development"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-951eb60513f77e3f",
+              "match_score": 51.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack software development",
+                "Testing and CI/CD"
+              ],
+              "main_gaps": [
+                "C#/.NET and Entity Framework",
+                "SQL Server experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 9,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-0808e66847d41db9",
+              "company": "Meta",
+              "title": "Software Engineer, Audio"
+            },
+            {
+              "key": "id::indeed::in-1e1eedc1ae85eb26",
+              "company": "Meta",
+              "title": "Software Engineer, Voice Synthesis"
+            },
+            {
+              "key": "id::indeed::in-ffd1c757cc6223f7",
+              "company": "",
+              "title": "Founding Engineer, AI Platform"
+            },
+            {
+              "key": "id::indeed::in-e9c59ff8f186dbe0",
+              "company": "",
+              "title": "Machine Learning Engineer (Mid-Level)"
+            },
+            {
+              "key": "id::indeed::in-aa13cbacc8820795",
+              "company": "Concentrix",
+              "title": "Software Engineer – AI Engineering"
+            },
+            {
+              "key": "id::indeed::in-4f42af86eb663952",
+              "company": "DeepMind",
+              "title": "Software Engineer, Threat Intelligence, DeepMind"
+            },
+            {
+              "key": "id::indeed::in-eb943a052164dea2",
+              "company": "Deloitte",
+              "title": "ConvergeCONSUMER - Full-Stack Software Engineer_Products & Platforms"
+            },
+            {
+              "key": "id::indeed::in-3e548db8562f473d",
+              "company": "ICF",
+              "title": "Azure Databricks Platform Administrator and Engineer (AI/ML) (Remote - US)"
+            },
+            {
+              "key": "id::indeed::in-70f3084653f13543",
+              "company": "Indeed",
+              "title": "Software Engineer II"
+            },
+            {
+              "key": "id::indeed::in-7803e0da73d521f1",
+              "company": "Norm",
+              "title": "Applied AI Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 19.27,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 14112,
+            "cached_input_tokens": 2724,
+            "output_tokens": 2561,
+            "reasoning_tokens": 1663,
+            "estimated_usd": 0.002447
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-0808e66847d41db9",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ experience",
+                "production reliability"
+              ],
+              "main_gaps": [
+                "3+ years audio engineering",
+                "5+ years software development"
+              ]
+            },
+            {
+              "key": "id::indeed::in-1e1eedc1ae85eb26",
+              "match_score": 29.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM evaluation systems",
+                "Python production systems"
+              ],
+              "main_gaps": [
+                "spoken-audio generation",
+                "8+ years programming"
+              ]
+            },
+            {
+              "key": "id::indeed::in-ffd1c757cc6223f7",
+              "match_score": 78.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production agent systems",
+                "LLM evaluation harnesses"
+              ],
+              "main_gaps": [
+                "2+ years production experience",
+                "agent simulation harnesses"
+              ]
+            },
+            {
+              "key": "id::indeed::in-e9c59ff8f186dbe0",
+              "match_score": 64.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "ML model evaluation",
+                "production model serving"
+              ],
+              "main_gaps": [
+                "3+ years ML or software experience",
+                "production ML pipelines"
+              ]
+            },
+            {
+              "key": "id::indeed::in-aa13cbacc8820795",
+              "match_score": 88.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "RAG and tool calling",
+                "production LLM evaluation"
+              ],
+              "main_gaps": [
+                "scheduling optimization"
+              ]
+            },
+            {
+              "key": "id::indeed::in-4f42af86eb663952",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "data pipelines",
+                "agentic AI workflows"
+              ],
+              "main_gaps": [
+                "5 years software development"
+              ]
+            },
+            {
+              "key": "id::indeed::in-eb943a052164dea2",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and Python full stack",
+                "Docker and REST APIs"
+              ],
+              "main_gaps": [
+                "5+ years web development"
+              ]
+            },
+            {
+              "key": "id::indeed::in-3e548db8562f473d",
+              "match_score": 34.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Databricks workflow experience",
+                "Spark data operations"
+              ],
+              "main_gaps": [
+                "Azure Databricks administration",
+                "Unity Catalog administration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-70f3084653f13543",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "scalable backend systems",
+                "data pipeline experience"
+              ],
+              "main_gaps": [
+                "Snowflake and Salesforce data mesh"
+              ]
+            },
+            {
+              "key": "id::indeed::in-7803e0da73d521f1",
+              "match_score": 73.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "document RAG and evaluations",
+                "production agent systems"
+              ],
+              "main_gaps": [
+                "5+ years engineering"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 10,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-3960dd4626c7ea26",
+              "company": "Optum",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-8c3f3b742e02e0b9",
+              "company": "Red Hawk Technologies",
+              "title": "AI Engineer (Entry Level)"
+            },
+            {
+              "key": "id::indeed::in-0d958a773aa229f3",
+              "company": "S&P Global",
+              "title": "Software Engineer II"
+            },
+            {
+              "key": "id::indeed::in-b78b72d8412fd0e7",
+              "company": "State Farm",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-9c7197cb88e67f4f",
+              "company": "",
+              "title": "Data Integration Engineer"
+            },
+            {
+              "key": "id::indeed::in-855944c95d3c0d42",
+              "company": "Accelya Group",
+              "title": "Cloud Engineer – NDC-MAR AWS Platform Operations"
+            },
+            {
+              "key": "id::indeed::in-dd66c981543810c5",
+              "company": "Amnet Digital",
+              "title": "Data Engineer"
+            },
+            {
+              "key": "id::indeed::in-508047974327c2b6",
+              "company": "CDW",
+              "title": "AI Forward Deployed Strategist - Managing Consultant - Customer Pod"
+            },
+            {
+              "key": "id::indeed::in-4026adb9ef6344d1",
+              "company": "Diesel Pro Power Inc.",
+              "title": "Full-Stack Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-8b613035650e3403",
+              "company": "ECONSORTIUM",
+              "title": "Data Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 19.071,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 13285,
+            "cached_input_tokens": 2724,
+            "output_tokens": 2473,
+            "reasoning_tokens": 1556,
+            "estimated_usd": 0.00232
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-3960dd4626c7ea26",
+              "match_score": 43.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Terraform and CI/CD exposure",
+                "Production cloud deployment"
+              ],
+              "main_gaps": [
+                "4+ years DevOps experience",
+                "Kafka/GCP operations"
+              ]
+            },
+            {
+              "key": "id::indeed::in-8c3f3b742e02e0b9",
+              "match_score": 96.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production agent systems",
+                "LangGraph, MCP, and RAG"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-0d958a773aa229f3",
+              "match_score": 75.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "FastAPI backend and APIs",
+                "Production distributed systems"
+              ],
+              "main_gaps": [
+                "Two years direct SaaS experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-b78b72d8412fd0e7",
+              "match_score": 61.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Python, AWS, and Terraform"
+              ],
+              "main_gaps": [
+                "Broad AWS architecture experience",
+                "Identity and security integrations"
+              ]
+            },
+            {
+              "key": "id::indeed::in-9c7197cb88e67f4f",
+              "match_score": 69.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data ingestion and integration",
+                "Spark and cloud workflows"
+              ],
+              "main_gaps": [
+                "Data model design"
+              ]
+            },
+            {
+              "key": "id::indeed::in-855944c95d3c0d42",
+              "match_score": 75.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS cloud deployment",
+                "Python automation experience"
+              ],
+              "main_gaps": [
+                "Linux and network administration",
+                "Production incident operations"
+              ]
+            },
+            {
+              "key": "id::indeed::in-dd66c981543810c5",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and Spark workflows",
+                "Data pipeline experience"
+              ],
+              "main_gaps": [
+                "Data warehousing design",
+                "Dimensional data modeling"
+              ]
+            },
+            {
+              "key": "id::indeed::in-508047974327c2b6",
+              "match_score": 28.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI implementation background",
+                "Clear technical communication"
+              ],
+              "main_gaps": [
+                "7+ years consulting experience",
+                "Executive business case ownership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-4026adb9ef6344d1",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React, TypeScript, and Node.js",
+                "Production full-stack delivery"
+              ],
+              "main_gaps": [
+                "Daily AI coding tools",
+                "Production incident ownership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-8b613035650e3403",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and Spark pipelines",
+                "Cloud data integration"
+              ],
+              "main_gaps": [
+                "Data warehousing design",
+                "Dimensional data modeling"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 11,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-bba65c4a2570393c",
+              "company": "Epic Health System",
+              "title": "Healthcare Communication Center Developer"
+            },
+            {
+              "key": "id::indeed::in-44aeefe10f65a9f8",
+              "company": "Metal Cutting Service USA",
+              "title": "Junior to Mid-Level Software Developer – PHP / Laravel / AI"
+            },
+            {
+              "key": "id::indeed::in-2adc072c045fc616",
+              "company": "Twilio",
+              "title": "Forward Deployed Engineer"
+            },
+            {
+              "key": "id::indeed::in-98e75741731fa3eb",
+              "company": "Wells Fargo",
+              "title": "Data Engineer & Scientist / Researcher, Spread Products AI/ML & Quantitative Pricing"
+            },
+            {
+              "key": "id::indeed::in-4a838c6692a56389",
+              "company": "Harman",
+              "title": "Junior Vehicle Captain - Test Engineer"
+            },
+            {
+              "key": "id::indeed::in-b66a87738b69dfd0",
+              "company": "Iowa State University",
+              "title": "Engineer I"
+            },
+            {
+              "key": "id::indeed::in-ab75656df6b60ad5",
+              "company": "Paychex, Inc.",
+              "title": "Product Security Engineer II"
+            },
+            {
+              "key": "id::indeed::in-dfca1ff04181923b",
+              "company": "Svitla Systems",
+              "title": "Platform SRE Engineer"
+            },
+            {
+              "key": "id::indeed::in-77a8922ad1bc242f",
+              "company": "Workday",
+              "title": "Application Security Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 14.457,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 9,
+            "input_tokens": 13965,
+            "cached_input_tokens": 2724,
+            "output_tokens": 1751,
+            "reasoning_tokens": 940,
+            "estimated_usd": 0.002027
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-bba65c4a2570393c",
+              "match_score": 65.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Conversational AI agents",
+                "API and workflow automation"
+              ],
+              "main_gaps": [
+                "Contact center telephony/IVR",
+                "Team leadership experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-44aeefe10f65a9f8",
+              "match_score": 62.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Hands-on software development",
+                "AI and automation experience"
+              ],
+              "main_gaps": [
+                "PHP/Laravel/MySQL"
+              ]
+            },
+            {
+              "key": "id::indeed::in-2adc072c045fc616",
+              "match_score": 43.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "non_us",
+              "top_match_reasons": [
+                "Production AI systems",
+                "Customer-facing technical implementation"
+              ],
+              "main_gaps": [
+                "5+ years engineering",
+                "Business-level Japanese"
+              ]
+            },
+            {
+              "key": "id::indeed::in-98e75741731fa3eb",
+              "match_score": 50.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python data pipelines",
+                "Machine learning and AI agents"
+              ],
+              "main_gaps": [
+                "Quantitative pricing/statistical modeling",
+                "4+ years relevant experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-4a838c6692a56389",
+              "match_score": 18.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "non_us",
+              "top_match_reasons": [
+                "Foundational software-testing knowledge"
+              ],
+              "main_gaps": [
+                "Vehicle testing and embedded systems",
+                "Germany work eligibility"
+              ]
+            },
+            {
+              "key": "id::indeed::in-b66a87738b69dfd0",
+              "match_score": 16.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Mechanical engineering and fabrication",
+                "CAD/CAM and laboratory equipment"
+              ]
+            },
+            {
+              "key": "id::indeed::in-ab75656df6b60ad5",
+              "match_score": 42.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software engineering experience",
+                "Python and JavaScript"
+              ],
+              "main_gaps": [
+                "Application security experience",
+                "Threat modeling/security assessments"
+              ]
+            },
+            {
+              "key": "id::indeed::in-dfca1ff04181923b",
+              "match_score": 22.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "non_us",
+              "top_match_reasons": [
+                "Cloud and Terraform exposure"
+              ],
+              "main_gaps": [
+                "ZTNA rollout and cloud networking",
+                "Production SRE/SLO experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-77a8922ad1bc242f",
+              "match_score": 47.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Software engineering and cloud deployment",
+                "Security automation exposure"
+              ],
+              "main_gaps": [
+                "Application security engineering",
+                "5+ years relevant experience"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-17T10:00:26.243560+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -21001,813 +23067,6 @@
               "main_gaps": [
                 "Transportation engineering design",
                 "AutoCAD standards development"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-13T01:21:31.525479+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 30,
-      "cache_reused": 197,
-      "peer_reused": 0,
-      "same_content_reused": 6,
-      "non_material_change_reused": 0,
-      "new_or_changed": 32,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 31,
-        "material_jd_change": 1
-      },
-      "rescored_within_24h": 1,
-      "fallback_count": 1,
-      "rule_count": 1904,
-      "requests": 5,
-      "input_tokens": 46165,
-      "cached_input_tokens": 4575,
-      "output_tokens": 6842,
-      "reasoning_tokens": 4477,
-      "estimated_usd": 0.007626,
-      "latency_seconds": 44.452,
-      "latency_measured": true,
-      "effective_rpm": 6.75,
-      "effective_tpm": 71547.29,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 5,
-      "primary_batches_total": 5,
-      "batches_attempted": 5,
-      "batches_succeeded": 5,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 31,
-      "funnel": {
-        "after_dedup": 8697,
-        "after_company": 8178,
-        "after_hard_filter": 7532,
-        "after_prefilter": 2503,
-        "official_duplicates_suppressed": 372,
-        "retry_only_carried": 0,
-        "dropped": 6018
-      },
-      "output": {
-        "tier_a": 23,
-        "tier_b": 139,
-        "ab_before_cap": 162,
-        "shown": 162,
-        "new_jobs": 174,
-        "new_jobs_added": 4,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 2,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 172,
-            "added": 4
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3544,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 35,
-          "identity_needed": 35,
-          "identities_resolved": 22,
-          "cache_reused": 1,
-          "http_requests": 31,
-          "jds_resolved": 4,
-          "direct_http_resolved": 4,
-          "remaining_no_jd": 3544,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3504,
-        "failure_reasons": {
-          "no_enrichment_path": 2881,
-          "linkedin_rate_limited": 177,
-          "linkedin_http_429": 9,
-          "official_detail_deferred": 55,
-          "linkedin_http_network_error": 2,
-          "indeed_detail_missing_or_thin": 2,
-          "glassdoor_detail_http_403_static_card_only": 378
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-ca282930d71765ba",
-              "company": "",
-              "title": "Data Engineer 3 - Freewheel"
-            },
-            {
-              "key": "id::indeed::in-26f8cf0ae0d409e4",
-              "company": "CLERA",
-              "title": "Founding Forward Deployed Engineer"
-            },
-            {
-              "key": "id::indeed::in-2e84251f4191cc31",
-              "company": "PUMA",
-              "title": "Cloud Systems Engineer"
-            },
-            {
-              "key": "id::indeed::in-9cfd263a8b489cf4",
-              "company": "KPIT Technologies",
-              "title": "DEVOPS SYSTEM ENGINEER"
-            },
-            {
-              "key": "id::indeed::in-a2a1483d15b3e1a0",
-              "company": "RingCentral",
-              "title": "Software Engineer (Full Time; Multiple Openings)"
-            },
-            {
-              "key": "id::indeed::in-26865b9b65340080",
-              "company": "Rockwell Automation",
-              "title": "Project Software Engineer"
-            },
-            {
-              "key": "id::indeed::in-cc5f00918ede53d5",
-              "company": "Unum",
-              "title": "Software Engineer I - AWS and hands-on .NET development is required"
-            },
-            {
-              "key": "id::indeed::in-ad35d27e587ea641",
-              "company": "",
-              "title": "ETL Database Developer"
-            },
-            {
-              "key": "id::indeed::in-e7f39285a046c721",
-              "company": "",
-              "title": "Systems Engineer"
-            },
-            {
-              "key": "id::indeed::in-1742339a8709cb0d",
-              "company": "HCLTech",
-              "title": "Technical Architect - Spring Boot"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 16.527,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 10978,
-            "cached_input_tokens": 0,
-            "output_tokens": 2594,
-            "reasoning_tokens": 1681,
-            "estimated_usd": 0.002395
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-ca282930d71765ba",
-              "match_score": 57.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Data pipeline experience",
-                "Spark and Python"
-              ],
-              "main_gaps": [
-                "5+ years data engineering",
-                "Streaming pipeline frameworks"
-              ]
-            },
-            {
-              "key": "id::indeed::in-26f8cf0ae0d409e4",
-              "match_score": 50.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production software delivery",
-                "User-focused solutions"
-              ],
-              "main_gaps": [
-                "Early-stage startup experience",
-                "Direct customer deployments"
-              ]
-            },
-            {
-              "key": "id::indeed::in-2e84251f4191cc31",
-              "match_score": 48.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Terraform and cloud exposure",
-                "Infrastructure automation"
-              ],
-              "main_gaps": [
-                "Azure enterprise administration",
-                "Windows and VMware operations"
-              ]
-            },
-            {
-              "key": "id::indeed::in-9cfd263a8b489cf4",
-              "match_score": 34.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "REST API development",
-                "Cloud and DevOps exposure"
-              ],
-              "main_gaps": [
-                "Technical team leadership",
-                "8+ years software development"
-              ]
-            },
-            {
-              "key": "id::indeed::in-a2a1483d15b3e1a0",
-              "match_score": 83.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack application delivery",
-                "Cloud APIs and integrations"
-              ],
-              "main_gaps": [
-                "Hibernate experience"
-              ]
-            },
-            {
-              "key": "id::indeed::in-26865b9b65340080",
-              "match_score": 67.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Software testing and quality",
-                "React and C++"
-              ],
-              "main_gaps": [
-                "Industrial control systems",
-                "Qt and .NET experience"
-              ]
-            },
-            {
-              "key": "id::indeed::in-cc5f00918ede53d5",
-              "match_score": 76.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Feature and API delivery",
-                "Automated testing and CI"
-              ],
-              "main_gaps": [
-                "NET development"
-              ]
-            },
-            {
-              "key": "id::indeed::in-ad35d27e587ea641",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python data pipelines",
-                "SQL and API integration"
-              ],
-              "main_gaps": [
-                "SQL Server and T-SQL",
-                "2+ years SQL development"
-              ]
-            },
-            {
-              "key": "id::indeed::in-e7f39285a046c721",
-              "match_score": 35.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud operations exposure",
-                "Terraform automation"
-              ],
-              "main_gaps": [
-                "Azure and Microsoft 365 administration",
-                "Enterprise identity and endpoint management"
-              ]
-            },
-            {
-              "key": "id::indeed::in-1742339a8709cb0d",
-              "match_score": 72.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Java backend and REST APIs",
-                "Data pipeline experience"
-              ],
-              "main_gaps": [
-                "GCP Dataflow and BigQuery",
-                "Streaming pipeline technologies"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-a1274857e78a26b7",
-              "company": "IMI Plc - Legacy Precision",
-              "title": "CNC Programmer"
-            },
-            {
-              "key": "id::indeed::in-049fdf35036b975a",
-              "company": "University of Houston",
-              "title": "Application Developer 2 - University Libraries"
-            },
-            {
-              "key": "id::indeed::in-96a454f6038ac637",
-              "company": "University of Texas at Austin",
-              "title": "ETL Engineer"
-            },
-            {
-              "key": "id::indeed::in-c469ec014cbb34fd",
-              "company": "Selah Digital Private Limited",
-              "title": "Salesforce Developer – Onshore (US)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 9.315,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 4,
-            "input_tokens": 6975,
-            "cached_input_tokens": 1851,
-            "output_tokens": 1388,
-            "reasoning_tokens": 1121,
-            "estimated_usd": 0.001225
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-a1274857e78a26b7",
-              "match_score": 5.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "CNC programming",
-                "Manufacturing machining"
-              ]
-            },
-            {
-              "key": "id::indeed::in-049fdf35036b975a",
-              "match_score": 69.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack application development",
-                "JavaScript and MySQL"
-              ],
-              "main_gaps": [
-                "PHP or Ruby on Rails",
-                "WCAG accessibility"
-              ]
-            },
-            {
-              "key": "id::indeed::in-96a454f6038ac637",
-              "match_score": 78.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Data pipeline development",
-                "AWS and Databricks"
-              ],
-              "main_gaps": [
-                "Mainframe integration"
-              ]
-            },
-            {
-              "key": "id::indeed::in-c469ec014cbb34fd",
-              "match_score": 25.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [],
-              "main_gaps": [
-                "Salesforce development",
-                "Apex and LWC"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 3,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-898bae7836dcba8d",
-              "company": "Micron Technology",
-              "title": "Signal Integrity and Scale-up Architect"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.289,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3765,
-            "cached_input_tokens": 0,
-            "output_tokens": 254,
-            "reasoning_tokens": 168,
-            "estimated_usd": 0.000504
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-898bae7836dcba8d",
-              "match_score": 5.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python automation",
-                "AI tooling exposure"
-              ],
-              "main_gaps": [
-                "15+ years signal-integrity experience",
-                "3D EM and channel simulations"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 4,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-6258dab81c4c6da7",
-              "company": "Booz Allen Hamilton",
-              "title": "AI Engineer"
-            },
-            {
-              "key": "id::indeed::in-7cc180f28d4ada32",
-              "company": "CLERA",
-              "title": "Full-Stack Software Engineer, Design"
-            },
-            {
-              "key": "id::indeed::in-94ed1ecfcd6b627e",
-              "company": "Twilio",
-              "title": "Machine Learning Engineer L3"
-            },
-            {
-              "key": "id::indeed::in-bf158fb3f965412e",
-              "company": "Twilio",
-              "title": "Software Engineer (L2)"
-            },
-            {
-              "key": "id::indeed::in-33822cc4f94f8798",
-              "company": "Meta",
-              "title": "Software Engineer, Ads Capacity Management (Technical Leadership)"
-            },
-            {
-              "key": "id::indeed::in-2d31f23270795c71",
-              "company": "AGCO Corporation",
-              "title": "Full-Stack Software Engineer"
-            },
-            {
-              "key": "id::indeed::in-d6f5ec947698d8c2",
-              "company": "",
-              "title": "Machine Learning Engineer 2 - Freewheel"
-            },
-            {
-              "key": "id::indeed::in-79b6bbbf5bffaa1e",
-              "company": "CLERA",
-              "title": "Founding Backend Engineer"
-            },
-            {
-              "key": "id::indeed::in-cb4adef08210665a",
-              "company": "CLERA",
-              "title": "Machine Learning Engineer (Mid-Level)"
-            },
-            {
-              "key": "id::indeed::in-dc83e978c8ea6ee6",
-              "company": "Charles Schwab",
-              "title": "Java Software Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 10.701,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 13562,
-            "cached_input_tokens": 0,
-            "output_tokens": 1722,
-            "reasoning_tokens": 1024,
-            "estimated_usd": 0.002217
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-6258dab81c4c6da7",
-              "match_score": 49.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production AI systems",
-                "AWS deployment experience"
-              ],
-              "main_gaps": [
-                "5+ years experience",
-                "ML technical leadership"
-              ]
-            },
-            {
-              "key": "id::indeed::in-7cc180f28d4ada32",
-              "match_score": 54.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Frontend product development",
-                "Research software experience"
-              ],
-              "main_gaps": [
-                "Product interaction design",
-                "3+ years shipping interfaces"
-              ]
-            },
-            {
-              "key": "id::indeed::in-94ed1ecfcd6b627e",
-              "match_score": 47.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "ML evaluation systems",
-                "Python and ML platform work"
-              ],
-              "main_gaps": [
-                "5+ years production experience",
-                "Multi-tenant AWS data storage"
-              ]
-            },
-            {
-              "key": "id::indeed::in-bf158fb3f965412e",
-              "match_score": 57.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend platform services",
-                "ML evaluation tooling"
-              ],
-              "main_gaps": [
-                "4+ years software experience",
-                "Multi-tenant AWS data storage"
-              ]
-            },
-            {
-              "key": "id::indeed::in-33822cc4f94f8798",
-              "match_score": 16.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Distributed systems experience",
-                "Infrastructure engineering"
-              ],
-              "main_gaps": [
-                "12+ years coding experience",
-                "Multi-organization technical leadership"
-              ]
-            },
-            {
-              "key": "id::indeed::in-2d31f23270795c71",
-              "match_score": 67.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack software delivery",
-                "Cloud and CI/CD experience"
-              ],
-              "main_gaps": [
-                "C# and .NET",
-                "3+ years professional experience"
-              ]
-            },
-            {
-              "key": "id::indeed::in-d6f5ec947698d8c2",
-              "match_score": 78.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "End-to-end ML systems",
-                "Production pipeline optimization"
-              ],
-              "main_gaps": [
-                "Production model training"
-              ]
-            },
-            {
-              "key": "id::indeed::in-79b6bbbf5bffaa1e",
-              "match_score": 55.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend services and APIs",
-                "Cloud deployment and observability"
-              ],
-              "main_gaps": [
-                "Real-time media systems",
-                "3+ years production ownership"
-              ]
-            },
-            {
-              "key": "id::indeed::in-cb4adef08210665a",
-              "match_score": 70.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production AI systems",
-                "Model evaluation and deployment"
-              ],
-              "main_gaps": [
-                "Traditional ML model pipelines",
-                "A/B testing and experimentation"
-              ]
-            },
-            {
-              "key": "id::indeed::in-dc83e978c8ea6ee6",
-              "match_score": 48.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Java and REST APIs",
-                "Cloud software delivery"
-              ],
-              "main_gaps": [
-                "6+ years Java experience",
-                "Spring Boot production experience"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 5,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-c255d2ec9e53fd07",
-              "company": "Immersive Grounds, Inc.",
-              "title": "Associate Software Engineer – Windows Applications & DevOps"
-            },
-            {
-              "key": "id::indeed::in-887028d065b067ae",
-              "company": "SailPoint Technologies",
-              "title": "Identity Security Engineer"
-            },
-            {
-              "key": "id::indeed::in-7cc4146d6d88f4ff",
-              "company": "Futuri Media",
-              "title": "Implementation Engineer, TopLine"
-            },
-            {
-              "key": "id::indeed::in-62a376fa1e82347c",
-              "company": "Karman Industries",
-              "title": "Security Architect"
-            },
-            {
-              "key": "id::indeed::in-1de325ac14631285",
-              "company": "Medtronic",
-              "title": "Mechanical Design Engineer I - Onsite"
-            },
-            {
-              "key": "id::indeed::in-c9c52d57dc1fb8c7",
-              "company": "State of Alaska",
-              "title": "Technical Engineer 1 / Architect 1 – Technical Engineer 2 / Architect 2"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 5.62,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 6,
-            "input_tokens": 10885,
-            "cached_input_tokens": 2724,
-            "output_tokens": 884,
-            "reasoning_tokens": 483,
-            "estimated_usd": 0.001285
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-c255d2ec9e53fd07",
-              "match_score": 82.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Early-career software ownership",
-                "CI/CD and production troubleshooting"
-              ],
-              "main_gaps": [
-                "Windows desktop development",
-                "Hardware integration"
-              ]
-            },
-            {
-              "key": "id::indeed::in-887028d065b067ae",
-              "match_score": 24.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud and automation experience",
-                "Production systems troubleshooting"
-              ],
-              "main_gaps": [
-                "SailPoint IGA expertise",
-                "Dedicated IAM experience"
-              ]
-            },
-            {
-              "key": "id::indeed::in-7cc4146d6d88f4ff",
-              "match_score": 60.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python data pipelines",
-                "Data validation and reconciliation"
-              ],
-              "main_gaps": [
-                "CRM administration",
-                "Customer data migrations"
-              ]
-            },
-            {
-              "key": "id::indeed::in-62a376fa1e82347c",
-              "match_score": 20.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud infrastructure exposure",
-                "Distributed systems experience"
-              ],
-              "main_gaps": [
-                "Security architecture leadership",
-                "Threat modeling experience"
-              ]
-            },
-            {
-              "key": "id::indeed::in-1de325ac14631285",
-              "match_score": 5.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "other",
-              "top_match_reasons": [
-                "Engineering test experience"
-              ],
-              "main_gaps": [
-                "Mechanical CAD and GD&T",
-                "Electromechanical design"
-              ]
-            },
-            {
-              "key": "id::indeed::in-c9c52d57dc1fb8c",
-              "match_score": 8.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Technical documentation experience"
-              ],
-              "main_gaps": [
-                "Transportation design standards",
-                "AutoCAD plan development"
               ]
             }
           ]
