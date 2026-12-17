@@ -1,9 +1,9 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-16 17:21 PST
-- Snapshot (UTC): 2026-12-17T01:21:46.819110+00:00
+- Updated (PT): 2026-12-16 21:02 PST
+- Snapshot (UTC): 2026-12-17T05:02:15.667273+00:00
 - Jobs: 77 (Tier A/B only)
-- Last 24 hours: 46
+- Last 24 hours: 40
 - Last 3 days: 77
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
@@ -54,8 +54,8 @@ The 7-day dump is `latest.md`.
 | B | 84 | indeed | Illumina | Software Engineer 2 | Remote, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7153b6de1b4f25f3) |
 | B | 83 | indeed | DuCharme, McMillen & Associates, Inc. | AI Software Engineer | Indianapolis, IN, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f98e9e79d5965516) |
 | B | 82 | indeed | Gorbel Inc | Software Engineer | Victor, NY, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=27b63fd275c7b4c1) |
-| B | 80 | linkedin | Tinder | Software Engineer II, Backend | Los Angeles, CA | 2026-12-15 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-tinder-4494000664) |
-| B | 80 | linkedin | Tinder | Software Engineer II, Backend | San Francisco, CA | 2026-12-15 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-tinder-4494014173) |
+| B | 80 | linkedin | Tinder | Software Engineer II, Backend | Los Angeles, CA | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-tinder-4494000664) |
+| B | 80 | linkedin | Tinder | Software Engineer II, Backend | San Francisco, CA | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-at-tinder-4494014173) |
 | B | 80 | indeed | Hewlett Packard Enterprise / HPE | Software Engineer Apprentice | San Juan, PR, US | 2026-12-16 | newly_discovered | - | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=447ea8df9b013665) |
 | B | 84 | indeed | Immersion Consulting, LLC | ANALYST (Jr Software Engineer) | Annapolis, MD, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=797c7beaa89d6594) |
 | B | 84 | indeed | Ampcus Inc | Software Engineer | Plano, TX, US | 2025-09-11 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8ee5fbae0d20e0ad) |
@@ -64,10 +64,10 @@ The 7-day dump is `latest.md`.
 | B | 82 | indeed |  | Founding Engineer, Provenance Platform | Remote, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=fea8d53ae9aa335a) |
 | B | 83 | indeed | Nelnet | Data Engineer | Lincoln, NE, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2143f7ddbaf3c21b) |
 | B | 76 | indeed |  | Data Engineer | New York, NY, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=17622a0cb36f5ab2) |
-| B | 79 | linkedin | Clerkie | Backend Engineer | San Francisco, CA | 2026-12-15 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361) |
-| B | 79 | linkedin | Picnic | Backend Engineer | Mountain View, CA | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-picnic-4501861394) |
-| B | 78 | linkedin | Bloom | Software Engineer (Procore Technologies) | Austin, TX | 2026-12-15 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-procore-technologies-at-bloom-4501828267) |
-| B | 79 | linkedin | Premier Global Links LLC | Backend Software Engineer | New York, NY | 2026-12-15 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-software-engineer-at-premier-global-links-llc-4501842403) |
+| B | 75 | linkedin | Bloom | Software Engineer (Procore Technologies) | Austin, TX | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-procore-technologies-at-bloom-4501828267) |
+| B | 75 | linkedin | Clerkie | Backend Engineer | San Francisco, CA | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361) |
+| B | 75 | linkedin | Picnic | Backend Engineer | Mountain View, CA | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-picnic-4501861394) |
+| B | 75 | linkedin | Premier Global Links LLC | Backend Software Engineer | New York, NY | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-software-engineer-at-premier-global-links-llc-4501842403) |
 | B | 77 | indeed | Trimble | AI Agentic Software Engineer | Westminster, CO, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a7fea20209afc931) |
 | B | 78 | indeed | Aspen Technology | Software Quality Engineer I | Medina, MN, US | 2026-12-15 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4631a096a0a1ddb2) |
 | B | 78 | indeed | Multiply Labs | Software Engineer, Planning | San Francisco, CA, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f65f29ae2c6f3787) |

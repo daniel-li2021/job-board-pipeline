@@ -2,6 +2,110 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-17T05:02:15.667273+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 333,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1933,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8978,
+        "after_company": 8448,
+        "after_hard_filter": 7800,
+        "after_prefilter": 2639,
+        "official_duplicates_suppressed": 373,
+        "retry_only_carried": 0,
+        "dropped": 6149
+      },
+      "output": {
+        "tier_a": 42,
+        "tier_b": 153,
+        "ab_before_cap": 195,
+        "shown": 195,
+        "new_jobs": 1,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 1,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3558,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 68,
+          "identity_needed": 68,
+          "http_requests": 56,
+          "identities_resolved": 38,
+          "jds_resolved": 9,
+          "direct_http_resolved": 9,
+          "remaining_no_jd": 3558,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3519,
+        "failure_reasons": {
+          "no_enrichment_path": 2889,
+          "linkedin_rate_limited": 184,
+          "linkedin_http_429": 10,
+          "official_detail_deferred": 55,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-17T01:21:46.819110+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -23532,161 +23636,6 @@
               "main_gaps": [
                 "Geotechnical engineering degree",
                 "FE/EIT certification"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-12T09:54:21.943302+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 1,
-      "cache_reused": 344,
-      "peer_reused": 0,
-      "same_content_reused": 1,
-      "non_material_change_reused": 0,
-      "new_or_changed": 1,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1916,
-      "requests": 1,
-      "input_tokens": 2992,
-      "cached_input_tokens": 0,
-      "output_tokens": 283,
-      "reasoning_tokens": 207,
-      "estimated_usd": 0.000441,
-      "latency_seconds": 2.479,
-      "latency_measured": true,
-      "effective_rpm": 24.2,
-      "effective_tpm": 79265.83,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 1,
-      "funnel": {
-        "after_dedup": 8958,
-        "after_company": 8440,
-        "after_hard_filter": 7794,
-        "after_prefilter": 2628,
-        "official_duplicates_suppressed": 367,
-        "retry_only_carried": 0,
-        "dropped": 6148
-      },
-      "output": {
-        "tier_a": 38,
-        "tier_b": 151,
-        "ab_before_cap": 189,
-        "shown": 189,
-        "new_jobs": 9,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 4,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 5,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3544,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 66,
-          "identity_needed": 64,
-          "identities_resolved": 36,
-          "cache_reused": 1,
-          "http_requests": 56,
-          "scrapling_requests": 2,
-          "jds_resolved": 11,
-          "direct_http_resolved": 11,
-          "remaining_no_jd": 3544,
-          "failure_reasons": {
-            "structured_jd_not_found": 2
-          }
-        },
-        "remaining_no_jd": 3503,
-        "failure_reasons": {
-          "no_enrichment_path": 2880,
-          "linkedin_rate_limited": 177,
-          "linkedin_http_429": 9,
-          "official_detail_deferred": 55,
-          "linkedin_http_network_error": 2,
-          "structured_jd_not_found": 2,
-          "glassdoor_detail_http_403_static_card_only": 378
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::linkedin::4492539615",
-              "company": "Adyen",
-              "title": "Software Engineer II (Java) - Issuing"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.479,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2992,
-            "cached_input_tokens": 0,
-            "output_tokens": 283,
-            "reasoning_tokens": 207,
-            "estimated_usd": 0.000441
-          },
-          "decisions": [
-            {
-              "key": "id::linkedin::4492539615",
-              "match_score": 52.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend APIs and REST",
-                "Distributed systems and scalability"
-              ],
-              "main_gaps": [
-                "5+ years experience",
-                "Java backend depth"
               ]
             }
           ]
