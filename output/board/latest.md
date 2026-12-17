@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-17_0502
+# ATS / LinkedIn board — 7-day view — 2026-12-17_1000
 
-- Updated (PT): 2026-12-16 21:06 PST
-- Snapshot (UTC): 2026-12-17T05:06:19.029674+00:00
+- Updated (PT): 2026-12-17 02:03 PST
+- Snapshot (UTC): 2026-12-17T10:03:12.180656+00:00
 - Last 24 hours: 40
 - Last 3 days: 77
 
@@ -9,15 +9,15 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 ## Run stats
 
-- Source raw: ATS 3033 / Linkedin 4704 / Indeed 916 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8978 -> after company filter 8448 -> after hard filter 7800 -> after role+seniority prefilter 2639 | dropped 6149
+- Source raw: ATS 3030 / Linkedin 4703 / Indeed 916 / Glassdoor 381 (Big Company Official runs separately)
+- Funnel: after dedup 8976 -> after company filter 8445 -> after hard filter 7800 -> after role+seniority prefilter 2639 | dropped 6146
 - LLM usage: jobs scored 0 / API requests 0 / cache reused 333 (cross-pipeline 0) / rule fallback+overflow 1933 (thin local cards 1207, recency-gated 0, overflow 0, new/changed 0)
 - LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 0 / rescored <24h 0
 - LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
 - New jobs discovered this run: 1
 - Output sizing: Tier A 42 / Tier B 153 / A+B actionable 195 / Shown in latest.md 195 (no hard cap)
 - Recency (kept): <3h 0 / 3-24h 0 / 1-3d 103 / newly-disc 234 / 3-7d 5 / >7d 1924
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3986 of 3987 / Indeed unique 855 of 855
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 3987 of 3988 / Indeed unique 855 of 855
 - Linkedin top exact-unique queries: software engineer=1487, ai engineer=1042, backend engineer=554
 - Indeed top exact-unique queries: ai engineer=236, software engineer=228, software engineer ii=94, new grad software engineer=88, llm engineer=88
 
