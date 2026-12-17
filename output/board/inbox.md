@@ -1,16 +1,20 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-16 08:21 PST
-- Snapshot (UTC): 2026-12-16T16:21:24.867642+00:00
-- Jobs: 89 (Tier A/B only)
+- Updated (PT): 2026-12-16 16:07 PST
+- Snapshot (UTC): 2026-12-17T00:07:29.015657+00:00
+- Jobs: 93 (Tier A/B only)
 - Last 24 hours: 62
-- Last 3 days: 89
+- Last 3 days: 93
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Recency | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| A | 88 | greenhouse | Robinhood | Software Engineer | Menlo Park, CA | 2026-12-16 | 1to3d | - | unreviewed | official_identity_unmatched | [open](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132) |
+| A | 87 | greenhouse | Robinhood | Software Engineer | Menlo Park, CA | 2026-12-16 | 1to3d | - | unreviewed | official_identity_unmatched | [open](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) |
+| A | 85 | greenhouse | Robinhood | Software Engineer | New York, NY | 2026-12-16 | 1to3d | - | unreviewed | official_identity_unmatched | [open](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
+| A | 85 | greenhouse | Robinhood | Software Engineer | Menlo Park, CA | 2026-12-16 | 1to3d | - | unreviewed | official_identity_unmatched | [open](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) |
 | A | 96 | indeed | LBMC | Entry-Level Data and AI Engineer | Brentwood, TN, US | 2026-12-14 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=14e1ea36e32f110e) |
 | A | 95 | indeed | Provectus | Junior AI Engineer | New York, NY, US | 2026-12-14 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c530ff14281ea824) |
 | A | 93 | indeed | Aptean | Product Engineer, AI | Alpharetta, GA, US | 2026-12-14 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=504ec18e1048f970) |
