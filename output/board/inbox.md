@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-17 08:21 PST
-- Snapshot (UTC): 2026-12-17T16:21:13.652489+00:00
-- Jobs: 74 (Tier A/B only)
-- Last 24 hours: 36
-- Last 3 days: 74
+- Updated (PT): 2026-12-17 16:24 PST
+- Snapshot (UTC): 2026-12-18T00:24:48.893790+00:00
+- Jobs: 76 (Tier A/B only)
+- Last 24 hours: 38
+- Last 3 days: 76
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -33,6 +33,7 @@ The 7-day dump is `latest.md`.
 | A | 89 | indeed | Lean Techniques | Software Engineer I - React | IA, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=91c9a0630ce7d801) |
 | A | 88 | indeed | Summit Consulting, LLC | Associate Application Analyst & Developer | Lakeland, FL, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=49d93bae64cdd687) |
 | A | 88 | indeed | Elevance Health | Software Engineer | Atlanta, GA, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=282340e720d4ccc3) |
+| A | 88 | linkedin | Clerkie | Backend Engineer | San Francisco, CA | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361) |
 | A | 88 | indeed | Ampcus Inc | AI Engineer (GenAI & Agentic Systems) | Chantilly, VA, US | 2026-02-04 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=161bf923aa9850f6) |
 | A | 88 | indeed | Public Library of Science | Software Engineer- 18 month FTC | New York, NY, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b136c927e1a50e36) |
 | A | 88 | indeed | State of Arkansas | APPLICATIONS DEVELOPER I | Little Rock, AR, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e28aaa59f519e605) |
@@ -42,6 +43,7 @@ The 7-day dump is `latest.md`.
 | A | 87 | indeed | narrative | Forward Deployed Engineer | New York, NY, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8ff8fac455b7edd9) |
 | A | 85 | indeed | Ampcus Inc | AI Developer | Washington, DC, US | 2025-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d52709122c45c057) |
 | A | 86 | indeed | Wipro | Developer Fullstack MERN - AI - L1 | Milford, CT, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e1aa6d771d5b9a14) |
+| B | 98 | linkedin | Northwestern Medicine | Software Developer Associate | Chicago, IL | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-developer-associate-at-northwestern-medicine-4502032406) |
 | B | 86 | indeed | Tyler Technologies | Software Developer | Yarmouth, ME, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a06e52acfcdd5b78) |
 | B | 85 | indeed | Sierra Controls LLC | Data Engineer / SCADA Developer | Reno, NV, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=85ea4b0fc910998f) |
 | B | 89 | indeed | AMPROD | AI Application Developer | Strafford, MO, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d907fac8097cfb93) |
@@ -63,8 +65,8 @@ The 7-day dump is `latest.md`.
 | B | 83 | indeed |  | AI Engineer (LLM Applications) | Remote, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4284aa5016b22034) |
 | B | 82 | indeed |  | Founding Engineer, Provenance Platform | Remote, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=fea8d53ae9aa335a) |
 | B | 83 | indeed | Nelnet | Data Engineer | Lincoln, NE, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2143f7ddbaf3c21b) |
+| B | 75 | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4502471650) |
 | B | 75 | linkedin | Bloom | Software Engineer (Procore Technologies) | Austin, TX | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-procore-technologies-at-bloom-4501828267) |
-| B | 75 | linkedin | Clerkie | Backend Engineer | San Francisco, CA | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361) |
 | B | 75 | linkedin | Picnic | Backend Engineer | Mountain View, CA | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-picnic-4501861394) |
 | B | 75 | linkedin | Premier Global Links LLC | Backend Software Engineer | New York, NY | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-software-engineer-at-premier-global-links-llc-4501842403) |
 | B | 77 | indeed | Trimble | AI Agentic Software Engineer | Westminster, CO, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a7fea20209afc931) |

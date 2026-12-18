@@ -2,6 +2,310 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-18T00:24:48.893790+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 8,
+      "cache_reused": 321,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 8,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 3,
+        "prior_rule_result_now_eligible_for_llm": 5
+      },
+      "rescored_within_24h": 4,
+      "fallback_count": 0,
+      "rule_count": 1931,
+      "requests": 2,
+      "input_tokens": 13172,
+      "cached_input_tokens": 0,
+      "output_tokens": 2415,
+      "reasoning_tokens": 1681,
+      "estimated_usd": 0.002525,
+      "latency_seconds": 15.836,
+      "latency_measured": true,
+      "effective_rpm": 7.58,
+      "effective_tpm": 59056.58,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 2,
+      "primary_batches_total": 2,
+      "batches_attempted": 2,
+      "batches_succeeded": 2,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 8,
+      "funnel": {
+        "after_dedup": 8935,
+        "after_company": 8398,
+        "after_hard_filter": 7752,
+        "after_prefilter": 2627,
+        "official_duplicates_suppressed": 367,
+        "retry_only_carried": 0,
+        "dropped": 6123
+      },
+      "output": {
+        "tier_a": 44,
+        "tier_b": 150,
+        "ab_before_cap": 194,
+        "shown": 194,
+        "new_jobs": 39,
+        "new_jobs_added": 2,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 34,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 5,
+            "added": 2
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3561,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 78,
+          "identity_needed": 76,
+          "http_requests": 67,
+          "identities_resolved": 48,
+          "jds_resolved": 7,
+          "direct_http_resolved": 7,
+          "cache_reused": 1,
+          "remaining_no_jd": 3561,
+          "failure_reasons": {
+            "no_direct_or_official_url": 2
+          }
+        },
+        "remaining_no_jd": 3525,
+        "failure_reasons": {
+          "no_enrichment_path": 2897,
+          "linkedin_rate_limited": 180,
+          "linkedin_http_429": 10,
+          "official_detail_deferred": 55,
+          "no_direct_or_official_url": 2,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-0bef96c51009ede3",
+              "company": "Schneider Electric",
+              "title": "Manufacturing Engineer I"
+            },
+            {
+              "key": "id::indeed::in-916a486363a24a75",
+              "company": "USAA",
+              "title": "Infrastructure Support Engineer, Intermediate Level"
+            },
+            {
+              "key": "id::indeed::in-23f8eb054c19c807",
+              "company": "rocky Mountain protective service Inc",
+              "title": "Network Engineer I"
+            },
+            {
+              "key": "id::indeed::in-83ab8c836e97570b",
+              "company": "Nexzentek",
+              "title": "Data Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 7.986,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 4,
+            "input_tokens": 5439,
+            "cached_input_tokens": 0,
+            "output_tokens": 1296,
+            "reasoning_tokens": 923,
+            "estimated_usd": 0.001192
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-0bef96c51009ede3",
+              "match_score": 15.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data-driven process analysis"
+              ],
+              "main_gaps": [
+                "Industrial/mechanical engineering degree",
+                "Manufacturing process experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-916a486363a24a75",
+              "match_score": 65.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "AWS deployment and Docker",
+                "CI/CD and observability"
+              ],
+              "main_gaps": [
+                "24x7 infrastructure operations",
+                "Windows/network administration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-23f8eb054c19c807",
+              "match_score": 43.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Linux and cloud exposure"
+              ],
+              "main_gaps": [
+                "Network administration experience",
+                "TCP/IP, DNS, DHCP"
+              ]
+            },
+            {
+              "key": "id::indeed::in-83ab8c836e97570b",
+              "match_score": 48.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and Spark pipelines",
+                "Databricks experience"
+              ],
+              "main_gaps": [
+                "dbt and Snowflake",
+                "Azure SQL"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::linkedin::4502786361",
+              "company": "Clerkie",
+              "title": "Backend Engineer"
+            },
+            {
+              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/154707BR",
+              "company": "Infosys",
+              "title": "Hadoop and PySpark Data Engineer"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
+              "company": "Anthropic",
+              "title": "OT Security Engineer, Physical Security and Building Systems"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5513924008",
+              "company": "Anthropic",
+              "title": "Security Engineer - Threat Intel"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 7.85,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 4,
+            "input_tokens": 7733,
+            "cached_input_tokens": 0,
+            "output_tokens": 1119,
+            "reasoning_tokens": 758,
+            "estimated_usd": 0.001333
+          },
+          "decisions": [
+            {
+              "key": "id::linkedin::4502786361",
+              "match_score": 88.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production backend services",
+                "Node.js and AWS"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/154707BR",
+              "match_score": 70.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Spark data workflows",
+                "Production data ingestion"
+              ],
+              "main_gaps": [
+                "Hadoop and PySpark experience"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
+              "match_score": 24.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Security automation tooling"
+              ],
+              "main_gaps": [
+                "Deployed OT security",
+                "Critical-infrastructure security"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5513924008",
+              "match_score": 20.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automated data pipelines"
+              ],
+              "main_gaps": [
+                "Threat intelligence experience",
+                "Malware analysis and detection"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-17T16:21:13.652489+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -22870,203 +23174,6 @@
               "main_gaps": [
                 "Field robotics and vehicle autonomy",
                 "Hardware integration and GNC"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-13T08:28:07.046870+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 2,
-      "cache_reused": 227,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 2,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1,
-        "prior_rule_result_now_eligible_for_llm": 1
-      },
-      "rescored_within_24h": 1,
-      "fallback_count": 0,
-      "rule_count": 1901,
-      "requests": 2,
-      "input_tokens": 6310,
-      "cached_input_tokens": 0,
-      "output_tokens": 545,
-      "reasoning_tokens": 374,
-      "estimated_usd": 0.000904,
-      "latency_seconds": 5.613,
-      "latency_measured": true,
-      "effective_rpm": 21.38,
-      "effective_tpm": 73276.32,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 2,
-      "funnel": {
-        "after_dedup": 8704,
-        "after_company": 8184,
-        "after_hard_filter": 7538,
-        "after_prefilter": 2503,
-        "official_duplicates_suppressed": 373,
-        "retry_only_carried": 0,
-        "dropped": 6025
-      },
-      "output": {
-        "tier_a": 23,
-        "tier_b": 141,
-        "ab_before_cap": 164,
-        "shown": 164,
-        "new_jobs": 7,
-        "new_jobs_added": 1,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 4,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 3,
-            "added": 1
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3551,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 37,
-          "identity_needed": 35,
-          "http_requests": 31,
-          "identities_resolved": 22,
-          "jds_resolved": 4,
-          "direct_http_resolved": 4,
-          "cache_reused": 1,
-          "remaining_no_jd": 3551,
-          "failure_reasons": {
-            "linkedin_rate_limited": 2
-          }
-        },
-        "remaining_no_jd": 3510,
-        "failure_reasons": {
-          "no_enrichment_path": 2884,
-          "linkedin_rate_limited": 179,
-          "linkedin_http_429": 9,
-          "official_detail_deferred": 55,
-          "linkedin_http_network_error": 2,
-          "indeed_detail_missing_or_thin": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156153BR",
-              "company": "Infosys",
-              "title": "Java Full Stack Developer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.762,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2042,
-            "cached_input_tokens": 0,
-            "output_tokens": 245,
-            "reasoning_tokens": 157,
-            "estimated_usd": 0.000327
-          },
-          "decisions": [
-            {
-              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156153BR",
-              "match_score": 68.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack application development",
-                "REST API experience"
-              ],
-              "main_gaps": [
-                "Production Java/Spring experience"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-c9c52d57dc1fb8c7",
-              "company": "State of Alaska",
-              "title": "Technical Engineer 1 / Architect 1 – Technical Engineer 2 / Architect 2"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.851,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 4268,
-            "cached_input_tokens": 0,
-            "output_tokens": 300,
-            "reasoning_tokens": 217,
-            "estimated_usd": 0.000577
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-c9c52d57dc1fb8c7",
-              "match_score": 15.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Technical problem solving",
-                "Cross-team collaboration"
-              ],
-              "main_gaps": [
-                "Transportation engineering design",
-                "AutoCAD standards development"
               ]
             }
           ]
