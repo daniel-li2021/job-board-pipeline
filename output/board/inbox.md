@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-17 17:21 PST
-- Snapshot (UTC): 2026-12-18T01:21:47.313368+00:00
+- Updated (PT): 2026-12-17 21:05 PST
+- Snapshot (UTC): 2026-12-18T05:05:50.920339+00:00
 - Jobs: 62 (Tier A/B only)
 - Last 24 hours: 39
 - Last 3 days: 62
@@ -32,12 +32,12 @@ The 7-day dump is `latest.md`.
 | A | 89 | indeed | Northwestern Medicine | Software Developer Associate | Chicago, IL, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=65f13f7cb3efa7a4) |
 | A | 89 | indeed | The Dallas Morning News | Newsroom AI and Automation Developer | Dallas, TX, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=276be94ca663a4e4) |
 | A | 89 | indeed | The Strathmore Group | Junior Software Developer | Chula Vista, CA, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=642399d12b42ad23) |
+| A | 89 | linkedin | Northwestern Medicine | Software Developer Associate | Chicago, IL | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-developer-associate-at-northwestern-medicine-4502032406) |
 | A | 89 | indeed | Lean Techniques | Software Engineer I - React | IA, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=91c9a0630ce7d801) |
 | A | 88 | indeed | Elevance Health | Software Engineer | Atlanta, GA, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=282340e720d4ccc3) |
 | A | 88 | linkedin | Clerkie | Backend Engineer | San Francisco, CA | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361) |
 | A | 87 | indeed | rtj | Software Developer | Bayonne, NJ, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=82f198c6a0858a50) |
 | A | 86 | indeed | Wipro | Developer Fullstack MERN - AI - L1 | Milford, CT, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e1aa6d771d5b9a14) |
-| B | 98 | linkedin | Northwestern Medicine | Software Developer Associate | Chicago, IL | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-developer-associate-at-northwestern-medicine-4502032406) |
 | B | 85 | indeed | Lumen Marketing | AI / Automation Partner (Backend & Integrations) | Remote, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8bdcb9431e4e73ab) |
 | B | 87 | indeed |  | DevOps Engineer | Rochester, NY, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=141b21960e280ae4) |
 | B | 85 | indeed | LEADER BANK | AI & Automation Engineer | Arlington, MA, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8d40b3530f2f3edb) |
