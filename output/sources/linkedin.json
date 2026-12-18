@@ -1,149 +1,242 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4414,
+  "count": 4426,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-18T00:23:47.253616+00:00",
+    "scraped_at": "2026-12-18T11:12:07.901797+00:00",
     "collector": {
-      "commit": "6d4b162d6559e7a9879fb6b23214caf2265ec1e4",
+      "commit": "3cbad4a3f7fcd8945fa6137fb52f0ac28eccfa16",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 12.304,
+    "elapsed_seconds": 39.615,
     "query_stats": [
       {
-        "query": "full-stack engineer",
+        "query": "ai engineer",
         "group": "primary",
-        "page_budget": 2,
-        "pages_fetched": 1,
-        "stop_reason": "global_page_budget",
-        "raw_jobs": 10,
-        "unique_jobs": 10,
-        "unique_contribution": 9,
-        "first_pass_survivors": 9,
+        "page_budget": 3,
+        "pages_fetched": 2,
+        "stop_reason": "recovery_search_budget",
+        "raw_jobs": 20,
+        "unique_jobs": 20,
+        "unique_contribution": 20,
+        "first_pass_survivors": 19,
         "original_postings_resolved": 0,
-        "jds_resolved": 1,
-        "elapsed_seconds": 0.628,
-        "new_to_ledger": 7,
-        "rediscovered": 3,
+        "jds_resolved": 5,
+        "elapsed_seconds": 10.703,
+        "new_to_ledger": 12,
+        "rediscovered": 8,
         "page_yields": [
           {
             "page": 0,
             "raw": 10,
             "new_to_ledger": 7,
             "known": 3
+          },
+          {
+            "page": 1,
+            "raw": 10,
+            "new_to_ledger": 5,
+            "known": 5
           }
         ]
+      },
+      {
+        "query": "full-stack engineer",
+        "group": "primary",
+        "page_budget": 2,
+        "pages_fetched": 0,
+        "stop_reason": "recovery_search_budget",
+        "raw_jobs": 0,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 0,
+        "original_postings_resolved": 0,
+        "jds_resolved": 0,
+        "elapsed_seconds": 0.0,
+        "new_to_ledger": 0,
+        "rediscovered": 0,
+        "page_yields": []
       },
       {
         "query": "software engineer",
         "group": "primary",
         "page_budget": 5,
         "pages_fetched": 0,
-        "stop_reason": "global_page_budget",
+        "stop_reason": "recovery_search_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
         "first_pass_survivors": 0,
         "original_postings_resolved": 0,
         "jds_resolved": 0,
-        "elapsed_seconds": 0.0
-      },
-      {
-        "query": "ai engineer",
-        "group": "primary",
-        "page_budget": 3,
-        "pages_fetched": 0,
-        "stop_reason": "global_page_budget",
-        "raw_jobs": 0,
-        "unique_jobs": 0,
-        "unique_contribution": 0,
-        "first_pass_survivors": 0,
-        "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 0.0
+        "elapsed_seconds": 0.0,
+        "new_to_ledger": 0,
+        "rediscovered": 0,
+        "page_yields": []
       }
     ],
     "search_collection": {
       "cooldown_active": false,
-      "probe": true,
-      "query_cursor": 113,
-      "requests": 1,
-      "responses": 1,
-      "pages_fetched": 1,
+      "probe": false,
+      "query_cursor": 115,
+      "requests": 2,
+      "responses": 2,
+      "pages_fetched": 2,
       "http_status": 0,
       "rate_limited": false,
-      "budget_exhausted": true,
+      "budget_exhausted": false,
       "rate_limit_event": {},
       "transport_stop_reason": "",
-      "new_to_ledger": 7,
-      "rediscovered": 3,
+      "new_to_ledger": 12,
+      "rediscovered": 8,
       "coverage_limited": true
     },
     "detail_enrichment": {
-      "eligible": 6,
+      "eligible": 10,
       "cache_reused": 0,
-      "requests": 1,
-      "responses": 1,
-      "successful_responses": 1,
+      "requests": 2,
+      "responses": 2,
+      "successful_responses": 2,
       "attempted_ids": [
-        "4502786361"
+        "4494868876",
+        "4503748335"
       ],
       "http_status_counts": {
-        "200": 1
+        "200": 2
       },
-      "request_limit": 1,
-      "budget_deferred": 5,
+      "request_limit": 12,
+      "budget_deferred": 8,
       "budget_exhausted": true,
       "retry_deferred": 0,
       "retry_attempts": 0,
       "exact_official": 0,
       "official_deferred": 0,
       "rate_limited": false,
-      "jds_resolved": 1,
+      "jds_resolved": 2,
       "external_apply_urls": 0,
       "failed": 0,
-      "detail_jds_fetched": 1,
+      "detail_jds_fetched": 2,
       "intentional_skips": 0,
       "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 5,
+      "remaining_no_jd": 8,
       "failure_reasons": {
-        "no_description": 5
+        "linkedin_rate_limited": 4,
+        "no_description": 4
       },
-      "protected_requests": 1,
-      "protected_jds_resolved": 1,
-      "protected_deferred": 5,
+      "transport_stop_reason": "recovery_detail_budget",
+      "protected_requests": 0,
+      "protected_jds_resolved": 0,
+      "protected_deferred": 8,
       "queue": [
         {
-          "job_id": "4502032406",
-          "first_seen": "2026-12-18T00:23:47.253616+00:00",
-          "priority": "normal",
+          "job_id": "4503748335",
+          "first_seen": "2026-12-18T11:12:07.901797+00:00",
+          "priority": "high",
           "needs_jd": true,
-          "deferred_at": "2026-12-18T00:23:47.253616+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "deferred_at": null,
+          "attempted_at": "2026-12-18T11:12:36.344892+00:00",
+          "attempted_this_phase": true,
+          "resolved": true,
+          "method": "linkedin_http",
+          "deferred_reason": null,
           "past_fresh": false
         },
         {
-          "job_id": "4502471650",
-          "first_seen": "2026-12-18T00:23:47.253616+00:00",
+          "job_id": "4494868876",
+          "first_seen": "2026-12-18T11:12:07.901797+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": null,
+          "attempted_at": "2026-12-18T11:12:36.344892+00:00",
+          "attempted_this_phase": true,
+          "resolved": true,
+          "method": "linkedin_http",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4503730441",
+          "first_seen": "2026-12-18T11:12:07.901797+00:00",
           "priority": "normal",
           "needs_jd": true,
-          "deferred_at": "2026-12-18T00:23:47.253616+00:00",
+          "deferred_at": "2026-12-18T11:12:07.901797+00:00",
           "attempted_at": null,
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "deferred_reason": "recovery_detail_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4503792109",
+          "first_seen": "2026-12-18T11:12:07.901797+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-18T11:12:07.901797+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "recovery_detail_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4503936361",
+          "first_seen": "2026-12-18T11:12:07.901797+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-18T11:12:07.901797+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "recovery_detail_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4502494929",
+          "first_seen": "2026-12-18T11:12:07.901797+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": true,
+          "method": "exact_indeed_peer",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4502000628",
+          "first_seen": "2026-12-18T11:12:07.901797+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-18T11:12:07.901797+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "recovery_detail_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4502514373",
+          "first_seen": "2026-12-18T11:12:07.901797+00:00",
+          "priority": "low",
+          "needs_jd": false,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_not_worthwhile",
           "past_fresh": false
         },
         {
@@ -156,21 +249,21 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "deferred_reason": "recovery_detail_budget",
           "past_fresh": true
         },
         {
-          "job_id": "4502786361",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "high",
+          "job_id": "4502471650",
+          "first_seen": "2026-12-18T00:23:47.253616+00:00",
+          "priority": "normal",
           "needs_jd": true,
-          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
-          "attempted_at": "2026-12-18T00:23:55.060855+00:00",
-          "attempted_this_phase": true,
-          "resolved": true,
-          "method": "linkedin_http",
-          "deferred_reason": null,
-          "past_fresh": true
+          "deferred_at": "2026-12-18T00:23:47.253616+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "recovery_detail_budget",
+          "past_fresh": false
         },
         {
           "job_id": "4501842403",
@@ -182,7 +275,7 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "deferred_reason": "recovery_detail_budget",
           "past_fresh": true
         },
         {
@@ -195,46 +288,46 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "deferred_reason": "recovery_detail_budget",
           "past_fresh": true
         }
       ],
       "admission": {
-        "candidates": 10,
+        "candidates": 16,
         "rules_skipped": 4,
         "rule_reasons": {
           "prefilter:senior": 4
         },
         "cache_reused": 0,
-        "non_linkedin_resolved": 0,
-        "triage_evaluated": 2,
-        "triage_deferred": 0,
-        "worth_detail": 6
+        "non_linkedin_resolved": 1,
+        "triage_evaluated": 7,
+        "triage_deferred": 1,
+        "worth_detail": 10
       },
       "cooldown_active": false,
-      "probe": true,
-      "round_request_limit": 1,
-      "round_requests": 1,
-      "status": "probe"
+      "probe": false,
+      "round_request_limit": 12,
+      "round_requests": 2,
+      "status": "active"
     },
     "official_enrichment": {
-      "dedicated_matches": 1,
-      "remote_exact_peer": 1,
+      "cache": 2,
+      "exact_indeed_peer": 1,
       "search_provider_failures": 1,
-      "no_match": 2,
-      "search_requests": 3,
+      "no_match": 8,
+      "search_requests": 9,
       "search_provider": "bing",
-      "official_page_requests": 0,
-      "remaining_no_jd": 8
+      "official_page_requests": 2,
+      "remaining_no_jd": 17
     },
     "partial": true,
-    "blocked_reason": "search page budget exhausted",
-    "collected_count": 9,
-    "carried_count": 4405,
+    "blocked_reason": "focused query coverage",
+    "collected_count": 20,
+    "carried_count": 4407,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-18T05:03:06.243084+00:00"
+    "jd_recovery_at": "2026-12-18T11:12:48.047448+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4741,7 +4834,19 @@
     "linkedin|id|4502431899": "2026-12-18T00:23:47.253616+00:00",
     "linkedin|id|4494712798": "2026-12-18T00:23:47.253616+00:00",
     "linkedin|id|4494719568": "2026-12-18T00:23:47.253616+00:00",
-    "linkedin|id|4502471650": "2026-12-18T00:23:47.253616+00:00"
+    "linkedin|id|4502471650": "2026-12-18T00:23:47.253616+00:00",
+    "linkedin|id|4503748335": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4486507034": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4502486615": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4494868876": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4503730441": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4503792109": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4495030963": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4503936361": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4502494929": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4495206836": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4502000628": "2026-12-18T11:12:07.901797+00:00",
+    "linkedin|id|4502514373": "2026-12-18T11:12:07.901797+00:00"
   },
   "jobs": [
     {
@@ -5411,7 +5516,7 @@
       "title": "Senior Applied AI Engineer",
       "location": "San Francisco, CA",
       "posted_date": "2026-11-05",
-      "aggregator_posted_date": "2026-11-05",
+      "aggregator_posted_date": "2026-12-17",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-applied-ai-engineer-at-abby-care-4478840625",
@@ -5427,8 +5532,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-06T05:00:09.216480+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4469608799",
@@ -16828,6 +16933,35 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4502494929",
+      "source": "linkedin",
+      "company": "American Express",
+      "title": "Agentic AI Engineer III - Enterprise AI Platforms",
+      "location": "Sunrise, FL",
+      "posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-18",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/agentic-ai-engineer-iii-enterprise-ai-platforms-at-american-express-4502494929",
+      "official_url": "",
+      "description": "Joining Amex Tech means discovering and shaping your contribution to something big. Here, you can work alongside talented tech teams and build a unique career with the Powerful Backing of American Express. With a range of opportunities to work with the latest technologies, and a commitment to back the broader engineering community through open source, our mission is to power your success. Because Amex Tech is powered by our technology, our culture, and our colleagues. The Technology organization enables and accelerates the company’s growth strategies, delivering global capabilities and services in support of Amex’s customers and colleagues, while maintaining 24/7 servicing and availability to ensure an uninterrupted, high\\-quality customer experience. Technology provides the foundation for everything we do in the company while driving differentiation through building and leveraging innovative technology and data insights. At American Express, AI is reshaping the future of commerce and redefining the experiences our commercial customers and card members expect. Within Amex Technology, we are building platforms, products, and governance that enable agentic AI systems to operate responsibly and at scale across the enterprise. Our focus is on agentic AI development: designing intelligent, adaptive systems that can plan, reason, and act across complex workflows with appropriate levels of autonomy. These systems power autonomous workflows, decision support, and customer\\-facing experiences—while meeting the high standards for security, explainability, reliability, and compliance required in financial services. We partner closely with product, design, and business teams to deliver agentic capabilities that reduce operational friction, improve decision\\-making, and transform how customers interact, transact, and grow. The Enterprise AI Platforms Team creates the platforms, products, and governance that power enterprise AI. Our team enables rapid experimentation, seamless deployment, and responsible operation of AI systems at scale — delivering trusted, compliant, and high\\-performance AI solutions that drive meaningful business outcomes, partnering with stakeholders to support use cases from inception to implementation. At American Express, AI is reshaping the future of commerce and redefining the experiences our commercial customers and card members expect. Within Amex Technology, we are building platforms, products, and governance that enable agentic AI systems to operate responsibly and at scale across the enterprise. Our focus is on agentic AI development: designing intelligent, adaptive systems that can plan, reason, and act across complex workflows with appropriate levels of autonomy. These systems power autonomous workflows, decision support, and customer\\-facing experiences—while meeting the high standards for security, explainability, reliability, and compliance required in financial services. We partner closely with product, design, and business teams to deliver agentic capabilities that reduce operational friction, improve decision\\-making, and transform how customers interact, transact, and grow. **The Role** As an AI Engineer III – Agentic AI, you will be a hands\\-on builder contributing to the development of production agentic AI systems that operate on real financial data and serve real customers. You will work alongside experienced engineers, product managers, and designers to design, build, and ship AI\\-powered features, while learning how to operate within a regulated, customer\\-facing environment. This role offers strong mentorship and opportunities to grow your technical depth in LLMs, agentic systems, and production AI engineering. This is not a research\\-only role. You will write production code, contribute to system design discussions, and help operate what you build after launch, with support and guidance from more senior engineers. * 4\\+ years of professional software engineering experience. * Some hands\\-on experience building or contributing to AI\\-powered features, LLM\\-based applications, or applied ML systems (professional or project\\-based). * Solid engineering fundamentals in at least one backend language (Python, Go, or TypeScript). * Familiarity with APIs, basic cloud concepts, and modern development practices. * Interest in agentic AI systems, autonomy, and AI\\-assisted development workflows. * Willingness to learn, take feedback, and grow technical ownership over time. * Comfort working in collaborative, cross\\-functional teams. * A strong customer mindset and curiosity about real\\-world problem solving. Candidates are required to have a bachelor’s degree * **Preferred Qualifications** * Exposure to LLM tooling, prompt engineering, RAG, or agent frameworks through work, coursework, or personal projects. * Internship or early\\-career experience in fintech or other regulated environments. Contributions to open\\-source projects, hackathons, or side projects related to AI or developer tooling. * Depending on factors such as business unit requirements, the nature of the position, cost and applicable laws, American Express may provide visa sponsorship for certain positions. At American Express, our culture is built on a 175\\-year history of innovation, shared values and Leadership Behaviors, and an unwavering commitment to back our customers, communities, and colleagues. From delivering differentiated products to providing world\\-class customer service, we operate with a strong risk mindset, ensuring we continue to uphold our brand promise of trust, security, and service. As part of Team Amex, you’ll experience our powerful backing with comprehensive support for your holistic well\\-being and many opportunities to learn new skills, develop as a leader, and grow your career. Here, your voice and ideas matter, your work makes an impact, and together, you will help us define the future of American Express. We back you with benefits that support your holistic well\\-being so you can be and deliver your best. This means caring for you and your loved ones' physical, financial, and mental health, as well as providing the flexibility you need to thrive personally and professionally: * Competitive base salaries * Bonus incentives * 6% Company Match on retirement savings plan * Free financial coaching and financial well\\-being support * Comprehensive medical, dental, vision, life insurance, and disability benefits * Flexible working model with hybrid, onsite or virtual arrangements depending on role and business need * 20\\+ weeks paid parental leave for all parents, regardless of gender, offered for pregnancy, adoption or surrogacy * Free access to global on\\-site wellness centers staffed with nurses and doctors (depending on location) * Free and confidential counseling support through our Healthy Minds program * Career development and training opportunities For a full list of Team Amex benefits, visit our Colleague Benefits Site . American Express is an equal opportunity employer and makes employment decisions without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran status, disability status, age, or any other status protected by law. American Express will consider for employment all qualified applicants, including those with arrest or conviction records, in accordance with the requirements of applicable state and local laws, including the California Fair Chance Act, the Los Angeles County Fair Chance Ordinance for Employers, and the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance. For positions covered by federal and/or state banking regulations, American Express will comply with such regulations as it relates to the consideration of applicants with criminal convictions. We back our colleagues with the support they need to thrive, professionally and personally. That's why we have Amex Flex, our enterprise working model that provides greater flexibility to colleagues while ensuring we preserve the important aspects of our unique in\\-person culture. Depending on role and business needs, colleagues will either work onsite, in a hybrid model (combination of in\\-office and virtual days) or fully virtually. US Job Seekers \\- Click to view the “ Know Your Rights ” poster. If the link does not work, you may access the poster by copying and pasting the following URL in a new browser window: https://www.eeoc.gov/poster.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "jd_recovery_at": "2026-12-18T11:12:07.901797+00:00",
+      "enrichment_method": "exact_indeed_peer",
+      "enrichment_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4460630299",
       "source": "linkedin",
       "company": "American Express",
@@ -24297,8 +24431,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4490027993",
@@ -25855,6 +25989,49 @@
       "enrichment_method": "linkedin_http"
     },
     {
+      "job_id": "4503730441",
+      "source": "linkedin",
+      "company": "Booz Allen Hamilton",
+      "title": "AI/ML Engineer",
+      "location": "Arlington, VA",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/ai-ml-engineer-at-booz-allen-hamilton-4503730441",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "c14e99fb313f22316f35",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T11:12:07.901797+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "AI/ML is relevant; responsibilities and required experience could determine early-career fit."
+      },
+      "linkedin_detail_triage_hash": "05996822dc2a453a9c14",
+      "linkedin_detail_deferred_at": "2026-12-18T11:12:07.901797+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "recovery_detail_budget",
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4453356605",
       "source": "linkedin",
       "company": "Booz Allen Hamilton",
@@ -26152,6 +26329,49 @@
       "recovery_methods": {},
       "source_verified_at": "2026-11-06T05:00:09.216480+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4503792109",
+      "source": "linkedin",
+      "company": "Booz Allen Hamilton",
+      "title": "Agentic AI Engineer",
+      "location": "Annapolis Junction, MD",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/agentic-ai-engineer-at-booz-allen-hamilton-4503792109",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "172e4579fc5f5e1e622e",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T11:12:07.901797+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Agentic AI is relevant; scope and required qualifications are unknown."
+      },
+      "linkedin_detail_triage_hash": "1c0be2bf37ec490e057b",
+      "linkedin_detail_deferred_at": "2026-12-18T11:12:07.901797+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "recovery_detail_budget",
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4413267982",
@@ -33066,7 +33286,7 @@
       "title": "AI Engineer 5 ((AI Foundations, LLM Core and Agentic AI)",
       "location": "McLean, VA",
       "posted_date": "2026-09-22",
-      "aggregator_posted_date": "2026-11-04",
+      "aggregator_posted_date": "2026-12-17",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/ai-engineer-5-ai-foundations-llm-core-and-agentic-ai-at-capital-one-4470439677",
@@ -33082,8 +33302,8 @@
       },
       "linkedin_detail_attempted_at": "2026-09-23T00:02:11.568930+00:00",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-05T07:10:14.239898+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4470440669",
@@ -33272,7 +33492,7 @@
       "title": "AI Engineer 5 (AI Foundations, LLM Core and Agentic AI)",
       "location": "McLean, VA",
       "posted_date": "2026-09-22",
-      "aggregator_posted_date": "2026-11-04",
+      "aggregator_posted_date": "2026-12-17",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/ai-engineer-5-ai-foundations-llm-core-and-agentic-ai-at-capital-one-4470448219",
@@ -33288,8 +33508,8 @@
       },
       "linkedin_detail_attempted_at": "2026-09-23T00:02:11.568930+00:00",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-05T07:10:14.239898+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4469529965",
@@ -38428,7 +38648,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4456956839",
@@ -39846,6 +40066,49 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4503936361",
+      "source": "linkedin",
+      "company": "Cognizant",
+      "title": "AI Engineer - Remote",
+      "location": "Dallas, OR",
+      "posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-18",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/ai-engineer-remote-at-cognizant-4503936361",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "60c9677cce41471bf551",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T11:12:07.901797+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "AI Engineer matches target; responsibilities and experience requirements could change fit."
+      },
+      "linkedin_detail_triage_hash": "354f17aa854af0771bca",
+      "linkedin_detail_deferred_at": "2026-12-18T11:12:07.901797+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "recovery_detail_budget",
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4471981744",
       "source": "linkedin",
       "company": "Cognizant",
@@ -40189,6 +40452,40 @@
       "direct_original_fetched_at": "2026-09-26T11:05:33.819338+00:00"
     },
     {
+      "job_id": "4116726786",
+      "source": "linkedin",
+      "company": "Cohere",
+      "title": "Member of Technical Staff, Multimodal AI",
+      "location": "New York, NY",
+      "posted_date": "2026-11-03",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/member-of-technical-staff-multimodal-ai-at-cohere-4116726786",
+      "official_url": "",
+      "description": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Role Overview: At Cohere, we believe in the power of multimodal AI to revolutionise the way we interact with technology. Our engineering teams push the boundaries of what's possible, and we're looking for talented individuals to join us on this exciting journey. With an exceptional ratio of compute resources to engineers, we provide an ideal environment for you to explore, innovate and shape the future of AI. On July 31st 2025, Cohere's Multimodal team Introduced Command A Vision: Multimodal AI Built for Business. At release our new flagship vision-language model: ● Consistently outperforms major models like Llama 4 Maverick, Mistral Medium/Pixtral Large, and GPT4.1 ● 83.1% average benchmark (73.5% MathVista, 90.9% ChartQA...) ● Built for the real world - 112B parameters running on just 2 GPUs ● Open weights live on HuggingFace With a focused team, breakthrough performance doesn't require breakthrough compute. Focus on the things that matter, and join the team. This role is perfect for you if you: - Have a deep passion for machine learning and its potential to impact various industries through multimodal applications. - Enjoy tuning and optimising large multimodal models, and have experience building evaluations to measure their performance. - Are comfortable diving into complex ML codebases to identify and resolve issues, ensuring the smooth operation of our systems. - Thrive in a fast-paced, technically challenging environment, where you can contribute your innovative ideas and solutions. - Have a history of delivering creative, practical solutions to real-world problems, demonstrating your ability to think outside the box. Key Responsibilities: - Design and develop cutting-edge multimodal AI systems, integrating various modalities such as text, speech, and vision. - Conduct research and experiments on our advanced compute infrastructure, exploring novel ideas in multimodal representation learning, transfer learning, and more. - Collaborate closely with our world-class teams, learning from and contributing to their expertise in the field. Qualifications: - Possess exceptional software engineering skills, with a proven track record of building robust and scalable systems. - Have a strong command of Python and are well-versed in popular deep learning frameworks like JAX, PyTorch, and TensorFlow, with an understanding of their multimodal capabilities. - Knowledge of distributed training strategies, especially for large-scale multimodal models. - Familiarity with autoregressive models, particularly their application in multimodal tasks such as image or video captioning, speech-to-text generation. - Bonus: Publications in top-tier venues demonstrating your expertise in multimodal AI research. - Bonus: Experience in writing efficient GPU kernels using CUDA, optimising performance for multimodal tasks. If you're excited about the potential of multimodal AI and want to be at the forefront of this rapidly evolving field, we want to hear from you! Join us at Cohere and be a part of a diverse, remote-friendly team that's changing the world of AI. Working Location: This role can be based remotely or from one of our office locations listed on the job description - there is no minimum in-office qualification requirement. We care most about hiring exceptional people regardless of locations, though please check the location listed on the posting for guidance around the core time zone or working hours alignment expected for the role. FULL-TIME EMPLOYEES AT COHERE ENJOY THESE PERKS: - A weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch. - Full health and dental benefits, including a separate budget for mental health. - RRSP matching, 401K, Pension Scheme. - 100% Parental Leave top-up for up to 6 months, for either parent. - Annual enrichment benefits: Arts & culture, fitness/wellness, quality time, and a workspace improvement credit. Education & learning stipend for conferences, courses, and coaching. - 6 weeks of paid vacation (30 working days!) - Budget for traveling to other offices if you are remote, plus an annual company offsite. HOW AND WHERE WE WORK: - Cohere is remote-friendly, but we also have offices in Toronto, London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul with more opening soon. - For those in the office: a daily lunch program, plenty of snacks, and regular community and social events. - For those not near an office: a co-working benefit so you can work alongside others in your city. - Everyone receives a $500 home office stipend to set up your workspace properly. If any of the above doesn’t line up exactly with your experience, we still encourage you to apply. We strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, please submit an Accommodations Request Form https://docs.google.com/forms/d/12a6IrLdF3kI2nonKSr4tiFuz18rLQbaeYV-JM9L4o9Q/edit, and we will work together to meet your needs. We may use AI-enabled tools to screen and assess applicants against the criteria for this position. This helps our recruiters identify potentially qualified candidates, but it doesn't limit the applications our recruiters may review or consider. Beware of Scams: Cohere will never ask for payment or third-party services (e.g., CV writing) as part of our hiring process. All legitimate roles are listed on the Cohere careers page and LinkedIn only, with all communications from Cohere employees coming from an @cohere.com or @cw.cohere email alias. If jobs are viewed on other sites then please verify these through our official careers https://cohere.com/careers page.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-09-21T18:04:33.424406+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "enrichment_method": "board_cache",
+      "enrichment_status": "resolved",
+      "jd_recovery_at": "2026-11-03T23:14:02.379864+00:00",
+      "official_search_status": "resolved",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-18T11:12:07.901797+00:00",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-11-03T23:14:02.379864+00:00",
+      "application_url": "https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2",
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4456289656",
       "source": "linkedin",
       "company": "Cohere",
@@ -40246,40 +40543,6 @@
       "enrichment_status": "unresolved",
       "enrichment_failure_reason": "official_detail_deferred",
       "source_verified_at": "2026-09-23T15:01:39.680800+00:00",
-      "verified_this_run": false
-    },
-    {
-      "job_id": "4116726786",
-      "source": "linkedin",
-      "company": "Cohere",
-      "title": "Senior Member of Technical Staff, Multimodal AI",
-      "location": "New York, NY",
-      "posted_date": "2026-11-03",
-      "aggregator_posted_date": "2026-11-03",
-      "updated_date": "",
-      "date_confidence": "low",
-      "source_url": "https://www.linkedin.com/jobs/view/senior-member-of-technical-staff-multimodal-ai-at-cohere-4116726786",
-      "official_url": "",
-      "description": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Role Overview: At Cohere, we believe in the power of multimodal AI to revolutionise the way we interact with technology. Our engineering teams push the boundaries of what's possible, and we're looking for talented individuals to join us on this exciting journey. With an exceptional ratio of compute resources to engineers, we provide an ideal environment for you to explore, innovate and shape the future of AI. On July 31st 2025, Cohere's Multimodal team Introduced Command A Vision: Multimodal AI Built for Business. At release our new flagship vision-language model: ● Consistently outperforms major models like Llama 4 Maverick, Mistral Medium/Pixtral Large, and GPT4.1 ● 83.1% average benchmark (73.5% MathVista, 90.9% ChartQA...) ● Built for the real world - 112B parameters running on just 2 GPUs ● Open weights live on HuggingFace With a focused team, breakthrough performance doesn't require breakthrough compute. Focus on the things that matter, and join the team. This role is perfect for you if you: - Have a deep passion for machine learning and its potential to impact various industries through multimodal applications. - Enjoy tuning and optimising large multimodal models, and have experience building evaluations to measure their performance. - Are comfortable diving into complex ML codebases to identify and resolve issues, ensuring the smooth operation of our systems. - Thrive in a fast-paced, technically challenging environment, where you can contribute your innovative ideas and solutions. - Have a history of delivering creative, practical solutions to real-world problems, demonstrating your ability to think outside the box. Key Responsibilities: - Design and develop cutting-edge multimodal AI systems, integrating various modalities such as text, speech, and vision. - Conduct research and experiments on our advanced compute infrastructure, exploring novel ideas in multimodal representation learning, transfer learning, and more. - Collaborate closely with our world-class teams, learning from and contributing to their expertise in the field. Qualifications: - Possess exceptional software engineering skills, with a proven track record of building robust and scalable systems. - Have a strong command of Python and are well-versed in popular deep learning frameworks like JAX, PyTorch, and TensorFlow, with an understanding of their multimodal capabilities. - Knowledge of distributed training strategies, especially for large-scale multimodal models. - Familiarity with autoregressive models, particularly their application in multimodal tasks such as image or video captioning, speech-to-text generation. - Bonus: Publications in top-tier venues demonstrating your expertise in multimodal AI research. - Bonus: Experience in writing efficient GPU kernels using CUDA, optimising performance for multimodal tasks. If you're excited about the potential of multimodal AI and want to be at the forefront of this rapidly evolving field, we want to hear from you! Join us at Cohere and be a part of a diverse, remote-friendly team that's changing the world of AI. Working Location: This role can be based remotely or from one of our office locations listed on the job description - there is no minimum in-office qualification requirement. We care most about hiring exceptional people regardless of locations, though please check the location listed on the posting for guidance around the core time zone or working hours alignment expected for the role. FULL-TIME EMPLOYEES AT COHERE ENJOY THESE PERKS: - A weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch. - Full health and dental benefits, including a separate budget for mental health. - RRSP matching, 401K, Pension Scheme. - 100% Parental Leave top-up for up to 6 months, for either parent. - Annual enrichment benefits: Arts & culture, fitness/wellness, quality time, and a workspace improvement credit. Education & learning stipend for conferences, courses, and coaching. - 6 weeks of paid vacation (30 working days!) - Budget for traveling to other offices if you are remote, plus an annual company offsite. HOW AND WHERE WE WORK: - Cohere is remote-friendly, but we also have offices in Toronto, London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul with more opening soon. - For those in the office: a daily lunch program, plenty of snacks, and regular community and social events. - For those not near an office: a co-working benefit so you can work alongside others in your city. - Everyone receives a $500 home office stipend to set up your workspace properly. If any of the above doesn’t line up exactly with your experience, we still encourage you to apply. We strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, please submit an Accommodations Request Form https://docs.google.com/forms/d/12a6IrLdF3kI2nonKSr4tiFuz18rLQbaeYV-JM9L4o9Q/edit, and we will work together to meet your needs. We may use AI-enabled tools to screen and assess applicants against the criteria for this position. This helps our recruiters identify potentially qualified candidates, but it doesn't limit the applications our recruiters may review or consider. Beware of Scams: Cohere will never ask for payment or third-party services (e.g., CV writing) as part of our hiring process. All legitimate roles are listed on the Cohere careers page and LinkedIn only, with all communications from Cohere employees coming from an @cohere.com or @cw.cohere email alias. If jobs are viewed on other sites then please verify these through our official careers https://cohere.com/careers page.",
-      "sponsorship": "Unknown",
-      "fetched_at": "",
-      "first_seen": "2026-09-21T18:04:33.424406+00:00",
-      "discovery_queries": {
-        "linkedin": [
-          "ai engineer"
-        ]
-      },
-      "recovery_methods": {},
-      "application_url": "https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2",
-      "official_search_verified": true,
-      "official_jd_fetched_at": "2026-11-03T23:14:02.379864+00:00",
-      "jd_recovery_at": "2026-11-03T23:14:02.379864+00:00",
-      "enrichment_method": "remote_exact_peer",
-      "enrichment_status": "resolved",
-      "official_search_status": "resolved",
-      "direct_original_fetched": true,
-      "direct_original_fetched_at": "2026-11-03T23:14:02.379864+00:00",
-      "source_verified_at": "2026-11-03T23:14:02.379864+00:00",
       "verified_this_run": false
     },
     {
@@ -43980,7 +44243,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-18T00:24:01.266955+00:00",
+      "official_search_attempted_at": "2026-12-18T11:12:07.901797+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -43990,10 +44253,10 @@
       "linkedin_detail_triage_hash": "70f11e2c17e25308735d",
       "linkedin_detail_deferred_at": "2026-12-18T00:23:47.253616+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true,
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4470975760",
@@ -54947,7 +55210,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4494719568",
@@ -54973,7 +55236,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4476918015",
@@ -80655,6 +80918,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4495030963",
+      "source": "linkedin",
+      "company": "Manulife",
+      "title": "Senior Machine Learning Engineer",
+      "location": "Boston, MA",
+      "posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-18",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-at-manulife-4495030963",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4468192925",
       "source": "linkedin",
       "company": "Mapbox",
@@ -87329,6 +87618,52 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4494868876",
+      "source": "linkedin",
+      "company": "Nevis",
+      "title": "Applied AI Engineer",
+      "location": "New York, NY",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/applied-ai-engineer-at-nevis-4494868876",
+      "official_url": "",
+      "description": "About Nevis Nevis is building the world’s first AI wealth management platform. We are building the system financial advisors will run on for the next decade. Our AI completes work, automates workflows end to end, and frees advisors to spend more time with clients. In the future, every wealth management firm will run on Nevis. Nevis was founded by an exceptional team of ex-Revolut executives and has raised $110 million in just two years , including a $70 million Series B led by EQT Ventures & Growth , backed by world-leading investors including Sequoia Capital, ICONIQ, and Ribbit. The Role We are looking for a talented and driven AI Engineer to join our core team at Nevis where you will play a pivotal role in shaping the next-generation AI-first wealthtech product. You will address critical challenges faced by our business clients by building LLM-driven agentic automation pipelines. You’ll work with cutting-edge LLM models and collaborate with leading vendors to enhance our product’s reasoning capabilities and elevate the quality of our models’ outputs to industry-leading standards - constantly raising the bar higher. As part of a small, world-class team of engineers and product builders, including the former Head of AI at Revolut, you’ll have a unique opportunity to make a profound impact on one of the world’s largest industries. What You’ll Do Design and build LLM and ML-powered products and features across Nevis’ platform. Collaborate with engineers and product builders to bring new AI capabilities from experiment to production. Establish best practices and design novel approaches for AI development, testing, observability, and reliability. Continuously monitor and improve AI products performance and reasoning quality. Partner with product and design teams to prototype and iterate on new AI features and products. Stay ahead of the latest advances in Gen AI space, including agentic systems, reasoning capabilities and context engineering. Who You Are Hands on experience with LLMs Proven track record of solving real-world problems with AI / ML Advanced statistical and data analysis skills STEM degree from top university Passionate about transformative AI technologies Product-driven mindset: prioritizing practical ML solutions for better client outcomes Proactive problem solver with \"get it done\" attitude Excellent communication skills for effective team collaboration Thrive in a fast-paced, high-growth environment and take ownership end-to-end Nice to Have Prior experience in AI startups Strong publications or GitHub profile Why Join Nevis? Work alongside a high-calibre founding team backed by some of the best investors in the world. A fast-paced, high-growth environment with the opportunity to shape how the business operates. Be part of a mission-driven company transforming the wealth management industry with huge potential for global impact. Competitive salary and benefits package, including company equity.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "2e94c705bd189f7397f5",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T11:12:07.901797+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Applied AI directly matches target; scope and experience requirements are unknown."
+      },
+      "linkedin_detail_triage_hash": "d7c991fbf463e15e5469",
+      "linkedin_detail_attempted_at": "2026-12-18T11:12:36.344892+00:00",
+      "linkedin_detail_fetched_at": "2026-12-18T11:12:36.344892+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http",
+      "enrichment_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4484980459",
       "source": "linkedin",
       "company": "New Relic",
@@ -87906,7 +88241,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468670351",
@@ -88513,7 +88848,7 @@
       "enrichment_status": "resolved",
       "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "jd_recovery_at": "2026-12-18T05:03:06.243084+00:00",
       "enrichment_method": "exact_indeed_peer"
     },
@@ -88713,7 +89048,7 @@
       "title": "New Grad AI Engineer",
       "location": "New York, NY",
       "posted_date": "2026-09-22",
-      "aggregator_posted_date": "2026-11-25",
+      "aggregator_posted_date": "2026-12-17",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/new-grad-ai-engineer-at-nuvo-4461293821",
@@ -88729,8 +89064,8 @@
       },
       "linkedin_detail_attempted_at": "2026-09-23T00:02:11.568930+00:00",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-26T05:30:54.715303+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4461285885",
@@ -89427,7 +89762,7 @@
       "title": "Machine Learning Engineer, Monetization AI/ML",
       "location": "San Francisco, CA",
       "posted_date": "2026-09-21",
-      "aggregator_posted_date": "2026-11-25",
+      "aggregator_posted_date": "2026-12-17",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-monetization-ai-ml-at-openai-4468190167",
@@ -89448,8 +89783,8 @@
       "official_search_verified": true,
       "official_jd_fetched_at": "2026-11-04T20:00:16.973103+00:00",
       "direct_original_fetched": true,
-      "source_verified_at": "2026-11-26T05:30:54.715303+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4417158991",
@@ -92907,6 +93242,32 @@
       "recovery_methods": {},
       "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4502486615",
+      "source": "linkedin",
+      "company": "Orion",
+      "title": "Senior AI Engineer",
+      "location": "Lehi, UT",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-ai-engineer-at-orion-4502486615",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4458776940",
@@ -97812,8 +98173,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4468161050",
@@ -99980,6 +100341,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4486507034",
+      "source": "linkedin",
+      "company": "Qualcomm",
+      "title": "Machine Learning Senior Engineer - Generative AI",
+      "location": "San Diego, CA",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/machine-learning-senior-engineer-generative-ai-at-qualcomm-4486507034",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4468798883",
       "source": "linkedin",
       "company": "Qualcomm",
@@ -100132,7 +100519,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-18T00:23:47.253616+00:00",
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4482645313",
@@ -101104,6 +101491,32 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-27T05:23:24.024617+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4495206836",
+      "source": "linkedin",
+      "company": "RVO Health",
+      "title": "Senior AI Engineer",
+      "location": "Minneapolis, MN",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-ai-engineer-at-rvo-health-4495206836",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4468157620",
@@ -109325,7 +109738,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4487555108",
@@ -109377,7 +109790,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4487557007",
@@ -115559,6 +115972,48 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4502514373",
+      "source": "linkedin",
+      "company": "Stealth Startup",
+      "title": "Founding Machine Learning Engineer",
+      "location": "San Francisco Bay Area",
+      "posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-18",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/founding-machine-learning-engineer-at-stealth-startup-4502514373",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "7b90906e7bec1a7afc0c",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T11:12:07.901797+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": false,
+        "priority": "low",
+        "reason": "Founding ML scope is likely senior; enrichment has limited early-career fit value."
+      },
+      "linkedin_detail_triage_hash": "f3717fe7f868f3060f41",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4473131781",
       "source": "linkedin",
       "company": "Stealth Startup",
@@ -120446,6 +120901,49 @@
       "enrichment_method": "linkedin_http"
     },
     {
+      "job_id": "4502000628",
+      "source": "linkedin",
+      "company": "The Brixton Group",
+      "title": "AI Engineer",
+      "location": "Tampa, FL",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/ai-engineer-at-the-brixton-group-4502000628",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "266bb77a9f3fe9a9e169",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T11:12:07.901797+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "AI Engineer matches target; missing scope and qualifications may affect fit."
+      },
+      "linkedin_detail_triage_hash": "cb132437f8e78fd21418",
+      "linkedin_detail_deferred_at": "2026-12-18T11:12:07.901797+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "recovery_detail_budget",
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4395369602",
       "source": "linkedin",
       "company": "The Depository Trust & Clearing Corporation (DTCC)",
@@ -122668,7 +123166,7 @@
       "title": "Machine Learning Engineer Graduate (E-Commerce) - 2027 Start",
       "location": "Seattle, WA",
       "posted_date": "2026-11-03",
-      "aggregator_posted_date": "2026-11-25",
+      "aggregator_posted_date": "2026-12-17",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-graduate-e-commerce-2027-start-at-tiktok-usds-joint-venture-4449534864",
@@ -122683,8 +123181,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-26T05:30:54.715303+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4451651652",
@@ -122797,6 +123295,62 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-29T05:42:43.808524+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4503748335",
+      "source": "linkedin",
+      "company": "TikTok USDS Joint Venture",
+      "title": "Machine Learning Engineer, E-commerce Recommendation Foundation",
+      "location": "Seattle, WA",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-e-commerce-recommendation-foundation-at-tiktok-usds-joint-venture-4503748335",
+      "official_url": "",
+      "description": "Responsibilities The E-commerce Recommendation Foundation team is dedicated to building the next-generation recommendation intelligence. We aim to develop a unified Foundation Model that supports multi-business and multi-scenario recommendation systems, covering the full pipeline from retrieval and ranking to re-ranking, and driving a comprehensive upgrade in intelligence and generative capability. We believe the future of recommendation systems goes beyond predicting click-through rates — it lies in understanding the relationship between people and content, and in generating new connections. The team is exploring an event-sequence-driven generative recommendation paradigm, deeply integrating large language models (LLMs), multimodal understanding, reinforcement learning, and system optimization to advance recommendation systems toward general-purpose intelligent agents. We value original exploration and encourage both research thinking and engineering excellence. Every team member is empowered to propose hypotheses and validate ideas in an open environment — your code and papers may help define the next paradigm of recommendation systems. We seek individuals with a general intelligence mindset to join us in redefining the future of recommendation. Responsibilities: - Build and optimize cross-scenario shared Foundation Models to enable unified modeling and efficient inference. Advance the event-sequence-driven generative recommendation paradigm, integrating multimodal understanding and generative capabilities. - Apply LLM technologies across retrieval, ranking, and re-ranking stages; participate in model training, inference optimization, and system co-design. - Explore the integration of LLMs / VLMs with recommendation systems to develop adaptive and evolving intelligent recommenders. - Research end-to-end generative recommendation and system optimization methods that balance efficiency and user experience. Qualifications Minimum Qualifications - Bachelor's or Master's degree in Computer Science, Machine Learning, or a related field. - 1+ years of experience in machine learning, deep learning, or information retrieval. - Proficiency in Python and familiarity with mainstream deep learning frameworks (e.g., PyTorch). - Strong passion for intelligent recommendation systems and a self-driven research mindset. Preferred Qualifications - PhD degree in Computer Science, Machine Learning, or a related field. - Experience in large-scale recommendation system development or large-model training, with notable technical achievements in a sub-area. - Research experience or publications in LLMs, multimodal learning, reinforcement learning, or generative recommendation. - Familiarity with pre-training and post-training processes for large language models (LLMs) or Foundation Models. About USDS TikTok USDS Joint Venture LLC is dedicated to the safety and security of millions of Americans who create, discover, and connect with what they love on the apps we operate. The Joint Venture has been established in compliance with the Executive Order signed by President Trump on September 25, 2025. Our foundation is a comprehensive data privacy and cybersecurity program we operate under defined safeguards to protect national security and secure U.S. user data, apps and the algorithm. We safeguard the U.S. content ecosystem, holding decision-making authority for trust and safety policies and moderation. USDS Joint Venture helps ensure Americans can continue to express their creativity, discover new hobbies and interests, and build thriving communities and businesses on a global scale.​ ​ On-site presence across teams allows the company to operate with greater speed, alignment, and agility — especially in areas like real-time decision-making, team development, and integrated execution. As such, the company is shifting from a hybrid work model to a fully in-person schedule up to 5 days a week.​ Why Join Us Inspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.​ We strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an \"Always Day 1\" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.​ ​ Diversity & Inclusion​ TikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.​ USDS Reasonable Accommodation USDS is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/USDS-RA​ Job Information 【For Pay Transparency】Compensation Description (Annually) The base salary range for this position in the selected city is $153900 - $300960 annually.​ Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units.​ Benefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure).​ The Company reserves the right to modify or change these benefits programs at any time, with or without notice.​ For Los Angeles County (unincorporated) Candidates:​ Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:​ 1. Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;​ 2. Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and​ 3. Exercising sound judgment.​",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T11:12:07.901797+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "ai engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "d246eac3f32ee100b0a6",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "01b7ee92cea9fbe8557a",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "16987aed36c2e2ed0023",
+          "attempted_at": "2026-12-18T11:12:07.901797+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T11:12:07.901797+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Recommendation ML is a strong target; experience and systems requirements could change fit."
+      },
+      "linkedin_detail_triage_hash": "8176b4f83bdad041bb7c",
+      "linkedin_detail_attempted_at": "2026-12-18T11:12:36.344892+00:00",
+      "linkedin_detail_fetched_at": "2026-12-18T11:12:36.344892+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http",
+      "enrichment_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-18T11:12:07.901797+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4490114678",
@@ -123664,8 +124218,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4475105798",
