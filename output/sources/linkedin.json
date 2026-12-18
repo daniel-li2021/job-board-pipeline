@@ -234,7 +234,7 @@
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-18T00:24:01.266955+00:00"
+    "jd_recovery_at": "2026-12-18T05:03:06.243084+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -24297,7 +24297,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_round_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4490027993",
@@ -43989,9 +43990,10 @@
       "linkedin_detail_triage_hash": "70f11e2c17e25308735d",
       "linkedin_detail_deferred_at": "2026-12-18T00:23:47.253616+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4470975760",
@@ -88482,7 +88484,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-developer-associate-at-northwestern-medicine-4502032406",
       "official_url": "",
-      "description": "",
+      "description": "**Company Description** At Northwestern Medicine, every patient interaction makes a difference in cultivating a positive workplace. This patient\\-first approach is what sets us apart as a leader in the healthcare industry. As an integral part of our team, you'll have the opportunity to join our quest for better health care, no matter where you work within the Northwestern Medicine system. We pride ourselves on providing competitive benefits: from tuition reimbursement and loan forgiveness to 401(k) matching and lifecycle benefits, our goal is to take care of our employees. Ready to join our quest for better? **Job Description** The **Software Developer Associate**, reflects the mission, vision, and values of NM, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines and all other regulatory and accreditation standards. The **Software Developer Associate** is responsible for designing, testing, developing, and deploying applications for Northwestern Medicine. Northwestern Medicine Information Services drives innovative, high\\-value solutions to transform health care. We are committed to supporting the relentless pursuit of better medicine by providing exceptional service to our patients and guests as well as internal clients across the organization. To ensure excellence, our team goes to extraordinary lengths to ensure that our systems work together seamlessly. Northwestern Medicine understands that technology plays an integral role in shaping the future of health care. Information Services strategically supports the organization by: * Leveraging AI, automation and rollout of advanced cyber controls that support digital transformation strategies * Implementing advanced technologies in clinical and administrative areas * Furthering development of the end user support model to help enhance modern infrastructure **Responsibilities:** * Develop software solutions by studying information needs; conferring with users; studying systems flow, data usage and work processes; investigating problem areas * Participate in the Agile software development from concept, design to full\\-stack coding and testing * Document and demonstrate solutions by developing documentation, flowcharts, layouts, diagrams, charts, code comments and clear code * Stay current on development tools, programming techniques and computing equipment; participating in educational opportunities; reading professional publications; * Participate in meetings and conference calls * Participate in internal process improvement initiatives within team's toolsets and workflows * Provide operational support as needed * Assists in problem\\-solving, seeks guidance from seniors * Collaborates within immediate team, seeks assistance when needed * Collaborate with senior developers and team members to develop high\\-quality software solutions. * Follow coding standards and best practices to ensure the maintainability and scalability of the codebase. * Participate in code reviews to provide and receive constructive feedback. * Other duties as assigned **Qualifications** **Required:** * 0\\-2 years of experience as a full stack software developer **Preferred:** * Bachelor’s Degree in Computer Science or related field * Web development using the .Net Framework, .Net Core, C\\#, ASP.Net, Web Services (Web API), WCF, REST, JavaScript, JQuery, HTML, CSS * Microsoft SQL Server database design with experience in query optimization * Front end frameworks (Angular, Razor, React, Blazor etc.) * Entity Framework * Microsoft Visual Studio * Source Control: Git, Azure DevOps Services * Exposure to Cloud Computing such as Microsoft Azure **Additional Information** Northwestern Medicine is an equal opportunity employer (disability, VETS) and does not discriminate in hiring or employment on the basis of age, sex, race, color, religion, national origin, gender identity, veteran status, disability, sexual orientation or any other protected status. **Background Check** Northwestern Medicine conducts a background check that includes criminal history on newly hired team members and, at times, internal transfers. If you are offered a position with us, you will be required to complete an authorization and disclosure form that gives Northwestern Medicine permission to run the background check. Results are evaluated on a case\\-by\\-case basis, and we follow all local, state, and federal laws, including the Illinois Health Care Worker Background Check Act. **Artificial Intelligence Disclosure** Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person. **Benefits** We offer a wide range of benefits that provide employees with tools and resources to improve their physical, emotional, and financial well\\-being while providing protection for unexpected life events. Click on or copy and paste URL to your browser to view detailed benefits information https://jobs.nm.org/benefits Please refer to the Benefits Eligibility by Employment Classification to determine benefits eligibility for job postings. **If sign\\-on bonus is included in a job posting eligibility is as followed:** Internal employees and rehires who left Northwestern Medicine within 1 year are not eligible for the sign\\-on bonus. Exception: New graduate internal employees seeking their first licensed clinical position as a Registered Nurse at NM may be eligible.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-18T00:23:47.253616+00:00",
@@ -88508,10 +88510,12 @@
       },
       "linkedin_detail_triage_hash": "830d24acb95d67f676b7",
       "linkedin_detail_deferred_at": "2026-12-18T00:23:47.253616+00:00",
-      "enrichment_status": "deferred",
+      "enrichment_status": "resolved",
       "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "jd_recovery_at": "2026-12-18T05:03:06.243084+00:00",
+      "enrichment_method": "exact_indeed_peer"
     },
     {
       "job_id": "4413770153",
@@ -97808,7 +97812,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_round_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4468161050",
@@ -123659,7 +123664,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_round_budget"
+      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4475105798",
