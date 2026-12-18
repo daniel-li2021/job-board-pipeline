@@ -1,35 +1,46 @@
-# Big Tech official careers — 7-day view — 2026-12-18_0037
+# Big Tech official careers — 7-day view — 2026-12-18_1537
 
-- Updated (PT): 2026-12-17 16:41 PST
-- Snapshot (UTC): 2026-12-18T00:41:19.449264+00:00
-- Last 24 hours: 0
-- Last 3 days: 28
+- Updated (PT): 2026-12-18 07:39 PST
+- Snapshot (UTC): 2026-12-18T15:39:08.973151+00:00
+- Last 24 hours: 10
+- Last 3 days: 39
 
 Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scoring/ranking.
 
 ## Run stats
 
-- Scraped companies: {'Amazon': 842, 'AMD': 8, 'JPMorgan Chase': 24, 'Google': 237, 'Disney': 130, 'Apple': 309, 'Expedia Group': 58, 'Capital One': 187, 'Microsoft': 209, 'Salesforce': 180, 'Flex': 3, 'Oracle': 469, 'Qualcomm': 129, 'PayPal': 100, 'Uber': 209, 'Dell': 124, 'NetApp': 95, 'TransUnion': 1, 'TikTok': 685, 'DoorDash': 404, 'Snap': 94, 'Pinterest': 104, 'Snowflake': 293, 'Bloomberg': 19, 'Cloudflare': 552, 'Stripe': 396, 'Coinbase': 193, 'Robinhood': 202, 'Figma': 102, 'GitLab': 110, 'Discord': 24, 'Asana': 73, 'Brex': 265, 'Samsara': 264, 'Lyft': 80, 'Ramp': 167, 'Notion': 91, 'Linear': 25, 'Cohere': 93, 'SAP': 49, 'Pure Storage': 281, 'Databricks': 399, 'Roblox': 231, 'Airbnb': 91, 'Anthropic': 721, 'AppLovin': 23, 'ByteDance': 445, 'Chime': 77, 'Dropbox': 69, 'HubSpot': 10, 'Instacart': 79, 'MathWorks': 40, 'MongoDB': 285, 'Morgan Stanley': 116, 'Netflix': 55, 'OpenAI': 682, 'Palantir': 247, 'Reddit': 148, 'Roku': 71, 'Block / Square': 159, 'Two Sigma': 46, 'Verkada': 289, 'WeRide': 2, 'Zscaler': 205, 'Chewy': 4, 'Duolingo': 53, 'IXL Learning': 99, 'Ansys': 23, 'PointClickCare': 64, 'Verizon': 14, 'Yext': 18}
-- Funnel: after dedup 12587 -> after company filter 12587 -> after hard filter 9861 -> after role+seniority prefilter 2283 | dropped 10304
-- LLM usage: scored 53 / API requests 7 / cache reused 293 (cross-pipeline 2) / rule fallback 1937
-- LLM cache causes: new 60 / material JD 5 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 9 / rescored <24h 5
-- LLM cost: model gpt-6-luna / API requests 7 / jobs scored 53 / tokens input 64581 (cached 9150) / output 11171 (reasoning 6938) / estimated cost $0.0112
-- New jobs discovered this run: 275
-- Output: Tier A 2 / Tier B 42 / shown 44
+- Scraped companies: {'Oracle': 464, 'Amazon': 830, 'AMD': 7, 'JPMorgan Chase': 18, 'Google': 230, 'Disney': 130, 'Apple': 298, 'Expedia Group': 55, 'Capital One': 180, 'Microsoft': 205, 'Salesforce': 178, 'Flex': 3, 'Qualcomm': 128, 'PayPal': 102, 'Dell': 122, 'Uber': 208, 'NetApp': 96, 'TikTok': 684, 'DoorDash': 401, 'Snap': 94, 'Pinterest': 104, 'Snowflake': 292, 'Bloomberg': 17, 'Cloudflare': 558, 'Stripe': 395, 'Coinbase': 193, 'Robinhood': 202, 'Figma': 103, 'GitLab': 110, 'Discord': 24, 'Asana': 72, 'Brex': 265, 'Samsara': 264, 'Lyft': 80, 'Ramp': 167, 'Notion': 91, 'Linear': 25, 'Cohere': 95, 'SAP': 49, 'Pure Storage': 280, 'Databricks': 393, 'Roblox': 232, 'Airbnb': 92, 'Anthropic': 720, 'AppLovin': 24, 'ByteDance': 446, 'Chime': 76, 'Dropbox': 73, 'HubSpot': 11, 'Instacart': 79, 'MathWorks': 40, 'MongoDB': 285, 'Morgan Stanley': 111, 'Netflix': 55, 'OpenAI': 688, 'Palantir': 247, 'Reddit': 147, 'Roku': 71, 'Block / Square': 156, 'Two Sigma': 46, 'Verkada': 287, 'WeRide': 2, 'Zscaler': 203, 'Chewy': 4, 'Duolingo': 52, 'IXL Learning': 98, 'Ansys': 18, 'PointClickCare': 62, 'Verizon': 12, 'Yext': 15}
+- Funnel: after dedup 12506 -> after company filter 12506 -> after hard filter 9791 -> after role+seniority prefilter 2238 | dropped 10268
+- LLM usage: scored 23 / API requests 4 / cache reused 331 (cross-pipeline 0) / rule fallback 1884
+- LLM cache causes: new 23 / material JD 2 / matching context 0 / prior rule now eligible 0 / non-material reused 1 / same-content reused 2 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 4 / jobs scored 23 / tokens input 34346 (cached 2724) / output 5336 (reasoning 3292) / estimated cost $0.0059
+- New jobs discovered this run: 105
+- Output: Tier A 3 / Tier B 52 / shown 55
 
-## Tier A - apply now / referral (2)
+## Tier A - apply now / referral (3)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 86 | cached_llm | official | Microsoft | Software Engineer Security | United States, Washington, Redmond | 2026-12-16 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
+| 86 | llm | official | Oracle | Application Software Engineer 2 | United States | 2026-12-16 | 1to3d | high | swe | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354203) |
 | 89 | cached_llm | official | Roblox | [2027] Machine Learning Engineer, Early Career | San Mateo, CA, United States | 2026-12-15 | 3to7d | high | swe | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 
-## Tier B - worth applying (42)
+## Tier B - worth applying (52)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 82 | llm | official | Google | Ads Solutions Engineer, gTech Agency and Partner Engineering | Chicago, IL, USA; New York, NY, USA; Sunnyvale, CA, USA | 2026-12-18 | 3to24h | high | swe | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/101995583366931142-ads-solutions-engineer-gtech-agency-and-partner-engineering) |
+| 75 | rule | official | Uber | Software Engineer II, iOS- Maps Mobile Platform | San Francisco, CA, United States | 2026-12-18 | 3to24h | high | swe | Uber | unreviewed | official_canonical | [open](https://jobs.uber.com/en/jobs/303601) |
+| 75 | rule | official | Capital One | Full-stack Engineer 4 (Python, Java) | Richmond, VA | 2026-12-18 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1) |
+| 75 | rule | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1) |
+| 75 | rule | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--PySpark-_R1002589-2) |
+| 75 | rule | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1004665-1) |
+| 75 | rule | official | Capital One | Full-stack Engineer 5 (Go, TypeScript and Angular) | Chicago, IL | 2026-12-18 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-stack-Engineer-5--Go--TypeScript-and-Angular-_R1001271-1) |
+| 75 | rule | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1005004-1) |
+| 75 | rule | official | Capital One | Full-stack Engineer 4 (React, TypeScript, AWS) | McLean, VA | 2026-12-18 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1) |
+| 75 | rule | official | Capital One | Full Stack Engineer 4 | Richmond, VA | 2026-12-18 | 3to24h | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1) |
 | 85 | cached_llm | official | Apple | Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platfo | Austin Metro Area, United States of America | 2026-12-17 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200700325/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform) |
-| 84 | llm | official | Amazon | Software Engineer I, Creator Monetization | San Francisco, California, USA | 2026-12-17 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization) |
+| 84 | cached_llm | official | Amazon | Software Engineer I, Creator Monetization | San Francisco, California, USA | 2026-12-17 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization) |
 | 75 | rule | official | Microsoft | Software Engineering II - AI Compiler Engineer | United States, Multiple Locations, Multiple Locations | 2026-12-17 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556962281) |
 | 75 | rule | official | Microsoft | Software Engineer IDNA | United States, Washington, Redmond | 2026-12-17 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556932425) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 (Vue, Node) | Richmond, VA; Plano, TX; McLean, VA | 2026-12-17 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Vue--Node-_R1007024-1) |
@@ -46,15 +57,15 @@ Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scori
 | 75 | rule | official | Capital One | Full-stack Engineer 4 | Wilmington, DE | 2026-12-17 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 | McLean, VA; Wilmington, DE | 2026-12-17 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001258-1) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 | McLean, VA; Wilmington, DE | 2026-12-17 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001257-2) |
-| 78 | llm | official | Amazon | Data Engineer I, Veritas, Security Tools Foundation | Seattle, Washington, USA | 2026-12-17 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation) |
-| 78 | llm | official | Microsoft | Data Engineer II - Data Platform | United States, Washington, Redmond | 2026-12-17 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557132042) |
+| 78 | cached_llm | official | Amazon | Data Engineer I, Veritas, Security Tools Foundation | Seattle, Washington, USA | 2026-12-17 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation) |
+| 78 | cached_llm | official | Microsoft | Data Engineer II - Data Platform | United States, Washington, Redmond | 2026-12-17 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557132042) |
 | 81 | cached_llm | official | Microsoft | Software Engineer 2 - Engineering Systems | United States, Washington, Redmond | 2026-12-16 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557139031) |
 | 75 | rule | official | Microsoft | Software Engineer 2 - CoreAI | United States, Washington, Redmond | 2026-12-16 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557054056) |
 | 75 | rule | official | Capital One | Data Engineer 4 - Intelligent Foundations and Experiences (IFX) | Richmond, VA; McLean, VA | 2026-12-16 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Data-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1003010-1) |
 | 75 | rule | official | Capital One | Full Stack Engineer 4 | San Francisco, CA | 2026-12-16 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Full-Stack-Engineer-4_R1007050-1) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 | Plano, TX | 2026-12-16 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1001712-1) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 | Plano, TX | 2026-12-16 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1001715) |
-| 76 | llm | official | Amazon | Software Dev Engineer II - AMZ10587218 | Irving, Texas, USA | 2026-12-16 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10631075/software-dev-engineer-ii-amz10587218) |
+| 76 | cached_llm | official | Amazon | Software Dev Engineer II - AMZ10587218 | Irving, Texas, USA | 2026-12-16 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10631075/software-dev-engineer-ii-amz10587218) |
 | 88 | cached_llm | official | Apple | Finance Software Engineer | Cupertino, United States of America | 2026-12-14 | 3to7d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200699584/finance-software-engineer) |
 | 85 | cached_llm | official | Amazon | Software Dev Engineer II - AMZ10563993 | Seattle, Washington, USA | 2026-12-14 | 3to7d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10628823/software-dev-engineer-ii-amz10563993) |
 | 88 | cached_llm | official | Robinhood | Software Engineer | Menlo Park, CA | 2026-12-14 | 3to7d | high | swe | - | unreviewed | official_canonical | [open](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132) |

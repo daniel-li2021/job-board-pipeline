@@ -1,16 +1,27 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-17 16:37 PST
-- Snapshot (UTC): 2026-12-18T00:37:53.606884+00:00
-- Jobs: 28 (Tier A/B only)
-- Last 24 hours: 0
-- Last 3 days: 28
+- Updated (PT): 2026-12-18 07:37 PST
+- Snapshot (UTC): 2026-12-18T15:37:04.308163+00:00
+- Jobs: 39 (Tier A/B only)
+- Last 24 hours: 10
+- Last 3 days: 39
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Recency | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | 86 | official | Microsoft | Software Engineer Security | United States, Washington, Redmond | 2026-12-16 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
+| A | 86 | official | Oracle | Application Software Engineer 2 | United States | 2026-12-16 | 1to3d | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354203) |
+| B | 82 | official | Google | Ads Solutions Engineer, gTech Agency and Partner Engineering | Chicago, IL, USA; New York, NY, USA; Sunnyvale, CA, USA | 2026-12-18 | 3to24h | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/101995583366931142-ads-solutions-engineer-gtech-agency-and-partner-engineering) |
+| B | 75 | official | Uber | Software Engineer II, iOS- Maps Mobile Platform | San Francisco, CA, United States | 2026-12-18 | 3to24h | Uber | unreviewed | official_canonical | [open](https://jobs.uber.com/en/jobs/303601) |
+| B | 75 | official | Capital One | Full-stack Engineer 4 (Python, Java) | Richmond, VA | 2026-12-18 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1) |
+| B | 75 | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1) |
+| B | 75 | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--PySpark-_R1002589-2) |
+| B | 75 | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1004665-1) |
+| B | 75 | official | Capital One | Full-stack Engineer 5 (Go, TypeScript and Angular) | Chicago, IL | 2026-12-18 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-stack-Engineer-5--Go--TypeScript-and-Angular-_R1001271-1) |
+| B | 75 | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1005004-1) |
+| B | 75 | official | Capital One | Full-stack Engineer 4 (React, TypeScript, AWS) | McLean, VA | 2026-12-18 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1) |
+| B | 75 | official | Capital One | Full Stack Engineer 4 | Richmond, VA | 2026-12-18 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1) |
 | B | 85 | official | Apple | Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platfo | Austin Metro Area, United States of America | 2026-12-17 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200700325/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform) |
 | B | 84 | official | Amazon | Software Engineer I, Creator Monetization | San Francisco, California, USA | 2026-12-17 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization) |
 | B | 75 | official | Microsoft | Software Engineering II - AI Compiler Engineer | United States, Multiple Locations, Multiple Locations | 2026-12-17 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556962281) |
