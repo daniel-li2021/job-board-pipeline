@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-17 21:05 PST
-- Snapshot (UTC): 2026-12-18T05:05:50.920339+00:00
-- Jobs: 62 (Tier A/B only)
-- Last 24 hours: 39
-- Last 3 days: 62
+- Updated (PT): 2026-12-18 03:13 PST
+- Snapshot (UTC): 2026-12-18T11:13:33.287881+00:00
+- Jobs: 66 (Tier A/B only)
+- Last 24 hours: 43
+- Last 3 days: 66
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -29,6 +29,7 @@ The 7-day dump is `latest.md`.
 | A | 86 | indeed | Tyler Technologies | Software Developer | Yarmouth, ME, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a06e52acfcdd5b78) |
 | A | 87 | indeed | GM Financial | Software Development Engineer I | Arlington, TX, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e6aef565d3cf058e) |
 | A | 88 | indeed | Sherwin-Williams | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=911519669a5211e4) |
+| A | 89 | linkedin | Nevis | Applied AI Engineer | New York, NY | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-engineer-at-nevis-4494868876) |
 | A | 89 | indeed | Northwestern Medicine | Software Developer Associate | Chicago, IL, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=65f13f7cb3efa7a4) |
 | A | 89 | indeed | The Dallas Morning News | Newsroom AI and Automation Developer | Dallas, TX, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=276be94ca663a4e4) |
 | A | 89 | indeed | The Strathmore Group | Junior Software Developer | Chula Vista, CA, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=642399d12b42ad23) |
@@ -56,10 +57,12 @@ The 7-day dump is `latest.md`.
 | B | 83 | indeed | Tyson Foods Incorporated | Data Engineer I | Springdale, AR, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=bd9b8e822f5a7e59) |
 | B | 83 | indeed |  | AI Engineer (LLM Applications) | Remote, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4284aa5016b22034) |
 | B | 82 | indeed | Daytona State College | Programmer I | Daytona Beach, FL, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=eefff711d22021f2) |
-| B | 75 | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4502471650) |
+| B | 79 | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4502471650) |
+| B | 75 | linkedin | The Brixton Group | AI Engineer | Tampa, FL | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-the-brixton-group-4502000628) |
 | B | 75 | linkedin | Bloom | Software Engineer (Procore Technologies) | Austin, TX | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-procore-technologies-at-bloom-4501828267) |
 | B | 75 | linkedin | Picnic | Backend Engineer | Mountain View, CA | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-picnic-4501861394) |
 | B | 75 | linkedin | Premier Global Links LLC | Backend Software Engineer | New York, NY | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-software-engineer-at-premier-global-links-llc-4501842403) |
+| B | 75 | linkedin | Cognizant | AI Engineer - Remote | Dallas, OR | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-remote-at-cognizant-4503936361) |
 | B | 78 | indeed | NVIDIA | Software Verification Engineer - New College Grad 2027 | Westford, MA, US | 2026-12-17 | newly_discovered | NVIDIA | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=34e74f9fdb788fd3) |
 | B | 77 | indeed | Trimble | AI Agentic Software Engineer | Westminster, CO, US | 2026-12-16 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a7fea20209afc931) |
 | B | 78 | indeed | Detroit Pistons | Basketball Systems Developer | Detroit, MI, US | 2026-12-15 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7f97e7dd42f3b1d1) |
@@ -67,6 +70,7 @@ The 7-day dump is `latest.md`.
 | B | 76 | indeed | KCH Transportation | Software Engineer | Chattanooga, TN, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2c49001dd2e06e79) |
 | B | 76 | indeed | Northwestern Medicine | Solutions Engineer Associate | Chicago, IL, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4e9b0699781e64a9) |
 | B | 78 | indeed | CGI | Software Developer | New York, NY, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c17ee7f2e03c67a1) |
+| B | 76 | linkedin | TikTok USDS Joint Venture | Machine Learning Engineer, E-commerce Recommendation Foundation | Seattle, WA | 2026-12-17 | newly_discovered | TikTok | unreviewed | pending_official_refresh | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-e-commerce-recommendation-foundation-at-tiktok-usds-joint-venture-4503748335) |
 | B | 77 | indeed | Machinify | AI Engineer / Agentic Systems | Palo Alto, CA, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4595a2057b934f7b) |
 | B | 76 | indeed |  | Mid-Level Full Stack TypeScript Developer | Remote, US | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ef8f47737d20982d) |
 | B | 75 | indeed | Accelya Group | Cloud Engineer – NDC-MAR AWS Platform Operations | HI, US | 2026-12-16 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=855944c95d3c0d42) |
