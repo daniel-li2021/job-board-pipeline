@@ -1,46 +1,40 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4408,
+  "count": 4414,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-16T03:59:54.518114+00:00",
+    "scraped_at": "2026-12-18T00:23:47.253616+00:00",
     "collector": {
-      "commit": "570cd4b3cc555a18b97538cac93ecb957f9a6556",
+      "commit": "6d4b162d6559e7a9879fb6b23214caf2265ec1e4",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 32.211,
+    "elapsed_seconds": 12.304,
     "query_stats": [
       {
-        "query": "backend engineer",
+        "query": "full-stack engineer",
         "group": "primary",
         "page_budget": 2,
-        "pages_fetched": 2,
-        "stop_reason": "page_budget",
-        "raw_jobs": 20,
-        "unique_jobs": 20,
-        "unique_contribution": 20,
-        "first_pass_survivors": 19,
+        "pages_fetched": 1,
+        "stop_reason": "global_page_budget",
+        "raw_jobs": 10,
+        "unique_jobs": 10,
+        "unique_contribution": 9,
+        "first_pass_survivors": 9,
         "original_postings_resolved": 0,
-        "jds_resolved": 6,
-        "elapsed_seconds": 12.885,
-        "new_to_ledger": 18,
-        "rediscovered": 2,
+        "jds_resolved": 1,
+        "elapsed_seconds": 0.628,
+        "new_to_ledger": 7,
+        "rediscovered": 3,
         "page_yields": [
           {
             "page": 0,
             "raw": 10,
-            "new_to_ledger": 9,
-            "known": 1
-          },
-          {
-            "page": 1,
-            "raw": 10,
-            "new_to_ledger": 9,
-            "known": 1
+            "new_to_ledger": 7,
+            "known": 3
           }
         ]
       },
@@ -49,50 +43,44 @@
         "group": "primary",
         "page_budget": 5,
         "pages_fetched": 0,
-        "stop_reason": "recovery_search_budget",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
         "first_pass_survivors": 0,
         "original_postings_resolved": 0,
         "jds_resolved": 0,
-        "elapsed_seconds": 0.0,
-        "new_to_ledger": 0,
-        "rediscovered": 0,
-        "page_yields": []
+        "elapsed_seconds": 0.0
       },
       {
         "query": "ai engineer",
         "group": "primary",
         "page_budget": 3,
         "pages_fetched": 0,
-        "stop_reason": "recovery_search_budget",
+        "stop_reason": "global_page_budget",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
         "first_pass_survivors": 0,
         "original_postings_resolved": 0,
         "jds_resolved": 0,
-        "elapsed_seconds": 0.0,
-        "new_to_ledger": 0,
-        "rediscovered": 0,
-        "page_yields": []
+        "elapsed_seconds": 0.0
       }
     ],
     "search_collection": {
       "cooldown_active": false,
-      "probe": false,
-      "query_cursor": 110,
-      "requests": 2,
-      "responses": 2,
-      "pages_fetched": 2,
+      "probe": true,
+      "query_cursor": 113,
+      "requests": 1,
+      "responses": 1,
+      "pages_fetched": 1,
       "http_status": 0,
       "rate_limited": false,
-      "budget_exhausted": false,
+      "budget_exhausted": true,
       "rate_limit_event": {},
       "transport_stop_reason": "",
-      "new_to_ledger": 18,
-      "rediscovered": 2,
+      "new_to_ledger": 7,
+      "rediscovered": 3,
       "coverage_limited": true
     },
     "detail_enrichment": {
@@ -100,170 +88,62 @@
       "cache_reused": 0,
       "requests": 1,
       "responses": 1,
-      "successful_responses": 0,
+      "successful_responses": 1,
       "attempted_ids": [
-        "4494000664"
+        "4502786361"
       ],
       "http_status_counts": {
-        "429": 1
+        "200": 1
       },
       "request_limit": 1,
-      "budget_deferred": 0,
-      "budget_exhausted": false,
+      "budget_deferred": 5,
+      "budget_exhausted": true,
       "retry_deferred": 0,
       "retry_attempts": 0,
       "exact_official": 0,
       "official_deferred": 0,
-      "rate_limited": true,
-      "jds_resolved": 0,
+      "rate_limited": false,
+      "jds_resolved": 1,
       "external_apply_urls": 0,
       "failed": 0,
-      "detail_jds_fetched": 0,
+      "detail_jds_fetched": 1,
       "intentional_skips": 0,
-      "blocked": "blocked with HTTP 429",
+      "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 6,
+      "remaining_no_jd": 5,
       "failure_reasons": {
-        "linkedin_http_429": 1,
         "no_description": 5
       },
-      "rate_limit_event": {
-        "at": "2026-12-16T04:00:26.604698+00:00",
-        "endpoint": "detail",
-        "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494000664",
-        "query": "Software Engineer II, Backend",
-        "page": null,
-        "retry_after": "",
-        "retry_after_until": "2026-12-16T04:00:26.604698+00:00",
-        "request_ordinal": 3,
-        "endpoint_ordinal": 1,
-        "round_counts": {
-          "search": 2,
-          "detail": 1
-        },
-        "rolling_counts": {
-          "60": {
-            "search": 2,
-            "detail": 1
-          },
-          "3600": {
-            "search": 2,
-            "detail": 1
-          },
-          "86400": {
-            "search": 3,
-            "detail": 1
-          }
-        }
-      },
-      "protected_requests": 0,
-      "protected_jds_resolved": 0,
+      "protected_requests": 1,
+      "protected_jds_resolved": 1,
       "protected_deferred": 5,
       "queue": [
         {
-          "job_id": "4501861394",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4494014173",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4503009481",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": true,
-          "method": "remote_exact_peer",
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4494000664",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": null,
-          "attempted_at": "2026-12-16T04:00:26.268447+00:00",
-          "attempted_this_phase": true,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4501443123",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": true,
-          "method": "remote_exact_peer",
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4503018204",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": true,
-          "method": "remote_exact_peer",
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4502786361",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4501842403",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "job_id": "4502032406",
+          "first_seen": "2026-12-18T00:23:47.253616+00:00",
           "priority": "normal",
           "needs_jd": true,
-          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "deferred_at": "2026-12-18T00:23:47.253616+00:00",
           "attempted_at": null,
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4502471650",
+          "first_seen": "2026-12-18T00:23:47.253616+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-18T00:23:47.253616+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
           "past_fresh": false
         },
         {
@@ -276,20 +156,58 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": true
+        },
+        {
+          "job_id": "4502786361",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": "2026-12-18T00:23:55.060855+00:00",
+          "attempted_this_phase": true,
+          "resolved": true,
+          "method": "linkedin_http",
+          "deferred_reason": null,
+          "past_fresh": true
+        },
+        {
+          "job_id": "4501842403",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": true
+        },
+        {
+          "job_id": "4494014173",
+          "first_seen": "2026-12-16T03:59:54.518114+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": true
         }
       ],
       "admission": {
-        "candidates": 18,
-        "rules_skipped": 9,
+        "candidates": 10,
+        "rules_skipped": 4,
         "rule_reasons": {
-          "prefilter:senior": 8,
-          "citizen_or_clearance": 1
+          "prefilter:senior": 4
         },
         "cache_reused": 0,
-        "non_linkedin_resolved": 3,
-        "triage_evaluated": 6,
+        "non_linkedin_resolved": 0,
+        "triage_evaluated": 2,
         "triage_deferred": 0,
         "worth_detail": 6
       },
@@ -297,27 +215,26 @@
       "probe": true,
       "round_request_limit": 1,
       "round_requests": 1,
-      "status": "cooldown"
+      "status": "probe"
     },
     "official_enrichment": {
-      "dedicated_matches": 5,
-      "exact_indeed_peer": 1,
-      "remote_exact_peer": 5,
+      "dedicated_matches": 1,
+      "remote_exact_peer": 1,
       "search_provider_failures": 1,
-      "no_match": 6,
-      "search_requests": 9,
+      "no_match": 2,
+      "search_requests": 3,
       "search_provider": "bing",
-      "official_page_requests": 2,
-      "remaining_no_jd": 14
+      "official_page_requests": 0,
+      "remaining_no_jd": 8
     },
     "partial": true,
-    "blocked_reason": "focused query coverage",
-    "collected_count": 20,
-    "carried_count": 4389,
+    "blocked_reason": "search page budget exhausted",
+    "collected_count": 9,
+    "carried_count": 4405,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-17T09:59:39.211499+00:00"
+    "jd_recovery_at": "2026-12-18T00:24:01.266955+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4818,7 +4735,13 @@
     "linkedin|id|4486494852": "2026-12-16T03:59:54.518114+00:00",
     "linkedin|id|4501851310": "2026-12-16T03:59:54.518114+00:00",
     "linkedin|id|4493945957": "2026-12-16T03:59:54.518114+00:00",
-    "linkedin|id|4502730750": "2026-12-16T03:59:54.518114+00:00"
+    "linkedin|id|4502730750": "2026-12-16T03:59:54.518114+00:00",
+    "linkedin|id|4487556031": "2026-12-18T00:23:47.253616+00:00",
+    "linkedin|id|4502032406": "2026-12-18T00:23:47.253616+00:00",
+    "linkedin|id|4502431899": "2026-12-18T00:23:47.253616+00:00",
+    "linkedin|id|4494712798": "2026-12-18T00:23:47.253616+00:00",
+    "linkedin|id|4494719568": "2026-12-18T00:23:47.253616+00:00",
+    "linkedin|id|4502471650": "2026-12-18T00:23:47.253616+00:00"
   },
   "jobs": [
     {
@@ -10356,7 +10279,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-16T03:59:54.518114+00:00",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4402080943",
@@ -24373,8 +24296,8 @@
       "linkedin_detail_deferred_at": "2026-12-16T03:59:54.518114+00:00",
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4490027993",
@@ -38452,35 +38375,6 @@
       "verified_this_run": false
     },
     {
-      "job_id": "4494972622",
-      "source": "linkedin",
-      "company": "CivilGrid",
-      "title": "Full Stack Engineer",
-      "location": "Boston, MA",
-      "posted_date": "2026-11-26",
-      "aggregator_posted_date": "2026-11-26",
-      "updated_date": "",
-      "date_confidence": "low",
-      "source_url": "https://www.linkedin.com/jobs/view/full-stack-engineer-at-civilgrid-4494972622",
-      "official_url": "",
-      "description": "**ABOUT CIVILGRID** CivilGrid is the trusted civil design platform powering affordable infrastructure renewal and growth. We give utilities, civil engineers, and municipalities a single, collaborative source of truth for what's underground so teams can plan, design, and build faster, smarter, and safer. Our platform consolidates utility records, geotechnical and environmental data, paving moratoriums, and jurisdictional requirements directly from 3,000\\+ utilities, agencies, and municipalities with full chain\\-of\\-custody documentation. Teams at PG\\&E, Mark Thomas, and dozens of leading engineering firms use CivilGrid to cut research time by up to 88%, reduce project costs, prevent dig\\-ins, and accelerate delivery on the projects that keep communities running. We're a venture\\-backed Series A startup tackling a $4\\.7T US infrastructure market that has been underserved by software for decades. Founded by industry insiders, each with 10\\+ years in utilities and civil engineering, we move fast, ship work that matters, and stay close to the customers and field teams we build for. **WHY THIS ROLE** As a small team, we all wear many hats and enjoy tackling new challenges. When it comes to tech, we're seeking experienced individuals who can efficiently identify problems and devise solutions. As a Full Stack Engineer, you will be a foundational team member with the opportunity to work on all aspects of the application and shape the technical future of CivilGrid. Joining at this stage, you will build core systems that will help us scale quickly, and benefit from tremendous upside as we grow. This role will report to one of our Engineering Managers. It is a hybrid role with expectations that you are working from our downtown Boston office at least 3 days per week if hired. **WHAT YOU'LL DO** * Design and build end\\-to\\-end features, covering everything from database models to user\\-facing components using React * Tackle a variety of areas: web and mobile applications, mapping interfaces, data processing pipelines, algorithmic relevancy, and real\\-time collaboration tools * Profile and tune performance across the entire stack to ensure efficient and responsive systems * Implement and maintain analytics, health monitoring, alerts, and logging to maintain operational visibility and system reliability **WHAT YOU'LL BRING** * 5 years of experience working with JavaScript or TypeScript, particularly with React and Node.js (or equivalent frameworks) * Start Up Ready: Autonomous, moves fast, takes initiative without being asked, eagerness to learn and take ownership of hard problems * Strong foundational knowledge of PostgreSQL is a plus * Familiarity with geospatial frameworks (PostGIS, GeoJSON, map rendering libraries, etc.) is a plus * Conduct code reviews, mentor junior engineers, and offer constructive feedback to help grow the team’s technical capabilities * Strong verbal and written communication, able to articulate ideas clearly and collaborate effectively * A degree in Computer Science **HOW WE WORK** We're a small, but rapidly growing team that ships. Expect direct feedback, real ownership from day one, and proximity to customers — huge utilities, public agencies, and engineering firms whose work depends on what we build. We default to in\\-person collaboration where it matters and remote\\-friendly flexibility otherwise. We hire people who care deeply about their craft and the communities our customers serve. **COMPENSATION \\& BENEFITS** **The base salary range for this role is** *$132,039 \\- $201,101* Base salary is only one part of your total compensation package at CivilGrid, which also includes meaningful early\\-stage equity, comprehensive benefits, and the opportunity to shape a category\\-defining company. The base salary range listed above may encompass various levels and/or geographic locations; final offers are determined based on the candidate's experience, skills, level, and work location. In addition to base and equity, we offer: * Company\\-funded medical, dental, and vision insurance — including medical plans at no cost to the employee * FSA (health and dependent care) * Unlimited PTO and a culture that expects you to actually use it * 401(k) plan * A high\\-trust team, real ownership, and the chance to do the most meaningful work of your career **EQUAL EMPLOYMENT OPPORTUNITY** CivilGrid is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees and applicants. We do not discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, genetic information, marital status, veteran status, pregnancy, or any other characteristic protected by federal, state, or local law. Employment decisions at CivilGrid are based on business needs, job requirements, and individual qualifications. If you require a reasonable accommodation to participate in the application or interview process, please contact us — we're happy to help. Compensation Range: $132,039 \\- $201,101",
-      "sponsorship": "Unknown",
-      "fetched_at": "",
-      "first_seen": "2026-11-26T20:00:21.925858+00:00",
-      "discovery_queries": {
-        "linkedin": [
-          "full-stack engineer"
-        ]
-      },
-      "recovery_methods": {},
-      "jd_recovery_at": "2026-11-26T20:00:21.925858+00:00",
-      "enrichment_method": "exact_indeed_peer",
-      "enrichment_status": "resolved",
-      "direct_original_fetched": true,
-      "source_verified_at": "2026-11-26T20:00:21.925858+00:00",
-      "verified_this_run": false
-    },
-    {
       "job_id": "4494975496",
       "source": "linkedin",
       "company": "CivilGrid",
@@ -38509,6 +38403,31 @@
       "direct_original_fetched": true,
       "source_verified_at": "2026-11-26T20:00:21.925858+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4494972622",
+      "source": "linkedin",
+      "company": "CivilGrid",
+      "title": "Software Engineer",
+      "location": "Boston, MA",
+      "posted_date": "2026-11-26",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-at-civilgrid-4494972622",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-11-26T20:00:21.925858+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4456956839",
@@ -38794,7 +38713,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361",
       "official_url": "",
-      "description": "",
+      "description": "About Clerkie Clerkie is a fintech startup on a mission to democratize financial wellness using the power of artificial intelligence. Launched in 2018, Clerkie began with an app, aiming to help the nearly 123 million underserved Americans in need of financial guidance. Since its inception, the company has expanded its services and now pairs consumer guidance with cutting-edge B2B software. By pairing the two through the Clerkie network, these tools have become the go-to resource for creditors looking to manage loan losses while simultaneously helping millions of borrowers get out of debt. Clerkie is a remote-first company, with over 40 employees spanning 4 time zones across the United States. To date, the company has raised $41 million, including a $33 million Series A round in early 2023. Investors include leading financial and venture institutions, including Citi Ventures, Left Lane Capital, Wellington Ventures, Flourish Ventures, and Vestigo Ventures. About the role We're looking for a Backend Engineer who wants to build and own critical systems in a fast-moving environment. This role is ideal for someone with strong backend fundamentals who is ready to take on meaningful ownership. You'll work on systems that power Clerkie's platform and support both internal and external product experiences. At Clerkie, engineers operate with a high degree of ownership and autonomy. You'll collaborate across functions, contribute to technical decisions, and help ensure the platform remains reliable as we grow. Because we're still early, this role goes beyond implementation you'll play a role in shaping how we build and evolve our systems over time. Here's what you'll do Design, build, and maintain backend services Contribute to system reliability, performance, and scalability Participate in technical design discussions and decision-making Support feature development across the platform Improve visibility into system health and performance Collaborate cross-functionally to deliver a seamless user experience Contribute to internal engineering practices and documentation Here's a snapshot of what the Engineer team tackled recently Scaled backend systems to support growing enterprise usage Built new infrastructure to support partner integrations Improved system observability and production reliability Supported high-priority product initiatives tied to revenue growth Collaborated closely with leadership on technical direction and tradeoffs Refined how we build, ship, and maintain systems Helped clean up and organize Coda, our internal knowledge hub, to make life easier for future new hires (like you!) Onboarded a new teammate to the Engineering team and updated internal rituals to set them up for success Spent the day on a private ranch in Jackson Hole horseback riding, axe throwing, eating outside a Michelin Star chef's table, roasting smores under the stars, and celebrating your latest hackathon win And more! From big wins to team traditions, it's been a big year so far and we're just getting started 😎 Must-haves Experience building and shipping backend systems in production Strong fundamentals in system design and backend architecture Proficiency in JavaScript / Node.js (or similar backend languages) Experience working with databases (NoSQL preferred, e.g., MongoDB) Ability to own projects end-to-end and operate independently Strong communication skills across technical and non-technical teams Comfort working in a fast-moving, evolving startup environment Nice-to-haves (but not required) Experience working on backend or server-side Experience with AWS (EC2, S3, etc.) or cloud infrastructure Experience with distributed systems or data-heavy applications Familiarity with fintech, financial services, or regulated industries Background in engineering, computer science, analytics, or another technical field Experience working in early-stage startups or high-growth environments Curiosity about financial wellness and technology that improves people's lives What we value Strong ownership mindset - you take responsibility for outcomes, not just tasks Bias for action - you move quickly and make thoughtful decisions Customer-first thinking - you care about the real-world impact of what you build Resilience and adaptability - you can navigate ambiguity and evolving priorities Desire to build something meaningful and long-lasting Our salary & benefits 💰 Salary range: $90 - 150k 💼 Equity 💻 Remote-first role (US only) 🧘 Medical, dental, and vision insurance 📈 401(k) + retirement benefits 🌴 Paid time off + annual company retreat 💻 Company laptop + home office stipend 💙 Collaborative, values-driven culture Our Hiring Process We believe in a two-way interview process that helps us get to know you and helps you get to know us. Application & Coderbyte (async candidate time) Recruiting Screen w/ Head of People (15-20 minutes via Google meet) Take-Home Challenge & Live Review w/ Sr. Engineer (challenge is async candidate time, live review is 45 mins via Google meet) Live Coding Challenge w/ Sr. Engineer (90 minutes via Google meet) Final Management Meeting w/ SLT (45 minutes via Google meet) Before we extend any offers, all candidates must successfully complete a standard background check in addition to a reference check. These checks are conducted in tandem to ensure a safe, secure, and compliant environment for all Clerkie team members and stakeholders. We approach this stage with transparency and sensitivity, and candidates will be provided with clear information about the process. AI & Interview Assessments At Clerkie, we embrace AI and use it throughout our day-to-day work. We value people who thoughtfully leverage modern tools to learn, build, and solve problems more effectively. Our interview process is designed to evaluate each candidate's own technical thinking, communication, and problem-solving approach. To help ensure every candidate is assessed fairly, consistently, and under the same conditions, we ask candidates not to use external problem-solving resources during live interviews or technical assessments unless we explicitly state otherwise. This includes AI assistants, interview assistants, search engines, and other third-party resources. You're welcome to reference any documentation or materials that we provide as part of the interview. This expectation does not apply to approved interview accommodations or assistive technologies. If you require a reasonable accommodation at any stage of our hiring process, please let us know. We're committed to providing an accessible and equitable interview experience for all candidates. If this interview expectation is not followed, we may conclude the assessment and discontinue the interview process.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-16T03:59:54.518114+00:00",
@@ -38820,10 +38739,13 @@
       },
       "linkedin_detail_triage_hash": "c098a9bd0fd70d6d2f89",
       "linkedin_detail_deferred_at": "2026-12-16T03:59:54.518114+00:00",
-      "enrichment_status": "deferred",
+      "enrichment_status": "resolved",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "verified_this_run": false,
+      "linkedin_detail_attempted_at": "2026-12-18T00:23:55.060855+00:00",
+      "linkedin_detail_fetched_at": "2026-12-18T00:23:55.060855+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http"
     },
     {
       "job_id": "4481603392",
@@ -41066,7 +40988,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-16T03:59:54.518114+00:00",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4503018204",
@@ -41100,7 +41022,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-16T03:59:54.518114+00:00",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4476794745",
@@ -44027,6 +43949,49 @@
       "verified_this_run": false,
       "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
+    },
+    {
+      "job_id": "4502471650",
+      "source": "linkedin",
+      "company": "Craftbridge Digital",
+      "title": "Software Engineer",
+      "location": "Austin, TX",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4502471650",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T00:23:47.253616+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "28e3255aeee75eedade7",
+          "attempted_at": "2026-12-18T00:23:47.253616+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T00:24:01.266955+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Software Engineer role is relevant, but seniority and required skills are unknown."
+      },
+      "linkedin_detail_triage_hash": "70f11e2c17e25308735d",
+      "linkedin_detail_deferred_at": "2026-12-18T00:23:47.253616+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4470975760",
@@ -52554,7 +52519,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4486067423",
@@ -54684,7 +54649,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-16T03:59:54.518114+00:00",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4442297213",
@@ -54955,6 +54920,58 @@
       "recovery_methods": {},
       "source_verified_at": "2026-11-14T08:24:22.168358+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4494712798",
+      "source": "linkedin",
+      "company": "Exponent",
+      "title": "Senior Enterprise Application Developer (Full Stack)",
+      "location": "Bowie, MD",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-enterprise-application-developer-full-stack-at-exponent-4494712798",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T00:23:47.253616+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
+    },
+    {
+      "job_id": "4494719568",
+      "source": "linkedin",
+      "company": "Exponent",
+      "title": "Senior Enterprise Application Developer (Full Stack)",
+      "location": "Chicago, IL",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-enterprise-application-developer-full-stack-at-exponent-4494719568",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T00:23:47.253616+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4476918015",
@@ -66834,7 +66851,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4471774448",
@@ -66971,7 +66988,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4470515373",
@@ -69927,7 +69944,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4439391156",
@@ -87871,7 +87888,7 @@
       "title": ".NET Software Developer - Full-Stack (Multiple Levels)",
       "location": "Washington, DC",
       "posted_date": "2026-11-04",
-      "aggregator_posted_date": "2026-11-04",
+      "aggregator_posted_date": "2026-12-17",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/net-software-developer-full-stack-multiple-levels-at-noblis-4461502273",
@@ -87882,12 +87899,12 @@
       "first_seen": "2026-09-12T10:56:55.979723+00:00",
       "discovery_queries": {
         "linkedin": [
-          "software engineer"
+          "full-stack engineer"
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-05T07:10:14.239898+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4468670351",
@@ -88452,6 +88469,49 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-30T19:35:12.740588+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4502032406",
+      "source": "linkedin",
+      "company": "Northwestern Medicine",
+      "title": "Software Developer Associate",
+      "location": "Chicago, IL",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-developer-associate-at-northwestern-medicine-4502032406",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T00:23:47.253616+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "38ec821411fece528f0c",
+          "attempted_at": "2026-12-18T00:23:47.253616+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-18T00:24:01.266955+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Associate software-development role is plausible; responsibilities and required qualifications could determine fit."
+      },
+      "linkedin_detail_triage_hash": "830d24acb95d67f676b7",
+      "linkedin_detail_deferred_at": "2026-12-18T00:23:47.253616+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4413770153",
@@ -94665,7 +94725,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-16T03:59:54.518114+00:00",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4472741895",
@@ -96350,7 +96410,7 @@
       "linkedin_detail_deferred_at": "2026-12-16T03:59:54.518114+00:00",
       "enrichment_status": "unresolved",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_http_429",
       "linkedin_detail_attempted_at": "2026-12-17T05:01:25.310182+00:00"
     },
@@ -97747,8 +97807,8 @@
       "linkedin_detail_deferred_at": "2026-12-16T03:59:54.518114+00:00",
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4468161050",
@@ -100033,6 +100093,41 @@
       "official_search_status": "no_match",
       "source_verified_at": "2026-09-25T11:28:01.704188+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4502431899",
+      "source": "linkedin",
+      "company": "Qualcomm",
+      "title": "Senior Full Stack Software Engineer – CAD Infrastructure Team",
+      "location": "Santa Clara, CA",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-full-stack-software-engineer-%E2%80%93-cad-infrastructure-team-at-qualcomm-4502431899",
+      "official_url": "",
+      "description": "Company: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > CPU Engineering General Summary: Qualcomm's CAD Infrastructure team develops and operates mission-critical engineering platforms used by thousands of engineers across CPU, DSP, AI, SoC, Physical Design, Verification, and Software organizations. We are seeking a Senior Full Stack Software Engineer to design, build, and scale modern web applications, automation platforms, data services, and AI-enabled solutions that improve engineering productivity across the company. This role is ideal for an experienced engineer who enjoys working across the full technology stack—from intuitive front-end user experiences to highly scalable backend services, cloud-native infrastructure, data platforms, and AI-driven workflows. You will collaborate closely with engineering teams, technical program managers, DevOps engineers, and infrastructure architects to deliver tools that are used daily by Qualcomm's engineering community. Responsibilities Design, develop, and maintain enterprise-grade full stack applications used across engineering organizations. Build modern web UIs using React, TypeScript, and modern frontend frameworks. Develop scalable backend services and APIs using Python, Node.js, FastAPI, Express, or similar technologies. Design and implement RESTful and GraphQL APIs. Build and optimize large-scale data platforms leveraging SQL and NoSQL databases. Develop automation workflows for engineering productivity, infrastructure management, analytics, and reporting. Partner with infrastructure teams to deploy and operate applications in Kubernetes and containerized environments. Build dashboards, reporting platforms, and data visualization tools. Integrate AI/ML and LLM technologies into internal engineering workflows where applicable. Drive software architecture discussions, technical design reviews, and best practices. Mentor junior engineers and contribute to engineering excellence across the team. Troubleshoot performance, scalability, reliability, and security issues in production environments. Collaborate with cross-functional teams to translate business and engineering requirements into technical solutions. Required Qualifications Bachelor's, Master's, or PhD in Computer Science, Computer Engineering, or related field. 8+ years of professional software development experience. Strong experience building and deploying full stack web applications. Expert-level programming skills in Python. Strong experience with JavaScript/TypeScript and Node.js. Experience developing modern front-end applications using React. Experience building REST APIs and microservices. Strong understanding of software design patterns, object-oriented programming, and distributed systems. Experience with relational databases such as PostgreSQL, MySQL, or SQL Server. Experience with NoSQL databases such as MongoDB. Experience with Git-based development workflows. Experience working in Linux environments. Strong debugging, performance tuning, and problem-solving skills. Excellent communication and collaboration skills. Preferred Qualifications Experience supporting EDA, CAD, semiconductor design, verification, or high-performance computing environments. Experience with Kubernetes, Docker, Rancher, or cloud-native platforms. Experience with CI/CD pipelines and DevOps practices. Experience with message brokers such as RabbitMQ, Kafka, or similar technologies. Experience building data analytics and reporting solutions. Experience with Elasticsearch, Kibana, Splunk, or observability platforms. Experience with LSF, Slurm, or distributed job scheduling systems. Experience developing AI/LLM-powered applications and integrations. Experience with authentication frameworks such as OAuth2, SAML, LDAP, or Active Directory. Experience leading technical projects and mentoring engineers. Technical Skills Front End React TypeScript JavaScript (ES6+) Redux / Zustand HTML5 CSS3 Material UI / AG Grid Modern UI/UX design principles Back End Python FastAPI Node.js Express.js REST APIs GraphQL Databases MongoDB PostgreSQL MySQL Redis Infrastructure & DevOps Kubernetes Docker Git CI/CD Pipelines Linux Terraform (preferred)​ Data & Analytics SQL Elasticsearch Kibana Splunk Data Pipelines AI & Emerging Technologies LLM Integration RAG Architectures Agentic AI Systems Vector Databases What Success Looks Like Deliver highly scalable platforms used by thousands of engineers. Increase engineering productivity through automation and self-service solutions. Improve reliability, performance, and observability of critical infrastructure services. Lead architectural decisions for next-generation CAD infrastructure platforms. Mentor engineers and elevate engineering standards across the organization. Why Qualcomm CAD Infrastructure? Join a team responsible for building the platforms that enable Qualcomm's world-class semiconductor and AI products. Your work will directly impact engineering efficiency, design productivity, and innovation across multiple generations of Snapdragon and other leading technologies. Minimum Qualifications: • Bachelor's degree in Electrical Engineering, Computer Engineering, Computer Science, or related field and 4+ years of Hardware Engineering, Software Engineering, Electrical Engineering, Systems Engineering, or related work experience. OR Master's degree in Electrical Engineering, Computer Engineering, Computer Science, or related field and 3+ years of Hardware Engineering, Software Engineering, Electrical Engineering, Systems Engineering, or related work experience. OR PhD in Electrical Engineering, Computer Engineering, Computer Science, or related field and 2+ years of Hardware Engineering, Software Engineering, Electrical Engineering, Systems Engineering, or related work experience. Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). To all Staffing and Recruiting Agencies : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. EEO Employer: Qualcomm is an equal opportunity employer; all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or any other protected classification. Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. Pay range and Other Compensation & Benefits : $175,600.00 - $263,400.00 The above pay scale reflects the broad, minimum to maximum, pay scale for this job code for the location for which it has been posted. Even more importantly, please note that salary is only one component of total compensation at Qualcomm. We also offer a competitive annual discretionary bonus program and opportunity for annual RSU grants (employees on sales-incentive plans are not eligible for our annual bonus). In addition, our highly competitive benefits package is designed to support your success at work, at home, and at play. Your recruiter will be happy to discuss all that Qualcomm has to offer – and you can review more details about our US benefits at this link . If you would like more information about this role, please contact Qualcomm Careers .",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T00:23:47.253616+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "application_url": "https://careers.qualcomm.com/careers/job/446719899054",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-18T00:23:47.253616+00:00",
+      "jd_recovery_at": "2026-12-18T00:23:47.253616+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-18T00:23:47.253616+00:00",
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4482645313",
@@ -105524,7 +105619,7 @@
       "enrichment_status": "resolved",
       "direct_original_fetched": true,
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4500367537",
@@ -105550,7 +105645,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468942630",
@@ -109056,7 +109151,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468910606",
@@ -109208,7 +109303,7 @@
       "title": "Senior Software Engineer, Full Stack",
       "location": "Seattle, WA",
       "posted_date": "2026-11-04",
-      "aggregator_posted_date": "2026-11-26",
+      "aggregator_posted_date": "2026-12-17",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-full-stack-at-sentilink-4487539855",
@@ -109224,8 +109319,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-26T20:00:21.925858+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4487555108",
@@ -109252,6 +109347,32 @@
       "recovery_methods": {},
       "source_verified_at": "2026-11-26T23:07:10.093599+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4487556031",
+      "source": "linkedin",
+      "company": "SentiLink",
+      "title": "Senior Software Engineer, Full Stack",
+      "location": "Los Angeles, CA",
+      "posted_date": "2026-12-17",
+      "aggregator_posted_date": "2026-12-17",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-full-stack-at-sentilink-4487556031",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-18T00:23:47.253616+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "full-stack engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-18T00:23:47.253616+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4487557007",
@@ -123483,7 +123604,7 @@
       "linkedin_detail_attempted_at": "2026-12-16T04:00:26.268447+00:00",
       "enrichment_status": "unresolved",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true,
+      "verified_this_run": false,
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
@@ -123537,8 +123658,8 @@
       "linkedin_detail_deferred_at": "2026-12-16T03:59:54.518114+00:00",
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4475105798",
@@ -133229,7 +133350,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-16T03:59:54.518114+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4324478525",
