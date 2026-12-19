@@ -1,49 +1,19 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4445,
+  "count": 4450,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-18T23:15:42.404349+00:00",
+    "scraped_at": "2026-12-19T05:00:29.734725+00:00",
     "collector": {
-      "commit": "afe2f5080147237ad8b39cbccdeff3eba8e14160",
+      "commit": "85efe35d9976d63f07ae1e702b76fe3b13da42ee",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 73.55,
+    "elapsed_seconds": 20.692,
     "query_stats": [
-      {
-        "query": "backend engineer",
-        "group": "primary",
-        "page_budget": 2,
-        "pages_fetched": 2,
-        "stop_reason": "page_budget",
-        "raw_jobs": 20,
-        "unique_jobs": 20,
-        "unique_contribution": 19,
-        "first_pass_survivors": 19,
-        "original_postings_resolved": 0,
-        "jds_resolved": 5,
-        "elapsed_seconds": 11.557,
-        "new_to_ledger": 11,
-        "rediscovered": 9,
-        "page_yields": [
-          {
-            "page": 0,
-            "raw": 10,
-            "new_to_ledger": 3,
-            "known": 7
-          },
-          {
-            "page": 1,
-            "raw": 10,
-            "new_to_ledger": 8,
-            "known": 2
-          }
-        ]
-      },
       {
         "query": "software engineer",
         "group": "primary",
@@ -52,19 +22,19 @@
         "stop_reason": "recovery_search_budget",
         "raw_jobs": 20,
         "unique_jobs": 20,
-        "unique_contribution": 14,
+        "unique_contribution": 18,
         "first_pass_survivors": 18,
         "original_postings_resolved": 0,
-        "jds_resolved": 5,
-        "elapsed_seconds": 24.508,
-        "new_to_ledger": 11,
-        "rediscovered": 7,
+        "jds_resolved": 7,
+        "elapsed_seconds": 15.598,
+        "new_to_ledger": 7,
+        "rediscovered": 13,
         "page_yields": [
           {
             "page": 0,
             "raw": 10,
-            "new_to_ledger": 6,
-            "known": 2
+            "new_to_ledger": 2,
+            "known": 8
           },
           {
             "page": 1,
@@ -90,120 +60,72 @@
         "new_to_ledger": 0,
         "rediscovered": 0,
         "page_yields": []
+      },
+      {
+        "query": "full-stack engineer",
+        "group": "primary",
+        "page_budget": 2,
+        "pages_fetched": 0,
+        "stop_reason": "recovery_search_budget",
+        "raw_jobs": 0,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 0,
+        "original_postings_resolved": 0,
+        "jds_resolved": 0,
+        "elapsed_seconds": 0.0,
+        "new_to_ledger": 0,
+        "rediscovered": 0,
+        "page_yields": []
       }
     ],
     "search_collection": {
       "cooldown_active": false,
       "probe": false,
-      "query_cursor": 116,
-      "requests": 4,
-      "responses": 4,
-      "pages_fetched": 4,
+      "query_cursor": 117,
+      "requests": 2,
+      "responses": 2,
+      "pages_fetched": 2,
       "http_status": 0,
       "rate_limited": false,
       "budget_exhausted": false,
       "rate_limit_event": {},
       "transport_stop_reason": "",
-      "new_to_ledger": 22,
-      "rediscovered": 16,
+      "new_to_ledger": 7,
+      "rediscovered": 13,
       "coverage_limited": true
     },
     "detail_enrichment": {
-      "eligible": 12,
+      "eligible": 10,
       "cache_reused": 0,
-      "requests": 2,
-      "responses": 2,
-      "successful_responses": 1,
-      "attempted_ids": [
-        "4502000628",
-        "4503730441"
-      ],
-      "http_status_counts": {
-        "200": 1,
-        "429": 1
-      },
-      "request_limit": 12,
+      "requests": 0,
+      "responses": 0,
+      "successful_responses": 0,
+      "attempted_ids": [],
+      "http_status_counts": {},
+      "request_limit": 0,
       "budget_deferred": 0,
       "budget_exhausted": false,
       "retry_deferred": 0,
       "retry_attempts": 0,
       "exact_official": 0,
       "official_deferred": 0,
-      "rate_limited": true,
-      "jds_resolved": 1,
+      "rate_limited": false,
+      "jds_resolved": 0,
       "external_apply_urls": 0,
       "failed": 0,
-      "detail_jds_fetched": 1,
-      "intentional_skips": 0,
-      "blocked": "blocked with HTTP 429",
+      "detail_jds_fetched": 0,
+      "intentional_skips": 10,
+      "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 10,
-      "failure_reasons": {
-        "linkedin_http_429": 1,
-        "no_description": 5,
-        "linkedin_rate_limited": 4
-      },
-      "rate_limit_event": {
-        "at": "2026-12-18T23:27:19.870268+00:00",
-        "endpoint": "detail",
-        "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4503730441",
-        "query": "AI/ML Engineer",
-        "page": null,
-        "retry_after": "",
-        "retry_after_until": "2026-12-18T23:27:19.870268+00:00",
-        "request_ordinal": 6,
-        "endpoint_ordinal": 2,
-        "round_counts": {
-          "search": 4,
-          "detail": 2
-        },
-        "rolling_counts": {
-          "60": {
-            "search": 0,
-            "detail": 1
-          },
-          "3600": {
-            "search": 4,
-            "detail": 2
-          },
-          "86400": {
-            "search": 8,
-            "detail": 6
-          }
-        }
-      },
+      "remaining_no_jd": 9,
+      "failure_reasons": {},
       "protected_requests": 0,
       "protected_jds_resolved": 0,
-      "protected_deferred": 10,
+      "protected_deferred": 7,
       "queue": [
-        {
-          "job_id": "4502039707",
-          "first_seen": "2026-12-18T23:15:42.404349+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-12-18T23:15:42.404349+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4503790091",
-          "first_seen": "2026-12-18T23:15:42.404349+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": "2026-12-18T23:15:42.404349+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
-        },
         {
           "job_id": "4498210785",
           "first_seen": "2026-12-18T23:15:42.404349+00:00",
@@ -214,7 +136,7 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
+          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": false
         },
         {
@@ -226,12 +148,64 @@
           "attempted_at": null,
           "attempted_this_phase": false,
           "resolved": false,
-          "method": "tentative_official",
-          "deferred_reason": "linkedin_rate_limited",
+          "method": "tentative_cache",
+          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": false
         },
         {
-          "job_id": "4503906062",
+          "job_id": "4504179271",
+          "first_seen": "2026-12-19T05:00:29.734725+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4503303165",
+          "first_seen": "2026-12-19T05:00:29.734725+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": true,
+          "method": "exact_indeed_peer",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4503322127",
+          "first_seen": "2026-12-19T05:00:29.734725+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": true,
+          "method": "remote_exact_peer",
+          "deferred_reason": null,
+          "past_fresh": false
+        },
+        {
+          "job_id": "4504143082",
+          "first_seen": "2026-12-19T05:00:29.734725+00:00",
+          "priority": "normal",
+          "needs_jd": null,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4502039707",
           "first_seen": "2026-12-18T23:15:42.404349+00:00",
           "priority": "normal",
           "needs_jd": true,
@@ -240,21 +214,8 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
+          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": false
-        },
-        {
-          "job_id": "4501828267",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
         },
         {
           "job_id": "4503730441",
@@ -263,10 +224,10 @@
           "needs_jd": true,
           "deferred_at": "2026-12-18T11:12:07.901797+00:00",
           "attempted_at": "2026-12-18T23:25:45.150923+00:00",
-          "attempted_this_phase": true,
+          "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": null,
+          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": false
         },
         {
@@ -279,20 +240,33 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
+          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": false
         },
         {
-          "job_id": "4503936361",
-          "first_seen": "2026-12-18T11:12:07.901797+00:00",
-          "priority": "normal",
+          "job_id": "4503790091",
+          "first_seen": "2026-12-18T23:15:42.404349+00:00",
+          "priority": "high",
           "needs_jd": true,
-          "deferred_at": "2026-12-18T11:12:07.901797+00:00",
+          "deferred_at": "2026-12-18T23:15:42.404349+00:00",
           "attempted_at": null,
           "attempted_this_phase": false,
-          "resolved": true,
-          "method": "exact_indeed_peer",
-          "deferred_reason": "recovery_detail_budget",
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4503906062",
+          "first_seen": "2026-12-18T23:15:42.404349+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-18T23:15:42.404349+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": false
         },
         {
@@ -305,89 +279,47 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4501842403",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": true
-        },
-        {
-          "job_id": "4502000628",
-          "first_seen": "2026-12-18T11:12:07.901797+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": "2026-12-18T11:12:07.901797+00:00",
-          "attempted_at": "2026-12-18T23:25:45.150923+00:00",
-          "attempted_this_phase": true,
-          "resolved": true,
-          "method": "linkedin_http",
-          "deferred_reason": null,
-          "past_fresh": false
-        },
-        {
-          "job_id": "4494014173",
-          "first_seen": "2026-12-16T03:59:54.518114+00:00",
-          "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-12-16T03:59:54.518114+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
+          "deferred_reason": "linkedin_detail_cooldown",
           "past_fresh": true
         }
       ],
       "admission": {
-        "candidates": 27,
-        "rules_skipped": 14,
+        "candidates": 16,
+        "rules_skipped": 4,
         "rule_reasons": {
-          "prefilter:senior": 14
+          "prefilter:senior": 4
         },
         "cache_reused": 0,
-        "non_linkedin_resolved": 1,
-        "triage_evaluated": 9,
-        "triage_deferred": 0,
-        "worth_detail": 12
+        "non_linkedin_resolved": 2,
+        "worth_detail": 8
       },
-      "cooldown_active": false,
+      "cooldown_active": true,
       "probe": false,
-      "round_request_limit": 12,
-      "round_requests": 2,
-      "status": "cooldown"
+      "round_request_limit": 0,
+      "round_requests": 0,
+      "status": "cooldown",
+      "cooldown_until": "2026-12-19T11:15:42.404349+00:00"
     },
     "official_enrichment": {
-      "cache": 3,
-      "remote_exact_peer": 3,
-      "exact_indeed_peer": 2,
-      "dedicated_matches": 2,
+      "tentative_cache": 1,
+      "cache": 2,
+      "exact_indeed_peer": 3,
+      "remote_exact_peer": 1,
       "search_provider_failures": 1,
-      "ats_board_cache_hits": 1,
-      "tentative_official": 1,
       "no_match": 8,
-      "search_requests": 13,
+      "search_requests": 4,
       "search_provider": "bing",
-      "official_page_requests": 3,
-      "remaining_no_jd": 25
+      "official_page_requests": 1,
+      "remaining_no_jd": 11
     },
     "partial": true,
     "blocked_reason": "focused query coverage",
-    "collected_count": 33,
-    "carried_count": 4412,
+    "collected_count": 18,
+    "carried_count": 4432,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-18T23:27:20.623201+00:00"
+    "jd_recovery_at": "2026-12-19T05:00:52.264201+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -4925,7 +4857,12 @@
     "linkedin|id|4503799288": "2026-12-18T23:15:42.404349+00:00",
     "linkedin|id|4503906062": "2026-12-18T23:15:42.404349+00:00",
     "linkedin|id|4504114034": "2026-12-18T23:15:42.404349+00:00",
-    "linkedin|id|4501628519": "2026-12-18T23:15:42.404349+00:00"
+    "linkedin|id|4501628519": "2026-12-18T23:15:42.404349+00:00",
+    "linkedin|id|4504179271": "2026-12-19T05:00:29.734725+00:00",
+    "linkedin|id|4503303165": "2026-12-19T05:00:29.734725+00:00",
+    "linkedin|id|4503322127": "2026-12-19T05:00:29.734725+00:00",
+    "linkedin|id|4502945397": "2026-12-19T05:00:29.734725+00:00",
+    "linkedin|id|4504143082": "2026-12-19T05:00:29.734725+00:00"
   },
   "jobs": [
     {
@@ -8455,6 +8392,14 @@
           "software engineer"
         ]
       },
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Full-stack Software Engineer II is relevant; responsibilities and experience requirements matter."
+      },
+      "linkedin_detail_triage_hash": "031cf4372306f4169a2a",
+      "linkedin_detail_deferred_at": "2026-12-18T23:15:42.404349+00:00",
+      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "recovery_methods": {
         "known_ats_board": {
           "input_hash": "8fddfdcd7b08be44c10f",
@@ -8472,22 +8417,13 @@
           "outcome": "no_match"
         }
       },
-      "recovery_candidates": [],
+      "enrichment_method": "tentative_cache",
+      "enrichment_status": "deferred",
       "jd_tentative": true,
       "tentative_official_url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003",
       "jd_recovery_at": "2026-12-18T23:15:42.404349+00:00",
-      "enrichment_method": "tentative_official",
-      "enrichment_status": "deferred",
       "official_search_status": "tentative",
-      "linkedin_detail_triage": {
-        "needs_jd": true,
-        "priority": "high",
-        "reason": "Full-stack Software Engineer II is relevant; responsibilities and experience requirements matter."
-      },
-      "linkedin_detail_triage_hash": "031cf4372306f4169a2a",
-      "linkedin_detail_deferred_at": "2026-12-18T23:15:42.404349+00:00",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -9459,12 +9395,11 @@
       "first_seen": "2026-09-22T15:03:47.273126+00:00",
       "discovery_queries": {
         "linkedin": [
-          "backend engineer",
           "software engineer"
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -9568,7 +9503,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4451427274",
@@ -17372,6 +17307,40 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4503322127",
+      "source": "linkedin",
+      "company": "American Express",
+      "title": "Software Engineer II",
+      "location": "Phoenix, AZ",
+      "posted_date": "2026-12-19",
+      "aggregator_posted_date": "2026-12-19",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-at-american-express-4503322127",
+      "official_url": "",
+      "description": "Job Description\nWe are building an energetic, high-performance team with a nimble and creative mindset to drive our technology and products. American Express (AXP) is a powerful brand, a great place to work and has unparalleled scale. Join us for an exciting opportunity in the Enterprise Marketing Platforms and Solutions (EMPS) within American Express Technologies. This team leads the Marketing Enablement Transformation – Creation, Review and Search of marketing content and creatives.\nOur Software Engineers not only understand how technology works, but how that technology intersects with the people who count on it every day. Today, innovative ideas, insight and new perspectives are at the core of how we create a more powerful, personal and fulfilling experience for all our customers. So if you’re interested in a career creating breakthrough software and making an impact on an audience of millions, look no further. There are hundreds of opportunities to make your mark on technology and life at American Express. Here’s just some of what you’ll be doing:\nTaking your place as a core member of an agile team driving the latest development practice\nEnabling components, writing code and unit tests, working with API specs and automation\nIdentifying opportunities for adopting new technologies\nLeading a team of engineers that delivers solutions to businesses worldwide\nResponsibilities\nTechnical expertise\nReal-Time Customer Data Platform (RT-CDP)\nSchemas, datasets, and dataflow configurations, including integration with batch and real-time sources for data ingestion\nData governance\nIdentity services and identity graphs\nMerge policies\nAudience management and access labels\nQuery Service\nExperience writing SQL queries using Query Service\nAdobe Journey Optimizer Decisioning\nUnderstanding of decision rules and offer items\nSetting up strategies and campaigns for edge decisioning\nReal-time decisioning\nAdditional Adobe platform capabilities\nAdobe Journey Optimizer, including awareness of campaigns, journeys, and custom actions\nSegmentation, Journey Optimizer, and other REST APIs exposed by the Adobe platform\nPlatform monitoring and administrative operations\nApp Builder experience",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-19T05:00:29.734725+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "application_url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016937/?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-19T05:00:29.734725+00:00",
+      "jd_recovery_at": "2026-12-19T05:00:29.734725+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-19T05:00:29.734725+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4481192629",
       "source": "linkedin",
       "company": "American Express",
@@ -19558,7 +19527,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4448913373",
@@ -20726,7 +20695,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -20842,16 +20811,14 @@
           "outcome": "no_match"
         }
       },
-      "enrichment_method": "board_cache",
-      "enrichment_status": "resolved",
-      "jd_recovery_at": "2026-11-26T23:07:10.093599+00:00",
-      "official_search_status": "resolved",
-      "official_search_verified": true,
-      "official_jd_fetched_at": "2026-12-18T23:15:42.404349+00:00",
-      "direct_original_fetched": true,
-      "direct_original_fetched_at": "2026-11-26T23:07:10.093599+00:00",
       "application_url": "https://www.audiblecareers.com/job/newark/software-development-engineer/27552/103126128144",
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "official_jd_fetched_at": "2026-12-18T23:15:42.404349+00:00",
+      "official_search_verified": true,
+      "enrichment_method": "official_cache",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -21677,7 +21644,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-18T23:27:20.623201+00:00",
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -21689,7 +21656,7 @@
       "enrichment_status": "deferred",
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4476937064",
@@ -24741,7 +24708,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-18T23:15:42.404349+00:00",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4474423147",
@@ -26222,7 +26189,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-18T23:27:20.623201+00:00",
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -26565,7 +26532,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-18T23:27:20.623201+00:00",
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -30691,7 +30658,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-18T23:27:20.623201+00:00",
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -30703,7 +30670,7 @@
       "enrichment_status": "deferred",
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4469958328",
@@ -30933,7 +30900,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-clear-4504114034",
       "official_url": "",
-      "description": "",
+      "description": "CLEAR is building THE secure identity company of the future. Our mission is to make experiences safer and easier—physically and digitally. With more than 43 million Members and a growing network of partners across the world, CLEAR's secure identity platform is transforming the way people live, work, and travel. Whether it's at the airport, stadium, or throughout your everyday life, CLEAR unlocks the magic of frictionless experiences. As a Software Development Engineer III on CLEAR1's Verification Experience team, you'll build the backend services that help people prove who they are when accessing services from our partners. You'll make identity verification faster and more reliable without compromising privacy or confidence in the results. **This is a backend engineering role**. Our backend stack includes Python, Java, and AWS cloud infrastructure. The verification frontend uses React and TypeScript; frontend experience is nice to have, but not required. ***What You'll Do:*** * Design and build scalable backend services and APIs for document, biometric, and phone verification. Improve how those services match identity evidence and catch inconsistent data across sources. * Build and maintain secure integrations with third\\-party verification providers. Design fallbacks for slow or unavailable providers and work directly with vendor engineering teams to resolve production issues. * Own projects from technical design through production rollout. Validate changes in test environments, then use telemetry and phased releases to catch regressions and roll back safely when needed. * Partner with Product, Design, Security, and other CLEAR engineering teams to make verification easier to complete while building auditable workflows that meet privacy, security, and identity assurance requirements. * Operate the services you build: participate in on\\-call, lead incident follow\\-ups, and help teammates improve the system through design reviews, code reviews, and mentoring. ***How You'll Measure Success:*** * Verification completion and step\\-level drop\\-off, alongside identity matching quality: data mismatches, false accepts, and false rejects where measurable. * End\\-to\\-end verification latency at the 95th percentile, including time spent waiting on external providers. * Production and integration reliability: service uptime, verification errors, provider timeouts, deployment success rate, and time to restore service. * Audit readiness, measured by coverage of required audit events and timely resolution of findings. Track cost per completed verification alongside quality to make sure savings don't come at the expense of accuracy or completion. ***What You're Great At:*** * 6\\+ years of software development experience and strong proficiency in a backend language such as Java or Python. * Building and operating production backend services and APIs. * Designing distributed systems and integrating third\\-party services through REST APIs and event\\-driven messaging. You use logs, metrics, and traces to diagnose failures across system boundaries. * Shipping cloud\\-based applications with automated testing, CI/CD, and safe promotion from test to production; experience with AWS, containers, and relational databases is valuable. * Protecting sensitive data with secure API authentication, least\\-privilege service accounts, and audit logging for system\\-to\\-system communication. Familiarity with identity proofing standards such as NIST IAL2, document verification, or biometric validation is a plus. * Making progress independently when requirements are ambiguous, learning unfamiliar systems, and explaining tradeoffs to technical and non\\-technical partners. You mentor less experienced engineers through pairing and practical feedback. ***How You'll be Rewarded:*** At CLEAR, we help YOU move forward \\- because when you're at your best, we're at our best. You'll work with talented team members motivated by our mission of making experiences safer and easier. Our offices are bright and energetic with an open concept and plenty of conference rooms and casual co\\-working spaces. We also offer catered lunches every day and have fully stocked kitchens. Outside of the office, we invest in your well\\-being and learning \\& development with stipends and reimbursement programs. We offer holistic total rewards, including comprehensive healthcare plans, family\\-building benefits (fertility and adoption/surrogacy support), flexible time off, annual wellness stipend, free OneMedical memberships for you and your dependents, a CLEAR Plus membership, and a 401(k) retirement plan with employer match. The base salary range for this role is $175,000 \\- $235,000 depending on levels of skills and experience. The total compensation range consists of base salary and new hire equity package (in Restricted Stock Units) for this position at CLEAR. Additionally, this role will be eligible for refresh equity grants as part of our ongoing compensation program. Actual compensation will vary based on factors including, but not limited to, location, education, skills, experience, and performance. All stock based compensation will be subject to the terms and conditions of applicable agreements. *Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status or other characteristics protected by law.* *CLEAR provides reasonable accommodation to qualified individuals with disabilities or protected needs. Please let us know if you require a reasonable accommodation to apply for a job or perform your job. Examples of reasonable accommodation include, but are not limited to, time off, extra breaks, making a change to the application process or work procedures, policy exceptions, providing documents in an alternative format, live captioning or using a sign language interpreter, or using specialized equipment.* *We are committed to a transparent and secure hiring process. All communications related to this role will come directly from a CLEAR employee through valid CLEAR channels (e.g., a valid @clearme.com email address or verified CLEAR LinkedIn profile). We encourage candidates to remain alert to job scams and to report any suspicious activity.* \\#LI\\-Onsite",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-18T23:15:42.404349+00:00",
@@ -30944,7 +30911,11 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "jd_recovery_at": "2026-12-19T05:00:29.734725+00:00",
+      "enrichment_method": "exact_indeed_peer",
+      "enrichment_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -31437,7 +31408,7 @@
       "enrichment_status": "resolved",
       "direct_original_fetched": true,
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4473586636",
@@ -35832,7 +35803,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-18T23:15:42.404349+00:00",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4493462807",
@@ -36540,7 +36511,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4368395372",
@@ -37926,7 +37897,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-18T23:27:20.623201+00:00",
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
@@ -37938,7 +37909,7 @@
       "enrichment_status": "deferred",
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4461282743",
@@ -38820,7 +38791,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468408227",
@@ -40992,7 +40963,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-07T07:03:06.912323+00:00",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4479134572",
@@ -59318,6 +59289,35 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4503303165",
+      "source": "linkedin",
+      "company": "GM Financial",
+      "title": "Software Development Engineer I, II & III (C#, .NET, Azure)",
+      "location": "Irving, TX",
+      "posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-18",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-development-engineer-i-ii-iii-c%23-net-azure-at-gm-financial-4503303165",
+      "official_url": "",
+      "description": "**Why GM Financial Technology?** Innovation isn’t just a talking point at GM Financial, it’s how we operate. From generative AI and cloud\\-native technologies to peer\\-led learning and hackathons, our tech teams are building real solutions that make a difference. We’re committed to AI\\-powered transformation, using advanced machine learning and automation to help us reimagine customer interactions and modernize operations, positioning GM Financial as a leader in digital innovation within a dynamic industry. Join us and discover a workplace where your ideas matter, your development is prioritized, and you can truly make a global impact. **About the role:** **We are hiring for multiple openings across our Digital Payments team!** We are hiring multiple Software Development Engineers (SDE I, SDE II \\& SDE III) across our Digital Technology organization. Our engineers work in full\\-stack, cloud\\-native, Agile teams responsible for building and modernizing customer\\-facing and enterprise platforms that power GM Financial’s digital ecosystem. As a member of an Agile Scrum team, you’ll contribute across all phases of development—design, coding, testing, automation, deployment, and production support. **Digital Payments** Build and maintain the ecosystems that power how our global customers transact. * Create secure, seamless payment experiences across web and APIs * Modernize and scale payment capabilities for millions of users * Directly support GM Financial’s global digital transformation strategy **PayNow** Engineer features for our consumer\\-facing digital payment platform. * Work across React UI, middle\\-tier, backend, MS SQL, Azure, and APIs * Integrate with our Digital Payments ecosystem * Create intuitive, secure transaction flows used by global customers **In this role you will:** * Develop high\\-quality, scalable software with a strong focus on Azure cloud * Own feature development from concept through production release * Drive automated testing and participate in peer code reviews * Adopt a production\\-first mindset—prioritizing resiliency, scale, and uptime * Collaborate in Agile Scrum teams to deliver impactful digital products * Continuously improve engineering practices, automation, and DevOps pipelines **What makes you an ideal candidate?** **We’re looking for engineers who:** * Have strong hands\\-on development experience in C\\# / .NET * Bring working knowledge or deep expertise in Azure * Write clean, reusable, testable, secure code * Have experience with CI/CD, automation, and modern DevOps practices * Can troubleshoot complex problems and work across teams * Enjoy collaborating, innovating, and learning in an Agile environment The SDE will have expertise in the following technologies as required for the product being developed: Programming \\& Application Development * C\\#, .NET, ASP.NET * React, Angular, CSS Cloud \\& Infrastructure * Microsoft Azure (Service Bus, Kubernetes, Azure SQL, CosmosDB) * AKS, Docker DevOps \\& Automation * Azure DevOps * Terraform * Git Quality \\& Security * SonarQube * Checkmarx * Automated testing frameworks Data Technologies * MS SQL Server * NoSQL (CosmosDB) * Oracle **What We Offer** : Generous benefits package available on day one to include: 401K matching, bonding leave for new parents (12 weeks, 100% paid), tuition assistance, training, GM employee auto discount, community service pay and nine company holidays. **Our Culture:** Our team members define and shape our culture — an environment that welcomes innovative ideas, fosters integrity, and creates a sense of community and belonging. Here we do more than work — we thrive. **Compensation** : Competitive salary and bonus eligibility. **Work Life Balance:** Flexible hybrid work environment, 3\\-days a week in office (Tuesday/Wednesday/Thursday). **NOTE: We are unable to consider candidates who require visa sponsorship for this position** **This position is not open to agency submissions**",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-19T05:00:29.734725+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "jd_recovery_at": "2026-12-19T05:00:29.734725+00:00",
+      "enrichment_method": "exact_indeed_peer",
+      "enrichment_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4456070675",
       "source": "linkedin",
       "company": "GM Financial",
@@ -59608,7 +59608,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -65373,6 +65373,42 @@
       "official_search_status": "no_match"
     },
     {
+      "job_id": "4504143082",
+      "source": "linkedin",
+      "company": "HP",
+      "title": "Software Engineer",
+      "location": "Austin, TX",
+      "posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-18",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-at-hp-4504143082",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-19T05:00:29.734725+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "a3e080a933e5c2d52f96",
+          "attempted_at": "2026-12-19T05:00:29.734725+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4488486882",
       "source": "linkedin",
       "company": "HP",
@@ -68675,7 +68711,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4502040417",
@@ -68701,7 +68737,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4490811836",
@@ -70671,7 +70707,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4439391156",
@@ -73647,7 +73683,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4447779591",
@@ -85231,7 +85267,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468598277",
@@ -97056,7 +97092,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4440158569",
@@ -106410,7 +106446,6 @@
       "first_seen": "2026-11-06T00:58:44.848090+00:00",
       "discovery_queries": {
         "linkedin": [
-          "backend engineer",
           "software engineer"
         ]
       },
@@ -106423,7 +106458,7 @@
       "official_jd_fetched_at": "2026-11-28T07:18:03.428095+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-06T00:58:44.848090+00:00",
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -106493,7 +106528,7 @@
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-12-18T23:15:42.404349+00:00",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4414034567",
@@ -110348,7 +110383,7 @@
       "title": "Senior Software Engineer, Full Stack",
       "location": "Chicago, IL",
       "posted_date": "2026-11-04",
-      "aggregator_posted_date": "2026-11-26",
+      "aggregator_posted_date": "2026-12-18",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-full-stack-at-sentilink-4487557007",
@@ -110364,8 +110399,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-26T23:07:10.093599+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4459883616",
@@ -116306,7 +116341,7 @@
       "title": "Software Engineer II - Java, Officer",
       "location": "Burlington, MA",
       "posted_date": "2026-12-18",
-      "aggregator_posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-19",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-java-officer-at-state-street-4498210785",
@@ -116320,16 +116355,6 @@
           "software engineer"
         ]
       },
-      "recovery_methods": {
-        "generic_search": {
-          "input_hash": "c5e9f90613c0f27b6051",
-          "attempted_at": "2026-12-18T23:15:42.404349+00:00",
-          "outcome": "no_match"
-        }
-      },
-      "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-18T23:27:20.623201+00:00",
-      "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
@@ -116337,9 +116362,18 @@
       },
       "linkedin_detail_triage_hash": "6dd042c3b498f325544f",
       "linkedin_detail_deferred_at": "2026-12-18T23:15:42.404349+00:00",
-      "enrichment_status": "deferred",
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "c5e9f90613c0f27b6051",
+          "attempted_at": "2026-12-18T23:15:42.404349+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "deferred",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -116592,7 +116626,7 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-18T23:27:20.623201+00:00",
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": false,
@@ -118091,6 +118125,36 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-07T19:00:16.149681+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4502945397",
+      "source": "linkedin",
+      "company": "Sunwest Bank",
+      "title": "Senior Software Engineer",
+      "location": "Draper, UT",
+      "posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-18",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-sunwest-bank-4502945397",
+      "official_url": "",
+      "description": "**Job Title: Senior Software Engineer** **Department:** **Product \\& Engineering\\- 76** **Reports to: Software Engineer Manager** **Status:** **Exempt Non\\-Exempt** **About the Role** ------------------ As a Software Engineer, you'll have the chance to design, build, and maintain innovative software solutions that drive both reliability and efficiency. You'll collaborate with dynamic teams to deliver high\\-quality products that not only meet business and customer needs but also contribute directly to strategic success and ongoing improvement. **Work Details** ---------------- Schedule: Monday – Friday, Work hours may vary based on operational needs and may include early mornings or extended hours as required. Work Location: Onsite Travel: None **What You’ll Do** ------------------ * Design, develop, and maintain scalable full\\-stack applications using modern .NET technologies and cloud\\-native architecture. * Build and integrate RESTful APIs and microservices to support performance, reliable systems. * Collaborate with cross\\-functional teams, including Product, QA, and UX, to deliver high\\-quality software solutions aligned with business needs. * Contribute to system and database architecture decisions to ensure scalability, performance, and maintainability. * Write clean, efficient, and well\\-tested code while adhering to engineering best practices and design patterns. * Participate in code reviews, sprint planning, and technical discussions to continuously improve team output. * Support CI/CD pipelines and deployment processes to ensure smooth releases and system reliability. * Identify, troubleshoot, and resolve technical issues while continuously improving existing systems. * Design and ship features using AI across the software development lifecycle, from design and coding to testing, code review, and deployment. * Partner with Product, Compliance, Security, and Risk to make sure AI\\-assisted development and solutions meet regulatory, data privacy, and governance requirements. * Set technical direction and mentor other engineers on AI and engineering best practices. **What We’re Looking For** -------------------------- *(Required)* * Strong experience in software development using **C\\#, .NET Core, ASP.NET Core**, and modern frameworks. * Experience building and consuming **RESTful APIs** and working with microservices architectures. * Solid understanding of relational and/or non‑relational databases (e.g., SQL Server, PostgreSQL, MongoDB). * Familiarity with cloud platforms and services (preferably **Azure**) and cloud‑native application design. * Experience with version control, CI/CD pipelines, and modern DevOps practices. * Strong problem‑solving skills and ability to work collaboratively in a fast‑paced environment. * 6\\+ years of professional software engineering experience, with a record of owning systems end to end. * Experience mentoring engineers. *(Nice to Have)* * Front‑end experience with **Blazor, React, or Angular**. * Experience with performance tuning, database optimization, and monitoring tools. * Knowledge of security best practices, authentication/authorization, and compliance standards. * Hands\\-on experience building production applications with LLMs or ML services. **Why You’ll Love Working Here** -------------------------------- * Team Culture * Growth Opportunities * Benefits or Perks **Posting Location(s):** ------------------------ * Draper Banking Officer; 25 E Scenic Pointe Dr, Draper, UT 84020 **Physical Demands:** --------------------- In general, the following physical demands are representative of those that must be met by an employee to successfully perform the essential functions of this job. Reasonable accommodations may be made to allow differently abled individuals to perform the essential functions of the job. (Check the box that applies by double clicking on the box.) * Sedentary: Limited activity, no lifting, limited walking * Moderate: Mostly standing, walking, bending, frequent lifting * Light: Office work, some lifting, bending, stooping or kneeling, walking * Arduous: Heavy lifting, bending, crawling, climbing **The Fine Print** ------------------ This job description reflects the general nature of the role and may change as business needs evolve. We are an equal opportunity employer. Sunwest Bank works with staff members and customers without regard to race, ancestry, national origin, sex, marital status, age, religion, medical condition, handicap, disability or veteran status and to assist the Bank in maintaining its Affirmative Action Program. Compliance with Bank Secrecy Act laws and regulations is considered an extremely serious matter, and it is intended that Sunwest Bank, through the purposeful efforts of its employees and officers, are expected to make every resolute attempt to conform to its Bank Secrecy Act Program and Procedures. Failure to comply will be reflected in their performance review as well as in any bonus compensation programs in which they may participate. Attend and complete all required classroom, computer\\-based, web\\-based and seminar training. It is the individual responsibility of every employee to maintain a current awareness and understanding of and to fully comply with Sunwest Bank’s “Code of Ethics and Conduct.” Each employee is also expected to maintain an awareness of the laws, regulations, internal policies and procedures that are appropriate for his/her position. Note: The preceding job description has been designed to indicate the general nature and level and work performed by employees within this classification. It is not designed to contain or be interpreted as a comprehensive inventory of all duties, responsibilities, and qualifications required of employees assigned to this job. All job descriptions can be amended without notice as warranted by business necessity. **Federal Deposit Insurance Act** This position is subject to Section 19 of the Federal Deposit Insurance Act. As such, an employment offer for this position is contingent on Sunwest Bank’s review of criminal conviction history, including pretrial diversions or program entries.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-19T05:00:29.734725+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "jd_recovery_at": "2026-12-19T05:00:29.734725+00:00",
+      "enrichment_method": "exact_indeed_peer",
+      "enrichment_status": "resolved",
+      "direct_original_fetched": true,
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4485045661",
@@ -127013,6 +127077,52 @@
       "enrichment_method": "linkedin_http"
     },
     {
+      "job_id": "4504179271",
+      "source": "linkedin",
+      "company": "U.S. Bank",
+      "title": "Software Engineer 2 (.NET / Java Spring Boot / AWS)",
+      "location": "Atlanta, GA",
+      "posted_date": "2026-12-18",
+      "aggregator_posted_date": "2026-12-18",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-2-net-java-spring-boot-aws-at-u-s-bank-4504179271",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-19T05:00:29.734725+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "57a61bcc92c1132998a1",
+          "attempted_at": "2026-12-19T05:00:29.734725+00:00",
+          "outcome": "no_match"
+        },
+        "direct_careers": {
+          "input_hash": "ebc4948673a4d86b3102",
+          "attempted_at": "2026-12-19T05:00:29.734725+00:00",
+          "outcome": "no_match"
+        },
+        "site_exact": {
+          "input_hash": "dcd14600bf4437d6d26f",
+          "attempted_at": "2026-12-19T05:00:29.734725+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-19T05:00:52.264201+00:00",
+      "official_search_status": "no_match",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4471172418",
       "source": "linkedin",
       "company": "U.S. Bank",
@@ -130506,7 +130616,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -130532,7 +130642,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -130635,7 +130745,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4503936410",
@@ -130660,7 +130770,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -130681,13 +130791,12 @@
       "first_seen": "2026-12-18T23:15:42.404349+00:00",
       "discovery_queries": {
         "linkedin": [
-          "backend engineer",
           "software engineer"
         ]
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
+      "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": true
     },
     {
@@ -134977,7 +135086,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4471438339",
@@ -135842,7 +135951,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4464249638",
