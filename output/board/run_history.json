@@ -2,6 +2,160 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-19T05:01:44.525516+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 1,
+      "cache_reused": 311,
+      "peer_reused": 0,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 2,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 2
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1947,
+      "requests": 1,
+      "input_tokens": 2365,
+      "cached_input_tokens": 0,
+      "output_tokens": 281,
+      "reasoning_tokens": 158,
+      "estimated_usd": 0.000377,
+      "latency_seconds": 2.848,
+      "latency_measured": true,
+      "effective_rpm": 21.07,
+      "effective_tpm": 55744.38,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 1,
+      "funnel": {
+        "after_dedup": 8933,
+        "after_company": 8402,
+        "after_hard_filter": 7753,
+        "after_prefilter": 2626,
+        "official_duplicates_suppressed": 367,
+        "retry_only_carried": 0,
+        "dropped": 6131
+      },
+      "output": {
+        "tier_a": 39,
+        "tier_b": 153,
+        "ab_before_cap": 192,
+        "shown": 192,
+        "new_jobs": 8,
+        "new_jobs_added": 2,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 3,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 5,
+            "added": 2
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3584,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 86,
+          "identity_needed": 77,
+          "identities_resolved": 41,
+          "cache_reused": 1,
+          "http_requests": 62,
+          "jds_resolved": 5,
+          "direct_http_resolved": 5,
+          "remaining_no_jd": 3584,
+          "failure_reasons": {
+            "no_direct_or_official_url": 9
+          }
+        },
+        "remaining_no_jd": 3550,
+        "failure_reasons": {
+          "no_enrichment_path": 2914,
+          "linkedin_rate_limited": 181,
+          "linkedin_http_429": 10,
+          "official_detail_deferred": 55,
+          "no_direct_or_official_url": 9,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26016937?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+              "company": "American Express",
+              "title": "Software Engineer II"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 2.848,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 2365,
+            "cached_input_tokens": 0,
+            "output_tokens": 281,
+            "reasoning_tokens": 158,
+            "estimated_usd": 0.000377
+          },
+          "decisions": [
+            {
+              "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26016937?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "REST APIs and data workflows",
+                "SQL and platform monitoring"
+              ],
+              "main_gaps": [
+                "Adobe Real-Time CDP",
+                "Adobe Journey Optimizer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-19T01:21:37.196878+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -25733,237 +25887,6 @@
       },
       "comparison": {},
       "batches": []
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-15T09:29:59.681417+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 4,
-      "cache_reused": 238,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 4,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 3,
-        "prior_rule_result_now_eligible_for_llm": 1
-      },
-      "rescored_within_24h": 1,
-      "fallback_count": 0,
-      "rule_count": 1904,
-      "requests": 2,
-      "input_tokens": 10756,
-      "cached_input_tokens": 0,
-      "output_tokens": 1104,
-      "reasoning_tokens": 696,
-      "estimated_usd": 0.001628,
-      "latency_seconds": 10.172,
-      "latency_measured": true,
-      "effective_rpm": 11.8,
-      "effective_tpm": 69956.74,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 4,
-      "funnel": {
-        "after_dedup": 8674,
-        "after_company": 8193,
-        "after_hard_filter": 7537,
-        "after_prefilter": 2497,
-        "official_duplicates_suppressed": 351,
-        "retry_only_carried": 0,
-        "dropped": 6013
-      },
-      "output": {
-        "tier_a": 27,
-        "tier_b": 132,
-        "ab_before_cap": 159,
-        "shown": 159,
-        "new_jobs": 10,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 10,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3549,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 46,
-          "identity_needed": 46,
-          "http_requests": 44,
-          "identities_resolved": 36,
-          "jds_resolved": 9,
-          "direct_http_resolved": 9,
-          "remaining_no_jd": 3549,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3518,
-        "failure_reasons": {
-          "no_enrichment_path": 2892,
-          "linkedin_rate_limited": 179,
-          "linkedin_http_429": 9,
-          "official_detail_deferred": 56,
-          "linkedin_http_network_error": 2,
-          "indeed_detail_missing_or_thin": 1,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src%3D&gh_jid=8477890",
-              "company": "Robinhood",
-              "title": "Software Engineer II, Backend"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.44,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 4076,
-            "cached_input_tokens": 0,
-            "output_tokens": 344,
-            "reasoning_tokens": 249,
-            "estimated_usd": 0.00058
-          },
-          "decisions": [
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src%3D&gh_jid=8477890",
-              "match_score": 77.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend services and APIs",
-                "Performance and reliability"
-              ],
-              "main_gaps": [
-                "2+ years software development"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
-              "company": "Palantir Technologies",
-              "title": "Full Stack Software Engineer - Sovereign AI Platform"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/reddit/jobs/8486997",
-              "company": "Reddit",
-              "title": "Machine Learning Platform Engineer"
-            },
-            {
-              "key": "id::indeed::in-c0520c3a1e43287b",
-              "company": "All IT Solutions LLC",
-              "title": "AI Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 5.732,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 3,
-            "input_tokens": 6680,
-            "cached_input_tokens": 0,
-            "output_tokens": 760,
-            "reasoning_tokens": 447,
-            "estimated_usd": 0.001048
-          },
-          "decisions": [
-            {
-              "key": "url::https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "React and full-stack delivery",
-                "Production agentic AI"
-              ],
-              "main_gaps": [
-                "2+ years frontend engineering",
-                "Design-system experience"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/reddit/jobs/8486997",
-              "match_score": 62.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Spark and Databricks pipelines",
-                "Retrieval platform experience"
-              ],
-              "main_gaps": [
-                "3–4 years ML infrastructure",
-                "Large-scale streaming systems"
-              ]
-            },
-            {
-              "key": "id::indeed::in-c0520c3a1e43287b",
-              "match_score": 35.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production LLM and RAG systems",
-                "Python APIs and deployment"
-              ],
-              "main_gaps": [
-                "14+ years software development"
-              ]
-            }
-          ]
-        }
-      ]
     }
   ]
 }
