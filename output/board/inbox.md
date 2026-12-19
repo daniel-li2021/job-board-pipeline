@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-19 08:21 PST
-- Snapshot (UTC): 2026-12-19T16:21:10.769243+00:00
-- Jobs: 74 (Tier A/B only)
-- Last 24 hours: 49
-- Last 3 days: 74
+- Updated (PT): 2026-12-19 12:02 PST
+- Snapshot (UTC): 2026-12-19T20:02:01.147196+00:00
+- Jobs: 82 (Tier A/B only)
+- Last 24 hours: 57
+- Last 3 days: 82
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -49,9 +49,10 @@ The 7-day dump is `latest.md`.
 | B | 81 | indeed | MiniMed | Software Test Engineer II | Northridge, CA, US | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=df945b31203564c3) |
 | B | 81 | indeed | PAR Technology | Software Engineer | New Hartford, NY, US | 2026-12-17 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c9f2e7527c0d21be) |
 | B | 80 | indeed | Infosys | .NET Full Stack Developer | Austin, TX, US | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=0e6f238c7db50ba5) |
-| B | 84 | linkedin | U.S. Bank | Software Engineer 2 (.NET / Java Spring Boot / AWS) | Atlanta, GA | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-net-java-spring-boot-aws-at-u-s-bank-4504179271) |
+| B | 80 | linkedin | U.S. Bank | Software Engineer 2 (.NET / Java Spring Boot / AWS) | Atlanta, GA | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-net-java-spring-boot-aws-at-u-s-bank-4504179271) |
 | B | 80 | linkedin | State Street | Software Engineer II - Java, Officer | Burlington, MA | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-java-officer-at-state-street-4498210785) |
 | B | 80 | linkedin | Avid Technology Professionals | Software Engineer 2 | Annapolis Junction, MD | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-at-avid-technology-professionals-4502039707) |
+| B | 80 | linkedin | Tanium | Applied AI Engineer II | Durham, NC | 2026-12-19 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-engineer-ii-at-tanium-4487345900) |
 | B | 83 | indeed | Publix | Software Engineer - POS Software Engineering 2 (Hybrid) | Lakeland, FL, US | 2026-12-17 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e7d8be6a18d75b16) |
 | B | 84 | indeed |  | Software Engineer I (Full-Stack) | Paramus, NJ, US | 2026-12-17 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8e77f323e12242ec) |
 | B | 83 | indeed | Daimler Truck North America | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC, US | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d1f787d3e7681180) |
@@ -59,9 +60,16 @@ The 7-day dump is `latest.md`.
 | B | 84 | indeed | TriNet USA, Inc. | Associate Front-End Developer | Atlanta, GA, US | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=464fa0aa37819f0d) |
 | B | 84 | indeed | TriNet USA, Inc. | Associate Front-End Developer | Remote, US | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=5bece1d29db5c07d) |
 | B | 78 | indeed | Infosys | AWS Redshift Data Engineer | Charlotte, NC, US | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=613064af1b6b437c) |
-| B | 79 | linkedin | Cisco | Software Engineer -- Splunk Platform Authorization | Denver, CO | 2026-12-17 | newly_discovered | - | unreviewed | official_gap | [open](https://www.linkedin.com/jobs/view/software-engineer-splunk-platform-authorization-at-cisco-4503906062) |
 | B | 75 | linkedin | HP | Software Engineer | Austin, TX | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-hp-4504143082) |
+| B | 75 | linkedin | Cisco | Software Engineer -- Splunk Platform Authorization | Denver, CO | 2026-12-17 | newly_discovered | - | unreviewed | official_gap | [open](https://www.linkedin.com/jobs/view/software-engineer-splunk-platform-authorization-at-cisco-4503906062) |
+| B | 79 | linkedin | Evlo AI | LLM / GenAI Engineer | Washington, DC | 2026-12-19 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4503382379) |
+| B | 79 | linkedin | Evlo AI | LLM / GenAI Engineer | Minneapolis, MN | 2026-12-19 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4503388263) |
+| B | 75 | linkedin | Simplot Company | AI Engineer (Boise) | Boise, ID | 2026-12-19 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-boise-at-simplot-company-4499056401) |
+| B | 75 | linkedin | ADP | Machine Learning Engineer | Alpharetta, GA | 2026-12-19 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-adp-4502581724) |
+| B | 75 | linkedin | INSPYR Solutions | AI/ML Engineer | Miami, FL | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-ml-engineer-at-inspyr-solutions-4504145986) |
+| B | 75 | linkedin | Shipium | Machine Learning Engineer | Seattle, WA | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-shipium-4499625333) |
 | B | 75 | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-12-17 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4502471650) |
+| B | 75 | linkedin | Goodwin Recruiting | AI Engineer JN -122026-184940 | San Bruno, CA | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-jn-122026-184940-at-goodwin-recruiting-4502999701) |
 | B | 78 | indeed | NVIDIA | Software Verification Engineer - New College Grad 2027 | Westford, MA, US | 2026-12-17 | 1to3d | NVIDIA | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=34e74f9fdb788fd3) |
 | B | 77 | indeed | TikTok USDS JV | Test Development Engineer - Software Assurance | Washington, DC, US | 2026-12-18 | newly_discovered | TikTok | unreviewed | official_identity_unmatched | [open](https://careers.tiktokusds.com/usds/position/7718173657063442693/detail) |
 | B | 78 | indeed | The Home Depot | Data Engineer II | Atlanta, GA, US | 2026-12-18 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=aa8a98c4ef30d74d) |
