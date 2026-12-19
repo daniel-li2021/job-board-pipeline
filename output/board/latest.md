@@ -1,53 +1,50 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-19_0501
+# ATS / LinkedIn board — 7-day view — 2026-12-19_1621
 
-- Updated (PT): 2026-12-18 21:06 PST
-- Snapshot (UTC): 2026-12-19T05:06:01.230175+00:00
-- Last 24 hours: 54
-- Last 3 days: 73
+- Updated (PT): 2026-12-19 08:27 PST
+- Snapshot (UTC): 2026-12-19T16:27:11.511241+00:00
+- Last 24 hours: 49
+- Last 3 days: 74
 
 If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) instead of this file.
 
 ## Run stats
 
-- Source raw: ATS 3003 / Linkedin 4740 / Indeed 861 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8933 -> after company filter 8402 -> after hard filter 7753 -> after role+seniority prefilter 2626 | dropped 6131
-- LLM usage: jobs scored 1 / API requests 1 / cache reused 311 (cross-pipeline 0) / rule fallback+overflow 1947 (thin local cards 1222, recency-gated 1, overflow 0, new/changed 2)
-- LLM cache causes: new 2 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 4 / rescored <24h 0
-- LLM cost: model gpt-6-luna / API requests 1 / jobs scored 1 / tokens input 2365 (cached 0) / output 281 (reasoning 158) / estimated cost $0.0004
-- New jobs discovered this run: 8
-- Output sizing: Tier A 39 / Tier B 153 / A+B actionable 192 / Shown in latest.md 192 (no hard cap)
-- Recency (kept): <3h 0 / 3-24h 1 / 1-3d 70 / newly-disc 245 / 3-7d 11 / >7d 1932
-- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 4023 of 4024 / Indeed unique 840 of 840
+- Source raw: ATS 2998 / Linkedin 4740 / Indeed 857 / Glassdoor 381 (Big Company Official runs separately)
+- Funnel: after dedup 8924 -> after company filter 8394 -> after hard filter 7744 -> after role+seniority prefilter 2645 | dropped 6100
+- LLM usage: jobs scored 99 / API requests 11 / cache reused 233 (cross-pipeline 0) / rule fallback+overflow 1929 (thin local cards 1222, recency-gated 0, overflow 0, new/changed 103)
+- LLM cache causes: new 98 / material JD 5 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 13 / rescored <24h 5
+- LLM cost: model gpt-6-luna / API requests 11 / jobs scored 99 / tokens input 138362 (cached 17427) / output 21340 (reasoning 13035) / estimated cost $0.0229
+- New jobs discovered this run: 314
+- Output sizing: Tier A 36 / Tier B 157 / A+B actionable 193 / Shown in latest.md 193 (no hard cap)
+- Recency (kept): <3h 0 / 3-24h 1 / 1-3d 88 / newly-disc 247 / 3-7d 8 / >7d 1917
+- LinkedIn vs Indeed exact coverage: overlap 1 / LinkedIn unique 4023 of 4024 / Indeed unique 839 of 839
 - Linkedin top exact-unique queries: software engineer=1501, ai engineer=1050, full-stack engineer=460
-- Indeed top exact-unique queries: ai engineer=218, software engineer=215, llm engineer=92, software engineer ii=86, platform engineer=86
+- Indeed top exact-unique queries: software engineer=226, ai engineer=215, llm engineer=92, platform engineer=89, infrastructure engineer=89
 
-## Tier A - apply now / referral (39)
+## Tier A - apply now / referral (36)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Verified | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 96 | cached_llm | indeed | Red Hawk Technologies | AI Engineer (Entry Level) | Remote, US | 2026-12-16 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=8c3f3b742e02e0b9) |
 | 97 | cached_llm | indeed | Scotiabank | Associate AI Engineer | Dallas, TX, US | 2026-12-18 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=6e6a6ca6dad52909) |
-| 97 | cached_llm | indeed | Nabors Industries | ACE - Software Developer (IT AI Center of Excellence) | Houston, TX, US | 2026-12-16 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=051bba5398ec9f14) |
-| 95 | cached_llm | indeed | HIKE HEALTH | Junior Full-stack Software Engineer | Haddonfield, NJ, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a16f14e81692ef9a) |
+| 95 | cached_llm | indeed | HIKE HEALTH | Junior Full-stack Software Engineer | Haddonfield, NJ, US | 2026-12-18 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a16f14e81692ef9a) |
 | 94 | cached_llm | indeed | Mastercard | Software Engineer I | O'Fallon, MO, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c134cbf9a5391b86) |
-| 91 | cached_llm | indeed | USAA | Entry-Level Full-Stack Software Engineer | San Antonio, TX, US | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=2fa6e0a1e1ba46ad) |
-| 93 | cached_llm | indeed | Super Micro Computer, Inc. | Software Engineer | San Jose, CA, US | 2026-12-15 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=938b53d61d7e7ca2) |
+| 91 | cached_llm | indeed | USAA | Entry-Level Full-Stack Software Engineer | San Antonio, TX, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=2fa6e0a1e1ba46ad) |
+| 93 | cached_llm | indeed | Super Micro Computer, Inc. | Software Engineer | San Jose, CA, US | 2026-12-15 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=938b53d61d7e7ca2) |
+| 90 | llm | indeed | Teradyne | Software Engineer | Agoura Hills, CA, US | 2026-12-18 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=1fa9f6b205ee59df) |
 | 90 | cached_llm | indeed | Lumen | AI Technologist - Data Engineer | OR, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=0eda75d776bea38b) |
 | 94 | cached_llm | indeed | Britebound | Junior Software Engineer | Boston, MA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=88424b5ae9b34d51) |
 | 94 | cached_llm | indeed | Trafigura | Associate Forward Deployed Engineer - Houston | Houston, TX, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=9dca5554e821ce97) |
 | 93 | cached_llm | indeed |  | Software Engineer, New Grad | San Francisco, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=88c9bcd34a4fc73a) |
 | 93 | cached_llm | indeed | HCA Healthcare | Associate Software Engineer | Nashville, TN, US | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=7a977d465d442ea0) |
-| 91 | cached_llm | indeed |  | LLM Evaluation Engineer — Evaluator Pipeline | Remote, US | 2026-12-18 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=61808a67b6dac205) |
-| 91 | cached_llm | indeed | Onboardworks | Web Developer- fresher | Texas City, TX, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=830bb663e2e44196) |
 | 93 | metadata_ai_fallback | linkedin | CHAMP | Software Engineer I | Cleveland, OH | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-i-at-champ-4503790091) |
-| 89 | cached_llm | indeed | Micron Technology | New College Grad - AI Engineer | Boise, ID, US | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=8fb9f2e2721b1a44) |
-| 88 | cached_llm | indeed | Teradyne | Software Engineer | Agoura Hills, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=1fa9f6b205ee59df) |
-| 87 | cached_llm | indeed | Twitch | Software Engineer I, Creator Monetization | San Francisco, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=970dfac8362bf4ff) |
+| 89 | cached_llm | indeed | Micron Technology | New College Grad - AI Engineer | Boise, ID, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=8fb9f2e2721b1a44) |
+| 86 | cached_llm | indeed | Hewlett Packard Enterprise / HPE | Software Engineer 2 | Sunnyvale, CA, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | official_identity_unmatched | - | [open](https://www.indeed.com/viewjob?jk=a5fe2c50c151c03d) |
+| 87 | cached_llm | indeed | Twitch | Software Engineer I, Creator Monetization | San Francisco, CA, US | 2026-12-18 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=970dfac8362bf4ff) |
+| 88 | llm | indeed | Vanguard | AI Engineer | Charlotte, NC, US | 2026-12-18 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=29f1fefd5920d5a4) |
 | 87 | cached_llm | indeed | GM Financial | Software Development Engineer I | Arlington, TX, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=e6aef565d3cf058e) |
 | 85 | cached_llm | indeed | Lumen Marketing | AI / Automation Partner (Backend & Integrations) | Remote, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=8bdcb9431e4e73ab) |
-| 88 | cached_llm | indeed | Sherwin-Williams | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=911519669a5211e4) |
-| 89 | cached_llm | indeed | World Class Industries | Associate Software Developer | Hiawatha, IA, US | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c1eafd3c8ac29f48) |
-| 89 | cached_llm | linkedin | Nevis | Applied AI Engineer | New York, NY | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/applied-ai-engineer-at-nevis-4494868876) |
+| 89 | cached_llm | linkedin | Nevis | Applied AI Engineer | New York, NY | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/applied-ai-engineer-at-nevis-4494868876) |
+| 89 | cached_llm | indeed | Northwestern Medicine | Software Developer Associate | Chicago, IL, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=65f13f7cb3efa7a4) |
 | 89 | cached_llm | indeed | The Dallas Morning News | Newsroom AI and Automation Developer | Dallas, TX, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=276be94ca663a4e4) |
 | 89 | cached_llm | linkedin | Northwestern Medicine | Software Developer Associate | Chicago, IL | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-developer-associate-at-northwestern-medicine-4502032406) |
 | 88 | cached_llm | indeed | Q2ebanking | Software Engineer | Austin, TX, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=9536666c098d036b) |
@@ -65,56 +62,60 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 93 | rule_fallback | linkedin | Kareer Basycs | Junior Python Developer | United States | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/junior-python-developer-at-kareer-basycs-4468572925) |
 | 93 | rule_fallback | linkedin | IBM | Entry Level Software Developer-Tucson-AZ | Tucson, AZ | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/entry-level-software-developer-tucson-az-at-ibm-4468180871) |
 
-## Tier B - worth applying (153)
+## Tier B - worth applying (157)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Verified | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 86 | cached_llm | indeed | Hewlett Packard Enterprise / HPE | Software Engineer 2 | Sunnyvale, CA, US | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | official_identity_unmatched | - | [open](https://www.indeed.com/viewjob?jk=a5fe2c50c151c03d) |
+| 91 | llm | indeed | VAST Data | Software Engineer - vForce VMS | Raleigh, NC, US | 2026-12-19 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c0708a5593977c34) |
+| 86 | cached_llm | indeed | Jack Henry & Associates | Software Engineer | Monett, MO, US | 2026-12-10 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=8dcb009af391d176) |
 | 86 | cached_llm | indeed | Jack Henry & Associates | Software Engineer | KS, US | 2026-12-10 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=962bb0ab0e50f854) |
 | 87 | cached_llm | indeed | Balance Financial Management | Software Developer – AI & LLM Applications | Santa Barbara, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=1cc60c698447477a) |
-| 86 | cached_llm | indeed | Protective | Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insura | Remote, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=6e045835dc260f85) |
+| 87 | llm | indeed | Protective | Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insura | Remote, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=6e045835dc260f85) |
 | 86 | cached_llm | indeed | Esri | Spatial Data Engineer I | Redlands, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=000af1a7a16ed804) |
-| 88 | cached_llm | indeed | Katalyst Healthcares & Life Sciences | AI Engineer | Atlanta, GA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=4acc68b9377f006d) |
-| 88 | cached_llm | indeed | Wawa | Associate Data Engineer | Media, PA, US | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=e25c7dffe5415416) |
-| 88 | cached_llm | indeed | Concentrix | Software Engineer – AI Engineering | Austin, TX, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=aa13cbacc8820795) |
-| 84 | cached_llm | indeed | BNY | Associate, Full-Stack Engineer | Jersey City, NJ, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=ab999b978cffe72c) |
+| 88 | cached_llm | indeed | Katalyst Healthcares & Life Sciences | AI Engineer | Atlanta, GA, US | 2026-12-18 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=4acc68b9377f006d) |
+| 84 | cached_llm | indeed | BNY | Associate, Full-Stack Engineer | Jersey City, NJ, US | 2026-12-18 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=ab999b978cffe72c) |
 | 84 | cached_llm | indeed | Avera Health | Application Developer | Sioux Falls, SD, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=327b7193156353da) |
 | 84 | cached_llm | indeed | AssetMark | Junior Calculations Software Engineer | Austin, TX, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=9bed77e231742075) |
-| 83 | cached_llm | indeed | PIONEER CONSULTING SERVICES | Junior JAVA Developer | Dallas, TX, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=04aa54ba910df5a4) |
 | 82 | cached_llm | indeed |  | Full Stack Engineer | Tarzana, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=31bb9170144d0a40) |
-| 82 | cached_llm | indeed | Beta Soft System Inc. | Entry Level Software Tester/QA Engineer | Jersey City, NJ, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=12e27b0d0285a52f) |
 | 81 | cached_llm | indeed | MiniMed | Software Test Engineer II | Northridge, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=df945b31203564c3) |
 | 81 | cached_llm | indeed | PAR Technology | Software Engineer | New Hartford, NY, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c9f2e7527c0d21be) |
 | 80 | cached_llm | indeed | Infosys | .NET Full Stack Developer | Austin, TX, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=0e6f238c7db50ba5) |
-| 80 | rule_fallback | linkedin | U.S. Bank | Software Engineer 2 (.NET / Java Spring Boot / AWS) | Atlanta, GA | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-2-net-java-spring-boot-aws-at-u-s-bank-4504179271) |
+| 84 | metadata_ai_fallback | linkedin | U.S. Bank | Software Engineer 2 (.NET / Java Spring Boot / AWS) | Atlanta, GA | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-2-net-java-spring-boot-aws-at-u-s-bank-4504179271) |
 | 80 | rule_fallback | linkedin | State Street | Software Engineer II - Java, Officer | Burlington, MA | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-java-officer-at-state-street-4498210785) |
 | 80 | rule_fallback | linkedin | Avid Technology Professionals | Software Engineer 2 | Annapolis Junction, MD | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-2-at-avid-technology-professionals-4502039707) |
 | 83 | cached_llm | indeed | Publix | Software Engineer - POS Software Engineering 2 (Hybrid) | Lakeland, FL, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=e7d8be6a18d75b16) |
 | 84 | cached_llm | indeed |  | Software Engineer I (Full-Stack) | Paramus, NJ, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=8e77f323e12242ec) |
-| 83 | cached_llm | indeed | Planning Pod | Forward Deployed Engineer | Raleigh, NC, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=095c2c0e1a2112bd) |
+| 83 | llm | indeed | Daimler Truck North America | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=d1f787d3e7681180) |
+| 84 | llm | indeed | TriNet | Associate Front-End Developer | Atlanta, GA, US | 2026-12-10 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=7b73bd5487bf5937) |
+| 84 | llm | indeed | TriNet USA, Inc. | Associate Front-End Developer | Atlanta, GA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=464fa0aa37819f0d) |
+| 84 | cached_llm | indeed | TriNet USA, Inc. | Associate Front-End Developer | Remote, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=5bece1d29db5c07d) |
 | 78 | cached_llm | indeed | Infosys | AWS Redshift Data Engineer | Charlotte, NC, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=613064af1b6b437c) |
+| 79 | metadata_ai_fallback | linkedin | Cisco | Software Engineer -- Splunk Platform Authorization | Denver, CO | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/software-engineer-splunk-platform-authorization-at-cisco-4503906062) |
 | 75 | rule_fallback | linkedin | HP | Software Engineer | Austin, TX | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-hp-4504143082) |
-| 75 | rule_fallback | linkedin | Cisco | Software Engineer -- Splunk Platform Authorization | Denver, CO | 2026-12-17 | newly_discovered | low | swe | - | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/software-engineer-splunk-platform-authorization-at-cisco-4503906062) |
 | 75 | rule_fallback | linkedin | Craftbridge Digital | Software Engineer | Austin, TX | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4502471650) |
 | 78 | cached_llm | indeed | NVIDIA | Software Verification Engineer - New College Grad 2027 | Westford, MA, US | 2026-12-17 | 1to3d | low | swe | NVIDIA | unreviewed | official_identity_unmatched | - | [open](https://www.indeed.com/viewjob?jk=34e74f9fdb788fd3) |
 | 77 | cached_llm | indeed | TikTok USDS JV | Test Development Engineer - Software Assurance | Washington, DC, US | 2026-12-18 | newly_discovered | low | swe | TikTok | unreviewed | official_identity_unmatched | yes | [open](https://careers.tiktokusds.com/usds/position/7718173657063442693/detail) |
 | 78 | cached_llm | indeed | The Home Depot | Data Engineer II | Atlanta, GA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=aa8a98c4ef30d74d) |
 | 77 | cached_llm | indeed | Clearwater Analytics (CWAN) | Software Development Engineer I | Boise, ID, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a5100db42c2612c5) |
+| 78 | llm | indeed | Twitch | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA, US | 2026-12-19 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=f3eea8e5f14dff3e) |
 | 79 | cached_llm | indeed | Barton Malow Company | Data and Automation Engineer 2 | Southfield, MI, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a5e6c0fd0c91ad7a) |
 | 79 | cached_llm | indeed | Systimmune | Data Engineer | Bothell, WA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=067255e792818066) |
 | 78 | cached_llm | indeed | CLERA | Founding Product Engineer | San Francisco, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a0d7998fc3f6cb2b) |
 | 78 | cached_llm | indeed | Savage | Software Engineer | Midvale, UT, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=78f2f146c8833a10) |
 | 77 | cached_llm | indeed | University of California - San Francisco | Applications Programmer 2 | San Francisco, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=07aa4bd5f2f89d76) |
-| 76 | cached_llm | indeed | Campos | Machine Learning Engineer | Pittsburgh, PA, US | 2026-12-17 | 1to3d | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=1962d7ba8d817031) |
-| 77 | cached_llm | indeed | NVIDIA | Developer Technology Engineer, AI - New College Grad 2026 | Santa Clara, CA, US | 2026-12-17 | newly_discovered | low | swe | NVIDIA | unreviewed | official_identity_unmatched | - | [open](https://www.indeed.com/viewjob?jk=88408733eac49880) |
-| 76 | cached_llm | linkedin | TikTok USDS Joint Venture | Machine Learning Engineer, E-commerce Recommendation Foundation | Seattle, WA | 2026-12-17 | newly_discovered | low | ai | TikTok | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-e-commerce-recommendation-foundation-at-tiktok-usds-joint-venture-4503748335) |
+| 76 | llm | indeed |  | Website Developer /Front end, Back end and Database | Clarksville, TN, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=99b0d4cd3f20a1d6) |
+| 77 | cached_llm | indeed | NVIDIA | Developer Technology Engineer, AI - New College Grad 2026 | Santa Clara, CA, US | 2026-12-17 | 1to3d | low | swe | NVIDIA | unreviewed | official_identity_unmatched | - | [open](https://www.indeed.com/viewjob?jk=88408733eac49880) |
+| 76 | cached_llm | linkedin | TikTok USDS Joint Venture | Machine Learning Engineer, E-commerce Recommendation Foundation | Seattle, WA | 2026-12-17 | 1to3d | low | ai | TikTok | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-e-commerce-recommendation-foundation-at-tiktok-usds-joint-venture-4503748335) |
 | 77 | cached_llm | indeed | Machinify | AI Engineer / Agentic Systems | Palo Alto, CA, US | 2026-12-17 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=4595a2057b934f7b) |
 | 78 | cached_llm | indeed | Tampa General Hospital | Analytics Forward Deployed Software Engineer 1 | Tampa, FL, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c04e065dbfcefb2d) |
+| 76 | llm | indeed | Tennessee Titans | Data Engineer | Nashville, TN, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=10dbd8e7b665bd62) |
 | 76 | cached_llm | indeed |  | Mid-Level Full Stack TypeScript Developer | Remote, US | 2026-12-18 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=ef8f47737d20982d) |
 | 77 | cached_llm | indeed | Relativity Space | Avionics Test Automation Engineer I | Long Beach, CA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=806afa8640ed917e) |
 | 76 | cached_llm | indeed | HCLTech | AI Developer II | Washington, DC, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=a470d453acdefef9) |
 | 74 | cached_llm | indeed | Alarm.com | Device Engineer I | Tysons Corner, VA, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=5642e5b788e1929d) |
+| 74 | llm | indeed |  | Software Developer - C#/.NET | Utica, NY, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=4b046603b0bb3d7c) |
 | 74 | cached_llm | indeed | Tesla | Data Engineer, Inventory & Business DataMart | Fremont, CA, US | 2026-12-17 | newly_discovered | low | swe | Tesla | unreviewed | official_unsupported | - | [open](https://www.indeed.com/viewjob?jk=e4038ee699f55f20) |
+| 74 | llm | indeed | Caesars Entertainment | AWS Engineer I | Las Vegas, NV, US | 2026-12-18 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=ae23cfb94f1b46ec) |
 | 88 | cached_llm | linkedin | Clerkie | Backend Engineer | San Francisco, CA | 2026-12-15 | 3to7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-clerkie-4502786361) |
 | 93 | rule_fallback | linkedin | Jefferies | Associate, Software Developer - Fixed Income Technology (NY Repo) | New York, NY | 2026-09-23 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/associate-software-developer-fixed-income-technology-ny-repo-at-jefferies-4456899712) |
 | 88 | rule_fallback | glassdoor | Travelers | Data Engineer I (Databricks, AWS, Python) | Hartford, CT | - | gt7d | low | swe | - | unreviewed | official_gap | - | [open](https://www.glassdoor.com/job-listing/data-engineer-i-databricks-aws-python-travelers-JV_IC1148399_KO0,37_KE38,47.htm?jl=1010253881512) |
