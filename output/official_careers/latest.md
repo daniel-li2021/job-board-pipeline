@@ -1,38 +1,40 @@
-# Big Tech official careers — 7-day view — 2026-12-19_0037
+# Big Tech official careers — 7-day view — 2026-12-19_1537
 
-- Updated (PT): 2026-12-18 16:41 PST
-- Snapshot (UTC): 2026-12-19T00:41:03.743928+00:00
-- Last 24 hours: 0
-- Last 3 days: 40
+- Updated (PT): 2026-12-19 07:39 PST
+- Snapshot (UTC): 2026-12-19T15:39:55.795100+00:00
+- Last 24 hours: 1
+- Last 3 days: 42
 
 Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scoring/ranking.
 
 ## Run stats
 
-- Scraped companies: {'Amazon': 834, 'Oracle': 453, 'Capital One': 194, 'AMD': 7, 'JPMorgan Chase': 18, 'Google': 228, 'Disney': 133, 'Apple': 307, 'Expedia Group': 55, 'Qualcomm': 133, 'Microsoft': 208, 'NetApp': 96, 'Salesforce': 179, 'Flex': 3, 'Two Sigma': 47, 'PayPal': 102, 'Dell': 125, 'Uber': 209, 'TikTok': 684, 'DoorDash': 387, 'Snap': 95, 'Pinterest': 103, 'Snowflake': 292, 'Bloomberg': 19, 'Cloudflare': 558, 'Stripe': 394, 'Coinbase': 191, 'Robinhood': 203, 'Figma': 100, 'GitLab': 106, 'Discord': 23, 'Asana': 73, 'Brex': 274, 'Samsara': 267, 'Lyft': 76, 'Ramp': 163, 'Notion': 92, 'Linear': 25, 'Cohere': 97, 'SAP': 50, 'Pure Storage': 277, 'Databricks': 388, 'Roblox': 239, 'Airbnb': 90, 'Anthropic': 728, 'AppLovin': 24, 'ByteDance': 445, 'Chime': 79, 'Dropbox': 67, 'HubSpot': 11, 'Instacart': 73, 'MathWorks': 40, 'MongoDB': 285, 'Morgan Stanley': 112, 'Netflix': 54, 'OpenAI': 689, 'Palantir': 247, 'Reddit': 148, 'Red Hat': 45, 'Roku': 71, 'Block / Square': 163, 'Verkada': 288, 'WeRide': 2, 'Zscaler': 202, 'Chewy': 4, 'Duolingo': 53, 'IXL Learning': 98, 'Ansys': 19, 'PointClickCare': 62, 'Verizon': 12, 'Yext': 15}
-- Funnel: after dedup 12570 -> after company filter 12570 -> after hard filter 9848 -> after role+seniority prefilter 2260 | dropped 10310
-- LLM usage: scored 51 / API requests 6 / cache reused 298 (cross-pipeline 4) / rule fallback 1911
-- LLM cache causes: new 54 / material JD 1 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 5 / rescored <24h 1
-- LLM cost: model gpt-6-luna / API requests 6 / jobs scored 51 / tokens input 63666 (cached 6426) / output 10886 (reasoning 6343) / estimated cost $0.0112
-- New jobs discovered this run: 315
-- Output: Tier A 2 / Tier B 55 / shown 57
+- Scraped companies: {'Red Hat': 2, 'Google': 228, 'Amazon': 827, 'Oracle': 451, 'Capital One': 191, 'AMD': 6, 'Disney': 133, 'Apple': 301, 'Expedia Group': 54, 'Qualcomm': 133, 'Microsoft': 194, 'NetApp': 95, 'Salesforce': 178, 'JPMorgan Chase': 543, 'Flex': 3, 'Two Sigma': 47, 'PayPal': 104, 'TikTok': 683, 'Uber': 209, 'DoorDash': 388, 'Snap': 95, 'Pinterest': 102, 'Snowflake': 292, 'Bloomberg': 19, 'Cloudflare': 559, 'Stripe': 394, 'Coinbase': 191, 'Robinhood': 203, 'Figma': 100, 'GitLab': 106, 'Discord': 23, 'Asana': 73, 'Brex': 274, 'Samsara': 267, 'Lyft': 76, 'Ramp': 163, 'Notion': 92, 'Linear': 25, 'Cohere': 98, 'SAP': 50, 'Pure Storage': 277, 'Databricks': 388, 'Roblox': 237, 'Airbnb': 90, 'Anthropic': 726, 'AppLovin': 24, 'ByteDance': 446, 'Chime': 76, 'Dell': 122, 'Dropbox': 67, 'HubSpot': 11, 'Instacart': 73, 'MathWorks': 40, 'MongoDB': 285, 'Morgan Stanley': 113, 'Netflix': 55, 'OpenAI': 689, 'Palantir': 247, 'Reddit': 147, 'Roku': 71, 'Block / Square': 163, 'Verkada': 288, 'WeRide': 2, 'Zscaler': 202, 'Chewy': 4, 'Duolingo': 53, 'IXL Learning': 98, 'Ansys': 20, 'PointClickCare': 62, 'Verizon': 9, 'Yext': 15}
+- Funnel: after dedup 13007 -> after company filter 13007 -> after hard filter 10286 -> after role+seniority prefilter 2327 | dropped 10680
+- LLM usage: scored 17 / API requests 3 / cache reused 343 (cross-pipeline 0) / rule fallback 1967
+- LLM cache causes: new 23 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 5 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 3 / jobs scored 17 / tokens input 17193 (cached 0) / output 3472 (reasoning 1954) / estimated cost $0.0035
+- New jobs discovered this run: 121
+- Output: Tier A 2 / Tier B 57 / shown 59
 
 ## Tier A - apply now / referral (2)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 85 | llm | official | Oracle | Platform Software Engineer | United States | 2026-12-17 | 1to3d | high | swe | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354519) |
+| 85 | cached_llm | official | Oracle | Platform Software Engineer | United States | 2026-12-17 | 1to3d | high | swe | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354519) |
 | 89 | cached_llm | official | Roblox | [2027] Machine Learning Engineer, Early Career | San Mateo, CA, United States | 2026-12-15 | 3to7d | high | swe | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 
-## Tier B - worth applying (55)
+## Tier B - worth applying (57)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 94 | llm | official | Anthropic | Associate Applied AI, Rotational Program | San Francisco, CA; US | 2026-12-18 | 1to3d | high | ai | - | unreviewed | official_canonical | [open](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
+| 82 | llm | official | Apple | Applied AI Engineer - Health | Cupertino, United States of America | 2026-12-19 | 3to24h | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200701684/applied-ai-engineer-health) |
+| 94 | cached_llm | official | Anthropic | Associate Applied AI, Rotational Program | San Francisco, CA; US | 2026-12-18 | 1to3d | high | ai | - | unreviewed | official_canonical | [open](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
 | 82 | cached_llm | official | Google | Ads Solutions Engineer, gTech Agency and Partner Engineering | Chicago, IL, USA; New York, NY, USA; Sunnyvale, CA, USA | 2026-12-18 | 1to3d | high | swe | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/101995583366931142-ads-solutions-engineer-gtech-agency-and-partner-engineering) |
-| 81 | llm | official | Apple | Machine Learning Research Engineer, Siri Agent Modeling | Cupertino, United States of America | 2026-12-18 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200701048/machine-learning-research-engineer-siri-agent-modeling) |
+| 81 | cached_llm | official | Apple | Machine Learning Research Engineer, Siri Agent Modeling | Cupertino, United States of America | 2026-12-18 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200701048/machine-learning-research-engineer-siri-agent-modeling) |
 | 75 | rule | official | Microsoft | Azure Advanced Cloud Engineer 2 - Customer Focused | United States, Washington, Redmond; United States, Texas, Dallas; United States, Georgia, Atlanta; United States, District of Columbia, Washington D.C.; United States, California, Mountain View; United States, North Carolina, Charlotte; United States, Virginia, Reston | 2026-12-18 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556971484) |
 | 75 | rule | official | Uber | Software Engineer II, iOS- Maps Mobile Platform | San Francisco, CA, United States | 2026-12-18 | 1to3d | high | swe | Uber | unreviewed | official_canonical | [open](https://jobs.uber.com/en/jobs/303601) |
+| 75 | rule | official | JPMorgan Chase | Software Engineer III – MLOps | Plano, TX, United States | 2026-12-18 | 1to3d | high | swe | J.P. Morgan | unreviewed | official_canonical | [open](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795601) |
 | 75 | rule | official | Capital One | Full-stack Engineer 5 - People Tech | New York, NY; Plano, TX; McLean, VA | 2026-12-18 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-5---Intelligent-Foundations-and-Experiences--IFX-_R1005018-1) |
 | 75 | rule | official | Capital One | Machine Learning Engineer 4 - Intelligent Foundations and Experiences  | New York, NY | 2026-12-18 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1) |
 | 75 | rule | official | Capital One | Full-stack Engineer 5 | McLean, VA; New York, NY | 2026-12-18 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1001729-1) |
@@ -47,11 +49,11 @@ Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scori
 | 75 | rule | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1005004-1) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 (React, TypeScript, AWS) | McLean, VA | 2026-12-18 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1) |
 | 75 | rule | official | Capital One | Full Stack Engineer 4 | Richmond, VA | 2026-12-18 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1) |
-| 72 | llm | official | Amazon | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, California, USA | 2026-12-18 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
+| 77 | llm | official | JPMorgan Chase | Data Scientist – Process Intelligence Analytics | Plano, TX, United States | 2026-12-18 | 1to3d | high | ai | J.P. Morgan | unreviewed | official_canonical | [open](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788270) |
+| 72 | cached_llm | official | Amazon | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, California, USA | 2026-12-18 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | 74 | cached_llm | official | Roblox | Software Engineer, Account Authentication | San Mateo, CA, United States | 2026-12-18 | 1to3d | high | swe | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
 | 85 | cached_llm | official | Apple | Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platfo | Austin Metro Area, United States of America | 2026-12-17 | 1to3d | high | swe | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200700325/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform) |
 | 75 | rule | official | Microsoft | Software Engineering II - AI Compiler Engineer | United States, Multiple Locations, Multiple Locations | 2026-12-17 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556962281) |
-| 75 | rule | official | Microsoft | Software Engineer IDNA | United States, Washington, Redmond | 2026-12-17 | 1to3d | high | swe | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556932425) |
 | 75 | rule | official | Capital One | Full-stack Engineer 4 (Vue, Node) | Richmond, VA; Plano, TX; McLean, VA | 2026-12-17 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Vue--Node-_R1007024-1) |
 | 75 | rule | official | Capital One | Full-stack Engineer 5, Marketing and Messaging | Plano, TX | 2026-12-17 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-5--Marketing-and-Messaging-Experimentation_R1002180-1) |
 | 75 | rule | official | Capital One | Full Stack Engineer 4, Enterprise CI/CD (AWS, Python, Groovy) | Plano, TX | 2026-12-17 | 1to3d | high | swe | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001453-1) |
