@@ -2,6 +2,159 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-20T22:16:31.629970+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 1,
+      "cache_reused": 180,
+      "peer_reused": 0,
+      "same_content_reused": 7,
+      "non_material_change_reused": 0,
+      "new_or_changed": 3,
+      "new_or_changed_reasons": {
+        "prior_rule_result_now_eligible_for_llm": 3
+      },
+      "rescored_within_24h": 1,
+      "fallback_count": 0,
+      "rule_count": 1947,
+      "requests": 1,
+      "input_tokens": 3531,
+      "cached_input_tokens": 0,
+      "output_tokens": 412,
+      "reasoning_tokens": 327,
+      "estimated_usd": 0.000559,
+      "latency_seconds": 3.086,
+      "latency_measured": true,
+      "effective_rpm": 19.44,
+      "effective_tpm": 76662.35,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 1,
+      "funnel": {
+        "after_dedup": 8548,
+        "after_company": 8051,
+        "after_hard_filter": 7402,
+        "after_prefilter": 2508,
+        "official_duplicates_suppressed": 380,
+        "retry_only_carried": 0,
+        "dropped": 5868
+      },
+      "output": {
+        "tier_a": 28,
+        "tier_b": 148,
+        "ab_before_cap": 176,
+        "shown": 176,
+        "new_jobs": 17,
+        "new_jobs_added": 7,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 17,
+            "added": 7
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3613,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 30,
+          "identity_needed": 21,
+          "http_requests": 16,
+          "identities_resolved": 7,
+          "jds_resolved": 2,
+          "direct_http_resolved": 2,
+          "remaining_no_jd": 3613,
+          "failure_reasons": {
+            "no_direct_or_official_url": 9
+          }
+        },
+        "remaining_no_jd": 3579,
+        "failure_reasons": {
+          "no_enrichment_path": 2932,
+          "linkedin_rate_limited": 191,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 55,
+          "no_direct_or_official_url": 9,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-dae3e67d27047d31",
+              "company": "narrative",
+              "title": "Forward Deployed Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 3.086,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 3531,
+            "cached_input_tokens": 0,
+            "output_tokens": 412,
+            "reasoning_tokens": 327,
+            "estimated_usd": 0.000559
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-dae3e67d27047d31",
+              "match_score": 80.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production full-stack engineering",
+                "LLM retrieval and evaluation"
+              ],
+              "main_gaps": [
+                "Customer-facing delivery and demos",
+                "Account expansion ownership"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-20T16:21:10.613678+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -22997,179 +23150,6 @@
               "hard_constraint_status": "ok",
               "top_match_reasons": [
                 "Python REST backend experience",
-                "Dockerized production services"
-              ],
-              "main_gaps": [
-                "5+ years enterprise experience",
-                "Oracle AI and agentic workflows"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-16T05:01:33.804385+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 2,
-      "cache_reused": 350,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 2,
-      "new_or_changed_reasons": {
-        "material_jd_change": 2
-      },
-      "rescored_within_24h": 2,
-      "fallback_count": 0,
-      "rule_count": 1912,
-      "requests": 1,
-      "input_tokens": 5417,
-      "cached_input_tokens": 0,
-      "output_tokens": 369,
-      "reasoning_tokens": 212,
-      "estimated_usd": 0.000726,
-      "latency_seconds": 2.941,
-      "latency_measured": true,
-      "effective_rpm": 20.4,
-      "effective_tpm": 118041.48,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 2,
-      "funnel": {
-        "after_dedup": 9003,
-        "after_company": 8474,
-        "after_hard_filter": 7828,
-        "after_prefilter": 2638,
-        "official_duplicates_suppressed": 374,
-        "retry_only_carried": 0,
-        "dropped": 6176
-      },
-      "output": {
-        "tier_a": 44,
-        "tier_b": 160,
-        "ab_before_cap": 204,
-        "shown": 204,
-        "new_jobs": 2,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 2,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3559,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 66,
-          "identity_needed": 60,
-          "identities_resolved": 38,
-          "cache_reused": 2,
-          "http_requests": 54,
-          "jds_resolved": 9,
-          "direct_http_resolved": 9,
-          "remaining_no_jd": 3559,
-          "failure_reasons": {
-            "no_direct_or_official_url": 6
-          }
-        },
-        "remaining_no_jd": 3523,
-        "failure_reasons": {
-          "no_enrichment_path": 2893,
-          "linkedin_rate_limited": 179,
-          "linkedin_http_429": 9,
-          "official_detail_deferred": 55,
-          "no_direct_or_official_url": 6,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://careers.cisco.com/global/en/job/2031667",
-              "company": "Cisco",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://careers.cisco.com/global/en/job/2031663",
-              "company": "Cisco",
-              "title": "Software Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.941,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 2,
-            "input_tokens": 5417,
-            "cached_input_tokens": 0,
-            "output_tokens": 369,
-            "reasoning_tokens": 212,
-            "estimated_usd": 0.000726
-          },
-          "decisions": [
-            {
-              "key": "url::https://careers.cisco.com/global/en/job/2031667",
-              "match_score": 32.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python backend development",
-                "Dockerized production services"
-              ],
-              "main_gaps": [
-                "8+ years enterprise experience",
-                "Oracle AI and agentic workflows"
-              ]
-            },
-            {
-              "key": "url::https://careers.cisco.com/global/en/job/2031663",
-              "match_score": 38.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python backend development",
                 "Dockerized production services"
               ],
               "main_gaps": [
