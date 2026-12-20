@@ -1,17 +1,16 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-19 07:37 PST
-- Snapshot (UTC): 2026-12-19T15:37:31.701326+00:00
-- Jobs: 42 (Tier A/B only)
-- Last 24 hours: 1
-- Last 3 days: 42
+- Updated (PT): 2026-12-19 16:37 PST
+- Snapshot (UTC): 2026-12-20T00:37:50.230701+00:00
+- Jobs: 24 (Tier A/B only)
+- Last 24 hours: 0
+- Last 3 days: 24
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Recency | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| A | 85 | official | Oracle | Platform Software Engineer | United States | 2026-12-17 | 1to3d | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354519) |
-| B | 82 | official | Apple | Applied AI Engineer - Health | Cupertino, United States of America | 2026-12-19 | 3to24h | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200701684/applied-ai-engineer-health) |
+| B | 82 | official | Apple | Applied AI Engineer - Health | Cupertino, United States of America | 2026-12-19 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200701684/applied-ai-engineer-health) |
 | B | 94 | official | Anthropic | Associate Applied AI, Rotational Program | San Francisco, CA; US | 2026-12-18 | 1to3d | - | unreviewed | official_canonical | [open](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
 | B | 82 | official | Google | Ads Solutions Engineer, gTech Agency and Partner Engineering | Chicago, IL, USA; New York, NY, USA; Sunnyvale, CA, USA | 2026-12-18 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/101995583366931142-ads-solutions-engineer-gtech-agency-and-partner-engineering) |
 | B | 81 | official | Apple | Machine Learning Research Engineer, Siri Agent Modeling | Cupertino, United States of America | 2026-12-18 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200701048/machine-learning-research-engineer-siri-agent-modeling) |
@@ -35,20 +34,3 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 | B | 77 | official | JPMorgan Chase | Data Scientist – Process Intelligence Analytics | Plano, TX, United States | 2026-12-18 | 1to3d | J.P. Morgan | unreviewed | official_canonical | [open](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788270) |
 | B | 72 | official | Amazon | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, California, USA | 2026-12-18 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | B | 74 | official | Roblox | Software Engineer, Account Authentication | San Mateo, CA, United States | 2026-12-18 | 1to3d | - | unreviewed | official_canonical | [open](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
-| B | 85 | official | Apple | Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platfo | Austin Metro Area, United States of America | 2026-12-17 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200700325/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform) |
-| B | 75 | official | Microsoft | Software Engineering II - AI Compiler Engineer | United States, Multiple Locations, Multiple Locations | 2026-12-17 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556962281) |
-| B | 75 | official | Capital One | Full-stack Engineer 4 (Vue, Node) | Richmond, VA; Plano, TX; McLean, VA | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Vue--Node-_R1007024-1) |
-| B | 75 | official | Capital One | Full-stack Engineer 5, Marketing and Messaging | Plano, TX | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-5--Marketing-and-Messaging-Experimentation_R1002180-1) |
-| B | 75 | official | Capital One | Full Stack Engineer 4, Enterprise CI/CD (AWS, Python, Groovy) | Plano, TX | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001453-1) |
-| B | 75 | official | Capital One | Full-stack Engineer 4, Agentic Orchestration | New York, NY; Richmond, VA; McLean, VA | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002667) |
-| B | 75 | official | Capital One | Full-stack Engineer 4, Enterprise CI/CD (AWS, Python, Groovy) | Plano, TX | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1002193-1) |
-| B | 75 | official | Capital One | Full Stack Engineer 4, Enterprise CI/CD (AWS, Python, Groovy) | Plano, TX | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001444-1) |
-| B | 75 | official | Capital One | Full Stack Engineer 4, Enterprise CI/CD (AWS, Python, Groovy | Plano, TX | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy_R1001437) |
-| B | 75 | official | Capital One | Full Stack Engineer 5 (Global Payment Network) | Riverwoods, IL; Chicago, IL | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-5--Global-Payment-Network-_R1003806-1) |
-| B | 75 | official | Capital One | Full Stack Engineer 4 (Global Payment Network) | Riverwoods, IL; McLean, VA | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1003294-2) |
-| B | 75 | official | Capital One | Full-stack Engineer 4 | New York, NY | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1003027-2) |
-| B | 75 | official | Capital One | Full-stack Engineer 4 | Wilmington, DE | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1) |
-| B | 75 | official | Capital One | Full-stack Engineer 4 | McLean, VA; Wilmington, DE | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001258-1) |
-| B | 75 | official | Capital One | Full-stack Engineer 4 | McLean, VA; Wilmington, DE | 2026-12-17 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001257-2) |
-| B | 78 | official | Amazon | Data Engineer I, Veritas, Security Tools Foundation | Seattle, Washington, USA | 2026-12-17 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation) |
-| B | 78 | official | Microsoft | Data Engineer II - Data Platform | United States, Washington, Redmond | 2026-12-17 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393557132042) |
