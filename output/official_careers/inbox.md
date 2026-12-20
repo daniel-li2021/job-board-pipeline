@@ -1,10 +1,10 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-19 16:37 PST
-- Snapshot (UTC): 2026-12-20T00:37:50.230701+00:00
-- Jobs: 24 (Tier A/B only)
+- Updated (PT): 2026-12-20 07:37 PST
+- Snapshot (UTC): 2026-12-20T15:37:56.791855+00:00
+- Jobs: 26 (Tier A/B only)
 - Last 24 hours: 0
-- Last 3 days: 24
+- Last 3 days: 26
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
 
@@ -15,6 +15,7 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 | B | 82 | official | Google | Ads Solutions Engineer, gTech Agency and Partner Engineering | Chicago, IL, USA; New York, NY, USA; Sunnyvale, CA, USA | 2026-12-18 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/101995583366931142-ads-solutions-engineer-gtech-agency-and-partner-engineering) |
 | B | 81 | official | Apple | Machine Learning Research Engineer, Siri Agent Modeling | Cupertino, United States of America | 2026-12-18 | 1to3d | Apple | unreviewed | official_canonical | [open](https://jobs.apple.com/en-us/details/200701048/machine-learning-research-engineer-siri-agent-modeling) |
 | B | 75 | official | Microsoft | Azure Advanced Cloud Engineer 2 - Customer Focused | United States, Washington, Redmond; United States, Texas, Dallas; United States, Georgia, Atlanta; United States, District of Columbia, Washington D.C.; United States, California, Mountain View; United States, North Carolina, Charlotte; United States, Virginia, Reston | 2026-12-18 | 1to3d | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556971484) |
+| B | 75 | official | Uber | Software Engineer II | Sunnyvale, CA, United States | 2026-12-18 | 1to3d | Uber | unreviewed | official_canonical | [open](https://jobs.uber.com/en/jobs/305740) |
 | B | 75 | official | Uber | Software Engineer II, iOS- Maps Mobile Platform | San Francisco, CA, United States | 2026-12-18 | 1to3d | Uber | unreviewed | official_canonical | [open](https://jobs.uber.com/en/jobs/303601) |
 | B | 75 | official | JPMorgan Chase | Software Engineer III – MLOps | Plano, TX, United States | 2026-12-18 | 1to3d | J.P. Morgan | unreviewed | official_canonical | [open](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795601) |
 | B | 75 | official | Capital One | Full-stack Engineer 5 - People Tech | New York, NY; Plano, TX; McLean, VA | 2026-12-18 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-5---Intelligent-Foundations-and-Experiences--IFX-_R1005018-1) |
@@ -23,6 +24,7 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 | B | 75 | official | Capital One | Full-stack Engineer 5 (Go, AWS) | McLean, VA; Richmond, VA | 2026-12-18 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548) |
 | B | 75 | official | Capital One | Full Stack Engineer 4 (Java, AWS) | Richmond, VA | 2026-12-18 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 5 | Chicago, IL; McLean, VA; Richmond, VA | 2026-12-18 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-Stack-Engineer-5_R1004161-2) |
+| B | 75 | official | Capital One | Full-stack Engineer 4 (TypeScript, Node.js) | Richmond, VA | 2026-12-18 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Nodejs-_R1007455-1) |
 | B | 75 | official | Capital One | Full-stack Engineer 4 (Python, Java) | Richmond, VA | 2026-12-18 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 4 | McLean, VA | 2026-12-18 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--PySpark-_R1002589-2) |
