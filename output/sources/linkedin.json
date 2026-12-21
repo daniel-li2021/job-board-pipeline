@@ -434,7 +434,7 @@
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-20T22:15:38.532514+00:00"
+    "jd_recovery_at": "2026-12-21T20:18:37.283088+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -8603,9 +8603,9 @@
       },
       "linkedin_detail_triage_hash": "75c21b19c27584efd2c2",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4479324687",
@@ -8659,9 +8659,9 @@
       },
       "linkedin_detail_triage_hash": "4197ef324ce39198e728",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4479334342",
@@ -8675,7 +8675,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-card-acquisition-at-affirm-4479334342",
       "official_url": "",
-      "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice=\"1 3 []\">The Card Acquisition team is critical in bringing our exciting product vision to life. Like any other financial company, our first impression is essential in communicating trust and value to our customers and partners. We're a dynamic, innovative team that drives card acquisition and growth. We are passionate about creating seamless and engaging experiences that attract and convert users into loyal customers. Our team leverages the latest technologies and data-driven insights to optimize the onboarding funnel and drive meaningful impact.<br><br><strong>What You'll Do</strong></p> <ul> <li>With the support of your team's tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.</li> <li>You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.</li> <li>You will support the operations and availability of your team's artifacts by creating and monitoring metrics, escalating when needed, and supporting \"keep the lights on\" &amp; on-call efforts.</li> <li>You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.</li> </ul> <p><br><strong>What We Look For</strong></p> <ul> <li>You have a total of 1.5+ years of experience as a software engineer.</li> <li>You have experience shipping web apps using declarative UI frameworks like React or Vue</li> <li>You have experience shipping mobile apps using native or cross-platform languages like React Native</li> <li>You have experience designing, developing and launching APIs at scale using languages like Kotlin or Python.</li> <li>You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.</li> <li>You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.</li> <li>Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.</li> <li>You have strong verbal and written communication skills that support effective collaboration with our global engineering team.</li> <li>This position requires either equivalent practical experience or a Bachelor's degree in a related field.</li> </ul> <p><strong>Base Pay Grade</strong> - L<br><strong>Equity Grade</strong> - 6<br><br>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.<br><br>Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)<br><br><strong>USA base pay range (CA, WA, NY, NJ, CT) per year:</strong> $165,000 - $225,000<br><strong>USA base pay range (all other U.S. states) per year:</strong> $146,000 - $206,000<br><br>#LI-Remote</p><div class=\"content-conclusion\"><div> <p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p> <p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p> <ul> <li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li> <li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li> <li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li> <li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li> </ul> <p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p> <p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p> </div> <div> <p>By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp;<a href=\"https://www.affirm.com/global-candidate-privacy-notice\" target=\"_blank\">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p> </div></div>",
+      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Card Acquisition team is critical in bringing our exciting product vision to life. Like any other financial company, our first impression is essential in communicating trust and value to our customers and partners. We're a dynamic, innovative team that drives card acquisition and growth. We are passionate about creating seamless and engaging experiences that attract and convert users into loyal customers. Our team leverages the latest technologies and data-driven insights to optimize the onboarding funnel and drive meaningful impact. What You'll Do With the support of your team's tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team's artifacts by creating and monitoring metrics, escalating when needed, and supporting \"keep the lights on\" & on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. What We Look For You have a total of 1.5+ years of experience as a software engineer. You have experience shipping web apps using declarative UI frameworks like React or Vue You have experience shipping mobile apps using native or cross-platform languages like React Native You have experience designing, developing and launching APIs at scale using languages like Kotlin or Python. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor's degree in a related field. Base Pay Grade - L Equity Grade - 6 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.) USA base pay range (CA, WA, NY, NJ, CT) per year: $165,000 - $225,000 USA base pay range (all other U.S. states) per year: $146,000 - $206,000 Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits Designed For You Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-18T23:15:42.404349+00:00",
@@ -8708,15 +8708,15 @@
           "outcome": "no_match"
         }
       },
-      "enrichment_method": "tentative_cache",
-      "enrichment_status": "deferred",
-      "jd_tentative": true,
-      "tentative_official_url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003",
+      "enrichment_method": "linkedin_http",
+      "enrichment_status": "resolved",
       "jd_recovery_at": "2026-12-18T23:15:42.404349+00:00",
       "official_search_status": "tentative",
       "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "linkedin_detail_attempted_at": "2026-12-21T21:02:49.301253+00:00",
+      "linkedin_detail_fetched_at": "2026-12-21T21:02:49.301253+00:00",
+      "linkedin_detail_resolved": true
     },
     {
       "job_id": "4476876471",
@@ -21948,7 +21948,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4476937064",
@@ -30987,7 +30987,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4469958328",
@@ -37689,34 +37689,34 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "89a4772277ecdd332dd3",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         },
         "direct_careers": {
           "input_hash": "4631fcf8996acb1177d3",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         },
         "site_exact": {
           "input_hash": "0f92b1179d05f469ab35",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
-        "reason": "Software Engineer I is early-career aligned; specific qualifications could change fit."
+        "reason": "Early-career full-stack role; qualifications and promotions scope could affect fit."
       },
-      "linkedin_detail_triage_hash": "5680a05a9ed3d961c45b",
+      "linkedin_detail_triage_hash": "f59db71d7c66a47ae87d",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4430238228",
@@ -38358,7 +38358,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-18T23:15:42.404349+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4461282743",
@@ -44953,24 +44953,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "6c5ec220777c8e2eea59",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
-        "priority": "low",
-        "reason": "Application development may involve varied work; responsibilities could clarify software fit."
+        "priority": "normal",
+        "reason": "Application development is plausible; responsibilities and required experience remain unknown."
       },
-      "linkedin_detail_triage_hash": "2b5cc0fc85f478c4eaab",
+      "linkedin_detail_triage_hash": "c49dd893f997dbdb172c",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4486025247",
@@ -45042,24 +45042,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "2632b19aea5025ab980b",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
-        "priority": "low",
-        "reason": "Software developer role is plausible; scope and required skills are unclear."
+        "priority": "normal",
+        "reason": "Software development is a target family; required skills and seniority are unknown."
       },
-      "linkedin_detail_triage_hash": "84c5c593557e8d6e4419",
+      "linkedin_detail_triage_hash": "f948cad3a6bd656d055a",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4495035380",
@@ -68540,23 +68540,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "a36d5e33266b0a72eb0e",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
-        "needs_jd": false,
-        "priority": "low",
-        "reason": "Generic full-stack title offers limited signal; enrichment value is low."
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Full-stack role is relevant; scope and required qualifications could change fit."
       },
-      "linkedin_detail_triage_hash": "1856391bac469614d80a",
+      "linkedin_detail_triage_hash": "23a8e937b50a738b9b3f",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_deferred_at": "2026-12-21T20:18:37.283088+00:00",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4477587830",
@@ -70290,24 +70291,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "1587465f245c33e1a3c0",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
-        "reason": "Associate full-stack role aligns well; qualifications and responsibilities could affect fit."
+        "reason": "Associate full-stack title suggests suitable seniority; qualifications could confirm fit."
       },
-      "linkedin_detail_triage_hash": "b1b093dd79a3eabdcbe5",
+      "linkedin_detail_triage_hash": "288deeaba10ac11bd150",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4469209661",
@@ -74927,24 +74928,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "bcd20fbdcfd283a5c45b",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
-        "reason": "Software engineering role is relevant; scope and required experience are unknown."
+        "reason": "Software engineering is relevant; responsibilities and seniority are unspecified."
       },
-      "linkedin_detail_triage_hash": "faf15a6470dc49847171",
+      "linkedin_detail_triage_hash": "2e8fe428c066fcd7f760",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4460253097",
@@ -82059,24 +82060,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "4017689fca6e49a17170",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
-        "reason": "Full-stack role matches target family; requirements and responsibilities could change fit."
+        "reason": "Full-stack engineering is relevant; qualifications and project scope could change fit."
       },
-      "linkedin_detail_triage_hash": "40ae0a372f2197a0e0be",
+      "linkedin_detail_triage_hash": "9c8dfb33367e62d8fc83",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4397576175",
@@ -99264,24 +99265,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "3766567f79b039097da0",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
-        "reason": "Consumer-commerce full-stack work is relevant; stack and experience requirements matter."
+        "reason": "Consumer-commerce full-stack work is plausible; required experience remains unknown."
       },
-      "linkedin_detail_triage_hash": "4b992f48bb69b2e39d4f",
+      "linkedin_detail_triage_hash": "6986d4ef3d4afd76fc86",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4452716569",
@@ -104439,24 +104440,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "91105a9436510e78b63b",
-          "attempted_at": "2026-12-20T22:14:55.752842+00:00",
+          "attempted_at": "2026-12-21T20:18:37.283088+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-20T22:15:38.532514+00:00",
+      "official_search_attempted_at": "2026-12-21T20:18:37.283088+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
-        "reason": "Relevant full-stack role; responsibilities and experience requirements could change fit."
+        "reason": "Software developer role is relevant; responsibilities and seniority could affect fit."
       },
-      "linkedin_detail_triage_hash": "c8549f107c03a47ad941",
+      "linkedin_detail_triage_hash": "8bfc0e2831021523310e",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4452080303",
@@ -117619,7 +117620,7 @@
       "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": false,
       "recovery_candidates": [],
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4481285724",
