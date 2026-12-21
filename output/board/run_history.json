@@ -2,6 +2,158 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-21T21:03:35.853829+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 1,
+      "cache_reused": 84,
+      "peer_reused": 0,
+      "same_content_reused": 2,
+      "non_material_change_reused": 0,
+      "new_or_changed": 1,
+      "new_or_changed_reasons": {
+        "material_jd_change": 1
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1981,
+      "requests": 1,
+      "input_tokens": 2816,
+      "cached_input_tokens": 0,
+      "output_tokens": 302,
+      "reasoning_tokens": 232,
+      "estimated_usd": 0.000433,
+      "latency_seconds": 2.54,
+      "latency_measured": true,
+      "effective_rpm": 23.62,
+      "effective_tpm": 73653.54,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 1,
+      "funnel": {
+        "after_dedup": 8327,
+        "after_company": 7865,
+        "after_hard_filter": 7218,
+        "after_prefilter": 2413,
+        "official_duplicates_suppressed": 347,
+        "retry_only_carried": 0,
+        "dropped": 5748
+      },
+      "output": {
+        "tier_a": 15,
+        "tier_b": 138,
+        "ab_before_cap": 153,
+        "shown": 153,
+        "new_jobs": 18,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 18,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3612,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 28,
+          "identity_needed": 19,
+          "http_requests": 19,
+          "identities_resolved": 15,
+          "jds_resolved": 1,
+          "direct_http_resolved": 1,
+          "remaining_no_jd": 3612,
+          "failure_reasons": {
+            "no_direct_or_official_url": 9
+          }
+        },
+        "remaining_no_jd": 3580,
+        "failure_reasons": {
+          "no_enrichment_path": 2933,
+          "linkedin_rate_limited": 191,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 55,
+          "no_direct_or_official_url": 9,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::linkedin::4479334342",
+              "company": "Affirm",
+              "title": "Software Engineer II, Full Stack (Card Acquisition)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 2.54,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 2816,
+            "cached_input_tokens": 0,
+            "output_tokens": 302,
+            "reasoning_tokens": 232,
+            "estimated_usd": 0.000433
+          },
+          "decisions": [
+            {
+              "key": "id::linkedin::4479334342",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React web applications",
+                "Python APIs and backend"
+              ],
+              "main_gaps": [
+                "Mobile app shipping experience"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-21T16:21:10.651216+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -21346,419 +21498,6 @@
               "main_gaps": [
                 "Investment product launch processes",
                 "2+ years technical delivery"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-17T00:07:29.015657+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 13,
-      "cache_reused": 372,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 13,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 13
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1917,
-      "requests": 3,
-      "input_tokens": 26988,
-      "cached_input_tokens": 0,
-      "output_tokens": 3961,
-      "reasoning_tokens": 2700,
-      "estimated_usd": 0.004679,
-      "latency_seconds": 26.617,
-      "latency_measured": true,
-      "effective_rpm": 6.76,
-      "effective_tpm": 69765.19,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 3,
-      "primary_batches_total": 3,
-      "batches_attempted": 3,
-      "batches_succeeded": 3,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 13,
-      "funnel": {
-        "after_dedup": 9061,
-        "after_company": 8533,
-        "after_hard_filter": 7886,
-        "after_prefilter": 2667,
-        "official_duplicates_suppressed": 365,
-        "retry_only_carried": 0,
-        "dropped": 6204
-      },
-      "output": {
-        "tier_a": 52,
-        "tier_b": 159,
-        "ab_before_cap": 211,
-        "shown": 211,
-        "new_jobs": 60,
-        "new_jobs_added": 4,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 60,
-            "added": 4
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3559,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 61,
-          "identity_needed": 55,
-          "http_requests": 43,
-          "identities_resolved": 24,
-          "jds_resolved": 3,
-          "direct_http_resolved": 3,
-          "remaining_no_jd": 3559,
-          "failure_reasons": {
-            "linkedin_rate_limited": 6
-          }
-        },
-        "remaining_no_jd": 3522,
-        "failure_reasons": {
-          "no_enrichment_path": 2892,
-          "linkedin_rate_limited": 185,
-          "linkedin_http_429": 9,
-          "official_detail_deferred": 55,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://careers.roblox.com/jobs/8431246?gh_jid=8431246",
-              "company": "Roblox",
-              "title": "Software Engineer, Subscriptions"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src%3D&gh_jid=8477132",
-              "company": "Robinhood",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src%3D&gh_jid=8469412",
-              "company": "Robinhood",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src%3D&gh_jid=8477099",
-              "company": "Robinhood",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src%3D&gh_jid=8477126",
-              "company": "Robinhood",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src%3D&gh_jid=8477136",
-              "company": "Robinhood",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src%3D&gh_jid=8469139",
-              "company": "Robinhood",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src%3D&gh_jid=8469399",
-              "company": "Robinhood",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src%3D&gh_jid=8469242",
-              "company": "Robinhood",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src%3D&gh_jid=8469448",
-              "company": "Robinhood",
-              "title": "Software Engineer, Credit Cards & Banking Platform"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 19.652,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 17214,
-            "cached_input_tokens": 0,
-            "output_tokens": 3201,
-            "reasoning_tokens": 2190,
-            "estimated_usd": 0.003322
-          },
-          "decisions": [
-            {
-              "key": "url::https://careers.roblox.com/jobs/8431246?gh_jid=8431246",
-              "match_score": 77.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack product development",
-                "Backend services at scale"
-              ],
-              "main_gaps": [
-                "2–3 years engineering experience"
-              ]
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src%3D&gh_jid=8477132",
-              "match_score": 88.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python backend services",
-                "REST APIs and testing"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src%3D&gh_jid=8469412",
-              "match_score": 67.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud deployment experience",
-                "Docker and CI/CD"
-              ],
-              "main_gaps": [
-                "AWS infrastructure services",
-                "Production monitoring stack"
-              ]
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src%3D&gh_jid=8477099",
-              "match_score": 67.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud deployment experience",
-                "Docker and CI/CD"
-              ],
-              "main_gaps": [
-                "AWS infrastructure services",
-                "Production monitoring stack"
-              ]
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src%3D&gh_jid=8477126",
-              "match_score": 85.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend APIs and services",
-                "Reliability and testing"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src%3D&gh_jid=8477136",
-              "match_score": 85.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend APIs and services",
-                "Distributed systems"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src%3D&gh_jid=8469139",
-              "match_score": 87.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend APIs and services",
-                "Distributed systems"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src%3D&gh_jid=8469399",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend services and APIs",
-                "Testing and reliability"
-              ],
-              "main_gaps": [
-                "Three years related experience"
-              ]
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src%3D&gh_jid=8469242",
-              "match_score": 65.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python backend development",
-                "Containerized deployments"
-              ],
-              "main_gaps": [
-                "TLS certificate authentication",
-                "Kubernetes production experience"
-              ]
-            },
-            {
-              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src%3D&gh_jid=8469448",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud and CI/CD experience",
-                "Distributed backend systems"
-              ],
-              "main_gaps": [
-                "Kafka and DynamoDB experience"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/reddit/jobs/8414951",
-              "company": "Reddit",
-              "title": "Learning Architect, AI Readiness"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
-              "company": "Anthropic",
-              "title": "Research Scientist, Life Sciences (Infectious Disease)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.533,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 2,
-            "input_tokens": 5803,
-            "cached_input_tokens": 0,
-            "output_tokens": 358,
-            "reasoning_tokens": 204,
-            "estimated_usd": 0.000759
-          },
-          "decisions": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/reddit/jobs/8414951",
-              "match_score": 64.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AI prototype evaluation",
-                "LLM workflow implementation"
-              ],
-              "main_gaps": [
-                "Learning experience design",
-                "GTM enablement facilitation"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
-              "match_score": 25.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "LLM evaluation",
-                "Python analysis"
-              ],
-              "main_gaps": [
-                "Infectious disease expertise",
-                "Biological research experience"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 3,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002",
-              "company": "Lyft",
-              "title": "Data Scientist, Algorithms - Integrity & Identity"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.432,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3971,
-            "cached_input_tokens": 0,
-            "output_tokens": 402,
-            "reasoning_tokens": 306,
-            "estimated_usd": 0.000598
-          },
-          "decisions": [
-            {
-              "key": "url::https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002",
-              "match_score": 62.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python production systems",
-                "ML model evaluation"
-              ],
-              "main_gaps": [
-                "3–5 years data science",
-                "Experiment design"
               ]
             }
           ]
