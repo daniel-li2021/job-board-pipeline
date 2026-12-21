@@ -2,6 +2,541 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-21T01:21:42.063090+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 19,
+      "cache_reused": 99,
+      "peer_reused": 0,
+      "same_content_reused": 5,
+      "non_material_change_reused": 0,
+      "new_or_changed": 19,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 19
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1950,
+      "requests": 3,
+      "input_tokens": 23695,
+      "cached_input_tokens": 0,
+      "output_tokens": 4145,
+      "reasoning_tokens": 2796,
+      "estimated_usd": 0.004443,
+      "latency_seconds": 35.446,
+      "latency_measured": true,
+      "effective_rpm": 5.08,
+      "effective_tpm": 47125.2,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 19,
+      "funnel": {
+        "after_dedup": 8427,
+        "after_company": 7940,
+        "after_hard_filter": 7291,
+        "after_prefilter": 2448,
+        "official_duplicates_suppressed": 380,
+        "retry_only_carried": 0,
+        "dropped": 5816
+      },
+      "output": {
+        "tier_a": 18,
+        "tier_b": 138,
+        "ab_before_cap": 156,
+        "shown": 156,
+        "new_jobs": 82,
+        "new_jobs_added": 1,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 82,
+            "added": 1
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3613,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 27,
+          "identity_needed": 18,
+          "http_requests": 16,
+          "identities_resolved": 11,
+          "jds_resolved": 2,
+          "direct_http_resolved": 2,
+          "remaining_no_jd": 3613,
+          "failure_reasons": {
+            "no_direct_or_official_url": 9
+          }
+        },
+        "remaining_no_jd": 3580,
+        "failure_reasons": {
+          "no_enrichment_path": 2932,
+          "linkedin_rate_limited": 191,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 56,
+          "no_direct_or_official_url": 9,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-7057488b95d88f57",
+              "company": "HMSHost by Avolta",
+              "title": "System Software Developer"
+            },
+            {
+              "key": "id::indeed::in-4fabc0d73cf9d786",
+              "company": "CLERA",
+              "title": "Automation Engineer, Dealership Integrations"
+            },
+            {
+              "key": "id::indeed::in-e6745c22242cf4df",
+              "company": "",
+              "title": "Oracle APEX Developer"
+            },
+            {
+              "key": "id::indeed::in-5ce4a87273988b86",
+              "company": "AZZO Pty Ltd",
+              "title": "Controls Engineer I"
+            },
+            {
+              "key": "id::indeed::in-386395d23ebe11a2",
+              "company": "Gainwell Technologies LLC",
+              "title": "Batch Developer (UNIX/C/Oracle)"
+            },
+            {
+              "key": "id::indeed::in-28e37699f00aa6d4",
+              "company": "The Brickers Foundation",
+              "title": "Process Automation Developer (Volunteer Role)"
+            },
+            {
+              "key": "id::indeed::in-109c722f152cce78",
+              "company": "Yale University",
+              "title": "Programmer Analyst 1 - Health Outcomes Research (Part-Time)"
+            },
+            {
+              "key": "url::https://join.disneycareers.com/global/en/job/TWNTWDUS10166658EXTERNALENGLOBAL/Mgr-Site-Reliability-Engineering",
+              "company": "Walt Disney Attractions Technology LLC",
+              "title": "Mgr, Site Reliability Engineering"
+            },
+            {
+              "key": "id::indeed::in-4385d297d1d0d45b",
+              "company": "Hooli Software",
+              "title": "DevOps Engineer"
+            },
+            {
+              "key": "id::indeed::in-67779c0fa9d1bbf6",
+              "company": "eGrove Systems Corporation",
+              "title": "DevOps Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 15.734,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 9697,
+            "cached_input_tokens": 0,
+            "output_tokens": 2146,
+            "reasoning_tokens": 1423,
+            "estimated_usd": 0.002043
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-7057488b95d88f57",
+              "match_score": 40.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development",
+                "Cloud deployment and CI/CD"
+              ],
+              "main_gaps": [
+                "8–10 years engineering experience",
+                "Azure enterprise solutions"
+              ]
+            },
+            {
+              "key": "id::indeed::in-4fabc0d73cf9d786",
+              "match_score": 70.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production backend reliability",
+                "API and workflow development"
+              ],
+              "main_gaps": [
+                "Third-party integrations/desktop automation",
+                "Startup user ownership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-e6745c22242cf4df",
+              "match_score": 43.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "SQL and web application development",
+                "Production software experience"
+              ],
+              "main_gaps": [
+                "5+ years Oracle APEX",
+                "APEX forms and PL/SQL"
+              ]
+            },
+            {
+              "key": "id::indeed::in-5ce4a87273988b86",
+              "match_score": 25.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Programming experience",
+                "Early-career role"
+              ],
+              "main_gaps": [
+                "PLC/SCADA control systems",
+                "Electrical drawings and P&IDs"
+              ]
+            },
+            {
+              "key": "id::indeed::in-386395d23ebe11a2",
+              "match_score": 45.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "SQL and database troubleshooting",
+                "Application development experience"
+              ],
+              "main_gaps": [
+                "C programming",
+                "Unix and Oracle development"
+              ]
+            },
+            {
+              "key": "id::indeed::in-28e37699f00aa6d4",
+              "match_score": 57.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "JavaScript and API integration",
+                "Automation reliability"
+              ],
+              "main_gaps": [
+                "Apps Script/Mailchimp/Slack",
+                "Advanced Google Sheets"
+              ]
+            },
+            {
+              "key": "id::indeed::in-109c722f152cce78",
+              "match_score": 66.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "SQL and data quality workflows",
+                "Database and pipeline experience"
+              ],
+              "main_gaps": [
+                "SAS or R programming"
+              ]
+            },
+            {
+              "key": "url::https://join.disneycareers.com/global/en/job/TWNTWDUS10166658EXTERNALENGLOBAL/Mgr-Site-Reliability-Engineering",
+              "match_score": 25.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud infrastructure exposure",
+                "CI/CD and containerization"
+              ],
+              "main_gaps": [
+                "8+ years SRE experience",
+                "Engineering team leadership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-4385d297d1d0d45b",
+              "match_score": 74.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment and containers",
+                "CI/CD and production troubleshooting"
+              ],
+              "main_gaps": [
+                "Linux system administration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-67779c0fa9d1bbf6",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "CI/CD pipeline experience",
+                "Cloud deployment exposure"
+              ],
+              "main_gaps": [
+                "7+ years experience",
+                "Azure and Ansible"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-bd24674386b32bb9",
+              "company": "First Leap",
+              "title": "Volunteer Robotics Engineer/Researcher"
+            },
+            {
+              "key": "id::indeed::in-93621966dca9b6a0",
+              "company": "Palo Alto Networks",
+              "title": "Accelerator Architect"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.174,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 4111,
+            "cached_input_tokens": 0,
+            "output_tokens": 479,
+            "reasoning_tokens": 325,
+            "estimated_usd": 0.000651
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-bd24674386b32bb9",
+              "match_score": 24.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Computer science background",
+                "AI and software prototyping"
+              ],
+              "main_gaps": [
+                "Robotics hardware integration",
+                "Embedded and mechanical prototyping"
+              ]
+            },
+            {
+              "key": "id::indeed::in-93621966dca9b6a0",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and cloud automation",
+                "Docker and Kubernetes"
+              ],
+              "main_gaps": [
+                "Enterprise MIM and PKI",
+                "5+ years consulting"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-bb3aa02f36fb5b0f",
+              "company": "CLERA",
+              "title": "Full-Stack Software Engineer, Design"
+            },
+            {
+              "key": "id::indeed::in-563edebc88807b93",
+              "company": "CLERA",
+              "title": "Founding Infrastructure Engineer"
+            },
+            {
+              "key": "id::indeed::in-a14ed4e502151bdb",
+              "company": "Emprise Bank",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-1b67cce7fb657b2b",
+              "company": "Team TTI",
+              "title": "Software Architect ( Full Stack)"
+            },
+            {
+              "key": "url::https://careers.cisco.com/global/en/job/2034027",
+              "company": "Cisco",
+              "title": "Software QA Engineer Hybrid"
+            },
+            {
+              "key": "id::indeed::in-9fd76ffcd3e194fa",
+              "company": "Cricut",
+              "title": "Software QA Engineer"
+            },
+            {
+              "key": "id::indeed::in-26a27337673ebd58",
+              "company": "Kentan Staffing Solutions",
+              "title": "Banner Developer / Architect Consultants"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 15.538,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 7,
+            "input_tokens": 9887,
+            "cached_input_tokens": 0,
+            "output_tokens": 1520,
+            "reasoning_tokens": 1048,
+            "estimated_usd": 0.001749
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-bb3aa02f36fb5b0f",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Shipped product interfaces",
+                "AI evaluation platform"
+              ],
+              "main_gaps": [
+                "Interaction design experience",
+                "3+ years design experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-563edebc88807b93",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production data pipelines",
+                "Cloud reliability"
+              ],
+              "main_gaps": [
+                "Large-scale parallel orchestration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-a14ed4e502151bdb",
+              "match_score": 78.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend APIs",
+                "Production CI/CD"
+              ],
+              "main_gaps": [
+                "Secure development practices"
+              ]
+            },
+            {
+              "key": "id::indeed::in-1b67cce7fb657b2b",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack software delivery"
+              ],
+              "main_gaps": [
+                "7+ years architecture experience",
+                "Technical team leadership"
+              ]
+            },
+            {
+              "key": "url::https://careers.cisco.com/global/en/job/2034027",
+              "match_score": 45.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automated testing",
+                "Integration testing"
+              ],
+              "main_gaps": [
+                "5+ years professional IT experience",
+                "QA test lifecycle experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-9fd76ffcd3e194fa",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AI output evaluation",
+                "API and integration testing"
+              ],
+              "main_gaps": [
+                "3–5 years QA experience",
+                "QA test planning"
+              ]
+            },
+            {
+              "key": "id::indeed::in-26a27337673ebd58",
+              "match_score": 0.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Architectural design and AutoCAD",
+                "NYC building codes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-20T22:16:31.629970+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -22982,179 +23517,6 @@
               ],
               "main_gaps": [
                 "SQL stored procedures"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-16T05:16:59.730909+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 2,
-      "cache_reused": 350,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 2,
-      "new_or_changed_reasons": {
-        "material_jd_change": 2
-      },
-      "rescored_within_24h": 2,
-      "fallback_count": 0,
-      "rule_count": 1912,
-      "requests": 1,
-      "input_tokens": 5417,
-      "cached_input_tokens": 0,
-      "output_tokens": 528,
-      "reasoning_tokens": 369,
-      "estimated_usd": 0.000806,
-      "latency_seconds": 4.498,
-      "latency_measured": true,
-      "effective_rpm": 13.34,
-      "effective_tpm": 79301.91,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 2,
-      "funnel": {
-        "after_dedup": 9001,
-        "after_company": 8475,
-        "after_hard_filter": 7829,
-        "after_prefilter": 2638,
-        "official_duplicates_suppressed": 374,
-        "retry_only_carried": 0,
-        "dropped": 6177
-      },
-      "output": {
-        "tier_a": 44,
-        "tier_b": 160,
-        "ab_before_cap": 204,
-        "shown": 204,
-        "new_jobs": 0,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3560,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 66,
-          "identity_needed": 60,
-          "identities_resolved": 38,
-          "cache_reused": 2,
-          "http_requests": 54,
-          "jds_resolved": 9,
-          "direct_http_resolved": 9,
-          "remaining_no_jd": 3560,
-          "failure_reasons": {
-            "no_direct_or_official_url": 6
-          }
-        },
-        "remaining_no_jd": 3523,
-        "failure_reasons": {
-          "no_enrichment_path": 2893,
-          "linkedin_rate_limited": 179,
-          "linkedin_http_429": 9,
-          "official_detail_deferred": 55,
-          "no_direct_or_official_url": 6,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://careers.cisco.com/global/en/job/2031667",
-              "company": "Cisco",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "url::https://careers.cisco.com/global/en/job/2031663",
-              "company": "Cisco",
-              "title": "Software Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.498,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 2,
-            "input_tokens": 5417,
-            "cached_input_tokens": 0,
-            "output_tokens": 528,
-            "reasoning_tokens": 369,
-            "estimated_usd": 0.000806
-          },
-          "decisions": [
-            {
-              "key": "url::https://careers.cisco.com/global/en/job/2031667",
-              "match_score": 43.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python REST backend experience",
-                "Dockerized production services"
-              ],
-              "main_gaps": [
-                "8+ years enterprise experience",
-                "Oracle AI and agentic workflows"
-              ]
-            },
-            {
-              "key": "url::https://careers.cisco.com/global/en/job/2031663",
-              "match_score": 49.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python REST backend experience",
-                "Dockerized production services"
-              ],
-              "main_gaps": [
-                "5+ years enterprise experience",
-                "Oracle AI and agentic workflows"
               ]
             }
           ]
