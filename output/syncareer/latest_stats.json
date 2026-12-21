@@ -1,30 +1,29 @@
 {
-  "run_at": "2026-12-21T00:52:27.533722+00:00",
-  "elapsed_seconds": 70.461,
-  "remote_elapsed_seconds": 41.497,
+  "run_at": "2026-12-21T15:52:09.907990+00:00",
+  "elapsed_seconds": 38.024,
+  "remote_elapsed_seconds": 27.968,
   "funnel": {
-    "scoring_candidates": 100
+    "scoring_candidates": 53
   },
   "llm": {
-    "reused": 85,
-    "llm": 12,
-    "new_or_changed": 15,
-    "rule": 3,
-    "sent": 13,
+    "reused": 50,
+    "llm": 3,
+    "new_or_changed": 3,
+    "rule": 0,
+    "sent": 3,
     "api_requests": 2,
     "recency_skipped": 0,
     "overflow": 0,
     "peer_reused": 0,
     "thin_source_rule": 0,
-    "retryable_fallbacks": 3,
+    "retryable_fallbacks": 0,
     "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
     "non_material_change_reused": 0,
     "same_content_reused": 0,
-    "rescored_within_24h": 1,
+    "rescored_within_24h": 0,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 12,
-      "prior_rule_result_now_eligible_for_llm": 3
+      "genuinely_new_job": 3
     },
     "batch_size": 10,
     "primary_batches_total": 2,
@@ -37,8 +36,8 @@
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 25.843,
-    "json_results": 13,
+    "latency_seconds": 7.431,
+    "json_results": 3,
     "batches": [
       {
         "batch": 1,
@@ -46,163 +45,39 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://apply.workable.com/evolv-technology/j/164E81E772",
-            "company": "Evolv Technologies",
-            "title": "Front-End Software Engineering Intern (Summer 27')"
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/twitch/jobs/8993679002",
-            "company": "Twitch",
-            "title": "Software Engineer I, Product Engineering - Discovery & Recommendations"
-          },
-          {
-            "key": "url::https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/Los-Angeles-California-USA/Software-Developer_R50034726?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=a30a87ed25634629aa6c3958aa2b91ea",
-            "company": "Fox Corporation",
-            "title": "Software Developer"
-          },
-          {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Data-Engineer-III/379057",
-            "company": "Deloitte",
-            "title": "Data Engineer III"
-          },
-          {
-            "key": "url::https://www.tylertech.com/careers/job-listings/software-support-analyst-26-26330-01",
-            "company": "Tyler Technologies",
-            "title": "Software Support Analyst"
-          },
-          {
-            "key": "url::https://www.stoketherapeutics.com/careers/job-opportunities?gh_jid=4737543006",
-            "company": "Stoke Therapeutics",
-            "title": "Scientist I, Platform"
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/virtu/jobs/6440066002",
-            "company": "Virtu Financial",
-            "title": "Internship – Site Reliability Engineer"
-          },
-          {
-            "key": "url::https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Buffalo-NY/Infrastructure-Analyst_R93031?jobFamily=554435cdd16410020c45d8b8e0670000&jobFamily=e8f67fb24d7c10020c40db094b3f0000&jobFamily=8cc34509fd6910020c3ff017c2350000&jobFamily=a17eecbc178210020c46f45598750000&jobFamily=554435cdd16410020c45fafc04fd0000&jobFamily=e8f67fb24d7c10020c420e50e6b70000&jobFamily=e8f67fb24d7c10020c42cd74a1470000&jobFamily=a17eecbc178210020c48de932f840000&jobFamily=8cc34509fd6910020c42798cfc960000&jobFamily=554435cdd16410020c457e9c7f7e0000&jobFamily=554435cdd16410020c4807977fb00000&jobFamily=e8f67fb24d7c10020c3f8e02d4630000&jobFamily=0765fb7811f201e60fd3b5ab24104703&jobFamily=e8f67fb24d7c10020c4294ed32c20000&jobFamily=8cc34509fd6910020c41cc5e13880000&jobFamily=e8f67fb24d7c10020c41e01009e90000&jobFamily=e8f67fb24d7c10020c431508753e0000&jobFamily=8cc34509fd6910020c41297cb0b70000&jobFamily=8cc34509fd6910020c3eee3502990000&jobFamily=554435cdd16410020c452cdb82780000&jobFamily=0765fb7811f201a16a7127ac24108903&jobFamily=0765fb7811f201502dafcdab24105503&jobFamily=554435cdd16410020c475ecd2d460000&jobFamily=8cc34509fd6910020c3eff1b87d80000&jobFamily=554435cdd16410020c44f539de210000&jobFamily=0765fb7811f2010ee6a581ab24102703&jobFamily=e8f67fb24d7c10020c3fdc2a92cb0000&jobFamily=8cc34509fd6910020c414e39b4380000&jobFamily=a17eecbc178210020c45f1af38bd0000&jobFamily=e8f67fb24d7c10020c40c091f93f0000&jobFamily=8cc34509fd6910020c40cfd031240000&jobFamily=e8f67fb24d7c10020c4278107b110000&jobFamily=8cc34509fd6910020c41f54c78ad0000&jobFamily=e8f67fb24d7c10020c41293124cc0000&jobFamily=8cc34509fd6910020c415ad86bdd0000&jobFamily=554435cdd16410020c45be48cd860000&jobFamily=1c1735feefef01f39138b01003028985&jobFamily=4522629f45bd016afe60c4af04025f70&jobFamily=af779e67c5c101dc3be5bd6f02022073&jobFamily=0765fb7811f201ee544b3dac24109503&jobFamily=e8f67fb24d7c10020c40cf0211760000&jobFamily=a17eecbc178210020c4566faa95f0000&jobFamily=a17eecbc178210020c451f75bf9f0000&jobFamily=8cc34509fd6910020c4076c5b5610000&jobFamily=0765fb7811f2011a803cb2ae24100104&jobFamily=e65a3684dd6201695576626b02020679",
-            "company": "M&T Bank",
-            "title": "Infrastructure Analyst"
+            "key": "url::https://careers.oracle.com/en/sites/jobsearch/job/352950?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000149325%253B300000000106863",
+            "company": "Oracle",
+            "title": "Core Infrastructure Engineer 2"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 17.409,
+        "latency_seconds": 3.746,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 8,
-          "input_tokens": 10784,
-          "cached_input_tokens": 0,
-          "output_tokens": 2757,
-          "reasoning_tokens": 1186,
-          "estimated_usd": 0.002457
+          "jobs_scored": 1,
+          "input_tokens": 3201,
+          "cached_input_tokens": 1851,
+          "output_tokens": 407,
+          "reasoning_tokens": 302,
+          "estimated_usd": 0.000357
         },
         "decisions": [
           {
-            "key": "url::https://apply.workable.com/evolv-technology/j/164E81E772",
-            "match_score": 89.0,
+            "key": "url::https://careers.oracle.com/en/sites/jobsearch/job/352950?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000149325%253B300000000106863",
+            "match_score": 79.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "React and TypeScript",
-              "End-to-end feature delivery"
+              "Backend service development",
+              "Concurrency and production reliability"
             ],
             "main_gaps": [
-              "WebSocket messaging"
-            ]
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/twitch/jobs/8993679002",
-            "match_score": 76.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Full-stack product engineering",
-              "Retrieval and search systems"
-            ],
-            "main_gaps": [
-              "1+ year industry experience"
-            ]
-          },
-          {
-            "key": "url::https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/Los-Angeles-California-USA/Software-Developer_R50034726?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=a30a87ed25634629aa6c3958aa2b91ea",
-            "match_score": 38.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Spark and Databricks"
-            ],
-            "main_gaps": [
-              "Scala and ad-tech enrichment",
-              "Three years related experience"
-            ]
-          },
-          {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Data-Engineer-III/379057",
-            "match_score": 46.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python, SQL, and Spark",
-              "Data pipeline experience"
-            ],
-            "main_gaps": [
-              "Master data governance",
-              "Hadoop ETL ecosystem"
-            ]
-          },
-          {
-            "key": "url::https://www.tylertech.com/careers/job-listings/software-support-analyst-26-26330-01",
-            "match_score": 51.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Technical troubleshooting",
-              "SQL and regression testing"
-            ],
-            "main_gaps": [
-              "Customer-facing support experience"
-            ]
-          },
-          {
-            "key": "url::https://www.stoketherapeutics.com/careers/job-opportunities?gh_jid=4737543006",
-            "match_score": 3.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [],
-            "main_gaps": [
-              "Molecular biology",
-              "Cell-based assays"
-            ]
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/virtu/jobs/6440066002",
-            "match_score": 77.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python and Linux",
-              "Deployment and reliability experience"
-            ],
-            "main_gaps": [
-              "Linux operations depth"
-            ]
-          },
-          {
-            "key": "url::https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Buffalo-NY/Infrastructure-Analyst_R93031?jobFamily=554435cdd16410020c45d8b8e0670000&jobFamily=e8f67fb24d7c10020c40db094b3f0000&jobFamily=8cc34509fd6910020c3ff017c2350000&jobFamily=a17eecbc178210020c46f45598750000&jobFamily=554435cdd16410020c45fafc04fd0000&jobFamily=e8f67fb24d7c10020c420e50e6b70000&jobFamily=e8f67fb24d7c10020c42cd74a1470000&jobFamily=a17eecbc178210020c48de932f840000&jobFamily=8cc34509fd6910020c42798cfc960000&jobFamily=554435cdd16410020c457e9c7f7e0000&jobFamily=554435cdd16410020c4807977fb00000&jobFamily=e8f67fb24d7c10020c3f8e02d4630000&jobFamily=0765fb7811f201e60fd3b5ab24104703&jobFamily=e8f67fb24d7c10020c4294ed32c20000&jobFamily=8cc34509fd6910020c41cc5e13880000&jobFamily=e8f67fb24d7c10020c41e01009e90000&jobFamily=e8f67fb24d7c10020c431508753e0000&jobFamily=8cc34509fd6910020c41297cb0b70000&jobFamily=8cc34509fd6910020c3eee3502990000&jobFamily=554435cdd16410020c452cdb82780000&jobFamily=0765fb7811f201a16a7127ac24108903&jobFamily=0765fb7811f201502dafcdab24105503&jobFamily=554435cdd16410020c475ecd2d460000&jobFamily=8cc34509fd6910020c3eff1b87d80000&jobFamily=554435cdd16410020c44f539de210000&jobFamily=0765fb7811f2010ee6a581ab24102703&jobFamily=e8f67fb24d7c10020c3fdc2a92cb0000&jobFamily=8cc34509fd6910020c414e39b4380000&jobFamily=a17eecbc178210020c45f1af38bd0000&jobFamily=e8f67fb24d7c10020c40c091f93f0000&jobFamily=8cc34509fd6910020c40cfd031240000&jobFamily=e8f67fb24d7c10020c4278107b110000&jobFamily=8cc34509fd6910020c41f54c78ad0000&jobFamily=8cc34509fd6910020c41293124cc0000&jobFamily=8cc34509fd6910020c415ad86bdd0000&jobFamily=55443509d16410020c45be48cd860000&jobFamily=1c1735feefef01f39138b01003028985&jobFamily=4522629f45bd016afe60c4af04025f70&jobFamily=af779e67c5c101dc3be5bd6f02022073&jobFamily=0765fb7811f201ee544b3dac24109503&jobFamily=e8f67fb24d7c10020c40cf0211760000&jobFamily=a17eecbc178210020c4566faa95f0000&jobFamily=a17eecbc178210020c451f75bf9f0000&jobFamily=8cc34509fd6910020c4076c5b5610000&jobFamily=0765fb7811f2011a803cb2ae24100104&jobFamily=e65a3684dd6201695576626b02020679",
-            "match_score": 19.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "General infrastructure troubleshooting"
-            ],
-            "main_gaps": [
-              "Telecom operations",
-              "Carrier and voice services"
+              "Networking fundamentals",
+              "Storage systems concepts"
             ]
           }
         ]
@@ -213,136 +88,81 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005",
-            "company": "Benchling",
-            "title": "Software Engineer, Data Platform"
+            "key": "url::https://career8.successfactors.com/career?career_ns=job_listing&company=amkor&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=29200&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=undefined&_s.crb=cVmrrLprXGgElCFp8tkzx9WxzBmpgpvSeXagggaB%2B9Y%3D",
+            "company": "Amkor Technology",
+            "title": "MES Factory Automation Software Engineer"
           },
           {
-            "key": "url::https://jobs.ashbyhq.com/lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
-            "company": "Lambda",
-            "title": "Software Engineer – Identity & Access Management"
-          },
-          {
-            "key": "url::https://careers.veeco.com/job/Waltham-Software-Engineer-Capital-Equipment-MA-02451/1460158500",
-            "company": "Veeco Instruments",
-            "title": "Software Engineer - Capital Equipment"
-          },
-          {
-            "key": "url::https://flatiron.com/careers/open-positions/job?gh_jid=8499582",
-            "company": "Flatiron Health",
-            "title": "Applied AI Data Scientist"
-          },
-          {
-            "key": "url::https://careers.upstart.com/jobs/infrastructure-security-engineer-united-states",
-            "company": "Upstart",
-            "title": "Infrastructure Security Engineer"
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018107?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "company": "American Express",
+            "title": "Infrastructure Engineer III"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 8.434,
+        "latency_seconds": 3.685,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 5,
-          "input_tokens": 8993,
-          "cached_input_tokens": 0,
-          "output_tokens": 1317,
-          "reasoning_tokens": 918,
-          "estimated_usd": 0.001558
+          "jobs_scored": 2,
+          "input_tokens": 4741,
+          "cached_input_tokens": 2724,
+          "output_tokens": 466,
+          "reasoning_tokens": 187,
+          "estimated_usd": 0.000462
         },
         "decisions": [
           {
-            "key": "url::https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005",
-            "match_score": 87.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production data pipelines",
-              "Distributed backend services"
-            ],
-            "main_gaps": [
-              "Near-real-time streaming systems"
-            ]
-          },
-          {
-            "key": "url::https://jobs.ashbyhq.com/lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
-            "match_score": 54.0,
+            "key": "url::https://career8.successfactors.com/career?career_ns=job_listing&company=amkor&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=29200&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=undefined&_s.crb=cVmrrLprXGgElCFp8tkzx9WxzBmpgpvSeXagggaB%2B9Y%3D",
+            "match_score": 49.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Backend APIs",
-              "Production cloud services"
+              "Production system troubleshooting",
+              "Data workflow integration"
             ],
             "main_gaps": [
-              "IAM fundamentals",
-              "OAuth/SAML/SCIM"
+              "MES and semiconductor fab experience",
+              "Manufacturing systems production support"
             ]
           },
           {
-            "key": "url::https://careers.veeco.com/job/Waltham-Software-Engineer-Capital-Equipment-MA-02451/1460158500",
-            "match_score": 27.0,
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018107?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "match_score": 63.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "C++ programming",
-              "Software testing"
+              "AWS and Terraform deployment",
+              "CI/CD and observability"
             ],
             "main_gaps": [
-              "LabVIEW equipment control",
-              "Instrumentation interfaces"
-            ]
-          },
-          {
-            "key": "url::https://flatiron.com/careers/open-positions/job?gh_jid=8499582",
-            "match_score": 72.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "LLM evaluation systems",
-              "Dataset validation"
-            ],
-            "main_gaps": [
-              "3+ years applied data science"
-            ]
-          },
-          {
-            "key": "url::https://careers.upstart.com/jobs/infrastructure-security-engineer-united-states",
-            "match_score": 52.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "AWS production deployments",
-              "Python automation"
-            ],
-            "main_gaps": [
-              "Infrastructure security experience",
-              "Cloud security controls"
+              "Infrastructure operations experience",
+              "Networking and virtualization fundamentals"
             ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 12,
-    "input_tokens": 19777,
-    "cached_input_tokens": 0,
-    "output_tokens": 4074,
-    "reasoning_tokens": 2104,
-    "estimated_usd": 0.004015,
+    "jobs_scored": 3,
+    "input_tokens": 7942,
+    "cached_input_tokens": 4575,
+    "output_tokens": 873,
+    "reasoning_tokens": 489,
+    "estimated_usd": 0.000819,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 12
+    "scored": 3
   },
   "output": {
-    "tier_a": 6,
-    "tier_b": 15,
-    "tier_c": 79,
-    "shown": 21,
-    "new_jobs": 17,
-    "new_jobs_added": 3
+    "tier_a": 3,
+    "tier_b": 10,
+    "tier_c": 40,
+    "shown": 13,
+    "new_jobs": 3,
+    "new_jobs_added": 1
   },
   "screen_method": "cache+llm",
   "failures": {
@@ -354,14 +174,14 @@
       "group": "syncareer",
       "page_budget": 6,
       "pages_fetched": 6,
-      "stop_reason": "page_budget",
-      "raw_jobs": 90,
-      "unique_jobs": 90,
-      "unique_contribution": 90,
-      "first_pass_survivors": 61,
-      "original_postings_resolved": 16,
-      "jds_resolved": 15,
-      "elapsed_seconds": 2.729
+      "stop_reason": "empty_page",
+      "raw_jobs": 64,
+      "unique_jobs": 64,
+      "unique_contribution": 64,
+      "first_pass_survivors": 45,
+      "original_postings_resolved": 15,
+      "jds_resolved": 14,
+      "elapsed_seconds": 2.347
     },
     {
       "query": "Full Stack",
@@ -369,27 +189,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 8,
-      "unique_jobs": 8,
-      "unique_contribution": 5,
-      "first_pass_survivors": 5,
+      "raw_jobs": 5,
+      "unique_jobs": 5,
+      "unique_contribution": 2,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.513
+      "elapsed_seconds": 0.579
     },
     {
       "query": "AI",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 6,
-      "stop_reason": "page_budget",
-      "raw_jobs": 90,
-      "unique_jobs": 90,
-      "unique_contribution": 85,
-      "first_pass_survivors": 31,
-      "original_postings_resolved": 11,
-      "jds_resolved": 8,
-      "elapsed_seconds": 2.586
+      "pages_fetched": 5,
+      "stop_reason": "empty_page",
+      "raw_jobs": 52,
+      "unique_jobs": 52,
+      "unique_contribution": 49,
+      "first_pass_survivors": 13,
+      "original_postings_resolved": 3,
+      "jds_resolved": 2,
+      "elapsed_seconds": 1.752
     },
     {
       "query": "Machine Learning",
@@ -397,13 +217,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 9,
-      "unique_jobs": 9,
-      "unique_contribution": 7,
-      "first_pass_survivors": 7,
-      "original_postings_resolved": 4,
-      "jds_resolved": 3,
-      "elapsed_seconds": 0.463
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 1,
+      "first_pass_survivors": 3,
+      "original_postings_resolved": 2,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.482
     },
     {
       "query": "Infrastructure",
@@ -411,13 +231,13 @@
       "page_budget": 6,
       "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 26,
-      "unique_jobs": 26,
-      "unique_contribution": 18,
-      "first_pass_survivors": 15,
-      "original_postings_resolved": 5,
-      "jds_resolved": 4,
-      "elapsed_seconds": 0.859
+      "raw_jobs": 16,
+      "unique_jobs": 16,
+      "unique_contribution": 10,
+      "first_pass_survivors": 9,
+      "original_postings_resolved": 3,
+      "jds_resolved": 3,
+      "elapsed_seconds": 0.864
     },
     {
       "query": "Forward Deployed",
@@ -425,13 +245,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 6,
-      "unique_jobs": 6,
-      "unique_contribution": 5,
-      "first_pass_survivors": 3,
+      "raw_jobs": 4,
+      "unique_jobs": 4,
+      "unique_contribution": 3,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.485
+      "elapsed_seconds": 0.47
     },
     {
       "query": "DevOps",
@@ -439,13 +259,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 6,
-      "unique_jobs": 6,
-      "unique_contribution": 5,
-      "first_pass_survivors": 4,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 1,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.514
+      "elapsed_seconds": 1.005
     },
     {
       "query": "Backend",
@@ -453,27 +273,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 4,
-      "unique_jobs": 4,
-      "unique_contribution": 2,
-      "first_pass_survivors": 3,
-      "original_postings_resolved": 1,
-      "jds_resolved": 1,
-      "elapsed_seconds": 0.822
+      "raw_jobs": 1,
+      "unique_jobs": 1,
+      "unique_contribution": 0,
+      "first_pass_survivors": 0,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.468
     },
     {
       "query": "Platform",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 23,
-      "unique_jobs": 23,
-      "unique_contribution": 15,
-      "first_pass_survivors": 16,
-      "original_postings_resolved": 5,
-      "jds_resolved": 4,
-      "elapsed_seconds": 0.859
+      "raw_jobs": 9,
+      "unique_jobs": 9,
+      "unique_contribution": 6,
+      "first_pass_survivors": 7,
+      "original_postings_resolved": 1,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.475
     },
     {
       "query": "New Grad",
@@ -487,7 +307,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.065
+      "elapsed_seconds": 0.069
     },
     {
       "query": "LLM",
@@ -501,21 +321,21 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.067
+      "elapsed_seconds": 0.068
     },
     {
       "query": "Data Engineer",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 16,
-      "unique_jobs": 16,
-      "unique_contribution": 13,
-      "first_pass_survivors": 13,
-      "original_postings_resolved": 4,
-      "jds_resolved": 4,
-      "elapsed_seconds": 0.887
+      "raw_jobs": 5,
+      "unique_jobs": 5,
+      "unique_contribution": 5,
+      "first_pass_survivors": 4,
+      "original_postings_resolved": 1,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.476
     },
     {
       "query": "Site Reliability",
@@ -523,20 +343,20 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 6,
-      "unique_jobs": 6,
-      "unique_contribution": 6,
-      "first_pass_survivors": 4,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 2,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.458
+      "elapsed_seconds": 0.468
     }
   ],
   "enrichment": {
-    "needed": 12,
-    "detail_api_resolved": 142,
+    "needed": 4,
+    "detail_api_resolved": 74,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 12
+    "remaining_no_jd": 4
   }
 }
