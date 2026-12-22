@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-21 17:21 PST
-- Snapshot (UTC): 2026-12-22T01:21:47.452385+00:00
-- Jobs: 49 (Tier A/B only)
-- Last 24 hours: 31
-- Last 3 days: 49
+- Updated (PT): 2026-12-22 06:56 PST
+- Snapshot (UTC): 2026-12-22T14:56:54.651795+00:00
+- Jobs: 51 (Tier A/B only)
+- Last 24 hours: 35
+- Last 3 days: 51
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -16,6 +16,8 @@ The 7-day dump is `latest.md`.
 | A | 92 | indeed | Lumen | SOFTWARE ENGINEER II - AI-Native Development & Rapid Prototyping | OR, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1e87a3685c6839c5) |
 | A | 91 | indeed |  | Junior Software Engineer | Chicago, IL, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=bad8d64a51009ce8) |
 | A | 91 | indeed | tastytrade, Inc. | Junior Software Engineer | Chicago, IL, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=fc5d4cc3350774d8) |
+| A | 93 | linkedin | Collins Aerospace | Software Engineer New Grad (Onsite) | Annapolis, MD | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-new-grad-onsite-at-collins-aerospace-4504828662) |
+| A | 89 | linkedin | John Deere | Software Engineer | Chicago, IL | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4505114178) |
 | A | 89 | indeed | John Deere | Software Engineer | Chicago, IL, US | 2026-12-17 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=af99900a51e9e32f) |
 | A | 88 | indeed | Teradyne | Software Engineer, New College Graduate, | Agoura Hills, CA, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f94a98950015bb31) |
 | A | 89 | indeed | United Concordia Dental | Associate Software Engineer | PA, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d06c15f2bdf3cd65) |
@@ -28,14 +30,14 @@ The 7-day dump is `latest.md`.
 | B | 85 | indeed | River City Consulting | Forward Deployed Engineer | San Francisco, CA, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=303e72172f96a1ef) |
 | B | 88 | linkedin | ICE | Associate Full Stack Developer | Jacksonville, FL | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-ice-4488461743) |
 | B | 82 | indeed | Goldman Sachs | Engineering - Cloud Refstack - Software Engineer - Associate - Seattle | Seattle, WA, US | 2026-12-21 | newly_discovered | - | unreviewed | official_unsupported | [open](https://www.indeed.com/viewjob?jk=c9b30846cb4c4057) |
-| B | 80 | linkedin | U.S. Bank | Software Engineer 2 (.NET / Java Spring Boot / AWS) | Atlanta, GA | 2026-12-18 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-net-java-spring-boot-aws-at-u-s-bank-4504179271) |
 | B | 82 | indeed | Absolute Repairs & Remodeling | AI Automation & IT Systems Engineer | West Chester, PA, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7184ea861565bddd) |
 | B | 82 | indeed | University of Nebraska | NeSIS Programmer/Analyst | Omaha, NE, US | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a140499a3b77a5b5) |
 | B | 82 | indeed | CLERA | Product Engineer | San Francisco, CA, US | 2026-12-19 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1e9b8a247d7f2eea) |
 | B | 82 | indeed | State of Utah | IT Analyst III - Software Developer | Salt Lake City, UT, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=567919030f332a16) |
 | B | 81 | indeed | Edmunds GovTech | Data Engineer | Northfield, NJ, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=136b01eb0ad7dc0f) |
+| B | 78 | linkedin | Elevance Health | Software Engineer | Atlanta, GA | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Software-Engineer_JR213466?jobFamilyGroup=f42bff05a41401005720023245d70000&jobFamilyGroup=f42bff05a414010057201443a10c0000&jobFamilyGroup=f42bff05a414010057201577dbc80000&jobFamilyGroup=f42bff05a414010057201612153c0000&jobFamilyGroup=f42bff05a414010057201b7ebefa0000&jobFamilyGroup=f42bff05a4140100572017e0fa9c0000&jobFamilyGroup=f42bff05a414010057201cb386eb0000&jobFamilyGroup=f42bff05a414010057201f1c4a500000&jobFamilyGroup=f42bff05a41401005720205097570000&jobFamilyGroup=f42bff05a4140100572025ba11940000&jobFamilyGroup=f42bff05a4140100572026ed96ca0000&jobFamilyGroup=f42bff05a41401005720282156820000&jobFamilyGroup=f42bff05a414010057202a88febe0000&jobFamilyGroup=f42bff05a414010057202c5662160000&jobFamilyGroup=f42bff05a4140100572032f6d82d0000&jobFamilyGroup=f42bff05a414010057202d8a075b0000) |
 | B | 77 | indeed | Liongard | AI/Machine Learning Engineer | Houston, TX, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f670245e71fa6bab) |
-| B | 75 | linkedin | HP | Software Engineer | Austin, TX | 2026-12-18 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-hp-4504143082) |
+| B | 75 | linkedin | John Deere | Software Engineer | Urbandale, IA | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4496210185) |
 | B | 75 | linkedin | Redfin | Full Stack Software Developer - Hybrid OR Remote | Seattle, WA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-developer-hybrid-or-remote-at-redfin-4477723341) |
 | B | 75 | linkedin | Plaud | Full Stack Engineer - Consumer & Commerce | Palo Alto, CA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-engineer-consumer-commerce-at-plaud-4452722489) |
 | B | 75 | linkedin | Jack | Software Engineer | San Francisco, CA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-jack-4503617185) |
