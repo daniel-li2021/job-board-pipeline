@@ -397,7 +397,7 @@
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-22T14:56:08.165615+00:00"
+    "jd_recovery_at": "2026-12-23T00:06:29.488321+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -8582,7 +8582,7 @@
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4479324687",
@@ -8638,7 +8638,7 @@
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4479334342",
@@ -11964,9 +11964,16 @@
       "official_search_attempted_at": "2026-12-22T14:56:08.165615+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "SDE II may fit early-career range; requirements could clarify seniority."
+      },
+      "linkedin_detail_triage_hash": "8db810cd6bf43672b2a9",
+      "linkedin_detail_deferred_at": "2026-12-23T00:06:29.488321+00:00",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4470422349",
@@ -37760,7 +37767,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-engineer-i-full-stack-promotions-at-chewy-4488430886",
       "official_url": "",
-      "description": "",
+      "description": "Job Description Our Opportunity: Chewy is looking for a Software Engineer I to join our Promotions team and help build full-stack systems that make promotions accurate, reliable, and easy for customers to use. You’ll work with experienced engineers, product managers, and partner teams to turn business requirements into maintainable software and deliver improvements across the promotions lifecycle. This is an opportunity to grow your engineering skills while contributing to a high-impact customer experience. The Promotions team works across customer-facing React.js experiences and backend services that support the creation, evaluation, and delivery of promotional offers. You’ll learn the domain, contribute to well-scoped projects, and help ensure that our systems perform reliably as Chewy grows. We value thoughtful design, clear communication, strong testing, and a willingness to learn. What You’ll Do Build, test, and maintain full-stack experiences, services, APIs, and internal tools that support promotions and offers Collaborate with product managers, designers, and engineers to break down requirements and deliver incremental improvements Write readable, maintainable full-stack code, including React.js user interfaces and backend services, and participate in code reviews, design discussions, and team ceremonies Develop unit and integration tests, debug issues, and improve the reliability of the systems you support Learn and apply engineering best practices for data, APIs, observability, security, and performance Investigate production issues with support from teammates and contribute to root-cause analysis and follow-up fixes Use monitoring and operational feedback to identify opportunities to improve customer and team experiences Contribute to documentation and share knowledge as you grow your understanding of the Promotions domain What You’ll Need BA/BS in Computer Science, Software Engineering, a related field, or equivalent practical experience 0–2 years of software engineering experience, including internships, co-ops, or substantial academic projects Experience with React.js and modern front-end development, plus exposure to backend services or APIs Understanding of core software engineering concepts, including data structures, algorithms, APIs, and databases Experience writing tests and debugging code; familiarity with version control and code review workflows Ability to learn unfamiliar systems and ask clear, thoughtful questions Strong written and verbal communication skills and the ability to collaborate across teams Ability to balance multiple priorities and adapt as requirements or information change Customer focus, curiosity, and a commitment to building reliable, maintainable software Position may require travel The base salary range for this role is $97,500 - $160,000.00. The specific salary offered to a candidate may be influenced by a variety of factors including but not limited to the candidate’s relevant experience, education, and work location. In addition, this position is eligible for 401k and a new hire and annual equity grant. C08+ positions may also be eligible for annual bonus. We offer different types of insurance and benefits, such as medical/Rx, vision, dental, life, disability, hospital indemnity, critical illness, and accident. We offer parental leave, family services benefits, backup dependent care, flexible spending accounts, telemedicine, pet adoption reimbursement, employee assistance program, and many discounts including 10% off pet insurance and 20% off at Chewy.com. Exempt salary team members have unlimited PTO, subject to manager approval. Team members will receive six paid holidays per year. Team members may be eligible for paid sick and family leave in compliance with applicable state and local regulations. Chewy is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, gender, citizenship, marital status, religion, age, disability, gender identity, results of genetic testing, veteran status, as well as any other legally-protected characteristic. If you have a disability under the Americans with Disabilities Act or similar law, and you need an accommodation during the application process or to perform these job requirements, or if you need a religious accommodation, please contact CAAR@chewy.com. To access Chewy's California CPRA Job Applicant Privacy Policy, please click here.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-20T22:14:55.752842+00:00",
@@ -37796,10 +37803,13 @@
       },
       "linkedin_detail_triage_hash": "f59db71d7c66a47ae87d",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
-      "enrichment_status": "deferred",
+      "enrichment_status": "resolved",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "linkedin_detail_attempted_at": "2026-12-23T00:06:35.809361+00:00",
+      "linkedin_detail_fetched_at": "2026-12-23T00:06:35.809361+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http"
     },
     {
       "job_id": "4430238228",
@@ -42959,9 +42969,16 @@
       "official_search_attempted_at": "2026-12-22T14:56:08.165615+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Explicit New Grad software role; responsibilities and qualifications determine fit."
+      },
+      "linkedin_detail_triage_hash": "2b99f9d9b68705302640",
+      "linkedin_detail_deferred_at": "2026-12-23T00:06:29.488321+00:00",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4457022207",
@@ -45089,7 +45106,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4486025247",
@@ -45178,7 +45195,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4495035380",
@@ -68745,7 +68762,7 @@
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
       "linkedin_detail_deferred_at": "2026-12-21T20:18:37.283088+00:00",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4477587830",
@@ -70491,7 +70508,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4469209661",
@@ -75127,7 +75144,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4460253097",
@@ -77175,9 +77192,16 @@
       "official_search_attempted_at": "2026-12-22T14:56:08.165615+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "Software Engineer level is unspecified; qualifications could establish early-career fit."
+      },
+      "linkedin_detail_triage_hash": "928498c8d02efd5492a1",
+      "linkedin_detail_deferred_at": "2026-12-23T00:06:29.488321+00:00",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4505114178",
@@ -82324,7 +82348,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4397576175",
@@ -99584,7 +99608,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4452716569",
@@ -100726,9 +100750,16 @@
       "official_search_attempted_at": "2026-12-22T14:56:08.165615+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "normal",
+        "reason": "SDE II may fit early-career range; responsibilities and requirements could change fit."
+      },
+      "linkedin_detail_triage_hash": "7f1d27984a0d5678477d",
+      "linkedin_detail_deferred_at": "2026-12-23T00:06:29.488321+00:00",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4455784809",
@@ -104805,7 +104836,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4452080303",
