@@ -1,10 +1,10 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-22 16:37 PST
-- Snapshot (UTC): 2026-12-23T00:37:39.144334+00:00
-- Jobs: 15 (Tier A/B only)
-- Last 24 hours: 0
-- Last 3 days: 15
+- Updated (PT): 2026-12-23 07:38 PST
+- Snapshot (UTC): 2026-12-23T15:38:05.092815+00:00
+- Jobs: 19 (Tier A/B only)
+- Last 24 hours: 4
+- Last 3 days: 19
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
 
@@ -12,6 +12,10 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | 88 | official | Google | Software Engineer, Generative Media AI, Apparel ML | Mountain View, CA, USA; Seattle, WA, USA; New York, NY, USA | 2026-12-21 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/103983466030211782-software-engineer-generative-media-ai-apparel-ml) |
 | A | 86 | official | Salesforce | Software Engineer | New York - New York | 2026-12-21 | 1to3d | Salesforce | unreviewed | official_canonical | [open](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineering_JR373412) |
+| B | 75 | official | Microsoft | Software Engineer IDNA | United States, Washington, Redmond | 2026-12-23 | 3to24h | Microsoft | unreviewed | official_canonical | [open](https://apply.careers.microsoft.com/careers/job/1970393556932425) |
+| B | 75 | official | Capital One | Full-stack Engineer 5 (Nodejs/Go/Angularjs) | McLean, VA; Cambridge, MA; Richmond, VA | 2026-12-23 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Nodejs-Go-Angularjs-_R1001628-1) |
+| B | 75 | official | Capital One | Full-stack Engineer 4 (Python, PySpark, AWS) | New York, NY | 2026-12-23 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242) |
+| B | 75 | official | Capital One | Full-Stack Engineer 4 (Nodejs, Angularjs, Java) | McLean, VA; Cambridge, MA; Richmond, VA | 2026-12-23 | 3to24h | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Nodejs--Angularjs--Java-_R1001599-1) |
 | B | 82 | official | Google | Software Engineer, Search Decision Model Infrastructure | New York, NY, USA | 2026-12-22 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/97472707926336198-software-engineer-search-decision-model-infrastructure) |
 | B | 84 | official | Google | Software Engineer III, AI/ML, Google Cloud | Sunnyvale, CA, USA | 2026-12-22 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/88638338155586246-software-engineer-iii-ai-ml-google-cloud) |
 | B | 75 | official | Capital One | Full-stack Engineer 4 | Plano, TX | 2026-12-22 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1001705-1) |
