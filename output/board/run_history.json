@@ -2,6 +2,158 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-23T06:12:17.992321+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 1,
+      "cache_reused": 283,
+      "peer_reused": 0,
+      "same_content_reused": 1,
+      "non_material_change_reused": 0,
+      "new_or_changed": 1,
+      "new_or_changed_reasons": {
+        "prior_rule_result_now_eligible_for_llm": 1
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1955,
+      "requests": 1,
+      "input_tokens": 3451,
+      "cached_input_tokens": 0,
+      "output_tokens": 306,
+      "reasoning_tokens": 231,
+      "estimated_usd": 0.000498,
+      "latency_seconds": 3.668,
+      "latency_measured": true,
+      "effective_rpm": 16.36,
+      "effective_tpm": 61455.83,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 1,
+      "funnel": {
+        "after_dedup": 8849,
+        "after_company": 8341,
+        "after_hard_filter": 7688,
+        "after_prefilter": 2623,
+        "official_duplicates_suppressed": 384,
+        "retry_only_carried": 0,
+        "dropped": 6046
+      },
+      "output": {
+        "tier_a": 31,
+        "tier_b": 153,
+        "ab_before_cap": 184,
+        "shown": 184,
+        "new_jobs": 0,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3622,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 56,
+          "identity_needed": 48,
+          "identities_resolved": 19,
+          "cache_reused": 1,
+          "http_requests": 44,
+          "jds_resolved": 5,
+          "direct_http_resolved": 5,
+          "remaining_no_jd": 3622,
+          "failure_reasons": {
+            "linkedin_rate_limited": 8
+          }
+        },
+        "remaining_no_jd": 3591,
+        "failure_reasons": {
+          "no_enrichment_path": 2939,
+          "linkedin_rate_limited": 205,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 55,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::linkedin::4488461743",
+              "company": "ICE",
+              "title": "Associate Full Stack Developer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 3.668,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 3451,
+            "cached_input_tokens": 0,
+            "output_tokens": 306,
+            "reasoning_tokens": 231,
+            "estimated_usd": 0.000498
+          },
+          "decisions": [
+            {
+              "key": "id::linkedin::4488461743",
+              "match_score": 88.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and Java/Spring Boot",
+                "REST APIs and CI/CD"
+              ],
+              "main_gaps": [
+                "C#/.NET maintenance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-23T05:09:29.752915+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -20613,200 +20765,6 @@
                 "Manufacturing process development",
                 "Medical-device design transfer"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-18T11:13:33.287881+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 2,
-      "cache_reused": 289,
-      "peer_reused": 0,
-      "same_content_reused": 2,
-      "non_material_change_reused": 0,
-      "new_or_changed": 2,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 2
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1933,
-      "requests": 2,
-      "input_tokens": 6836,
-      "cached_input_tokens": 0,
-      "output_tokens": 717,
-      "reasoning_tokens": 577,
-      "estimated_usd": 0.001042,
-      "latency_seconds": 8.659,
-      "latency_measured": true,
-      "effective_rpm": 13.86,
-      "effective_tpm": 52336.3,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 2,
-      "funnel": {
-        "after_dedup": 8890,
-        "after_company": 8360,
-        "after_hard_filter": 7710,
-        "after_prefilter": 2591,
-        "official_duplicates_suppressed": 367,
-        "retry_only_carried": 0,
-        "dropped": 6124
-      },
-      "output": {
-        "tier_a": 40,
-        "tier_b": 144,
-        "ab_before_cap": 184,
-        "shown": 184,
-        "new_jobs": 13,
-        "new_jobs_added": 4,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 1,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 12,
-            "added": 4
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3570,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 62,
-          "identity_needed": 56,
-          "http_requests": 43,
-          "identities_resolved": 32,
-          "jds_resolved": 7,
-          "direct_http_resolved": 7,
-          "remaining_no_jd": 3570,
-          "failure_reasons": {
-            "no_direct_or_official_url": 5,
-            "linkedin_rate_limited": 1
-          }
-        },
-        "remaining_no_jd": 3536,
-        "failure_reasons": {
-          "no_enrichment_path": 2901,
-          "linkedin_rate_limited": 184,
-          "linkedin_http_429": 10,
-          "official_detail_deferred": 55,
-          "no_direct_or_official_url": 5,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::linkedin::4503748335",
-              "company": "TikTok USDS Joint Venture",
-              "title": "Machine Learning Engineer, E-commerce Recommendation Foundation"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.965,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3482,
-            "cached_input_tokens": 0,
-            "output_tokens": 310,
-            "reasoning_tokens": 238,
-            "estimated_usd": 0.000503
-          },
-          "decisions": [
-            {
-              "key": "id::linkedin::4503748335",
-              "match_score": 76.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "LLM retrieval and ranking",
-                "Production model optimization"
-              ],
-              "main_gaps": [
-                "Recommendation systems",
-                "PyTorch"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::linkedin::4494868876",
-              "company": "Nevis",
-              "title": "Applied AI Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.694,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3354,
-            "cached_input_tokens": 0,
-            "output_tokens": 407,
-            "reasoning_tokens": 339,
-            "estimated_usd": 0.000539
-          },
-          "decisions": [
-            {
-              "key": "id::linkedin::4494868876",
-              "match_score": 89.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production agentic AI systems",
-                "LLM evaluation and reliability"
-              ],
-              "main_gaps": []
             }
           ]
         }
