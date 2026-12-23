@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-22 17:21 PST
-- Snapshot (UTC): 2026-12-23T01:21:47.379201+00:00
-- Jobs: 59 (Tier A/B only)
-- Last 24 hours: 34
-- Last 3 days: 59
+- Updated (PT): 2026-12-22 19:10 PST
+- Snapshot (UTC): 2026-12-23T03:10:20.686640+00:00
+- Jobs: 64 (Tier A/B only)
+- Last 24 hours: 39
+- Last 3 days: 64
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -49,10 +49,15 @@ The 7-day dump is `latest.md`.
 | B | 84 | indeed | NJ TRANSIT | Junior Software Engineer | Newark, NJ, US | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=5fafe937cdb450c5) |
 | B | 78 | linkedin | Elevance Health | Software Engineer | Atlanta, GA | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Software-Engineer_JR213466?jobFamilyGroup=f42bff05a41401005720023245d70000&jobFamilyGroup=f42bff05a414010057201443a10c0000&jobFamilyGroup=f42bff05a414010057201577dbc80000&jobFamilyGroup=f42bff05a414010057201612153c0000&jobFamilyGroup=f42bff05a414010057201b7ebefa0000&jobFamilyGroup=f42bff05a4140100572017e0fa9c0000&jobFamilyGroup=f42bff05a414010057201cb386eb0000&jobFamilyGroup=f42bff05a414010057201f1c4a500000&jobFamilyGroup=f42bff05a41401005720205097570000&jobFamilyGroup=f42bff05a4140100572025ba11940000&jobFamilyGroup=f42bff05a4140100572026ed96ca0000&jobFamilyGroup=f42bff05a41401005720282156820000&jobFamilyGroup=f42bff05a414010057202a88febe0000&jobFamilyGroup=f42bff05a414010057202c5662160000&jobFamilyGroup=f42bff05a4140100572032f6d82d0000&jobFamilyGroup=f42bff05a414010057202d8a075b0000) |
 | B | 77 | indeed | Liongard | AI/Machine Learning Engineer | Houston, TX, US | 2026-12-21 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f670245e71fa6bab) |
+| B | 75 | linkedin | impact.com | Full Stack Software Engineer | Columbus, OH | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-at-impact-com-4478628051) |
 | B | 75 | linkedin | John Deere | Software Engineer | Urbandale, IA | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4496210185) |
 | B | 75 | linkedin | Redfin | Full Stack Software Developer - Hybrid OR Remote | Seattle, WA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-developer-hybrid-or-remote-at-redfin-4477723341) |
 | B | 75 | linkedin | Plaud | Full Stack Engineer - Consumer & Commerce | Palo Alto, CA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-engineer-consumer-commerce-at-plaud-4452722489) |
+| B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Dallas, TX | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4504449796) |
+| B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Denver, CO | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4504462207) |
 | B | 75 | linkedin | Jack | Software Engineer | San Francisco, CA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-jack-4503617185) |
+| B | 79 | linkedin | Oxy | Full-Stack Software Engineer (University Relations) | The Woodlands, TX | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-university-relations-at-oxy-4494568621) |
+| B | 79 | linkedin | Oxy | Full-Stack Software Engineer (University Relations) | Denver, CO | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-university-relations-at-oxy-4494579222) |
 | B | 75 | linkedin | MORSE Corp | Full Stack Software Engineer | Cambridge, MA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-at-morse-corp-4431991749) |
 | B | 75 | linkedin | HiredBuddy | Full Stack Engineer | United States | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-engineer-at-hiredbuddy-4503601152) |
 | B | 77 | indeed | Clearwater Analytics (CWAN) | Software Development Engineer I | Boise, ID, US | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=76f7263f826e0c92) |
