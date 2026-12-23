@@ -439,7 +439,7 @@
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-23T05:00:21.365305+00:00"
+    "jd_recovery_at": "2026-12-23T06:10:20.416578+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -8659,8 +8659,8 @@
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4479324687",
@@ -8716,8 +8716,8 @@
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4479334342",
@@ -12040,19 +12040,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
       "verified_this_run": false,
-      "linkedin_detail_triage": {
-        "needs_jd": true,
-        "priority": "normal",
-        "reason": "SDE II may fit early-career range; requirements could clarify seniority."
-      },
-      "linkedin_detail_triage_hash": "8db810cd6bf43672b2a9",
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "f0de99500b83e4e6ca21",
       "linkedin_detail_deferred_at": "2026-12-23T00:06:29.488321+00:00",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -43046,19 +43042,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
       "verified_this_run": false,
-      "linkedin_detail_triage": {
-        "needs_jd": true,
-        "priority": "high",
-        "reason": "Explicit New Grad software role; responsibilities and qualifications determine fit."
-      },
-      "linkedin_detail_triage_hash": "2b99f9d9b68705302640",
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "7ed96fd6e5fac2c831dd",
       "linkedin_detail_deferred_at": "2026-12-23T00:06:29.488321+00:00",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -45187,8 +45179,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4486025247",
@@ -45277,8 +45269,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4495035380",
@@ -55683,12 +55675,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "unresolved",
+      "enrichment_status": "deferred",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-23T03:08:38.665880+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "959380a52810243c2340",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable"
     },
     {
       "job_id": "4504462207",
@@ -55719,12 +55714,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "unresolved",
+      "enrichment_status": "deferred",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-23T03:08:38.665880+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "5e38dffecfdc1abb2869",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable"
     },
     {
       "job_id": "4489821355",
@@ -68917,8 +68915,8 @@
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
       "linkedin_detail_deferred_at": "2026-12-21T20:18:37.283088+00:00",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4477587830",
@@ -70635,7 +70633,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-ice-4488461743",
       "official_url": "",
-      "description": "",
+      "description": "Job Purpose ICE Mortgage Technology (IMT) develops and maintains the technology platforms that power the modern mortgage lifecycle — from origination through servicing. Our engineering teams build the systems that lenders, servicers, and consumers rely on every day to manage one of the most significant financial transactions in their lives. We are seeking a Full Stack Developer I to join our innovative development team. In this role, you will contribute to building and modernizing the applications at the core of our mortgage servicing platform. You will work on well-defined features and components under the guidance of senior engineers, and be part of a team actively transitioning legacy systems to modern, scalable architecture. You will work in an AI-forward engineering culture where using AI tools to write better code, review faster, and solve harder problems is not just encouraged — it is expected. If you are ready to grow your skills, make a real impact, and help shape the future of mortgage technology, this role is for you. Responsibilities Develop and maintain full-stack feature development using React on the frontend and Java/Spring Boot microservices on the backend, under the guidance of senior engineers Maintain of existing C#/.NET applications and MS SQL databases, and assist with migration efforts to Java/Spring Boot and PostgreSQL Write and maintain PostgreSQL queries and assist with schema work to support application performance and data integrity Create and maintain RESTful APIs, adhering to data governance policies and procedures; integrate with React-based frontends Implement new features and enhancements to existing functionality with defined standards and peer collaboration Write clean, efficient, and maintainable code following best practices and team standards Leverage AI as a core development tool to accelerate workflows including code generation, documentation, and code review assistance Collaborate with cross-functional teams to understand requirements and deliver solutions Troubleshoot, debug, and resolve technical issues in both backend and frontend systems, using AI-assisted tools to diagnose and resolve issues faster Participate in code reviews, providing and receiving constructive feedback Write and maintain unit tests to ensure code quality and functionality, including AI-assisted test generation and coverage analysis Stay current with relevant technologies, frameworks, and emerging AI/LLM capabilities relevant to the tech stack Perform additional duties as assigned Knowledge And Experience Bachelor’s degree in Computer Science, Software Engineering, or related field (or equivalent experience) 1+ years of professional software development experience or equivalent experience Foundational knowledge of Java and Spring Boot Experience with React, JavaScript (ES6+), and/or TypeScript Experience with SQL and relational database concepts; exposure to PostgreSQL is a plus Understanding of web application and API security principles Experience with version control systems (Git) Familiarity with Agile development methodologies Strong problem-solving skills and attention to detail Excellent communication and collaboration abilities Comfort using AI as a daily tool across the software development lifecycle, from design through testing and deployment Preferred Knowledge And Experience Experience with CI/CD pipelines (e.g., Azure DevOps, GitHub Actions) Knowledge of containerization concepts (Docker) Familiarity with microservices architecture Experience with automated testing frameworks Understanding of responsive design and accessibility standards Knowledge of performance optimization techniques Familiarity with getting the most out of AI through clear prompting and understanding its strengths and limitations in a development context Intercontinental Exchange, Inc. is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to legally protected characteristics.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-20T22:14:55.752842+00:00",
@@ -70661,11 +70659,13 @@
       },
       "linkedin_detail_triage_hash": "288deeaba10ac11bd150",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
-      "enrichment_status": "deferred",
+      "enrichment_status": "resolved",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "linkedin_detail_attempted_at": "2026-12-23T06:11:27.723507+00:00",
+      "linkedin_detail_fetched_at": "2026-12-23T06:11:27.723507+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http"
     },
     {
       "job_id": "4469209661",
@@ -75301,8 +75301,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4460253097",
@@ -77347,19 +77347,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
       "verified_this_run": false,
-      "linkedin_detail_triage": {
-        "needs_jd": true,
-        "priority": "normal",
-        "reason": "Software Engineer level is unspecified; qualifications could establish early-career fit."
-      },
-      "linkedin_detail_triage_hash": "928498c8d02efd5492a1",
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "5409545ea586e76d154b",
       "linkedin_detail_deferred_at": "2026-12-23T00:06:29.488321+00:00",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -82507,7 +82503,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-at-morse-corp-4431991749",
       "official_url": "",
-      "description": "",
+      "description": "MORSE Corp is an employee owned, small business based in Cambridge, MA, Arlington, VA, and Seattle, WA with a history of fielding cutting-edge technology. MORSE boasts a specially selected team of scientists, engineers, and software developers to deliver best-in-class technical solutions that solve difficult multidisciplinary problems faced by the US National Security Ecosystem. MORSE is seeking a skilled Full Stack Software Engineer to join one or more projects in big data, artificial intelligence, autonomous vehicle mission planning, decision systems, and their accompanying cloud applications. Our applications provide cutting-edge, algorithmic-based simulation, situational awareness, machine learning, analysis, and mission planning capabilities to a wide variety of DoD customers. As a member of a small interdisciplinary team of scientists, engineers, and software developers, you will follow Agile development processes and embrace DevSecOps to ensure fast and secure delivery of software services. Responsibilities: Develop and maintain web applications hosted on cloud infrastructure Collaborate with infrastructure engineers to containerize applications for cloud deployment Implement web page UIs from design documents Write backend APIs that interact with cloud services Work closely with team members to design, develop, and deploy software applications Stay up-to-date with the latest web development and cloud computing trends Contribute to the development of new code bases that are heavily object-oriented, extensible, and maintainable Requirements: U.S. Citizenship and the ability to obtain a U.S. Security Clearance (Secret or Top Secret) 5+ years of software engineering experience Experience with React and front end development Experience with Python Knowledge of Cloud technologies, including AWS, Azure, or GCP Proficiency with Docker and Kubernetes Experience with Agile development BS or MS in computer science or equivalent degree, or significant professional experience Desired Skills: Experience with HCI and web design Experience with microservice architecture Experience with IAC tools like Terraform or CloudFormation Experience with scalable cloud infrastructure MORSE Corp’s salary range for this role carefully considers a wide range of compensation factors, including but not limited to, prior experience, education, skills and expertise, location, internal equity, and other factors that are job related and consistent with business need. Therefore, final offer amounts may vary from the amount stated. Depending on role eligibility, total compensation may also include bonus, stock, 401(k) match, paid time off, medical, dental, vision and life insurance.Employees also receive 10 paid holidays per year. MORSE maintains an “open” leave policy that does not restrict exempt, regular full-time employees to a specific number of paid sick or vacation days. However, this policy is not an “unlimited” paid leave policy. Compensation: $90,000 USD - $210,000 USD The team at MORSE takes pride in being the smart team that is easy to work with. We focus on steady, long-term success with an emphasis on exceptionalism and delivering mission-critical impact to our customers. For more information, please visit www.morsecorp.com.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-20T22:14:55.752842+00:00",
@@ -82533,11 +82529,13 @@
       },
       "linkedin_detail_triage_hash": "9c8dfb33367e62d8fc83",
       "linkedin_detail_deferred_at": "2026-12-20T22:14:55.752842+00:00",
-      "enrichment_status": "deferred",
+      "enrichment_status": "resolved",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "linkedin_detail_attempted_at": "2026-12-23T06:11:27.723507+00:00",
+      "linkedin_detail_fetched_at": "2026-12-23T06:11:27.723507+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http"
     },
     {
       "job_id": "4397576175",
@@ -96042,12 +96040,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "unresolved",
+      "enrichment_status": "deferred",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-23T03:08:38.665880+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "1ba1097ec61700ba27ef",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable"
     },
     {
       "job_id": "4494579222",
@@ -96078,12 +96079,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "unresolved",
+      "enrichment_status": "deferred",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-23T03:08:38.665880+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "c1b85e63c7cb3b67d334",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable"
     },
     {
       "job_id": "4415107917",
@@ -99869,8 +99873,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4452716569",
@@ -101009,19 +101013,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
       "verified_this_run": false,
-      "linkedin_detail_triage": {
-        "needs_jd": true,
-        "priority": "normal",
-        "reason": "SDE II may fit early-career range; responsibilities and requirements could change fit."
-      },
-      "linkedin_detail_triage_hash": "7f1d27984a0d5678477d",
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "75af3e560eeae5b6b99f",
       "linkedin_detail_deferred_at": "2026-12-23T00:06:29.488321+00:00",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -105099,8 +105099,8 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-20T22:14:55.752842+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
-      "enrichment_failure_reason": "linkedin_rate_limited"
+      "enrichment_failure_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "recovery_detail_budget"
     },
     {
       "job_id": "4452080303",
@@ -140905,12 +140905,15 @@
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-23T05:00:21.365305+00:00",
+      "official_search_attempted_at": "2026-12-23T06:10:20.416578+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "unresolved",
+      "enrichment_status": "deferred",
       "enrichment_failure_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-23T03:08:38.665880+00:00",
-      "verified_this_run": true
+      "verified_this_run": true,
+      "linkedin_detail_triage": {},
+      "linkedin_detail_triage_hash": "c261935cd1b992143e53",
+      "enrichment_deferred_reason": "linkedin_detail_triage_unavailable"
     },
     {
       "job_id": "4417250664",
