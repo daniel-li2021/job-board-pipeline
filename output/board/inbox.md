@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-22 19:10 PST
-- Snapshot (UTC): 2026-12-23T03:10:20.686640+00:00
+- Updated (PT): 2026-12-22 21:09 PST
+- Snapshot (UTC): 2026-12-23T05:09:29.752915+00:00
 - Jobs: 64 (Tier A/B only)
 - Last 24 hours: 39
 - Last 3 days: 64
@@ -43,6 +43,8 @@ The 7-day dump is `latest.md`.
 | B | 82 | indeed | Honeywell Aerospace | Software Engineer I | Clearwater, FL, US | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6c562dea1e8283c7) |
 | B | 81 | indeed | University of Florida | Applic Developer Analyst II | Gainesville, FL, US | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=fd8925ccfddcb0b9) |
 | B | 84 | indeed | January | Software Engineer | New York, NY, US | 2026-12-21 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=03633c40b83eb5ad) |
+| B | 80 | linkedin | Oxy | Full-Stack Software Engineer (University Relations) | The Woodlands, TX | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-university-relations-at-oxy-4494568621) |
+| B | 80 | linkedin | Oxy | Full-Stack Software Engineer (University Relations) | Denver, CO | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-university-relations-at-oxy-4494579222) |
 | B | 82 | indeed | Absolute Repairs & Remodeling | AI Automation & IT Systems Engineer | West Chester, PA, US | 2026-12-21 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7184ea861565bddd) |
 | B | 83 | indeed | Auria | Junior Software Developer | Colorado Springs, CO, US | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8a715a6912c82600) |
 | B | 82 | indeed | State of Utah | IT Analyst III - Software Developer | Salt Lake City, UT, US | 2026-12-21 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=567919030f332a16) |
@@ -56,8 +58,6 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Dallas, TX | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4504449796) |
 | B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Denver, CO | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4504462207) |
 | B | 75 | linkedin | Jack | Software Engineer | San Francisco, CA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-jack-4503617185) |
-| B | 79 | linkedin | Oxy | Full-Stack Software Engineer (University Relations) | The Woodlands, TX | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-university-relations-at-oxy-4494568621) |
-| B | 79 | linkedin | Oxy | Full-Stack Software Engineer (University Relations) | Denver, CO | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-university-relations-at-oxy-4494579222) |
 | B | 75 | linkedin | MORSE Corp | Full Stack Software Engineer | Cambridge, MA | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-at-morse-corp-4431991749) |
 | B | 75 | linkedin | HiredBuddy | Full Stack Engineer | United States | 2026-12-20 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-engineer-at-hiredbuddy-4503601152) |
 | B | 77 | indeed | Clearwater Analytics (CWAN) | Software Development Engineer I | Boise, ID, US | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=76f7263f826e0c92) |
