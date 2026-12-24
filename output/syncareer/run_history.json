@@ -2,6 +2,898 @@
   "runs": [
     {
       "pipeline": "syncareer",
+      "run_at": "2026-12-24T15:53:44.871917+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 37,
+      "cache_reused": 70,
+      "peer_reused": 4,
+      "same_content_reused": 3,
+      "non_material_change_reused": 0,
+      "new_or_changed": 38,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 36,
+        "prior_rule_result_now_eligible_for_llm": 2
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1,
+      "requests": 6,
+      "input_tokens": 53215,
+      "cached_input_tokens": 6426,
+      "output_tokens": 10799,
+      "reasoning_tokens": 7159,
+      "estimated_usd": 0.010142,
+      "latency_seconds": 74.203,
+      "latency_measured": true,
+      "effective_rpm": 4.85,
+      "effective_tpm": 51761.25,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 6,
+      "primary_batches_total": 6,
+      "batches_attempted": 6,
+      "batches_succeeded": 6,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 37,
+      "funnel": {
+        "scoring_candidates": 104
+      },
+      "output": {
+        "tier_a": 4,
+        "tier_b": 14,
+        "tier_c": 86,
+        "shown": 18,
+        "new_jobs": 111,
+        "new_jobs_added": 8
+      },
+      "enrichment": {
+        "needed": 18,
+        "detail_api_resolved": 193,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 18
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://higher.gs.com/roles/191876",
+              "company": "Goldman Sachs",
+              "title": "Cloud Engineer - Software Engineer - Associate"
+            },
+            {
+              "key": "url::https://nationalindemnity.wd5.myworkdayjobs.com/NICO/job/Omaha-NE/Software-Engineer_R14973-3",
+              "company": "National Indemnity Company",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/2640447616470444",
+              "company": "Meta",
+              "title": "Software Engineer, Product"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/4503480619943127",
+              "company": "Meta",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/960109816485944",
+              "company": "Meta",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/2284544722467595",
+              "company": "Meta",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1170241752590890",
+              "company": "Meta",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531",
+              "company": "Trimble",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://careers.t-mobile.com/software-engineer-cloud-security/job/6541F8C9D4F72933BAA85F47AF5072A1",
+              "company": "T-Mobile",
+              "title": "Software Engineer, Cloud Security"
+            },
+            {
+              "key": "url::https://careers.cisco.com/global/en/job/2031196/Software-Engineer",
+              "company": "Cisco",
+              "title": "Software Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 15.854,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 10818,
+            "cached_input_tokens": 0,
+            "output_tokens": 2366,
+            "reasoning_tokens": 1611,
+            "estimated_usd": 0.002265
+          },
+          "decisions": [
+            {
+              "key": "url::https://higher.gs.com/roles/191876",
+              "match_score": 61.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Spark data pipelines",
+                "Python and SQL"
+              ],
+              "main_gaps": [
+                "AWS data engineering services",
+                "Snowflake/Iceberg and orchestration"
+              ]
+            },
+            {
+              "key": "url::https://nationalindemnity.wd5.myworkdayjobs.com/NICO/job/Omaha-NE/Software-Engineer_R14973-3",
+              "match_score": 48.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Web application development",
+                "SQL and team delivery"
+              ],
+              "main_gaps": [
+                "NET application development",
+                "Azure experience"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/2640447616470444",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack product development",
+                "Production backend systems"
+              ],
+              "main_gaps": [
+                "Design/code reviews"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/4503480619943127",
+              "match_score": 25.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ programming",
+                "Linux familiarity"
+              ],
+              "main_gaps": [
+                "Device drivers and embedded systems",
+                "Hardware bring-up interfaces"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/960109816485944",
+              "match_score": 23.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C/C++ programming",
+                "Software testing"
+              ],
+              "main_gaps": [
+                "Camera/media processing",
+                "Embedded Linux development"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/2284544722467595",
+              "match_score": 75.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed backend services",
+                "Scalable production systems"
+              ],
+              "main_gaps": [
+                "Sharding/consistency/availability depth"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1170241752590890",
+              "match_score": 75.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend and distributed systems",
+                "Java/Python and SQL"
+              ],
+              "main_gaps": [
+                "Sharding/consistency/availability depth",
+                "Design/code reviews"
+              ]
+            },
+            {
+              "key": "url::https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531",
+              "match_score": 90.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python backend automation",
+                "Production reliability and testing"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://careers.t-mobile.com/software-engineer-cloud-security/job/6541F8C9D4F72933BAA85F47AF5072A1",
+              "match_score": 62.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment experience",
+                "Python and Terraform"
+              ],
+              "main_gaps": [
+                "Cloud security engineering",
+                "IAM and security controls"
+              ]
+            },
+            {
+              "key": "url::https://careers.cisco.com/global/en/job/2031196/Software-Engineer",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python backend development",
+                "AWS and CI/CD deployment"
+              ],
+              "main_gaps": [
+                "AWS operations experience",
+                "Linux troubleshooting depth"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1",
+              "company": "Travelers",
+              "title": "Software Engineer I - Personal Insurance"
+            },
+            {
+              "key": "url::https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965?lastSelectedFacet=CATEGORIES&mode=location&selectedCategoriesFacet=300000230597038%253B300000230597071%253B300000821140293%253B300000230597047%253B300000821140287%253B300000230597035%253B300000230597041%253B300000230597050%253B300000821140299",
+              "company": "Howmet Aerospace",
+              "title": "Infrastructure Engineer, Deskside Support"
+            },
+            {
+              "key": "url::https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/London-KY/Engineer---Platform---Outreach-Dialer_R2609-52667",
+              "company": "OneMain Financial",
+              "title": "Engineer - Platform - Outreach Dialer"
+            },
+            {
+              "key": "url::https://www.kforce.com/find-work/search-jobs",
+              "company": "Kforce",
+              "title": "Full Stack .NET/React Engineer (Remote)"
+            },
+            {
+              "key": "url::https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Software-Test-Engineer_R26-8378",
+              "company": "Rockwell Automation",
+              "title": "Software Test Engineer"
+            },
+            {
+              "key": "url::https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia/job/New-York-NY/Data-Engineer_R-005326",
+              "company": "Outfront Media",
+              "title": "Data Engineer"
+            },
+            {
+              "key": "url::https://careers.wipro.com/job/Azure-Data-Engineer/219047-en_US",
+              "company": "Wipro",
+              "title": "Azure Data Engineer"
+            },
+            {
+              "key": "url::https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Tyson-Emma---Springdale-Arkansas/Data-Engineer-II_R0502192-2",
+              "company": "Tyson Foods",
+              "title": "Data Engineer II (Onsite)"
+            },
+            {
+              "key": "url::https://nationalindemnity.wd5.myworkdayjobs.com/NICO/job/Omaha-NE/Software-Quality-Assurance-Analyst-II_R14800-4",
+              "company": "National Indemnity Company",
+              "title": "Software Quality Assurance Analyst II"
+            },
+            {
+              "key": "url::https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016104?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164%253B300000000228618%253B300000000229065%253B300000192461701&selectedTitlesFacet=INTERN+CO+OP%253BENGINEERING+SERVICES%253BDEVELOPMENT+ENGINEERING%253BSALES+SYSTEMS+ENGINEERING%253BMARKETING%253BMANUFACTURING+ENGINEERING%253BFinance%253BHUMAN_RESOURCES%253BPRJ_MGM%253BIT",
+              "company": "National Instruments",
+              "title": "Embedded Software Test Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 20.092,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 12404,
+            "cached_input_tokens": 1851,
+            "output_tokens": 3171,
+            "reasoning_tokens": 1911,
+            "estimated_usd": 0.002659
+          },
+          "decisions": [
+            {
+              "key": "url::https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1",
+              "match_score": 74.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Enterprise application development",
+                "Object-oriented programming"
+              ],
+              "main_gaps": [
+                "2+ years enterprise development"
+              ]
+            },
+            {
+              "key": "url::https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965?lastSelectedFacet=CATEGORIES&mode=location&selectedCategoriesFacet=300000230597038%253B300000230597071%253B300000821140293%253B300000230597047%253B300000821140287%253B300000230597035%253B300000230597041%253B300000230597050%253B300000821140299",
+              "match_score": 22.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Technical troubleshooting",
+                "IT documentation"
+              ],
+              "main_gaps": [
+                "Windows deskside support",
+                "Hardware and peripheral repair"
+              ]
+            },
+            {
+              "key": "url::https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/London-KY/Engineer---Platform---Outreach-Dialer_R2609-52667",
+              "match_score": 20.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Complex data analysis",
+                "Technical troubleshooting"
+              ],
+              "main_gaps": [
+                "Outbound dialing platforms",
+                "Call center campaign operations"
+              ]
+            },
+            {
+              "key": "url::https://www.kforce.com/find-work/search-jobs",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development",
+                "React and API integration"
+              ],
+              "main_gaps": [
+                "C#/.NET Core",
+                "Microsoft SQL Server"
+              ]
+            },
+            {
+              "key": "url::https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Software-Test-Engineer_R26-8378",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python test automation",
+                "CI and regression testing"
+              ],
+              "main_gaps": [
+                "2+ years related experience"
+              ]
+            },
+            {
+              "key": "url::https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia/job/New-York-NY/Data-Engineer_R-005326",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python data pipelines",
+                "SQL and data quality"
+              ],
+              "main_gaps": [
+                "Data warehousing and modeling"
+              ]
+            },
+            {
+              "key": "url::https://careers.wipro.com/job/Azure-Data-Engineer/219047-en_US",
+              "match_score": 84.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Databricks data engineering",
+                "Pipeline troubleshooting"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Tyson-Emma---Springdale-Arkansas/Data-Engineer-II_R0502192-2",
+              "match_score": 62.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and SQL pipelines",
+                "Data quality validation"
+              ],
+              "main_gaps": [
+                "Pipeline orchestration",
+                "Governance and streaming"
+              ]
+            },
+            {
+              "key": "url::https://nationalindemnity.wd5.myworkdayjobs.com/NICO/job/Omaha-NE/Software-Quality-Assurance-Analyst-II_R14800-4",
+              "match_score": 55.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automated testing",
+                "Postman API testing"
+              ],
+              "main_gaps": [
+                "3+ years QA experience",
+                "Selenium and C#"
+              ]
+            },
+            {
+              "key": "url::https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016104?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164%253B300000000228618%253B300000000229065%253B300000192461701&selectedTitlesFacet=INTERN+CO+OP%253BENGINEERING+SERVICES%253BDEVELOPMENT+ENGINEERING%253BSALES+SYSTEMS+ENGINEERING%253BMARKETING%253BMANUFACTURING+ENGINEERING%253BFinance%253BHUMAN_RESOURCES%253BPRJ_MGM%253BIT",
+              "match_score": 45.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python test automation",
+                "Integration and regression testing"
+              ],
+              "main_gaps": [
+                "Embedded systems testing",
+                "Laboratory equipment troubleshooting"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://stantec.jobs/boston-ma/transportation-planning-internco-op-infrastructure-summer-2027/99EFFD17943041F8BEEBDAA98BB45C8C/job",
+              "company": "Stantec",
+              "title": "Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)"
+            },
+            {
+              "key": "url::https://higher.gs.com/roles/192040",
+              "company": "Goldman Sachs",
+              "title": "Platform Solutions- New York- Associate, Marketing- 10261121"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.695,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 4227,
+            "cached_input_tokens": 1851,
+            "output_tokens": 473,
+            "reasoning_tokens": 298,
+            "estimated_usd": 0.000493
+          },
+          "decisions": [
+            {
+              "key": "url::https://stantec.jobs/boston-ma/transportation-planning-internco-op-infrastructure-summer-2027/99EFFD17943041F8BEEBDAA98BB45C8C/job",
+              "match_score": 27.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Research and data analysis",
+                "Currently enrolled student"
+              ],
+              "main_gaps": [
+                "Transportation planning experience",
+                "ArcGIS mapping and analysis"
+              ]
+            },
+            {
+              "key": "url::https://higher.gs.com/roles/192040",
+              "match_score": 12.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data analysis experience",
+                "Graduate degree"
+              ],
+              "main_gaps": [
+                "Marketing analytics and attribution",
+                "Regulated marketing compliance"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 4,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://cnx.wd1.myworkdayjobs.com/en-US/external_global/job/USA-Nashville---621-Mainstream-Drive/Applied-AI-Engineer--Onsite-_R1789881?jobFamilyGroup=0227dc387a09016bad567901ec6584db&jobFamilyGroup=0227dc387a0901953338594ceb6523d4&jobFamilyGroup=0227dc387a09017ceaef53bded65e5ef&jobFamilyGroup=0227dc387a0901a4d8cd2c3eeb65a2d3&jobFamilyGroup=0227dc387a09011dc9089e8ced656aec&jobFamilyGroup=0227dc387a0901ec82e6dbf1ec6531e6",
+              "company": "Concentrix",
+              "title": "Applied AI Engineer (Onsite)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 3.83,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 3655,
+            "cached_input_tokens": 0,
+            "output_tokens": 538,
+            "reasoning_tokens": 288,
+            "estimated_usd": 0.000634
+          },
+          "decisions": [
+            {
+              "key": "url::https://cnx.wd1.myworkdayjobs.com/en-US/external_global/job/USA-Nashville---621-Mainstream-Drive/Applied-AI-Engineer--Onsite-_R1789881?jobFamilyGroup=0227dc387a09016bad567901ec6584db&jobFamilyGroup=0227dc387a0901953338594ceb6523d4&jobFamilyGroup=0227dc387a09017ceaef53bded65e5ef&jobFamilyGroup=0227dc387a0901a4d8cd2c3eeb65a2d3&jobFamilyGroup=0227dc387a09011dc9089e8ced656aec&jobFamilyGroup=0227dc387a0901ec82e6dbf1ec6531e6",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM agents and RAG",
+                "Evaluation and deployment pipelines"
+              ],
+              "main_gaps": [
+                "3+ years software engineering",
+                "2+ years applied AI"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 5,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.careers.jnj.com/en/jobs/r-116349/ai-full-stack-engineer-fde",
+              "company": "Johnson & Johnson",
+              "title": "AI Full Stack Engineer- FDE"
+            },
+            {
+              "key": "url::https://apply.starbucks.com/careers/job/481082499488",
+              "company": "Starbucks",
+              "title": "full stack engineer I, Data & AI Experience Engineering (Seattle, WA)"
+            },
+            {
+              "key": "url::https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Associate-AI---Machine-Learning-Engineer_WD30286807",
+              "company": "Johnson Controls",
+              "title": "Associate AI / Machine Learning Engineer"
+            },
+            {
+              "key": "url::https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Jersey-City-NJ/Forward-Deployed-Engineer--Scaled-Agentic-Quality-Platform--SAQP---Analyst--Evergreen-_10081591-WD",
+              "company": "MUFG",
+              "title": "Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Analyst (Evergreen)"
+            },
+            {
+              "key": "url::https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-II---AI-Agents---Harnesses_R-54087",
+              "company": "Travelers",
+              "title": "Software Engineer II - AI Agents & Harnesses"
+            },
+            {
+              "key": "url::https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/AI-Assistants--Software-Engineer_R-54279",
+              "company": "Travelers",
+              "title": "AI Assistants, Software Engineer"
+            },
+            {
+              "key": "url::https://jobs.siemens.com/en_US/externaljobs/JobDetail/533824",
+              "company": "Siemens",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1",
+              "company": "KLA",
+              "title": "AI Software Engineer - Operations"
+            },
+            {
+              "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=150971",
+              "company": "IBM",
+              "title": "Agentic AI Engineer"
+            },
+            {
+              "key": "url::https://www.tesla.com/careers/search/job/293231",
+              "company": "Tesla",
+              "title": "Data Engineer, Production Control, Megapack"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 21.486,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 15412,
+            "cached_input_tokens": 0,
+            "output_tokens": 3060,
+            "reasoning_tokens": 2229,
+            "estimated_usd": 0.003071
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.careers.jnj.com/en/jobs/r-116349/ai-full-stack-engineer-fde",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production AI applications",
+                "Full-stack cloud delivery"
+              ],
+              "main_gaps": [
+                "4+ years experience"
+              ]
+            },
+            {
+              "key": "url::https://apply.starbucks.com/careers/job/481082499488",
+              "match_score": 94.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "APIs, testing, CI/CD"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Associate-AI---Machine-Learning-Engineer_WD30286807",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM applications",
+                "Python and cloud deployment"
+              ],
+              "main_gaps": [
+                "5+ years experience"
+              ]
+            },
+            {
+              "key": "url::https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Jersey-City-NJ/Forward-Deployed-Engineer--Scaled-Agentic-Quality-Platform--SAQP---Analyst--Evergreen-_10081591-WD",
+              "match_score": 76.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic workflows and retrieval",
+                "Evaluation and production testing"
+              ],
+              "main_gaps": [
+                "BDD quality harnesses",
+                "Financial workflow testing"
+              ]
+            },
+            {
+              "key": "url::https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-II---AI-Agents---Harnesses_R-54087",
+              "match_score": 54.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic AI systems",
+                "Production software delivery"
+              ],
+              "main_gaps": [
+                "4+ years experience",
+                "Enterprise-scale architecture"
+              ]
+            },
+            {
+              "key": "url::https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/AI-Assistants--Software-Engineer_R-54279",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Python software engineering",
+                "AI agents and cloud"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://jobs.siemens.com/en_US/externaljobs/JobDetail/533824",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM agents and RAG",
+                "Production AI delivery"
+              ],
+              "main_gaps": [
+                "Enterprise-scale AI architecture"
+              ]
+            },
+            {
+              "key": "url::https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack LLM applications",
+                "RAG and AI evaluation"
+              ],
+              "main_gaps": [
+                "3+ years experience",
+                "Knowledge graph integration"
+              ]
+            },
+            {
+              "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=150971",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM solution delivery",
+                "Python and AI frameworks"
+              ],
+              "main_gaps": [
+                "Advanced analytics depth"
+              ]
+            },
+            {
+              "key": "url::https://www.tesla.com/careers/search/job/293231",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data pipelines and applications",
+                "RAG tools for operations"
+              ],
+              "main_gaps": [
+                "Production orchestration",
+                "Manufacturing analytics tools"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 6,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.tesla.com/careers/search/job/293232",
+              "company": "Tesla",
+              "title": "Data Engineer, Production Control, Data Center Manufacturing"
+            },
+            {
+              "key": "url::https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43293?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000480126%253B300000000471544%253B300000000471661",
+              "company": "Nokia",
+              "title": "Software Architect/Developer"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/boomilp/jobs/6303431004",
+              "company": "Boomi",
+              "title": "Data Engineer I"
+            },
+            {
+              "key": "url::https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Engineer-I--AWS--Python--GenAI-_R-54058",
+              "company": "Travelers",
+              "title": "Data Engineer I (AWS, Python, GenAI)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 8.246,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 4,
+            "input_tokens": 6699,
+            "cached_input_tokens": 2724,
+            "output_tokens": 1191,
+            "reasoning_tokens": 822,
+            "estimated_usd": 0.00102
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.tesla.com/careers/search/job/293232",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production data pipelines",
+                "Full-stack operational tools"
+              ],
+              "main_gaps": [
+                "Airflow orchestration",
+                "3D operational visualization"
+              ]
+            },
+            {
+              "key": "url::https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43293?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000480126%253B300000000471544%253B300000000471661",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Applied mathematics background",
+                "Algorithmic software experience"
+              ],
+              "main_gaps": [
+                "Wireless signal processing",
+                "Communications algorithm design"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/boomilp/jobs/6303431004",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and SQL pipelines",
+                "Databricks data workflows"
+              ],
+              "main_gaps": [
+                "Airflow orchestration"
+              ]
+            },
+            {
+              "key": "url::https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Engineer-I--AWS--Python--GenAI-_R-54058",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python, SQL, and Spark",
+                "Production data pipelines"
+              ],
+              "main_gaps": [
+                "Required engineering tenure",
+                "Data governance and security"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "syncareer",
       "run_at": "2026-12-24T00:53:50.149128+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -13237,135 +14129,6 @@
               "main_gaps": [
                 "Production Azure infrastructure",
                 "Azure networking and security"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "syncareer",
-      "run_at": "2026-12-14T15:52:01.233124+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 2,
-      "cache_reused": 60,
-      "peer_reused": 2,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 4,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1,
-        "prior_rule_result_now_eligible_for_llm": 3
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2,
-      "requests": 1,
-      "input_tokens": 4070,
-      "cached_input_tokens": 1851,
-      "output_tokens": 619,
-      "reasoning_tokens": 430,
-      "estimated_usd": 0.00055,
-      "latency_seconds": 5.731,
-      "latency_measured": true,
-      "effective_rpm": 10.47,
-      "effective_tpm": 49090.91,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 2,
-      "funnel": {
-        "scoring_candidates": 62
-      },
-      "output": {
-        "tier_a": 0,
-        "tier_b": 12,
-        "tier_c": 50,
-        "shown": 12,
-        "new_jobs": 5,
-        "new_jobs_added": 0
-      },
-      "enrichment": {
-        "needed": 12,
-        "detail_api_resolved": 85,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 12
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Electrical-and-Software-Engineer-%28Compute-Test%2C-Agoura-Hills%2C-CA%29-CA-91301/1441017800",
-              "company": "Teradyne",
-              "title": "Electrical and Software Engineer (Compute Test, Agoura Hills, CA)"
-            },
-            {
-              "key": "url::https://www.kforce.com/find-work/search-jobs",
-              "company": "Kforce",
-              "title": "DevOps Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 5.731,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 2,
-            "input_tokens": 4070,
-            "cached_input_tokens": 1851,
-            "output_tokens": 619,
-            "reasoning_tokens": 430,
-            "estimated_usd": 0.00055
-          },
-          "decisions": [
-            {
-              "key": "url::https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Electrical-and-Software-Engineer-%28Compute-Test%2C-Agoura-Hills%2C-CA%29-CA-91301/1441017800",
-              "match_score": 35.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production software development",
-                "Python and C++"
-              ],
-              "main_gaps": [
-                "Measurement fundamentals",
-                "Schematics and lab equipment"
-              ]
-            },
-            {
-              "key": "url::https://www.kforce.com/find-work/search-jobs",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AWS and container deployments",
-                "CI/CD and automation"
-              ],
-              "main_gaps": [
-                "3+ years DevOps experience",
-                "Infrastructure as Code implementation"
               ]
             }
           ]
