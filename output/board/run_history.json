@@ -2,6 +2,175 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-24T20:26:05.881529+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 2,
+      "cache_reused": 293,
+      "peer_reused": 0,
+      "same_content_reused": 1,
+      "non_material_change_reused": 0,
+      "new_or_changed": 2,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 2
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1973,
+      "requests": 1,
+      "input_tokens": 6251,
+      "cached_input_tokens": 0,
+      "output_tokens": 399,
+      "reasoning_tokens": 240,
+      "estimated_usd": 0.000825,
+      "latency_seconds": 4.599,
+      "latency_measured": true,
+      "effective_rpm": 13.05,
+      "effective_tpm": 86757.99,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 2,
+      "funnel": {
+        "after_dedup": 8853,
+        "after_company": 8358,
+        "after_hard_filter": 7712,
+        "after_prefilter": 2642,
+        "official_duplicates_suppressed": 374,
+        "retry_only_carried": 0,
+        "dropped": 6046
+      },
+      "output": {
+        "tier_a": 30,
+        "tier_b": 159,
+        "ab_before_cap": 189,
+        "shown": 189,
+        "new_jobs": 8,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 8,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3622,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 31,
+          "identity_needed": 31,
+          "http_requests": 28,
+          "identities_resolved": 13,
+          "jds_resolved": 2,
+          "direct_http_resolved": 2,
+          "remaining_no_jd": 3622,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3591,
+        "failure_reasons": {
+          "no_enrichment_path": 2940,
+          "linkedin_rate_limited": 204,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 55,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://job-boards.greenhouse.io/gitlab/jobs/8995480002",
+              "company": "GitLab",
+              "title": "Solutions Architect - Financial Services"
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/gitlab/jobs/8997945002",
+              "company": "GitLab",
+              "title": "Solutions Architect (SMB)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.599,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 6251,
+            "cached_input_tokens": 0,
+            "output_tokens": 399,
+            "reasoning_tokens": 240,
+            "estimated_usd": 0.000825
+          },
+          "decisions": [
+            {
+              "key": "url::https://job-boards.greenhouse.io/gitlab/jobs/8995480002",
+              "match_score": 42.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "CI/CD and cloud deployment",
+                "AI platform experience"
+              ],
+              "main_gaps": [
+                "Consumption-led sales ownership",
+                "On-prem DevSecOps architecture"
+              ]
+            },
+            {
+              "key": "url::https://job-boards.greenhouse.io/gitlab/jobs/8997945002",
+              "match_score": 54.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Docker and CI/CD deployment",
+                "Cloud platform experience"
+              ],
+              "main_gaps": [
+                "Consumption-led customer sales",
+                "On-prem installation and upgrades"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-24T16:21:14.428900+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -21528,160 +21697,6 @@
               "main_gaps": [
                 "Infrastructure security experience",
                 "Cloud security controls"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-19T05:01:44.525516+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 1,
-      "cache_reused": 311,
-      "peer_reused": 0,
-      "same_content_reused": 4,
-      "non_material_change_reused": 0,
-      "new_or_changed": 2,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 2
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1947,
-      "requests": 1,
-      "input_tokens": 2365,
-      "cached_input_tokens": 0,
-      "output_tokens": 281,
-      "reasoning_tokens": 158,
-      "estimated_usd": 0.000377,
-      "latency_seconds": 2.848,
-      "latency_measured": true,
-      "effective_rpm": 21.07,
-      "effective_tpm": 55744.38,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 1,
-      "funnel": {
-        "after_dedup": 8933,
-        "after_company": 8402,
-        "after_hard_filter": 7753,
-        "after_prefilter": 2626,
-        "official_duplicates_suppressed": 367,
-        "retry_only_carried": 0,
-        "dropped": 6131
-      },
-      "output": {
-        "tier_a": 39,
-        "tier_b": 153,
-        "ab_before_cap": 192,
-        "shown": 192,
-        "new_jobs": 8,
-        "new_jobs_added": 2,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 3,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 5,
-            "added": 2
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3584,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 86,
-          "identity_needed": 77,
-          "identities_resolved": 41,
-          "cache_reused": 1,
-          "http_requests": 62,
-          "jds_resolved": 5,
-          "direct_http_resolved": 5,
-          "remaining_no_jd": 3584,
-          "failure_reasons": {
-            "no_direct_or_official_url": 9
-          }
-        },
-        "remaining_no_jd": 3550,
-        "failure_reasons": {
-          "no_enrichment_path": 2914,
-          "linkedin_rate_limited": 181,
-          "linkedin_http_429": 10,
-          "official_detail_deferred": 55,
-          "no_direct_or_official_url": 9,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26016937?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
-              "company": "American Express",
-              "title": "Software Engineer II"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.848,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2365,
-            "cached_input_tokens": 0,
-            "output_tokens": 281,
-            "reasoning_tokens": 158,
-            "estimated_usd": 0.000377
-          },
-          "decisions": [
-            {
-              "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26016937?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
-              "match_score": 67.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "REST APIs and data workflows",
-                "SQL and platform monitoring"
-              ],
-              "main_gaps": [
-                "Adobe Real-Time CDP",
-                "Adobe Journey Optimizer"
               ]
             }
           ]
