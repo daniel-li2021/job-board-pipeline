@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-25 14:40 PST
-- Snapshot (UTC): 2026-12-25T22:40:01.474741+00:00
-- Jobs: 67 (Tier A/B only)
-- Last 24 hours: 39
-- Last 3 days: 67
+- Updated (PT): 2026-12-25 15:01 PST
+- Snapshot (UTC): 2026-12-25T23:01:15.776588+00:00
+- Jobs: 71 (Tier A/B only)
+- Last 24 hours: 43
+- Last 3 days: 71
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -34,13 +34,15 @@ The 7-day dump is `latest.md`.
 | B | 83 | indeed | wedü | Software Developer | Manchester, NH, US | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8bd41104c82fa13f) |
 | B | 81 | indeed | FourStone Partners | Business Applications Developer | West Chester, PA, US | 2026-12-23 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ca06202ba051d39f) |
 | B | 81 | indeed |  | Software Engineer | Prattville, AL, US | 2026-12-23 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6ba4708d31bd0fe5) |
-| B | 83 | linkedin | Garmin | Software Engineer 2 (C++) | Olathe, KS | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-c%2B%2B-at-garmin-4440811398) |
 | B | 80 | linkedin | Garmin | .Net Core Software Engineer 2 | Chandler, AZ | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/net-core-software-engineer-2-at-garmin-4482068061) |
+| B | 80 | linkedin | Garmin | Software Engineer 2 (C++) | Olathe, KS | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-c%2B%2B-at-garmin-4440811398) |
+| B | 80 | linkedin | Evlo AI | LLM / GenAI Engineer | Chicago, IL | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4505247773) |
+| B | 80 | linkedin | Factory | Software Engineer, AI | New York, NY | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ai-at-factory-4504252310) |
 | B | 80 | linkedin | Archer | Software Engineer II - C# .Net | Irvine, CA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-c%23-net-at-archer-4504963825) |
 | B | 80 | linkedin | Archer | Software Engineer II .Net (Global Payments of Healthcare payments) | Irvine, CA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-net-global-payments-of-healthcare-payments-at-archer-4504973398) |
 | B | 80 | linkedin | Iron EagleX, Inc. | Software Engineer-Jr | Tampa, FL | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-jr-at-iron-eaglex-inc-4506157770) |
-| B | 80 | linkedin | Deloitte | Software Engineer II - Full Stack | Columbus, OH | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-at-deloitte-4506353443) |
-| B | 80 | linkedin | Deloitte | Software Engineer II - Full Stack | Cincinnati, OH | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-at-deloitte-4506340839) |
+| B | 81 | linkedin | Deloitte | Software Engineer II - Full Stack | Columbus, OH | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-at-deloitte-4506353443) |
+| B | 81 | linkedin | Deloitte | Software Engineer II - Full Stack | Cincinnati, OH | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-at-deloitte-4506340839) |
 | B | 82 | indeed | Cognitiv | ML Infrastructure Engineer, Feature Platform (AdTech) | San Mateo, CA, US | 2026-12-23 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=24d744cd00a9c24f) |
 | B | 84 | indeed | Hewlett Packard Enterprise / HPE | Software Engineer I | Sunnyvale, CA, US | 2026-12-24 | newly_discovered | - | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=94b4b59622198c3b) |
 | B | 75 | linkedin | Thomson Reuters | Software Engineer | Frisco, TX | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-thomson-reuters-4481174807) |
@@ -48,22 +50,24 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Otter | Software Engineer - Customer Lifecycle | Mountain View, CA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-customer-lifecycle-at-otter-4504946982) |
 | B | 75 | linkedin | John Deere | Software Engineer | Urbandale, IA | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4497348736) |
 | B | 75 | linkedin | U.S. Bank | Software Engineer - (.NET Developer) | Cincinnati, OH | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-net-developer-at-u-s-bank-4498287202) |
-| B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Los Angeles, CA | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4505257431) |
+| B | 79 | linkedin | Evlo AI | Machine Learning Engineer | Boston, MA | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4505244873) |
+| B | 78 | linkedin | Evlo AI | Software Engineer - Full Stack | Los Angeles, CA | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4505257431) |
 | B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Phoenix, AZ | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4505265134) |
 | B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Dallas, TX | 2026-12-22 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4504449796) |
 | B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Denver, CO | 2026-12-22 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4504462207) |
 | B | 75 | linkedin | Alpaca | Software Engineer, Securities Finance | New York, NY | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-securities-finance-at-alpaca-4490001209) |
+| B | 79 | linkedin | Crowe | Machine Learning Engineer | Chicago, IL | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-crowe-4495743762) |
 | B | 79 | linkedin | Aristocrat Interactive | AI/ML Engineer | Austin, TX | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-ml-engineer-at-aristocrat-interactive-4497140140) |
-| B | 79 | linkedin | Pump.co | Backend Engineer | San Francisco, CA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-pump-co-4481293870) |
+| B | 79 | linkedin | Celonis | Software Engineer | Cambridge, MA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-celonis-4487818224) |
 | B | 79 | linkedin | Zelis | Agentic AI Engineer | Boston, MA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/agentic-ai-engineer-at-zelis-4473097133) |
 | B | 75 | linkedin | Boom Supersonic | Software Engineer, Full Stack | Denver, CO | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-boom-supersonic-4504212200) |
 | B | 75 | linkedin | Boom Supersonic | Software Engineer, Full Stack - Powertrain (Austin, TX) | Austin, TX | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-powertrain-austin-tx-at-boom-supersonic-4503895951) |
-| B | 75 | linkedin | Celonis | Software Engineer | Cambridge, MA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-celonis-4487818224) |
+| B | 75 | linkedin | Pump.co | Backend Engineer | San Francisco, CA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-pump-co-4481293870) |
 | B | 75 | linkedin | Oxy | Full-Stack Software Engineer (University Relations) | The Woodlands, TX | 2026-12-22 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-university-relations-at-oxy-4494568621) |
 | B | 75 | linkedin | Oxy | Full-Stack Software Engineer (University Relations) | Denver, CO | 2026-12-22 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-software-engineer-university-relations-at-oxy-4494579222) |
 | B | 75 | linkedin | TalentHop | Remote Full-Stack Developer | United States | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/remote-full-stack-developer-at-talenthop-4504246930) |
 | B | 75 | linkedin | TalentHop | Software Engineer | United States | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-talenthop-4504265113) |
-| B | 79 | linkedin | ATC | AI Engineer (Python, Machine Learning & Generative AI) | Madison, WI | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-python-machine-learning-generative-ai-at-atc-4505202517) |
+| B | 75 | linkedin | ATC | AI Engineer (Python, Machine Learning & Generative AI) | Madison, WI | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-python-machine-learning-generative-ai-at-atc-4505202517) |
 | B | 79 | linkedin | Fonzi AI | Backend Engineer | San Francisco, CA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-fonzi-ai-4506134916) |
 | B | 78 | indeed | OpenArt AI | AI Software Engineer | San Carlos, CA, US | 2026-12-23 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=751f0caa415e90a5) |
 | B | 77 | linkedin | Twitch | Software Engineer I, Commerce | San Francisco, CA | 2026-12-24 | newly_discovered | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/twitch/jobs/8934067002) |
