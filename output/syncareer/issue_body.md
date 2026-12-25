@@ -1,13 +1,11 @@
-Syncareer alert — 2026-12-25_0051
+Syncareer alert — 2026-12-25_1551
 
-Updated (PT): 2026-12-24 16:54 PST
-Snapshot (UTC): 2026-12-25T00:54:40.421169+00:00
+Updated (PT): 2026-12-25 07:52 PST
+Snapshot (UTC): 2026-12-25T15:52:40.026038+00:00
 
-26 new matching job(s) this run (hard-filtered).
+23 new matching job(s) this run (hard-filtered).
 
 If you skipped a day, **do not read every Issue**. Open `output/syncareer/inbox.md` in the repo (last 3 days, one file).
-
-Referral companies in this batch: 2
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -20,22 +18,19 @@ Referral companies in this batch: 2
 | A | 88.0 | Syncareer | Highmark Health | Associate Software Engineer | Pennsylvania, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J291822) |
 | A | 88.0 | Syncareer | Cencora | Engineer I, Full-Stack Engineering | Pennsylvania, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.cencora.com/us/en/job/R2621677/Engineer-I-Full-Stack-Engineering) |
 | A | 87.0 | Syncareer | Aflac | IT Data Engineer I (AI/LLM's) | Georgia, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM&apos;s%29-GA-31999/1459299500/) |
-| A | 86.0 | Syncareer | Northwestern Mutual | Software Engineer II | Milwaukee, Wisconsin, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.northwesternmutual.com/corporate-careers/jr-46382/software-engineer-ii/) |
-| B | 84.0 | Syncareer | Oracle | Platform Software Engineer 2 | Nashville, Tennessee, United States | 2026-12-22 | Sponsor | YES (Oracle) | unreviewed | official_identity_unmatched | [open](https://careers.oracle.com/en/sites/jobsearch/job/349126/?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000149325%253B300000000106863) |
+| B | 94.0 | Syncareer | Guardant Health | Software Engineer Intern | Palo Alto, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
 | B | 84.0 | Syncareer | Wipro | Azure Data Engineer | Minneapolis, Minnesota, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.wipro.com/job/Azure-Data-Engineer/219047-en_US) |
 | B | 83.0 | Syncareer | Voya Financial | Software Engineering Opportunities / AI & Digital Technology | Boston, Massachusetts, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/MA-Boston-121-Seaport-Blvd/Software-Engineering-Opportunities---AI---Digital-Technology_JR0033556) |
-| B | 83.0 | Syncareer | Duolingo | Software Engineers II, Backend | Pittsburgh, Pennsylvania, United States | 2026-12-22 | Sponsor | - | unreviewed | official_identity_unmatched | [open](https://careers.duolingo.com/jobs/8989042002) |
 | B | 82.0 | Syncareer | Boston Scientific | Software Developer III | Maple Grove, Minnesota, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://bostonscientific.eightfold.ai/careers/job/563602814241848?domain=bostonscientific.com&hl=en&triggerGoButton=false) |
-| B | 79.0 | Syncareer | NVIDIA | Software Engineer, Full Stack - New College Grad 2027 | Santa Clara, California, United States | 2026-12-22 | Sponsor | YES (NVIDIA) | unreviewed | official_identity_unmatched | [open](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572?locationHierarchy1=2fcb99c455831013ea52df1adb7432a8&locationHierarchy1=2fcb99c455831013ea52f785717432d2&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8&locationHierarchy1=2fcb99c455831013ea52ed162d4932c0&locationHierarchy1=2fcb99c455831013ea52b157d0d6325a&locationHierarchy1=2fcb99c455831013ea529fe151e3323c&locationHierarchy1=2fcb99c455831013ea529c3b93ba3236&locationHierarchy1=2fcb99c455831013ea528dce556b3224) |
 | B | 79.0 | Syncareer | Aflac | AI Applied Engineer II (Agentic AI) | Georgia, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.aflac.com/job/AI-Applied-Engineer-II-%28Agentic-AI%29-GA-31999/1459367600/) |
 | B | 78.0 | Syncareer | Q2 Software | Software Engineer | Austin, Texas, United States | 2026-12-23 | No sponsor | - | unreviewed | not_dedicated | [open](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193) |
-| B | 78.0 | Syncareer | Frost Bankers | Software Engineer I - Financial Crimes | San Antonio, Texas, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.frostbank.com/us/en/job/R262568/Software-Engineer-I-Financial-Crimes) |
 | B | 78.0 | Syncareer | Outfront Media | Data Engineer | New York, New York, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia/job/New-York-NY/Data-Engineer_R-005326) |
 | B | 78.0 | Syncareer | Boomi | Data Engineer I | United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/boomilp/jobs/6303431004) |
 | B | 77.0 | Syncareer | SEI Investments | Software Engineer I | Chicago, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://seic.wd1.myworkdayjobs.com/SEI_Global_Services/job/USA---Chicago/Software-Engineer-I_R0039079-1) |
+| B | 77.0 | Syncareer | Kforce | Machine Learning / Data Scientist | Long Island City, New York, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.kforce.com/find-work/search-jobs/#/detail/MTY5Nn5BUUd-MjE5NzM3NlQxfjk5/) |
+| B | 77.0 | Syncareer | Kforce | DevOps Engineer | New York, New York, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://www.kforce.com/find-work/search-jobs/#/detail/MTY5Nn5FUUd-MjE5NTU4MVQxfjk5/) |
 | B | 77.0 | Syncareer | Graybar | Data Engineer | Chesterfield, Missouri, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://graybar.wd1.myworkdayjobs.com/Careers/job/Corporate-Chesterfield-MO/Data-Engineer_R264635-2) |
 | B | 76.0 | Syncareer | Stryker | Embedded Software Test Engineer | Portage, Michigan, United States | 2026-12-23 | Sponsor | - | unreviewed | official_identity_unmatched | [open](https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Embedded-Software-Test-Engineer_R578364) |
 | B | 76.0 | Syncareer | MUFG | Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Ana | Jersey City, New Jersey, United States | 2026-12-23 | No sponsor | - | unreviewed | not_dedicated | [open](https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Jersey-City-NJ/Forward-Deployed-Engineer--Scaled-Agentic-Quality-Platform--SAQP---Analyst--Evergreen-_10081591-WD) |
-| B | 74.0 | Syncareer | Travelers | Software Engineer I - Personal Insurance | Atlanta, Georgia, United States | 2026-12-23 | No sponsor | - | unreviewed | official_identity_unmatched | [open](https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1) |
 
-Inbox CSV: `output/syncareer/inbox.csv`. This-run snapshot: `output/syncareer/runs/2026-12-25_0051.csv`.
+Inbox CSV: `output/syncareer/inbox.csv`. This-run snapshot: `output/syncareer/runs/2026-12-25_1551.csv`.

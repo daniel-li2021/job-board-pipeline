@@ -1,44 +1,44 @@
 {
-  "run_at": "2026-12-25T00:54:38.387682+00:00",
-  "elapsed_seconds": 197.03,
-  "remote_elapsed_seconds": 59.36,
+  "run_at": "2026-12-25T15:52:38.191824+00:00",
+  "elapsed_seconds": 78.641,
+  "remote_elapsed_seconds": 45.175,
   "funnel": {
-    "scoring_candidates": 132
+    "scoring_candidates": 115
   },
   "llm": {
-    "reused": 79,
-    "llm": 58,
-    "new_or_changed": 60,
-    "rule": 3,
-    "sent": 58,
-    "api_requests": 7,
+    "reused": 101,
+    "llm": 16,
+    "new_or_changed": 17,
+    "rule": 1,
+    "sent": 16,
+    "api_requests": 4,
     "recency_skipped": 1,
     "overflow": 0,
-    "peer_reused": 6,
-    "thin_source_rule": 2,
+    "peer_reused": 3,
+    "thin_source_rule": 0,
     "retryable_fallbacks": 0,
     "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
     "non_material_change_reused": 0,
-    "same_content_reused": 4,
+    "same_content_reused": 0,
     "rescored_within_24h": 0,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 57,
-      "prior_rule_result_now_eligible_for_llm": 3
+      "genuinely_new_job": 14,
+      "material_jd_change": 3
     },
     "batch_size": 10,
-    "primary_batches_total": 7,
-    "batches_total": 7,
-    "batches_succeeded": 7,
-    "batches_attempted": 7,
+    "primary_batches_total": 4,
+    "batches_total": 4,
+    "batches_succeeded": 4,
+    "batches_attempted": 4,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 126.063,
-    "json_results": 58,
+    "latency_seconds": 24.372,
+    "json_results": 16,
     "batches": [
       {
         "batch": 1,
@@ -46,203 +46,208 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193",
-            "company": "Q2 Software",
-            "title": "Software Engineer"
-          },
-          {
-            "key": "url::https://kardex.wd103.myworkdayjobs.com/en-US/Kardex/job/Cincinnati/Software-Engineer_JR105014",
-            "company": "Kardex",
-            "title": "Software Engineer"
-          },
-          {
-            "key": "url::https://www.metacareers.com/profile/job_details/2086110022265579",
+            "key": "url::https://www.metacareers.com/profile/job_details/1926054501729741",
             "company": "Meta",
             "title": "Software Engineer (Systems)"
           },
           {
-            "key": "url::https://www.metacareers.com/profile/job_details/1630079122041389",
-            "company": "Meta",
-            "title": "Software Engineer (Systems)"
+            "key": "url::https://www.tesla.com/careers/search/job/293771",
+            "company": "Tesla",
+            "title": "Network Engineer, IT Infrastructure Engineering"
           },
           {
-            "key": "url::https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Embedded-Software-Test-Engineer_R578364",
-            "company": "Stryker",
-            "title": "Embedded Software Test Engineer"
+            "key": "url::https://wk.wd3.myworkdayjobs.com/External/job/USA---Waltham-MA/Product-Software-Engineer---Cloud-SRE_R0062050",
+            "company": "Wolters Kluwer",
+            "title": "Product Software Engineer - Cloud SRE"
           },
           {
-            "key": "url::https://seic.wd1.myworkdayjobs.com/SEI_Global_Services/job/USA---Chicago/Software-Engineer-I_R0039079-1",
-            "company": "SEI Investments",
-            "title": "Software Engineer I"
+            "key": "url::https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Careers/job/US-MA-Lexington/Embedded-Firmware-Software-Engineer---Laboratory-Automation_4041092",
+            "company": "Agilent Technologies",
+            "title": "Embedded Firmware/Software Engineer – Laboratory Automation"
           },
           {
-            "key": "url::https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--New-Markets_R_107142",
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018508?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "company": "American Express",
+            "title": "Software Engineers"
+          },
+          {
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018523?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "company": "American Express",
+            "title": "Software Engineers"
+          },
+          {
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018502?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "company": "American Express",
+            "title": "Software Engineers"
+          },
+          {
+            "key": "url::https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Fullstack-Software-Development-Engineer-II_R_107210",
             "company": "Remitly",
-            "title": "Software Development Engineer II, New Markets"
+            "title": "Fullstack Software Development Engineer II"
           },
           {
-            "key": "url::https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J291822",
-            "company": "Highmark Health",
-            "title": "Associate Software Engineer"
+            "key": "url::https://motionrecruitment.com/tech-jobs/charlotte/contract/mainframe-software-developer/896230",
+            "company": "Motion Recruitment",
+            "title": "Mainframe Software Developer"
           },
           {
-            "key": "url::https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
-            "company": "State Street",
-            "title": "Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)"
-          },
-          {
-            "key": "url::https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Philadelphia-PA/Software-Engineer---Net---API_R88163",
-            "company": "M&T Bank",
-            "title": "Software Engineer - .Net / API"
+            "key": "url::https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164%253B300000000228618%253B300000000229065%253B300000192461701&selectedTitlesFacet=INTERN+CO+OP%253BENGINEERING+SERVICES%253BDEVELOPMENT+ENGINEERING%253BSALES+SYSTEMS+ENGINEERING%253BMARKETING%253BMANUFACTURING+ENGINEERING%253BFinance%253BHUMAN_RESOURCES%253BPRJ_MGM%253BIT",
+            "company": "National Instruments",
+            "title": "Software Developer (C#/.Net)"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 23.304,
+        "latency_seconds": 13.712,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
           "jobs_scored": 10,
-          "input_tokens": 12445,
+          "input_tokens": 11761,
           "cached_input_tokens": 0,
-          "output_tokens": 2856,
-          "reasoning_tokens": 2006,
-          "estimated_usd": 0.002672
+          "output_tokens": 2179,
+          "reasoning_tokens": 1135,
+          "estimated_usd": 0.002266
         },
         "decisions": [
           {
-            "key": "url::https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193",
-            "match_score": 78.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Full-stack development",
-              "Production APIs and deployments"
-            ],
-            "main_gaps": [
-              "WCAG accessibility knowledge"
-            ]
-          },
-          {
-            "key": "url::https://kardex.wd103.myworkdayjobs.com/en-US/Kardex/job/Cincinnati/Software-Engineer_JR105014",
-            "match_score": 55.0,
+            "key": "url::https://www.metacareers.com/profile/job_details/1926054501729741",
+            "match_score": 58.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "REST API integration",
-              "React and SQL"
+              "Distributed backend services",
+              "Scalability and reliability"
             ],
             "main_gaps": [
-              "C# software engineering",
-              "Warehouse control systems"
+              "3 years infrastructure experience",
+              "Operating systems-level development"
             ]
           },
           {
-            "key": "url::https://www.metacareers.com/profile/job_details/2086110022265579",
-            "match_score": 49.0,
+            "key": "url::https://www.tesla.com/careers/search/job/293771",
+            "match_score": 46.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Infrastructure automation",
+              "Operational troubleshooting"
+            ],
+            "main_gaps": [
+              "IP networking protocols",
+              "Enterprise switching and firewalls"
+            ]
+          },
+          {
+            "key": "url::https://wk.wd3.myworkdayjobs.com/External/job/USA---Waltham-MA/Product-Software-Engineer---Cloud-SRE_R0062050",
+            "match_score": 68.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "AWS and container deployments",
+              "CI/CD and observability"
+            ],
+            "main_gaps": [
+              "Deep SRE/DevOps experience",
+              "Cloud identity and secrets"
+            ]
+          },
+          {
+            "key": "url::https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Careers/job/US-MA-Lexington/Embedded-Firmware-Software-Engineer---Laboratory-Automation_4041092",
+            "match_score": 29.0,
             "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Distributed systems exposure",
-              "Production software experience"
+              "C++ programming foundation",
+              "Software testing practices"
             ],
             "main_gaps": [
-              "24 months required experience",
-              "Systems-level infrastructure"
+              "Embedded firmware development",
+              "Real-time hardware control"
             ]
           },
           {
-            "key": "url::https://www.metacareers.com/profile/job_details/1630079122041389",
-            "match_score": 66.0,
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018508?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "match_score": 50.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Distributed systems exposure",
-              "Scalable backend services"
+              "Java and REST APIs",
+              "Software testing experience"
             ],
             "main_gaps": [
-              "Systems-level infrastructure"
+              "J2EE and Spring MVC",
+              "Required enterprise Java stack"
             ]
           },
           {
-            "key": "url::https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Embedded-Software-Test-Engineer_R578364",
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018523?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "match_score": 49.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Java and REST APIs",
+              "SQL and unit testing"
+            ],
+            "main_gaps": [
+              "Servlets and Tomcat",
+              "Required enterprise Java stack"
+            ]
+          },
+          {
+            "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018502?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
+            "match_score": 44.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Java and REST APIs",
+              "Backend application development"
+            ],
+            "main_gaps": [
+              "J2EE and application server stack",
+              "DB2 and Oracle technologies"
+            ]
+          },
+          {
+            "key": "url::https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Fullstack-Software-Development-Engineer-II_R_107210",
             "match_score": 76.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Automated software testing",
-              "Cross-functional engineering"
-            ],
-            "main_gaps": [
-              "Embedded systems experience"
-            ]
-          },
-          {
-            "key": "url::https://seic.wd1.myworkdayjobs.com/SEI_Global_Services/job/USA---Chicago/Software-Engineer-I_R0039079-1",
-            "match_score": 77.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Full-stack application development",
-              "Cloud APIs and databases"
-            ],
-            "main_gaps": [
-              "Angular development",
-              "SASS and HTML"
-            ]
-          },
-          {
-            "key": "url::https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--New-Markets_R_107142",
-            "match_score": 77.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
               "React and TypeScript",
-              "Production services and APIs"
+              "End-to-end cloud services"
             ],
             "main_gaps": [
-              "3+ years experience"
+              "3 years professional experience"
             ]
           },
           {
-            "key": "url::https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J291822",
-            "match_score": 88.0,
-            "seniority_fit": "good",
+            "key": "url::https://motionrecruitment.com/tech-jobs/charlotte/contract/mainframe-software-developer/896230",
+            "match_score": 24.0,
+            "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "React, Node.js, and AWS",
-              "REST services and testing"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
-            "match_score": 74.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "REST APIs and data pipelines",
-              "SQL and integration testing"
+              "Backend software development",
+              "Testing and debugging"
             ],
             "main_gaps": [
-              "Messaging middleware experience",
-              "Java component development"
+              "COBOL and mainframe systems",
+              "IMS and z/OS tooling"
             ]
           },
           {
-            "key": "url::https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Philadelphia-PA/Software-Engineer---Net---API_R88163",
-            "match_score": 63.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
+            "key": "url::https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164%253B300000000228618%253B300000000229065%253B300000192461701&selectedTitlesFacet=INTERN+CO+OP%253BENGINEERING+SERVICES%253BDEVELOPMENT+ENGINEERING%253BSALES+SYSTEMS+ENGINEERING%253BMARKETING%253BMANUFACTURING+ENGINEERING%253BFinance%253BHUMAN_RESOURCES%253BPRJ_MGM%253BIT",
+            "match_score": 76.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "other",
             "top_match_reasons": [
-              "API and data integration",
-              "Production troubleshooting"
+              "Early-career software scope",
+              "Testing and Agile development"
             ],
             "main_gaps": [
-              "NET application development",
-              "SQL Server"
+              "Demonstrated C#/.NET or C++ development"
             ]
           }
         ]
@@ -253,530 +258,86 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/San-Diego-CA-USA/Software-Engineer---Sales-Technology_R107166",
-            "company": "PIMCO",
-            "title": "Software Engineer – Sales Technology"
+            "key": "url::https://jobs.ashbyhq.com/checkout.com/b07febc1-4c79-42ad-9d65-a70be12106e1",
+            "company": "Checkout.com",
+            "title": "Platform Sales Executive"
           },
           {
-            "key": "url::https://careers.northwesternmutual.com/corporate-careers/jr-46382/software-engineer-ii",
-            "company": "Northwestern Mutual",
-            "title": "Software Engineer II"
+            "key": "url::https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-Corporate/Site-Reliability-Engineer_R279788",
+            "company": "Sysco",
+            "title": "Site Reliability Engineer"
           },
           {
-            "key": "url::https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--Regional-Experience_R_107141",
-            "company": "Remitly",
-            "title": "Software Development Engineer II, Regional Experience"
-          },
-          {
-            "key": "url::https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145",
-            "company": "Highmark Health",
-            "title": "Associate Software Engineer"
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Intern---Summer-2027_R-174187",
-            "company": "AtkinsRéalis",
-            "title": "Water Infrastructure Intern - Summer 2027"
-          },
-          {
-            "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157400BR",
-            "company": "Infosys",
-            "title": "System Administrator and AWS Infrastructure Engineer"
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Engineer_R-174184",
-            "company": "AtkinsRéalis",
-            "title": "Water Infrastructure Engineer"
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Engineering-Intern---Summer-2027_R-174189",
-            "company": "AtkinsRéalis",
-            "title": "Water Infrastructure Engineering Intern - Summer 2027"
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Engineering-Intern---Summer-2027_R-174190-1",
-            "company": "AtkinsRéalis",
-            "title": "Water Infrastructure Engineering Intern - Summer 2027"
-          },
-          {
-            "key": "url::https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Chicago-IL/Platform-Engineer---Omnea_REQ541409",
-            "company": "Jones Lang LaSalle",
-            "title": "Platform Engineer - Omnea"
+            "key": "url::https://www.kforce.com/find-work/search-jobs",
+            "company": "Kforce",
+            "title": "DevOps Engineer"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 19.874,
+        "latency_seconds": 4.502,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 10,
-          "input_tokens": 14220,
+          "jobs_scored": 3,
+          "input_tokens": 5098,
           "cached_input_tokens": 1851,
-          "output_tokens": 2597,
-          "reasoning_tokens": 1468,
-          "estimated_usd": 0.002554
+          "output_tokens": 673,
+          "reasoning_tokens": 347,
+          "estimated_usd": 0.00068
         },
         "decisions": [
           {
-            "key": "url::https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/San-Diego-CA-USA/Software-Engineer---Sales-Technology_R107166",
-            "match_score": 63.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python backend services",
-              "Production data pipelines"
-            ],
-            "main_gaps": [
-              "Power BI/DAX expertise",
-              "3-4 years data-platform experience"
-            ]
-          },
-          {
-            "key": "url::https://careers.northwesternmutual.com/corporate-careers/jr-46382/software-engineer-ii",
-            "match_score": 86.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Software development lifecycle",
-              "Cloud and CI/CD"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--Regional-Experience_R_107141",
-            "match_score": 76.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "React and TypeScript",
-              "AWS full-stack delivery"
-            ],
-            "main_gaps": [
-              "3+ years software development",
-              "1+ year React experience"
-            ]
-          },
-          {
-            "key": "url::https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145",
-            "match_score": 84.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "other",
-            "top_match_reasons": [
-              "React and Node.js",
-              "REST services and AWS"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Intern---Summer-2027_R-174187",
-            "match_score": 8.0,
+            "key": "url::https://jobs.ashbyhq.com/checkout.com/b07febc1-4c79-42ad-9d65-a70be12106e1",
+            "match_score": 12.0,
             "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Data analysis experience"
+              "Technical stakeholder communication",
+              "API platform familiarity"
             ],
             "main_gaps": [
-              "Civil engineering coursework",
-              "Water infrastructure design"
+              "Enterprise sales ownership",
+              "Full-cycle prospecting and negotiation"
             ]
           },
           {
-            "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157400BR",
-            "match_score": 50.0,
+            "key": "url::https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-Corporate/Site-Reliability-Engineer_R279788",
+            "match_score": 65.0,
             "seniority_fit": "stretch",
-            "hard_constraint_status": "other",
-            "top_match_reasons": [
-              "AWS deployment experience",
-              "Terraform and scripting"
-            ],
-            "main_gaps": [
-              "AWS systems administration",
-              "RPA platform administration"
-            ]
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Engineer_R-174184",
-            "match_score": 8.0,
-            "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Technical analysis experience"
+              "AWS deployments",
+              "Reliability and incident testing"
             ],
             "main_gaps": [
-              "Civil/environmental engineering degree",
-              "Water infrastructure design"
+              "Three years technical operations",
+              "Three years enterprise cloud"
             ]
           },
           {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Engineering-Intern---Summer-2027_R-174189",
-            "match_score": 8.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Data collection and analysis"
-            ],
-            "main_gaps": [
-              "Civil/environmental engineering coursework",
-              "Water infrastructure design"
-            ]
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Engineering-Intern---Summer-2027_R-174190-1",
-            "match_score": 8.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Data collection and analysis"
-            ],
-            "main_gaps": [
-              "Civil/environmental engineering coursework",
-              "Water infrastructure design"
-            ]
-          },
-          {
-            "key": "url::https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Chicago-IL/Platform-Engineer---Omnea_REQ541409",
-            "match_score": 64.0,
+            "key": "url::https://www.kforce.com/find-work/search-jobs",
+            "match_score": 62.0,
             "seniority_fit": "stretch",
-            "hard_constraint_status": "other",
+            "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "REST API development",
-              "Integration troubleshooting"
+              "Dockerized AWS deployments",
+              "CI/CD and infrastructure exposure"
             ],
             "main_gaps": [
-              "Procurement-platform integrations",
-              "SOC and change-management experience"
+              "Jenkins pipeline expertise",
+              "Linux administration and AWS infrastructure"
             ]
           }
         ]
       },
       {
         "batch": 3,
-        "route": "resume_swe",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-Bakersfield/Bilingual-multi-platform-content-creator_REQ-44018",
-            "company": "Nexstar Media Group",
-            "title": "Bilingual multi-platform content creator"
-          },
-          {
-            "key": "url::https://hntb.jobs/new-york-ny/new-grad-engineer-i-rail-transit-summer-2027/AAD0376308C04D3B9000F86AC663FE7F/job",
-            "company": "HNTB",
-            "title": "New Grad Engineer I: Rail & Transit – Summer 2027"
-          },
-          {
-            "key": "url::https://graybar.wd1.myworkdayjobs.com/Careers/job/Corporate-Chesterfield-MO/Data-Engineer_R264635-2",
-            "company": "Graybar",
-            "title": "Data Engineer"
-          },
-          {
-            "key": "url::https://formfactor.wd1.myworkdayjobs.com/en-US/FFI-Careers/job/Beaverton-OR/Digital-Quality---Analytics-Engineer_JR100763",
-            "company": "FormFactor",
-            "title": "Quality Systems & Data Engineer"
-          },
-          {
-            "key": "url::https://kardex.wd103.myworkdayjobs.com/en-US/Kardex/job/Cincinnati/Software-Implementation-Engineer_JR105338",
-            "company": "Kardex",
-            "title": "Software Implementation Engineer"
-          },
-          {
-            "key": "url::https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Project-Engineer--Embedded-Software_REQ-1000054279",
-            "company": "Stanley Black & Decker",
-            "title": "Project Engineer, Embedded Software"
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/gallup/jobs/4546815009",
-            "company": "Gallup",
-            "title": "Software Quality Assurance Specialist"
-          },
-          {
-            "key": "url::https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Design-Quality-Engineer--Software_595850",
-            "company": "Philips",
-            "title": "Design Quality Engineer, Software"
-          },
-          {
-            "key": "url::https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Buffalo-NY/Infrastructure-Analyst_R93031",
-            "company": "M&T Bank",
-            "title": "Infrastructure Analyst"
-          },
-          {
-            "key": "url::https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Buffalo-NY/Infrastructure-Analyst_R93024",
-            "company": "M&T Bank",
-            "title": "Infrastructure Analyst"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 20.84,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 10,
-          "input_tokens": 11142,
-          "cached_input_tokens": 1851,
-          "output_tokens": 2538,
-          "reasoning_tokens": 1646,
-          "estimated_usd": 0.002217
-        },
-        "decisions": [
-          {
-            "key": "url::https://nexstar.wd5.myworkdayjobs.com/nexstar/job/CA-Bakersfield/Bilingual-multi-platform-content-creator_REQ-44018",
-            "match_score": 8.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [],
-            "main_gaps": [
-              "Spanish fluency",
-              "Journalism newsgathering and writing"
-            ]
-          },
-          {
-            "key": "url::https://hntb.jobs/new-york-ny/new-grad-engineer-i-rail-transit-summer-2027/AAD0376308C04D3B9000F86AC663FE7F/job",
-            "match_score": 38.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [],
-            "main_gaps": [
-              "Engineering bachelor's degree",
-              "Rail/transit design calculations"
-            ]
-          },
-          {
-            "key": "url::https://graybar.wd1.myworkdayjobs.com/Careers/job/Corporate-Chesterfield-MO/Data-Engineer_R264635-2",
-            "match_score": 77.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Data pipelines and APIs",
-              "Spark/Databricks workflows"
-            ],
-            "main_gaps": [
-              "Dimensional data modeling",
-              "Cloud data warehouse experience"
-            ]
-          },
-          {
-            "key": "url::https://formfactor.wd1.myworkdayjobs.com/en-US/FFI-Careers/job/Beaverton-OR/Digital-Quality---Analytics-Engineer_JR100763",
-            "match_score": 48.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Analytics and automation",
-              "Cross-functional software delivery"
-            ],
-            "main_gaps": [
-              "3+ years related experience",
-              "eQMS administration"
-            ]
-          },
-          {
-            "key": "url::https://kardex.wd103.myworkdayjobs.com/en-US/Kardex/job/Cincinnati/Software-Implementation-Engineer_JR105338",
-            "match_score": 71.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Software deployment and testing",
-              "Integration test planning"
-            ],
-            "main_gaps": [
-              "3+ years deployment experience",
-              "Customer training and onsite support"
-            ]
-          },
-          {
-            "key": "url::https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Project-Engineer--Embedded-Software_REQ-1000054279",
-            "match_score": 19.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "C++ programming"
-            ],
-            "main_gaps": [
-              "Bare-metal embedded firmware",
-              "BLDC motor control"
-            ]
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/gallup/jobs/4546815009",
-            "match_score": 36.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Automated regression testing",
-              "Python development"
-            ],
-            "main_gaps": [
-              "4+ years QA automation",
-              "Selenium/Appium/Rest Assured"
-            ]
-          },
-          {
-            "key": "url::https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Design-Quality-Engineer--Software_595850",
-            "match_score": 41.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Software testing and validation",
-              "Root-cause analysis"
-            ],
-            "main_gaps": [
-              "3+ years quality engineering",
-              "Medical-device standards"
-            ]
-          },
-          {
-            "key": "url::https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Buffalo-NY/Infrastructure-Analyst_R93031",
-            "match_score": 32.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Infrastructure troubleshooting",
-              "Automation and documentation"
-            ],
-            "main_gaps": [
-              "Telecommunications operations",
-              "Carrier service management"
-            ]
-          },
-          {
-            "key": "url::https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Buffalo-NY/Infrastructure-Analyst_R93024",
-            "match_score": 32.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Infrastructure troubleshooting",
-              "Automation and documentation"
-            ],
-            "main_gaps": [
-              "Telecommunications operations",
-              "Carrier service management"
-            ]
-          }
-        ]
-      },
-      {
-        "batch": 4,
-        "route": "resume_swe",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Tempe-AZ-USA/DevOps-Administrator--Remote-_R31582-1",
-            "company": "Polaris",
-            "title": "DevOps Administrator (Remote)"
-          },
-          {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "company": "Kforce",
-            "title": "DevOps Engineer"
-          },
-          {
-            "key": "url::https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/MN-WorkHome-Minnesota/DLP-Platform---IT-Security-Specialist_JR0033492-1",
-            "company": "Voya Financial",
-            "title": "DLP Platform - IT Security Specialist"
-          },
-          {
-            "key": "url::https://nexstar.wd5.myworkdayjobs.com/nexstar/job/TX-Wichita-Falls/Multi-Platform-Marketing-Specialist_REQ-43992",
-            "company": "Nexstar Media Group",
-            "title": "Multi-Platform Marketing Specialist"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 6.769,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 4,
-          "input_tokens": 5505,
-          "cached_input_tokens": 1851,
-          "output_tokens": 803,
-          "reasoning_tokens": 455,
-          "estimated_usd": 0.000785
-        },
-        "decisions": [
-          {
-            "key": "url::https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Tempe-AZ-USA/DevOps-Administrator--Remote-_R31582-1",
-            "match_score": 65.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "AWS deployment experience",
-              "GitHub Actions CI/CD"
-            ],
-            "main_gaps": [
-              "4+ years DevOps experience",
-              "Azure infrastructure administration"
-            ]
-          },
-          {
-            "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "match_score": 63.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "AWS and Docker exposure",
-              "CI/CD and Linux"
-            ],
-            "main_gaps": [
-              "Jenkins pipeline expertise",
-              "Production Kubernetes administration"
-            ]
-          },
-          {
-            "key": "url::https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/MN-WorkHome-Minnesota/DLP-Platform---IT-Security-Specialist_JR0033492-1",
-            "match_score": 38.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Application security testing",
-              "Production incident handling"
-            ],
-            "main_gaps": [
-              "DLP platform experience",
-              "4–6 years IT experience"
-            ]
-          },
-          {
-            "key": "url::https://nexstar.wd5.myworkdayjobs.com/nexstar/job/TX-Wichita-Falls/Multi-Platform-Marketing-Specialist_REQ-43992",
-            "match_score": 8.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Digital platform exposure"
-            ],
-            "main_gaps": [
-              "Advertising sales experience",
-              "New business development"
-            ]
-          }
-        ]
-      },
-      {
-        "batch": 5,
         "route": "resume_ai",
         "attempt": "initial",
         "jobs": [
-          {
-            "key": "url::https://regalrexnord.wd1.myworkdayjobs.com/en-US/Careers/job/Grafton-Wisconsin-United-States/AI-Engineer--Applied-AI_R26_06648",
-            "company": "Regal Rexnord Corporation",
-            "title": "AI Engineer, Applied AI"
-          },
-          {
-            "key": "url::https://careers.aflac.com/job/AI-Applied-Engineer-III-%28Agentic-AI%29-GA-31999/1459366300",
-            "company": "Aflac",
-            "title": "AI Applied Engineer III (Agentic AI)"
-          },
-          {
-            "key": "url::https://careers.aflac.com/job/AI-Applied-Engineer-II-%28Agentic-AI%29-GA-31999/1459367600",
-            "company": "Aflac",
-            "title": "AI Applied Engineer II (Agentic AI)"
-          },
           {
             "key": "url::https://www.kforce.com/find-work/search-jobs",
             "company": "Kforce",
@@ -787,67 +348,26 @@
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 8.383,
+        "latency_seconds": 2.918,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 4,
-          "input_tokens": 7005,
+          "jobs_scored": 1,
+          "input_tokens": 2703,
           "cached_input_tokens": 0,
-          "output_tokens": 1111,
-          "reasoning_tokens": 765,
-          "estimated_usd": 0.001256
+          "output_tokens": 305,
+          "reasoning_tokens": 227,
+          "estimated_usd": 0.000423
         },
         "decisions": [
           {
-            "key": "url::https://regalrexnord.wd1.myworkdayjobs.com/en-US/Careers/job/Grafton-Wisconsin-United-States/AI-Engineer--Applied-AI_R26_06648",
-            "match_score": 72.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production agents and RAG",
-              "AI evaluation and deployment"
-            ],
-            "main_gaps": [
-              "4+ years experience",
-              "Enterprise access controls"
-            ]
-          },
-          {
-            "key": "url::https://careers.aflac.com/job/AI-Applied-Engineer-III-%28Agentic-AI%29-GA-31999/1459366300",
-            "match_score": 67.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production LLM systems",
-              "Evaluation and CI/CD"
-            ],
-            "main_gaps": [
-              "4+ years experience",
-              "Data reliability work"
-            ]
-          },
-          {
-            "key": "url::https://careers.aflac.com/job/AI-Applied-Engineer-II-%28Agentic-AI%29-GA-31999/1459367600",
-            "match_score": 79.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python and SQL",
-              "AI-enabled analytics"
-            ],
-            "main_gaps": [
-              "AI coding-agent workflow"
-            ]
-          },
-          {
             "key": "url::https://www.kforce.com/find-work/search-jobs",
-            "match_score": 70.0,
+            "match_score": 77.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Python and Databricks",
-              "ML pipeline experience"
+              "Python and Databricks experience",
+              "Production AI system delivery"
             ],
             "main_gaps": [
               "Production ML model deployment"
@@ -856,427 +376,83 @@
         ]
       },
       {
-        "batch": 6,
+        "batch": 4,
         "route": "both",
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
-            "company": "PNC Financial Services",
-            "title": "Software Engineer Associate (Python, APIs, OCP/Kubernetes, Nvidia GPUs)"
+            "key": "url::https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+            "company": "Guardant Health",
+            "title": "Software Engineer Intern"
           },
           {
-            "key": "url::https://bostonscientific.eightfold.ai/careers/job/563602814241848?domain=bostonscientific.com&hl=en&triggerGoButton=false",
-            "company": "Boston Scientific",
-            "title": "Software Developer III"
-          },
-          {
-            "key": "url::https://careers.cencora.com/us/en/job/R2621677/Engineer-I-Full-Stack-Engineering",
-            "company": "Cencora",
-            "title": "Engineer I, Full-Stack Engineering"
-          },
-          {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Microsoft-AI-Data/379326",
-            "company": "Deloitte",
-            "title": "Forward Deployed Engineer, Microsoft AI & Data"
-          },
-          {
-            "key": "url::https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM&apos;s%29-GA-31999/1459299500",
-            "company": "Aflac",
-            "title": "IT Data Engineer I (AI/LLM's)"
-          },
-          {
-            "key": "url::https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Telecommuter-FL/Junior-Forward-Deployed-Engineer_R79676-1",
-            "company": "Sedgwick",
-            "title": "Junior Forward Deployed Engineer"
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/faradayfuture/jobs/8242561003",
-            "company": "Faraday Future",
-            "title": "Forward Deployed Engineer (FDE)"
-          },
-          {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Frontier-GenAI/379292",
-            "company": "Deloitte",
-            "title": "Forward Deployed Engineer, Frontier GenAI"
-          },
-          {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Software-Engineer-II/379341",
-            "company": "Deloitte",
-            "title": "Software Engineer II"
-          },
-          {
-            "key": "url::https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/MA-Boston-121-Seaport-Blvd/Software-Engineering-Opportunities---AI---Digital-Technology_JR0033556",
-            "company": "Voya Financial",
-            "title": "Software Engineering Opportunities | AI & Digital Technology"
+            "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948",
+            "company": "CrowdStrike",
+            "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 20.144,
+        "latency_seconds": 3.24,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 10,
-          "input_tokens": 16144,
-          "cached_input_tokens": 0,
-          "output_tokens": 2472,
-          "reasoning_tokens": 1635,
-          "estimated_usd": 0.00285
+          "jobs_scored": 2,
+          "input_tokens": 5507,
+          "cached_input_tokens": 2724,
+          "output_tokens": 412,
+          "reasoning_tokens": 209,
+          "estimated_usd": 0.000512
         },
         "decisions": [
           {
-            "key": "url::https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
-            "match_score": 92.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "other",
-            "top_match_reasons": [
-              "Python API development",
-              "Docker and Kubernetes deployment"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://bostonscientific.eightfold.ai/careers/job/563602814241848?domain=bostonscientific.com&hl=en&triggerGoButton=false",
-            "match_score": 82.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "React TypeScript applications",
-              "End-to-end feature delivery"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://careers.cencora.com/us/en/job/R2621677/Engineer-I-Full-Stack-Engineering",
-            "match_score": 88.0,
+            "key": "url::https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+            "match_score": 94.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Full-stack application delivery",
-              "API and backend experience"
+              "React/TypeScript full-stack",
+              "Java/Spring and SQL"
             ],
             "main_gaps": []
           },
           {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Microsoft-AI-Data/379326",
-            "match_score": 59.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production GenAI solutions",
-              "LLM evaluation and MLOps"
-            ],
-            "main_gaps": [
-              "Azure AI Foundry",
-              "Leading client workstreams"
-            ]
-          },
-          {
-            "key": "url::https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM&apos;s%29-GA-31999/1459299500",
-            "match_score": 87.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Scalable Python data pipelines",
-              "Enterprise AI agents"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Telecommuter-FL/Junior-Forward-Deployed-Engineer_R79676-1",
-            "match_score": 36.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "AI data pipeline experience",
-              "Python and Spark"
-            ],
-            "main_gaps": [
-              "Six years data engineering",
-              "Snowflake expertise"
-            ]
-          },
-          {
-            "key": "url::https://job-boards.greenhouse.io/faradayfuture/jobs/8242561003",
-            "match_score": 64.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Agent and tool calling",
-              "Production RAG implementation"
-            ],
-            "main_gaps": [
-              "Three years deployment experience",
-              "Business rollout leadership"
-            ]
-          },
-          {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Frontier-GenAI/379292",
+            "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948",
             "match_score": 56.0,
             "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Production GenAI systems",
-              "Agentic workflow development"
+              "Agentic AI production systems",
+              "Python, CI/CD, LangGraph"
             ],
             "main_gaps": [
-              "Three years engineering experience",
-              "Leading client workstreams"
-            ]
-          },
-          {
-            "key": "url::https://apply.deloitte.com/en_US/careers/JobDetail/Software-Engineer-II/379341",
-            "match_score": 43.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Software development experience",
-              "Application testing and support"
-            ],
-            "main_gaps": [
-              "State benefits systems",
-              "Government client support"
-            ]
-          },
-          {
-            "key": "url::https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/MA-Boston-121-Seaport-Blvd/Software-Engineering-Opportunities---AI---Digital-Technology_JR0033556",
-            "match_score": 83.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Cloud-native software delivery",
-              "AI-enabled applications"
-            ],
-            "main_gaps": []
-          }
-        ]
-      },
-      {
-        "batch": 7,
-        "route": "both",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://jobs.ashbyhq.com/meridianlink/1deaeb67-7eba-4e1f-80be-0ecffd7e6f5e",
-            "company": "MeridianLink",
-            "title": "Software Engineer (L2)- Tazworks OBS"
-          },
-          {
-            "key": "url::https://careers.frostbank.com/us/en/job/R262568/Software-Engineer-I-Financial-Crimes",
-            "company": "Frost Bankers",
-            "title": "Software Engineer I - Financial Crimes"
-          },
-          {
-            "key": "url::https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--Localization_R_107116",
-            "company": "Remitly",
-            "title": "Software Development Engineer II, Localization"
-          },
-          {
-            "key": "url::https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Engineer-II",
-            "company": "Imperative Care",
-            "title": "AI Engineer II"
-          },
-          {
-            "key": "url::https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Austin-TX-US/AI-ML-Engineer_R0023331",
-            "company": "Aristocrat",
-            "title": "AI/ML Engineer"
-          },
-          {
-            "key": "url::https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Audio-AI-Engineer_R19753-1",
-            "company": "Zoom Communications",
-            "title": "Audio AI Engineer"
-          },
-          {
-            "key": "url::https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4962398-1",
-            "company": "Pfizer",
-            "title": "Translational AI Engineer"
-          },
-          {
-            "key": "url::https://rakuten.wd1.myworkdayjobs.com/RakutenRewards/job/San-Mateo-California/Platform-Engineer_1036999-1",
-            "company": "Rakuten",
-            "title": "Platform Engineer"
-          },
-          {
-            "key": "url::https://sailpoint.wd1.myworkdayjobs.com/SailPoint/job/United-States/Data-Platform-Engineer_R014653",
-            "company": "SailPoint Technologies",
-            "title": "Data Platform Engineer"
-          },
-          {
-            "key": "url::https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/North-Carolina-United-States/Data-Engineer_R0475576-1",
-            "company": "Harris Computer",
-            "title": "Data Engineer"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 26.749,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 10,
-          "input_tokens": 14747,
-          "cached_input_tokens": 2724,
-          "output_tokens": 3225,
-          "reasoning_tokens": 2092,
-          "estimated_usd": 0.002842
-        },
-        "decisions": [
-          {
-            "key": "url::https://jobs.ashbyhq.com/meridianlink/1deaeb67-7eba-4e1f-80be-0ecffd7e6f5e",
-            "match_score": 57.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production backend services",
-              "Cloud deployment and CI/CD"
-            ],
-            "main_gaps": [
-              "Elixir/Phoenix",
-              "3+ years production experience"
-            ]
-          },
-          {
-            "key": "url::https://careers.frostbank.com/us/en/job/R262568/Software-Engineer-I-Financial-Crimes",
-            "match_score": 78.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Early-career engineering scope",
-              "Testing and SQL experience"
-            ],
-            "main_gaps": [
-              "Demonstrated Java application experience"
-            ]
-          },
-          {
-            "key": "url::https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--Localization_R_107116",
-            "match_score": 69.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "TypeScript and React",
-              "Production API integrations"
-            ],
-            "main_gaps": [
-              "3+ years software experience"
-            ]
-          },
-          {
-            "key": "url::https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Engineer-II",
-            "match_score": 97.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production agentic AI and RAG",
-              "MCP and AI evaluation"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://aristocrat.wd3.myworkdayjobs.com/en-US/AristocratExternalCareersSite/job/Austin-TX-US/AI-ML-Engineer_R0023331",
-            "match_score": 70.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production LLM and RAG systems",
-              "Evaluation and AI observability"
-            ],
-            "main_gaps": [
-              "4+ years software experience",
-              "1–2 years production LLM experience"
-            ]
-          },
-          {
-            "key": "url::https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Audio-AI-Engineer_R19753-1",
-            "match_score": 25.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python and ML evaluation"
-            ],
-            "main_gaps": [
-              "PhD or equivalent research depth",
-              "Audio deepfake detection"
-            ]
-          },
-          {
-            "key": "url::https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4962398-1",
-            "match_score": 44.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "AI systems and RAG",
-              "Evaluation and production hardening"
-            ],
-            "main_gaps": [
-              "Required years of engineering experience",
-              "Scientific AI applications"
-            ]
-          },
-          {
-            "key": "url::https://rakuten.wd1.myworkdayjobs.com/RakutenRewards/job/San-Mateo-California/Platform-Engineer_1036999-1",
-            "match_score": 96.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Agentic AI and MCP",
-              "End-to-end platform delivery"
-            ],
-            "main_gaps": []
-          },
-          {
-            "key": "url::https://sailpoint.wd1.myworkdayjobs.com/SailPoint/job/United-States/Data-Platform-Engineer_R014653",
-            "match_score": 55.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Spark and Databricks pipelines",
-              "SQL and cloud systems"
-            ],
-            "main_gaps": [
-              "Kafka/Flink production experience",
-              "dbt/Airflow and Java"
-            ]
-          },
-          {
-            "key": "url::https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/North-Carolina-United-States/Data-Engineer_R0475576-1",
-            "match_score": 70.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python ETL and data pipelines",
-              "Spark, Databricks, and ML"
-            ],
-            "main_gaps": [
-              "3–5 years data engineering experience"
+              "Multi-account AWS operations",
+              "Production incident/on-call ownership"
             ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 58,
-    "input_tokens": 81208,
-    "cached_input_tokens": 8277,
-    "output_tokens": 15602,
-    "reasoning_tokens": 10067,
-    "estimated_usd": 0.015176,
+    "jobs_scored": 16,
+    "input_tokens": 25069,
+    "cached_input_tokens": 4575,
+    "output_tokens": 3569,
+    "reasoning_tokens": 1918,
+    "estimated_usd": 0.003881,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 58
+    "scored": 16
   },
   "output": {
-    "tier_a": 10,
-    "tier_b": 16,
-    "tier_c": 106,
-    "shown": 26,
-    "new_jobs": 119,
-    "new_jobs_added": 15
+    "tier_a": 9,
+    "tier_b": 14,
+    "tier_c": 92,
+    "shown": 23,
+    "new_jobs": 47,
+    "new_jobs_added": 1
   },
   "screen_method": "cache+llm",
   "failures": {
@@ -1292,10 +468,10 @@
       "raw_jobs": 90,
       "unique_jobs": 90,
       "unique_contribution": 90,
-      "first_pass_survivors": 54,
-      "original_postings_resolved": 12,
-      "jds_resolved": 9,
-      "elapsed_seconds": 2.918
+      "first_pass_survivors": 49,
+      "original_postings_resolved": 8,
+      "jds_resolved": 6,
+      "elapsed_seconds": 2.833
     },
     {
       "query": "Full Stack",
@@ -1303,13 +479,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 9,
-      "unique_jobs": 9,
-      "unique_contribution": 8,
-      "first_pass_survivors": 7,
-      "original_postings_resolved": 1,
-      "jds_resolved": 0,
-      "elapsed_seconds": 0.541
+      "raw_jobs": 8,
+      "unique_jobs": 8,
+      "unique_contribution": 7,
+      "first_pass_survivors": 5,
+      "original_postings_resolved": 2,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.838
     },
     {
       "query": "AI",
@@ -1319,11 +495,11 @@
       "stop_reason": "page_budget",
       "raw_jobs": 90,
       "unique_jobs": 90,
-      "unique_contribution": 77,
-      "first_pass_survivors": 30,
+      "unique_contribution": 80,
+      "first_pass_survivors": 29,
       "original_postings_resolved": 3,
-      "jds_resolved": 1,
-      "elapsed_seconds": 2.715
+      "jds_resolved": 2,
+      "elapsed_seconds": 2.581
     },
     {
       "query": "Machine Learning",
@@ -1331,27 +507,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 14,
-      "unique_jobs": 14,
-      "unique_contribution": 12,
-      "first_pass_survivors": 11,
+      "raw_jobs": 10,
+      "unique_jobs": 10,
+      "unique_contribution": 7,
+      "first_pass_survivors": 6,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.487
+      "elapsed_seconds": 0.476
     },
     {
       "query": "Infrastructure",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 4,
+      "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 35,
-      "unique_jobs": 35,
-      "unique_contribution": 30,
-      "first_pass_survivors": 20,
-      "original_postings_resolved": 4,
+      "raw_jobs": 29,
+      "unique_jobs": 29,
+      "unique_contribution": 25,
+      "first_pass_survivors": 15,
+      "original_postings_resolved": 3,
       "jds_resolved": 0,
-      "elapsed_seconds": 1.486
+      "elapsed_seconds": 0.881
     },
     {
       "query": "Forward Deployed",
@@ -1361,11 +537,11 @@
       "stop_reason": "empty_page",
       "raw_jobs": 13,
       "unique_jobs": 13,
-      "unique_contribution": 8,
-      "first_pass_survivors": 9,
-      "original_postings_resolved": 0,
-      "jds_resolved": 0,
-      "elapsed_seconds": 0.494
+      "unique_contribution": 7,
+      "first_pass_survivors": 8,
+      "original_postings_resolved": 1,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.473
     },
     {
       "query": "DevOps",
@@ -1373,44 +549,16 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 3,
-      "first_pass_survivors": 3,
-      "original_postings_resolved": 0,
-      "jds_resolved": 0,
-      "elapsed_seconds": 0.513
-    },
-    {
-      "query": "Backend",
-      "group": "syncareer",
-      "page_budget": 6,
-      "pages_fetched": 2,
-      "stop_reason": "empty_page",
       "raw_jobs": 4,
       "unique_jobs": 4,
       "unique_contribution": 4,
-      "first_pass_survivors": 4,
+      "first_pass_survivors": 3,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.516
+      "elapsed_seconds": 0.47
     },
     {
-      "query": "Platform",
-      "group": "syncareer",
-      "page_budget": 6,
-      "pages_fetched": 3,
-      "stop_reason": "empty_page",
-      "raw_jobs": 28,
-      "unique_jobs": 28,
-      "unique_contribution": 24,
-      "first_pass_survivors": 20,
-      "original_postings_resolved": 5,
-      "jds_resolved": 5,
-      "elapsed_seconds": 0.926
-    },
-    {
-      "query": "New Grad",
+      "query": "Backend",
       "group": "syncareer",
       "page_budget": 6,
       "pages_fetched": 2,
@@ -1421,7 +569,35 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.506
+      "elapsed_seconds": 0.466
+    },
+    {
+      "query": "Platform",
+      "group": "syncareer",
+      "page_budget": 6,
+      "pages_fetched": 3,
+      "stop_reason": "empty_page",
+      "raw_jobs": 29,
+      "unique_jobs": 29,
+      "unique_contribution": 21,
+      "first_pass_survivors": 15,
+      "original_postings_resolved": 2,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.889
+    },
+    {
+      "query": "New Grad",
+      "group": "syncareer",
+      "page_budget": 6,
+      "pages_fetched": 2,
+      "stop_reason": "empty_page",
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 1,
+      "first_pass_survivors": 1,
+      "original_postings_resolved": 0,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.486
     },
     {
       "query": "LLM",
@@ -1435,7 +611,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.546
+      "elapsed_seconds": 0.465
     },
     {
       "query": "Data Engineer",
@@ -1443,13 +619,13 @@
       "page_budget": 6,
       "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 25,
-      "unique_jobs": 25,
-      "unique_contribution": 23,
-      "first_pass_survivors": 14,
+      "raw_jobs": 22,
+      "unique_jobs": 22,
+      "unique_contribution": 21,
+      "first_pass_survivors": 13,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.948
+      "elapsed_seconds": 0.91
     },
     {
       "query": "Site Reliability",
@@ -1457,20 +633,20 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 4,
-      "unique_jobs": 4,
-      "unique_contribution": 4,
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 3,
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.508
+      "elapsed_seconds": 0.468
     }
   ],
   "enrichment": {
-    "needed": 14,
-    "detail_api_resolved": 211,
+    "needed": 9,
+    "detail_api_resolved": 157,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 14
+    "remaining_no_jd": 9
   }
 }
