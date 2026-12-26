@@ -1,21 +1,21 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-25 16:53 PST
-- Snapshot (UTC): 2026-12-26T00:53:17.096780+00:00
+- Updated (PT): 2026-12-26 07:52 PST
+- Snapshot (UTC): 2026-12-26T15:52:13.109897+00:00
 - Jobs: 30
-- Last 24 hours: 6
+- Last 24 hours: 5
 - Last 3 days: 30
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| B | 94.0 | Syncareer | Guardant Health | Software Engineer Intern | Palo Alto, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
-| B | 73.0 | Syncareer | Q2 Software | Software Engineer - Fraud Detection | Cary, North Carolina, United States | 2026-12-24 | No sponsor | - | unreviewed | not_dedicated | [open](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) |
-| B | 78.0 | Syncareer | FICO | Software Engineer - LLM Applications (Python, Java) | United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Applied-AI-Engineer_32367) |
-| B | 74.0 | Syncareer | Jonas Software | Jr. DevOps Engineer | United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Jr-DevOps-Engineer_R55595) |
-| A | 94.0 | Syncareer | Imperative Care | AI Agentic Engineer II | Campbell, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Agentic-Engineer-II) |
 | A | 89.0 | Syncareer | Aflac | IT Data Engineer I (AI/LLM) | Georgia, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM%29-GA-31999/1459299500/) |
+| B | 78.0 | Syncareer | FICO | Software Engineer - LLM Applications (Python, Java) | United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Applied-AI-Engineer_32367) |
+| B | 73.0 | Syncareer | Q2 Software | Software Engineer - Fraud Detection | Cary, North Carolina, United States | 2026-12-24 | No sponsor | - | unreviewed | not_dedicated | [open](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) |
+| A | 94.0 | Syncareer | Imperative Care | AI Agentic Engineer II | Campbell, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Agentic-Engineer-II) |
+| B | 74.0 | Syncareer | Jonas Software | Jr. DevOps Engineer | United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Jr-DevOps-Engineer_R55595) |
+| B | 94.0 | Syncareer | Guardant Health | Software Engineer Intern | Palo Alto, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
 | A | 97.0 | Syncareer | Imperative Care | AI Engineer II | Campbell, California, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Engineer-II) |
 | A | 86.0 | Syncareer | Northwestern Mutual | Software Engineer II | Milwaukee, Wisconsin, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.northwesternmutual.com/corporate-careers/jr-46382/software-engineer-ii/) |
 | A | 87.0 | Syncareer | Aflac | IT Data Engineer I (AI/LLM's) | Georgia, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM&apos;s%29-GA-31999/1459299500/) |
