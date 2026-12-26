@@ -2,6 +2,447 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-26T01:21:48.838140+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 14,
+      "cache_reused": 111,
+      "peer_reused": 0,
+      "same_content_reused": 6,
+      "non_material_change_reused": 0,
+      "new_or_changed": 14,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 14
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2010,
+      "requests": 3,
+      "input_tokens": 18043,
+      "cached_input_tokens": 0,
+      "output_tokens": 2713,
+      "reasoning_tokens": 1751,
+      "estimated_usd": 0.00316,
+      "latency_seconds": 23.009,
+      "latency_measured": true,
+      "effective_rpm": 7.82,
+      "effective_tpm": 54124.91,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 14,
+      "funnel": {
+        "after_dedup": 8494,
+        "after_company": 7992,
+        "after_hard_filter": 7345,
+        "after_prefilter": 2503,
+        "official_duplicates_suppressed": 368,
+        "retry_only_carried": 0,
+        "dropped": 5810
+      },
+      "output": {
+        "tier_a": 20,
+        "tier_b": 155,
+        "ab_before_cap": 175,
+        "shown": 175,
+        "new_jobs": 56,
+        "new_jobs_added": 1,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 56,
+            "added": 1
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3716,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 61,
+          "http_requests": 13,
+          "identity_needed": 18,
+          "identities_resolved": 8,
+          "cache_reused": 4,
+          "scrapling_requests": 1,
+          "jds_resolved": 1,
+          "direct_http_resolved": 1,
+          "remaining_no_jd": 3716,
+          "failure_reasons": {
+            "no_direct_or_official_url": 41,
+            "identity_mismatch": 1,
+            "structured_jd_not_found": 1
+          }
+        },
+        "remaining_no_jd": 3679,
+        "failure_reasons": {
+          "no_enrichment_path": 2988,
+          "linkedin_rate_limited": 202,
+          "no_direct_or_official_url": 41,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 55,
+          "identity_mismatch": 1,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-35bd0916506ceaed",
+              "company": "",
+              "title": "Full-Stack Developer (DevOps Focus)"
+            },
+            {
+              "key": "id::indeed::in-49541ffe6916e74a",
+              "company": "Propeller",
+              "title": "Forward Deployed Engineer"
+            },
+            {
+              "key": "id::indeed::in-04df68a1d9cec225",
+              "company": "Re:Build Manufacturing",
+              "title": "Multi-Axis CNC CAM Programmer"
+            },
+            {
+              "key": "id::indeed::in-6acd1722cb740bfe",
+              "company": "Skywalk Global",
+              "title": "TAX - Web Developer - USC or Grn Card ONLY"
+            },
+            {
+              "key": "id::indeed::in-735ab312a630019e",
+              "company": "Advanced Technology Systems Company",
+              "title": "Defense Systems Integration Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 6.681,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 5,
+            "input_tokens": 6767,
+            "cached_input_tokens": 0,
+            "output_tokens": 795,
+            "reasoning_tokens": 458,
+            "estimated_usd": 0.001074
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-35bd0916506ceaed",
+              "match_score": 53.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack production development",
+                "CI/CD and AWS deployments"
+              ],
+              "main_gaps": [
+                "5+ years full-stack experience",
+                "Production DevOps ownership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-49541ffe6916e74a",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production full-stack software",
+                "REST APIs and integrations"
+              ],
+              "main_gaps": [
+                "Customer-facing solution scoping"
+              ]
+            },
+            {
+              "key": "id::indeed::in-04df68a1d9cec225",
+              "match_score": 8.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "CNC programming and machining",
+                "CAD/CAM and G-code"
+              ]
+            },
+            {
+              "key": "id::indeed::in-6acd1722cb740bfe",
+              "match_score": 46.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "citizen_or_clearance",
+              "top_match_reasons": [
+                "React web development",
+                "Full-stack application experience"
+              ],
+              "main_gaps": [
+                "WCAG accessibility remediation",
+                "Siteimprove experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-735ab312a630019e",
+              "match_score": 18.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "Software integration experience"
+              ],
+              "main_gaps": [
+                "Defense systems engineering",
+                "DOORS requirements management"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-3eb7ab50b528e9f0",
+              "company": "KITA",
+              "title": "Founding AI Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 3.26,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 2774,
+            "cached_input_tokens": 0,
+            "output_tokens": 356,
+            "reasoning_tokens": 269,
+            "estimated_usd": 0.000455
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-3eb7ab50b528e9f0",
+              "match_score": 87.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM systems",
+                "Agentic workflows and evals"
+              ],
+              "main_gaps": [
+                "Regulated-data security",
+                "Loan-system integrations"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-a0a0acc8ef80d270",
+              "company": "CLERA",
+              "title": "Clinical Data Engineer"
+            },
+            {
+              "key": "id::indeed::in-a5f3088d54d45437",
+              "company": "CLERA",
+              "title": "Founding Product Engineer"
+            },
+            {
+              "key": "id::indeed::in-f52698393ee1987f",
+              "company": "RHP Properties",
+              "title": "Corporate- Software Engineer- AI & Automation"
+            },
+            {
+              "key": "id::indeed::in-06ad5786b76d6589",
+              "company": "",
+              "title": "Forward Deployed Engineer"
+            },
+            {
+              "key": "id::indeed::in-26d694c277606439",
+              "company": "CLERA",
+              "title": "Mid-Level AI Engineer"
+            },
+            {
+              "key": "id::indeed::in-9a91c39a6a58742c",
+              "company": "Robinson Helicopter Company",
+              "title": "ERP Application Developer"
+            },
+            {
+              "key": "id::indeed::in-b9855e2640ef66ff",
+              "company": "",
+              "title": "BESS Controls Engineer 1"
+            },
+            {
+              "key": "id::indeed::in-5ad1be0f0377d839",
+              "company": "",
+              "title": "Electrical / Embedded Engineer, Robotics"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 13.068,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 8,
+            "input_tokens": 8502,
+            "cached_input_tokens": 0,
+            "output_tokens": 1562,
+            "reasoning_tokens": 1024,
+            "estimated_usd": 0.001631
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-a0a0acc8ef80d270",
+              "match_score": 62.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python data pipelines",
+                "Production data quality"
+              ],
+              "main_gaps": [
+                "Clinical data standards",
+                "Healthcare data experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-a5f3088d54d45437",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack product delivery",
+                "AI evaluation systems"
+              ],
+              "main_gaps": [
+                "Customer-driven product iteration",
+                "Developer tools experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-f52698393ee1987f",
+              "match_score": 83.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production agents and RAG",
+                "AI deployment and evaluation"
+              ],
+              "main_gaps": [
+                "Enterprise AI enablement",
+                "AI strategy ownership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-06ad5786b76d6589",
+              "match_score": 54.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production RAG and agents",
+                "LLM evaluation and tracing"
+              ],
+              "main_gaps": [
+                "3+ years production AI",
+                "Delivery team leadership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-26d694c277606439",
+              "match_score": 88.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production agentic AI",
+                "RAG and full-stack systems"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-9a91c39a6a58742c",
+              "match_score": 35.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "SQL and data pipelines",
+                "AI workflow prototyping"
+              ],
+              "main_gaps": [
+                "Epicor Kinetic development",
+                "Manufacturing finance workflows"
+              ]
+            },
+            {
+              "key": "id::indeed::in-b9855e2640ef66ff",
+              "match_score": 15.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Early-career engineering level"
+              ],
+              "main_gaps": [
+                "Electrical systems and commissioning",
+                "PLC/SCADA controls"
+              ]
+            },
+            {
+              "key": "id::indeed::in-5ad1be0f0377d839",
+              "match_score": 10.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "PCB design and bring-up",
+                "MCU firmware and motor drivers"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-25T23:01:15.776588+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -18481,158 +18922,6 @@
               "main_gaps": [
                 "Helpdesk support experience",
                 "Desktop provisioning"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-21T21:03:35.853829+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 1,
-      "cache_reused": 84,
-      "peer_reused": 0,
-      "same_content_reused": 2,
-      "non_material_change_reused": 0,
-      "new_or_changed": 1,
-      "new_or_changed_reasons": {
-        "material_jd_change": 1
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1981,
-      "requests": 1,
-      "input_tokens": 2816,
-      "cached_input_tokens": 0,
-      "output_tokens": 302,
-      "reasoning_tokens": 232,
-      "estimated_usd": 0.000433,
-      "latency_seconds": 2.54,
-      "latency_measured": true,
-      "effective_rpm": 23.62,
-      "effective_tpm": 73653.54,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 1,
-      "funnel": {
-        "after_dedup": 8327,
-        "after_company": 7865,
-        "after_hard_filter": 7218,
-        "after_prefilter": 2413,
-        "official_duplicates_suppressed": 347,
-        "retry_only_carried": 0,
-        "dropped": 5748
-      },
-      "output": {
-        "tier_a": 15,
-        "tier_b": 138,
-        "ab_before_cap": 153,
-        "shown": 153,
-        "new_jobs": 18,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 18,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3612,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 28,
-          "identity_needed": 19,
-          "http_requests": 19,
-          "identities_resolved": 15,
-          "jds_resolved": 1,
-          "direct_http_resolved": 1,
-          "remaining_no_jd": 3612,
-          "failure_reasons": {
-            "no_direct_or_official_url": 9
-          }
-        },
-        "remaining_no_jd": 3580,
-        "failure_reasons": {
-          "no_enrichment_path": 2933,
-          "linkedin_rate_limited": 191,
-          "linkedin_http_429": 11,
-          "official_detail_deferred": 55,
-          "no_direct_or_official_url": 9,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::linkedin::4479334342",
-              "company": "Affirm",
-              "title": "Software Engineer II, Full Stack (Card Acquisition)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.54,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2816,
-            "cached_input_tokens": 0,
-            "output_tokens": 302,
-            "reasoning_tokens": 232,
-            "estimated_usd": 0.000433
-          },
-          "decisions": [
-            {
-              "key": "id::linkedin::4479334342",
-              "match_score": 74.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "React web applications",
-                "Python APIs and backend"
-              ],
-              "main_gaps": [
-                "Mobile app shipping experience"
               ]
             }
           ]
