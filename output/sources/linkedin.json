@@ -604,7 +604,7 @@
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-25T23:00:34.332602+00:00"
+    "jd_recovery_at": "2026-12-27T20:02:38.632869+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -5861,7 +5861,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4505210254",
@@ -5904,7 +5904,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4435272861",
@@ -12073,7 +12073,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4486432845",
@@ -13494,7 +13494,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4470200755",
@@ -14336,7 +14336,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4476339840",
@@ -16385,7 +16385,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4480818478",
@@ -20237,7 +20237,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4504973398",
@@ -20280,7 +20280,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4482672622",
@@ -20531,7 +20531,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4460258076",
@@ -27183,7 +27183,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4503895951",
@@ -27226,7 +27226,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4432515199",
@@ -29430,7 +29430,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4432140395",
@@ -38282,7 +38282,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4476314560",
@@ -49699,7 +49699,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4455997191",
@@ -50388,9 +50388,9 @@
       "linkedin_detail_triage_hash": "85e9dc267a1bec66f107",
       "linkedin_detail_deferred_at": "2026-12-25T19:35:31.928486+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-25T19:35:31.928486+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4506353443",
@@ -54073,7 +54073,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4484274600",
@@ -57684,9 +57684,9 @@
       "linkedin_detail_triage_hash": "6d8ad94cfab52795b0ad",
       "linkedin_detail_deferred_at": "2026-12-25T19:35:31.928486+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-25T19:35:31.928486+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4505265134",
@@ -57727,9 +57727,9 @@
       "linkedin_detail_triage_hash": "42e920aac16af7155ecd",
       "linkedin_detail_deferred_at": "2026-12-25T19:35:31.928486+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-25T19:35:31.928486+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4489821355",
@@ -60948,7 +60948,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4471516069",
@@ -62902,7 +62902,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4457530865",
@@ -97544,7 +97544,6 @@
       },
       "linkedin_detail_triage_hash": "82320f6f193877109da9",
       "linkedin_detail_deferred_at": "2026-12-25T02:10:10.927837+00:00",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "recovery_methods": {
         "generic_search": {
           "input_hash": "27236b0aace99e4c45cb",
@@ -97566,7 +97565,8 @@
       "official_search_status": "no_match",
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T22:38:30.960456+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4452538247",
@@ -98578,7 +98578,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4410855365",
@@ -104107,9 +104107,9 @@
       "linkedin_detail_triage_hash": "0f2706994f668ec0c53c",
       "linkedin_detail_deferred_at": "2026-12-25T19:35:31.928486+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-25T19:35:31.928486+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4484281137",
@@ -104473,7 +104473,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/backend-engineer-at-pump-co-4481293870",
       "official_url": "",
-      "description": "",
+      "description": "About Pump.co Gartner predicts that cloud spend will be over $2T/yr by 2030, making it the fastest-growing expense for tech companies. Managing it well demands constant engineering effort—time that could be spent building your product. At Pump , we're building the fastest way to save ~60% on cloud costs. Our AI-powered platform not only automates savings but also leverages the power of group buying for even deeper discounts. Backed by Y Combinator , we’re on a mission to transform cloud cost optimization through AI. Our founding team includes experienced entrepreneurs with prior exits, and our culture is fast-paced, collaborative, and flat in structure. If you’re excited about shipping real impact and joining a team at an early, career-defining stage—we’d love to meet you. About the Role Skills: Python, FastAPI, PostgreSQL, AWS, Docker, Kubernetes (nice to have), LLM/AI (bonus) As a Backend Engineer , you’ll contribute directly to the core of our product and infrastructure. This role is ideal for someone looking to grow within a strong engineering team while delivering meaningful work that touches real customers. You’ll collaborate closely with engineers, designers, and founders—working across the stack to build, improve, and scale our platform. We are 5 days a week in office. No remote work will be considered. What You’ll Do Design, build, and maintain backend services that power the Pump platform Work with the team to define and scope new product features Contribute to a strong engineering culture by participating in code reviews and continuous improvement Help extend our internal tools, dev workflows, and CI/CD pipelines Ensure system reliability, performance, and maintainability Collaborate across functions to solve real customer problems with intuitive engineering solutions What We’re Looking For 3–15 years of professional backend engineering experience Ability to work 5 days a week in office Proficiency in Python and familiarity with FastAPI or similar frameworks Experience with SQL databases —we use PostgreSQL Comfort working in a cloud environment (AWS preferred) Familiarity with containerization and orchestration tools like Docker and Kubernetes (nice to have) Excitement about early-stage startups and the ability to thrive in fast-moving environments Clear communication and collaborative instincts Bonus Points For Experience with cloud billing/cost tooling Interest in or exposure to LLMs or AI integrations Familiarity with NoSQL databases like DynamoDB Benefits Competitive compensation + equity Comprehensive medical and dental coverage 401(k) plan Generous paid time off, including 13 days of accrued PTO, 9 sick days, all 11 federal holidays, and a company-wide winter break from December 24 through January 1 Free lunch at the office Free access to the building gym Annual company-paid retreats Developmental bonuses: support for professional development tied to cloud and related fields",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-25T02:10:10.927837+00:00",
@@ -104499,10 +104499,13 @@
       },
       "linkedin_detail_triage_hash": "c31e53a681d7425e87a9",
       "linkedin_detail_deferred_at": "2026-12-25T02:10:10.927837+00:00",
-      "enrichment_status": "deferred",
+      "enrichment_status": "resolved",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "linkedin_detail_attempted_at": "2026-12-27T20:02:42.107946+00:00",
+      "linkedin_detail_fetched_at": "2026-12-27T20:02:42.107946+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http"
     },
     {
       "job_id": "4470201750",
@@ -119170,7 +119173,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4465243863",
@@ -125210,9 +125213,9 @@
       "linkedin_detail_triage_hash": "6de127b63a7ba31fd8fc",
       "linkedin_detail_deferred_at": "2026-12-25T19:35:31.928486+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-25T19:35:31.928486+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4489712235",
@@ -125305,9 +125308,9 @@
       "linkedin_detail_triage_hash": "8f1e425b1a5a222bf44f",
       "linkedin_detail_deferred_at": "2026-12-25T19:35:31.928486+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-25T19:35:31.928486+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4468549119",
@@ -134746,7 +134749,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4366340432",
