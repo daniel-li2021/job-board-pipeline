@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-27 14:02 PST
-- Snapshot (UTC): 2026-12-27T22:02:16.680209+00:00
-- Jobs: 39 (Tier A/B only)
-- Last 24 hours: 6
-- Last 3 days: 39
+- Updated (PT): 2026-12-27 15:40 PST
+- Snapshot (UTC): 2026-12-27T23:40:23.963566+00:00
+- Jobs: 42 (Tier A/B only)
+- Last 24 hours: 9
+- Last 3 days: 42
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -24,6 +24,7 @@ The 7-day dump is `latest.md`.
 | B | 88 | indeed | CLERA | Mid-Level AI Engineer | San Francisco, CA, US | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=26d694c277606439) |
 | B | 80 | linkedin | Garmin | .Net Core Software Engineer 2 | Chandler, AZ | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/net-core-software-engineer-2-at-garmin-4482068061) |
 | B | 80 | linkedin | Garmin | Software Engineer 2 (C++) | Olathe, KS | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-c%2B%2B-at-garmin-4440811398) |
+| B | 80 | linkedin | Ancile Inc | Jr AI Engineer | Dallas, TX | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/jr-ai-engineer-at-ancile-inc-4505517337) |
 | B | 80 | linkedin | Archer | Software Engineer II - C# .Net | Irvine, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-c%23-net-at-archer-4504963825) |
 | B | 80 | linkedin | Archer | Software Engineer II .Net (Global Payments of Healthcare payments) | Irvine, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-net-global-payments-of-healthcare-payments-at-archer-4504973398) |
 | B | 80 | linkedin | Deloitte | Software Engineer II - Full Stack | Columbus, OH | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-at-deloitte-4506353443) |
@@ -32,6 +33,8 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Otter | Software Engineer - Customer Lifecycle | Mountain View, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-customer-lifecycle-at-otter-4504946982) |
 | B | 75 | linkedin | John Deere | Software Engineer | Urbandale, IA | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4497348736) |
 | B | 75 | linkedin | U.S. Bank | Software Engineer - (.NET Developer) | Cincinnati, OH | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-net-developer-at-u-s-bank-4498287202) |
+| B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Austin, TX | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4505525668) |
+| B | 75 | linkedin | Evlo AI | Machine Learning Engineer | New York, NY | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4505537140) |
 | B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Chicago, IL | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4505247773) |
 | B | 75 | linkedin | Evlo AI | Machine Learning Engineer | Boston, MA | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4505244873) |
 | B | 75 | linkedin | Evlo AI | Software Engineer - Full Stack | Los Angeles, CA | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4505257431) |

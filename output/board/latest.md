@@ -1,24 +1,24 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-27_2202
+# ATS / LinkedIn board — 7-day view — 2026-12-27_2340
 
-- Updated (PT): 2026-12-27 14:05 PST
-- Snapshot (UTC): 2026-12-27T22:05:04.342337+00:00
-- Last 24 hours: 6
-- Last 3 days: 39
+- Updated (PT): 2026-12-27 15:42 PST
+- Snapshot (UTC): 2026-12-27T23:42:20.535406+00:00
+- Last 24 hours: 9
+- Last 3 days: 42
 
 If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) instead of this file.
 
 ## Run stats
 
-- Source raw: ATS 3002 / Linkedin 4917 / Indeed 71 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8316 -> after company filter 7837 -> after hard filter 7191 -> after role+seniority prefilter 2431 | dropped 5711
-- LLM usage: jobs scored 3 / API requests 1 / cache reused 48 (cross-pipeline 0) / rule fallback+overflow 2017 (thin local cards 1280, recency-gated 0, overflow 0, new/changed 3)
-- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 3 / non-material reused 0 / same-content reused 0 / rescored <24h 0
-- LLM cost: model gpt-6-luna / API requests 1 / jobs scored 3 / tokens input 6213 (cached 0) / output 754 (reasoning 564) / estimated cost $0.0010
-- New jobs discovered this run: 0
-- Output sizing: Tier A 22 / Tier B 140 / A+B actionable 162 / Shown in latest.md 162 (no hard cap)
-- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 54 / newly-disc 21 / 3-7d 22 / >7d 1971
-- LinkedIn vs Indeed exact coverage: overlap 2 / LinkedIn unique 4163 of 4165 / Indeed unique 63 of 63
-- Linkedin top exact-unique queries: software engineer=1557, ai engineer=1091, full-stack engineer=496
+- Source raw: ATS 3002 / Linkedin 4925 / Indeed 71 / Glassdoor 381 (Big Company Official runs separately)
+- Funnel: after dedup 8325 -> after company filter 7842 -> after hard filter 7196 -> after role+seniority prefilter 2434 | dropped 5713
+- LLM usage: jobs scored 0 / API requests 0 / cache reused 51 (cross-pipeline 0) / rule fallback+overflow 2020 (thin local cards 1285, recency-gated 0, overflow 0, new/changed 0)
+- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 0 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
+- New jobs discovered this run: 6
+- Output sizing: Tier A 22 / Tier B 142 / A+B actionable 164 / Shown in latest.md 164 (no hard cap)
+- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 54 / newly-disc 24 / 3-7d 12 / >7d 1981
+- LinkedIn vs Indeed exact coverage: overlap 2 / LinkedIn unique 4171 of 4173 / Indeed unique 63 of 63
+- Linkedin top exact-unique queries: software engineer=1557, ai engineer=1098, backend engineer=574
 - Indeed top exact-unique queries: platform engineer=32, software engineer=21, infrastructure engineer=21, software engineer ii=15, associate software engineer=15
 
 ## Tier A - apply now / referral (22)
@@ -27,14 +27,14 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 96 | cached_llm | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=c9458a2a63e39dfc) |
 | 96 | cached_llm | indeed | Settlor | Jr Web Application Developer | Denver, CO, US | 2026-12-26 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=149b1fab25c5eed4) |
-| 95 | llm | linkedin | ATC | AI Engineer (Python, Machine Learning & Generative AI) | Madison, WI | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/ai-engineer-python-machine-learning-generative-ai-at-atc-4505202517) |
-| 95 | llm | linkedin | ATC | Artificial Intelligence Engineer | Dallas, TX | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/artificial-intelligence-engineer-at-atc-4505210254) |
+| 95 | cached_llm | linkedin | ATC | AI Engineer (Python, Machine Learning & Generative AI) | Madison, WI | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/ai-engineer-python-machine-learning-generative-ai-at-atc-4505202517) |
+| 95 | cached_llm | linkedin | ATC | Artificial Intelligence Engineer | Dallas, TX | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/artificial-intelligence-engineer-at-atc-4505210254) |
 | 96 | cached_llm | linkedin | Emonics LLC | Junior LLM Application Engineer / Entry-Level Generative AI Engineer | Atlanta, GA | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/junior-llm-application-engineer-entry-level-generative-ai-engineer-at-emonics-llc-4504992712) |
 | 92 | cached_llm | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=d9e1b0892bbaddc3) |
 | 91 | cached_llm | linkedin | Emonics LLC | Associate AI Engineer | Washington, DC | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/associate-ai-engineer-at-emonics-llc-4505204232) |
 | 87 | cached_llm | linkedin | CarParts.com | Junior AI/ML Engineer | Long Beach, CA | 2026-12-25 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/junior-ai-ml-engineer-at-carparts-com-4505692584) |
 | 89 | cached_llm | indeed | FortyAu | Software Developer | Nashville, TN, US | 2026-12-26 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=2966a61de3326ba3) |
-| 94 | cached_llm | linkedin | Chewy | Software Engineer I, Full Stack, Promotions | Boston, MA | 2026-12-20 | 3to7d | low | swe | - | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/software-engineer-i-full-stack-promotions-at-chewy-4488430886) |
+| 94 | cached_llm | linkedin | Chewy | Software Engineer I, Full Stack, Promotions | Boston, MA | 2026-12-20 | gt7d | low | swe | - | unreviewed | official_gap | - | [open](https://www.linkedin.com/jobs/view/software-engineer-i-full-stack-promotions-at-chewy-4488430886) |
 | 93 | rule_fallback | linkedin | Zappos | Data Engineer I, Zappos Analytics | New York, NY | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/data-engineer-i-zappos-analytics-at-zappos-4468526196) |
 | 93 | rule_fallback | linkedin | Helic & Co | Junior Software Developer | United States | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/junior-software-developer-at-helic-co-4470462132) |
 | 93 | rule_fallback | linkedin | Sonepar USA | Junior Applications Developer | Broomfield, CO | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/junior-applications-developer-at-sonepar-usa-4449827301) |
@@ -48,7 +48,7 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 93 | rule_fallback | linkedin | Kareer Basycs | Junior Python Developer | United States | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/junior-python-developer-at-kareer-basycs-4468572925) |
 | 93 | rule_fallback | linkedin | IBM | Entry Level Software Developer-Tucson-AZ | Tucson, AZ | 2026-09-22 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/entry-level-software-developer-tucson-az-at-ibm-4468180871) |
 
-## Tier B - worth applying (140)
+## Tier B - worth applying (142)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Verified | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -56,6 +56,7 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 88 | cached_llm | indeed | CLERA | Mid-Level AI Engineer | San Francisco, CA, US | 2026-12-25 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=26d694c277606439) |
 | 80 | rule_fallback | linkedin | Garmin | .Net Core Software Engineer 2 | Chandler, AZ | 2026-12-25 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/net-core-software-engineer-2-at-garmin-4482068061) |
 | 80 | rule_fallback | linkedin | Garmin | Software Engineer 2 (C++) | Olathe, KS | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-2-c%2B%2B-at-garmin-4440811398) |
+| 80 | metadata_ai_fallback | linkedin | Ancile Inc | Jr AI Engineer | Dallas, TX | 2026-12-27 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/jr-ai-engineer-at-ancile-inc-4505517337) |
 | 80 | rule_fallback | linkedin | Archer | Software Engineer II - C# .Net | Irvine, CA | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-c%23-net-at-archer-4504963825) |
 | 80 | rule_fallback | linkedin | Archer | Software Engineer II .Net (Global Payments of Healthcare payments) | Irvine, CA | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-net-global-payments-of-healthcare-payments-at-archer-4504973398) |
 | 80 | rule_fallback | linkedin | Deloitte | Software Engineer II - Full Stack | Columbus, OH | 2026-12-25 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-at-deloitte-4506353443) |
@@ -64,6 +65,8 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 75 | rule_fallback | linkedin | Otter | Software Engineer - Customer Lifecycle | Mountain View, CA | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-customer-lifecycle-at-otter-4504946982) |
 | 75 | rule_fallback | linkedin | John Deere | Software Engineer | Urbandale, IA | 2026-12-25 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4497348736) |
 | 75 | rule_fallback | linkedin | U.S. Bank | Software Engineer - (.NET Developer) | Cincinnati, OH | 2026-12-25 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-net-developer-at-u-s-bank-4498287202) |
+| 75 | rule_fallback | linkedin | Evlo AI | LLM / GenAI Engineer | Austin, TX | 2026-12-27 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4505525668) |
+| 75 | rule_fallback | linkedin | Evlo AI | Machine Learning Engineer | New York, NY | 2026-12-27 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4505537140) |
 | 75 | rule_fallback | linkedin | Evlo AI | LLM / GenAI Engineer | Chicago, IL | 2026-12-25 | 1to3d | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4505247773) |
 | 75 | rule_fallback | linkedin | Evlo AI | Machine Learning Engineer | Boston, MA | 2026-12-25 | 1to3d | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4505244873) |
 | 75 | rule_fallback | linkedin | Evlo AI | Software Engineer - Full Stack | Los Angeles, CA | 2026-12-25 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-evlo-ai-4505257431) |
@@ -83,7 +86,6 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 | 77 | cached_llm | linkedin | Twitch | Software Engineer I, Commerce | San Francisco, CA | 2026-12-24 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-i-commerce-at-twitch-4489055013) |
 | 78 | cached_llm | indeed | CLERA | Research Engineer, AI Evals | Palo Alto, CA, US | 2026-12-26 | newly_discovered | low | ai | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=7157f17df422924a) |
 | 89 | cached_llm | linkedin | John Deere | Software Engineer | Chicago, IL | 2026-12-21 | 3to7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4505114178) |
-| 88 | cached_llm | linkedin | ICE | Associate Full Stack Developer | Jacksonville, FL | 2026-12-20 | 3to7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-ice-4488461743) |
 | 83 | rule_fallback | linkedin | Collins Aerospace | Software Engineer New Grad (Onsite) | Annapolis, MD | 2026-12-21 | 3to7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-new-grad-onsite-at-collins-aerospace-4504828662) |
 | 93 | rule_fallback | linkedin | Jefferies | Associate, Software Developer - Fixed Income Technology (NY Repo) | New York, NY | 2026-09-23 | gt7d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/associate-software-developer-fixed-income-technology-ny-repo-at-jefferies-4456899712) |
 | 88 | rule_fallback | glassdoor | Travelers | Data Engineer I (Databricks, AWS, Python) | Hartford, CT | - | gt7d | low | swe | - | unreviewed | official_gap | - | [open](https://www.glassdoor.com/job-listing/data-engineer-i-databricks-aws-python-travelers-JV_IC1148399_KO0,37_KE38,47.htm?jl=1010253881512) |
