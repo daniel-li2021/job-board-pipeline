@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-27 12:03 PST
-- Snapshot (UTC): 2026-12-27T20:03:37.288539+00:00
+- Updated (PT): 2026-12-27 14:02 PST
+- Snapshot (UTC): 2026-12-27T22:02:16.680209+00:00
 - Jobs: 39 (Tier A/B only)
 - Last 24 hours: 6
 - Last 3 days: 39
@@ -13,6 +13,8 @@ The 7-day dump is `latest.md`.
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | 96 | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c9458a2a63e39dfc) |
 | A | 96 | indeed | Settlor | Jr Web Application Developer | Denver, CO, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=149b1fab25c5eed4) |
+| A | 95 | linkedin | ATC | AI Engineer (Python, Machine Learning & Generative AI) | Madison, WI | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-python-machine-learning-generative-ai-at-atc-4505202517) |
+| A | 95 | linkedin | ATC | Artificial Intelligence Engineer | Dallas, TX | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/artificial-intelligence-engineer-at-atc-4505210254) |
 | A | 96 | linkedin | Emonics LLC | Junior LLM Application Engineer / Entry-Level Generative AI Engineer | Atlanta, GA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-llm-application-engineer-entry-level-generative-ai-engineer-at-emonics-llc-4504992712) |
 | A | 92 | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d9e1b0892bbaddc3) |
 | A | 91 | linkedin | Emonics LLC | Associate AI Engineer | Washington, DC | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-ai-engineer-at-emonics-llc-4505204232) |
@@ -37,7 +39,6 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Alpaca | Software Engineer, Securities Finance | New York, NY | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-securities-finance-at-alpaca-4490001209) |
 | B | 75 | linkedin | Crowe | Machine Learning Engineer | Chicago, IL | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-crowe-4495743762) |
 | B | 75 | linkedin | Factory | Software Engineer, AI | New York, NY | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ai-at-factory-4504252310) |
-| B | 75 | linkedin | Aristocrat Interactive | AI/ML Engineer | Austin, TX | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-ml-engineer-at-aristocrat-interactive-4497140140) |
 | B | 75 | linkedin | Boom Supersonic | Software Engineer, Full Stack | Denver, CO | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-at-boom-supersonic-4504212200) |
 | B | 75 | linkedin | Boom Supersonic | Software Engineer, Full Stack - Powertrain (Austin, TX) | Austin, TX | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-powertrain-austin-tx-at-boom-supersonic-4503895951) |
 | B | 75 | linkedin | Celonis | Software Engineer | Cambridge, MA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-celonis-4487818224) |
@@ -45,7 +46,6 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Zelis | Agentic AI Engineer | Boston, MA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/agentic-ai-engineer-at-zelis-4473097133) |
 | B | 75 | linkedin | TalentHop | Remote Full-Stack Developer | United States | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/remote-full-stack-developer-at-talenthop-4504246930) |
 | B | 75 | linkedin | TalentHop | Software Engineer | United States | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-talenthop-4504265113) |
-| B | 75 | linkedin | ATC | AI Engineer (Python, Machine Learning & Generative AI) | Madison, WI | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-python-machine-learning-generative-ai-at-atc-4505202517) |
 | B | 75 | linkedin | Fonzi AI | Backend Engineer | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-fonzi-ai-4506134916) |
 | B | 77 | linkedin | Twitch | Software Engineer I, Commerce | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/twitch/jobs/8934067002) |
 | B | 77 | linkedin | Twitch | Software Engineer I, Commerce | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-commerce-at-twitch-4489055013) |
