@@ -1,20 +1,18 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-26 07:52 PST
-- Snapshot (UTC): 2026-12-26T15:52:13.109897+00:00
-- Jobs: 30
-- Last 24 hours: 5
-- Last 3 days: 30
+- Updated (PT): 2026-12-26 16:51 PST
+- Snapshot (UTC): 2026-12-27T00:51:57.940146+00:00
+- Jobs: 23
+- Last 24 hours: 0
+- Last 3 days: 23
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | 89.0 | Syncareer | Aflac | IT Data Engineer I (AI/LLM) | Georgia, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM%29-GA-31999/1459299500/) |
-| B | 78.0 | Syncareer | FICO | Software Engineer - LLM Applications (Python, Java) | United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Applied-AI-Engineer_32367) |
 | B | 73.0 | Syncareer | Q2 Software | Software Engineer - Fraud Detection | Cary, North Carolina, United States | 2026-12-24 | No sponsor | - | unreviewed | not_dedicated | [open](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) |
 | A | 94.0 | Syncareer | Imperative Care | AI Agentic Engineer II | Campbell, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Agentic-Engineer-II) |
-| B | 74.0 | Syncareer | Jonas Software | Jr. DevOps Engineer | United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Jr-DevOps-Engineer_R55595) |
 | B | 94.0 | Syncareer | Guardant Health | Software Engineer Intern | Palo Alto, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
 | A | 97.0 | Syncareer | Imperative Care | AI Engineer II | Campbell, California, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Engineer-II) |
 | A | 86.0 | Syncareer | Northwestern Mutual | Software Engineer II | Milwaukee, Wisconsin, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.northwesternmutual.com/corporate-careers/jr-46382/software-engineer-ii/) |
@@ -34,9 +32,4 @@ If you check every 1–2 days, **only open this file**. Dated run files are in `
 | B | 75.0 | Syncareer | Johnson Controls | NextGen Software Engineer | Westford, Massachusetts, United States | 2026-12-22 | No sponsor | - | unreviewed | not_dedicated | [open](https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
 | A | 93.0 | Syncareer | Nextracker | Forward Deployed Engineer (AI) | Fremont, California, United States | 2026-12-22 | Sponsor | - | unreviewed | not_dedicated | [open](https://nextracker.wd5.myworkdayjobs.com/nextpower_careers/job/Fremont-South-Bldg-California---USA/Forward-Deployed-Engineer--AI-_NX-4260) |
 | B | 82.0 | Syncareer | Dow | Associate Software Engineer | Midland, Michigan, United States | 2026-12-22 | No sponsor | - | unreviewed | not_dedicated | [open](https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479?Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=6cb77610a8a543aea2d6bc10457e35d4&Location_Country=80938777cac5440fab50d729f9634969&Location_Country=d4afdeb461d446e4babd204bd102dba8&Location_Country=a4e08b475d6a4176853c9d1cb9854e02&Location_Country=d903bb3fedad45039383f6de334ad4db) |
-| B | 83.0 | Syncareer | Duolingo | Software Engineers II, Backend | Pittsburgh, Pennsylvania, United States | 2026-12-22 | Sponsor | - | unreviewed | official_identity_unmatched | [open](https://careers.duolingo.com/jobs/8989042002) |
-| B | 78.0 | Syncareer | Goldman Sachs | Engineering - Cloud Refstack - Software Engineer - Associate | Seattle, Washington, United States | 2026-12-22 | Sponsor | - | unreviewed | official_unsupported | [open](https://higher.gs.com/roles/191632) |
-| B | 84.0 | Syncareer | Teradyne | Software Engineer (Teradyne, Agoura Hills, CA) | Agoura Hills, California, United States | 2026-12-22 | No sponsor | - | unreviewed | not_dedicated | [open](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460735600/) |
-| B | 77.0 | Syncareer | Goldman Sachs | Engineering - Identity & Access Management Engineering - Software Engi | Dallas, Texas, United States | 2026-12-22 | Sponsor | - | unreviewed | official_unsupported | [open](https://higher.gs.com/roles/191617) |
 | B | 78.0 | Syncareer | Meta | Software Engineer, Product | Burlingame, California, United States | 2026-12-23 | Sponsor | YES (Meta) | unreviewed | official_identity_unmatched | [open](https://www.metacareers.com/profile/job_details/2640447616470444) |
-| B | 84.0 | Syncareer | Oracle | Platform Software Engineer 2 | Nashville, Tennessee, United States | 2026-12-22 | Sponsor | YES (Oracle) | unreviewed | official_identity_unmatched | [open](https://careers.oracle.com/en/sites/jobsearch/job/349126/?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000149325%253B300000000106863) |

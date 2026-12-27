@@ -1,18 +1,18 @@
 {
-  "run_at": "2026-12-26T15:52:11.837824+00:00",
-  "elapsed_seconds": 56.874,
-  "remote_elapsed_seconds": 42.704,
+  "run_at": "2026-12-27T00:51:56.542261+00:00",
+  "elapsed_seconds": 35.849,
+  "remote_elapsed_seconds": 33.121,
   "funnel": {
-    "scoring_candidates": 88
+    "scoring_candidates": 38
   },
   "llm": {
-    "reused": 81,
-    "llm": 5,
-    "new_or_changed": 7,
-    "rule": 2,
-    "sent": 5,
-    "api_requests": 2,
-    "recency_skipped": 2,
+    "reused": 38,
+    "llm": 0,
+    "new_or_changed": 0,
+    "rule": 0,
+    "sent": 0,
+    "api_requests": 0,
+    "recency_skipped": 0,
     "overflow": 0,
     "peer_reused": 0,
     "thin_source_rule": 0,
@@ -22,187 +22,39 @@
     "non_material_change_reused": 0,
     "same_content_reused": 0,
     "rescored_within_24h": 0,
-    "new_or_changed_reasons": {
-      "genuinely_new_job": 5,
-      "prior_rule_result_recency_gated": 2
-    },
+    "new_or_changed_reasons": {},
     "batch_size": 10,
-    "primary_batches_total": 2,
-    "batches_total": 2,
-    "batches_succeeded": 2,
-    "batches_attempted": 2,
+    "primary_batches_total": 0,
+    "batches_total": 0,
+    "batches_succeeded": 0,
+    "batches_attempted": 0,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 11.282,
-    "json_results": 5,
-    "batches": [
-      {
-        "batch": 1,
-        "route": "resume_swe",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://www.tesla.com/careers/search/job/293850",
-            "company": "Tesla",
-            "title": "Documentation Control, Infrastructure Programs"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 3.138,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 1,
-          "input_tokens": 2325,
-          "cached_input_tokens": 0,
-          "output_tokens": 293,
-          "reasoning_tokens": 213,
-          "estimated_usd": 0.000379
-        },
-        "decisions": [
-          {
-            "key": "url::https://www.tesla.com/careers/search/job/293850",
-            "match_score": 20.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Engineering education"
-            ],
-            "main_gaps": [
-              "EDMS document control",
-              "5+ years document control"
-            ]
-          }
-        ]
-      },
-      {
-        "batch": 2,
-        "route": "both",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-MO/Software-Engineer--Product-Security---Security-Automation--Remote-_R31004",
-            "company": "CrowdStrike",
-            "title": "Software Engineer, Product Security - Security Automation (Remote)"
-          },
-          {
-            "key": "url::https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6",
-            "company": "Shield AI",
-            "title": "Engineer I, Flight Test - New Grad - 6219"
-          },
-          {
-            "key": "url::https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Irving-Texas/Physical-AI-Engineer_R0000410487",
-            "company": "Caterpillar",
-            "title": "Physical AI Engineer"
-          },
-          {
-            "key": "url::https://wk.wd3.myworkdayjobs.com/External/job/USA-MA-Remote/Product-Marketing-Specialist_R0060084",
-            "company": "Wolters Kluwer",
-            "title": "Product Marketing Specialist-B2B Saas Software"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 8.144,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 4,
-          "input_tokens": 8093,
-          "cached_input_tokens": 0,
-          "output_tokens": 1049,
-          "reasoning_tokens": 668,
-          "estimated_usd": 0.001334
-        },
-        "decisions": [
-          {
-            "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-MO/Software-Engineer--Product-Security---Security-Automation--Remote-_R31004",
-            "match_score": 62.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production backend automation",
-              "Cloud deployment and CI/CD"
-            ],
-            "main_gaps": [
-              "Product security and incident response",
-              "Production datastore operations"
-            ]
-          },
-          {
-            "key": "url::https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6",
-            "match_score": 56.0,
-            "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python and Linux testing",
-              "Automated test and integration work"
-            ],
-            "main_gaps": [
-              "Flight-test or UAS integration",
-              "Required graduation window"
-            ]
-          },
-          {
-            "key": "url::https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Irving-Texas/Physical-AI-Engineer_R0000410487",
-            "match_score": 44.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "AI workflow development",
-              "Python and agentic AI"
-            ],
-            "main_gaps": [
-              "Physics-based machine dynamics",
-              "Isaac Sim and OpenUSD"
-            ]
-          },
-          {
-            "key": "url::https://wk.wd3.myworkdayjobs.com/External/job/USA-MA-Remote/Product-Marketing-Specialist_R0060084",
-            "match_score": 24.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Pharma domain exposure",
-              "Technical content experience"
-            ],
-            "main_gaps": [
-              "Product marketing experience",
-              "Go-to-market messaging"
-            ]
-          }
-        ]
-      }
-    ],
+    "latency_seconds": 0.0,
+    "json_results": 0,
+    "batches": [],
     "model": "gpt-6-luna",
-    "jobs_scored": 5,
-    "input_tokens": 10418,
+    "jobs_scored": 0,
+    "input_tokens": 0,
     "cached_input_tokens": 0,
-    "output_tokens": 1342,
-    "reasoning_tokens": 881,
-    "estimated_usd": 0.001713,
-    "scoring_version": "v7-compact-early-career",
-    "reasoning_effort": "medium",
-    "scored": 5
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "estimated_usd": 0.0,
+    "scored": 0
   },
   "output": {
-    "tier_a": 7,
-    "tier_b": 5,
-    "tier_c": 76,
-    "shown": 12,
-    "new_jobs": 10,
+    "tier_a": 2,
+    "tier_b": 1,
+    "tier_c": 35,
+    "shown": 3,
+    "new_jobs": 22,
     "new_jobs_added": 0
   },
-  "screen_method": "cache+llm",
+  "screen_method": "cache",
   "failures": {
     "llm": []
   },
@@ -212,14 +64,14 @@
       "group": "syncareer",
       "page_budget": 6,
       "pages_fetched": 6,
-      "stop_reason": "page_budget",
-      "raw_jobs": 90,
-      "unique_jobs": 90,
-      "unique_contribution": 90,
-      "first_pass_survivors": 49,
-      "original_postings_resolved": 7,
-      "jds_resolved": 5,
-      "elapsed_seconds": 3.219
+      "stop_reason": "empty_page",
+      "raw_jobs": 65,
+      "unique_jobs": 65,
+      "unique_contribution": 65,
+      "first_pass_survivors": 30,
+      "original_postings_resolved": 6,
+      "jds_resolved": 6,
+      "elapsed_seconds": 3.913
     },
     {
       "query": "Full Stack",
@@ -227,13 +79,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 8,
-      "unique_jobs": 8,
-      "unique_contribution": 3,
+      "raw_jobs": 6,
+      "unique_jobs": 6,
+      "unique_contribution": 2,
       "first_pass_survivors": 3,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.661
+      "elapsed_seconds": 0.618
     },
     {
       "query": "AI",
@@ -241,13 +93,13 @@
       "page_budget": 6,
       "pages_fetched": 5,
       "stop_reason": "empty_page",
-      "raw_jobs": 56,
-      "unique_jobs": 56,
-      "unique_contribution": 49,
-      "first_pass_survivors": 20,
+      "raw_jobs": 48,
+      "unique_jobs": 48,
+      "unique_contribution": 44,
+      "first_pass_survivors": 9,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 2.088
+      "elapsed_seconds": 2.086
     },
     {
       "query": "Machine Learning",
@@ -255,13 +107,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 5,
-      "unique_jobs": 5,
-      "unique_contribution": 4,
-      "first_pass_survivors": 2,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 1,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.6
+      "elapsed_seconds": 0.606
     },
     {
       "query": "Infrastructure",
@@ -269,13 +121,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 15,
-      "unique_jobs": 15,
-      "unique_contribution": 12,
-      "first_pass_survivors": 10,
-      "original_postings_resolved": 2,
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 2,
+      "first_pass_survivors": 3,
+      "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.595
+      "elapsed_seconds": 0.633
     },
     {
       "query": "Forward Deployed",
@@ -283,13 +135,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 8,
-      "unique_jobs": 8,
-      "unique_contribution": 6,
-      "first_pass_survivors": 5,
+      "raw_jobs": 4,
+      "unique_jobs": 4,
+      "unique_contribution": 3,
+      "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.605
+      "elapsed_seconds": 0.591
     },
     {
       "query": "DevOps",
@@ -297,13 +149,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 4,
-      "unique_jobs": 4,
-      "unique_contribution": 3,
-      "first_pass_survivors": 3,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 1,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.597
+      "elapsed_seconds": 0.605
     },
     {
       "query": "Backend",
@@ -317,21 +169,21 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.132
+      "elapsed_seconds": 0.142
     },
     {
       "query": "Platform",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 23,
-      "unique_jobs": 23,
-      "unique_contribution": 23,
-      "first_pass_survivors": 9,
+      "raw_jobs": 11,
+      "unique_jobs": 11,
+      "unique_contribution": 6,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 1,
       "jds_resolved": 0,
-      "elapsed_seconds": 1.342
+      "elapsed_seconds": 0.607
     },
     {
       "query": "New Grad",
@@ -339,13 +191,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 4,
-      "unique_jobs": 4,
-      "unique_contribution": 2,
-      "first_pass_survivors": 2,
+      "raw_jobs": 3,
+      "unique_jobs": 3,
+      "unique_contribution": 1,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.622
+      "elapsed_seconds": 0.604
     },
     {
       "query": "LLM",
@@ -353,13 +205,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 4,
-      "unique_jobs": 4,
+      "raw_jobs": 3,
+      "unique_jobs": 3,
       "unique_contribution": 0,
-      "first_pass_survivors": 4,
+      "first_pass_survivors": 3,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.601
+      "elapsed_seconds": 0.592
     },
     {
       "query": "Data Engineer",
@@ -367,13 +219,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 15,
-      "unique_jobs": 15,
-      "unique_contribution": 12,
-      "first_pass_survivors": 5,
+      "raw_jobs": 5,
+      "unique_jobs": 5,
+      "unique_contribution": 3,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.621
+      "elapsed_seconds": 0.592
     },
     {
       "query": "Site Reliability",
@@ -387,14 +239,14 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.625
+      "elapsed_seconds": 0.593
     }
   ],
   "enrichment": {
-    "needed": 4,
-    "detail_api_resolved": 103,
+    "needed": 1,
+    "detail_api_resolved": 67,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 4
+    "remaining_no_jd": 1
   }
 }
