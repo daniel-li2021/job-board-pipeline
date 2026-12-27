@@ -2,6 +2,152 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-27T20:03:37.288539+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 1,
+      "cache_reused": 47,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 1,
+      "new_or_changed_reasons": {
+        "prior_rule_result_now_eligible_for_llm": 1
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2020,
+      "requests": 1,
+      "input_tokens": 3377,
+      "cached_input_tokens": 0,
+      "output_tokens": 230,
+      "reasoning_tokens": 158,
+      "estimated_usd": 0.000453,
+      "latency_seconds": 4.001,
+      "latency_measured": true,
+      "effective_rpm": 15.0,
+      "effective_tpm": 54091.48,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 1,
+      "primary_batches_total": 1,
+      "batches_attempted": 1,
+      "batches_succeeded": 1,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 1,
+      "funnel": {
+        "after_dedup": 8316,
+        "after_company": 7836,
+        "after_hard_filter": 7190,
+        "after_prefilter": 2431,
+        "official_duplicates_suppressed": 363,
+        "retry_only_carried": 0,
+        "dropped": 5710
+      },
+      "output": {
+        "tier_a": 20,
+        "tier_b": 142,
+        "ab_before_cap": 162,
+        "shown": 162,
+        "new_jobs": 0,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3714,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 3,
+          "identity_needed": 3,
+          "http_requests": 3,
+          "remaining_no_jd": 3714,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3679,
+        "failure_reasons": {
+          "no_enrichment_path": 3030,
+          "linkedin_rate_limited": 202,
+          "linkedin_http_429": 10,
+          "official_detail_deferred": 56,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::linkedin::4481293870",
+              "company": "Pump.co",
+              "title": "Backend Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.001,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 3377,
+            "cached_input_tokens": 0,
+            "output_tokens": 230,
+            "reasoning_tokens": 158,
+            "estimated_usd": 0.000453
+          },
+          "decisions": [
+            {
+              "key": "id::linkedin::4481293870",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python/FastAPI backend",
+                "AWS production deployment"
+              ],
+              "main_gaps": [
+                "3+ years backend experience"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-27T16:21:02.292711+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -14659,261 +14805,6 @@
               ],
               "main_gaps": [
                 "Azure DevOps and AKS"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-23T00:32:21.331730+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 4,
-      "cache_reused": 238,
-      "peer_reused": 0,
-      "same_content_reused": 1,
-      "non_material_change_reused": 0,
-      "new_or_changed": 4,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 2,
-        "prior_rule_result_now_eligible_for_llm": 2
-      },
-      "rescored_within_24h": 1,
-      "fallback_count": 0,
-      "rule_count": 1952,
-      "requests": 3,
-      "input_tokens": 12192,
-      "cached_input_tokens": 0,
-      "output_tokens": 812,
-      "reasoning_tokens": 514,
-      "estimated_usd": 0.001626,
-      "latency_seconds": 8.286,
-      "latency_measured": true,
-      "effective_rpm": 21.72,
-      "effective_tpm": 94163.65,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 3,
-      "primary_batches_total": 3,
-      "batches_attempted": 3,
-      "batches_succeeded": 3,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 4,
-      "funnel": {
-        "after_dedup": 8725,
-        "after_company": 8228,
-        "after_hard_filter": 7578,
-        "after_prefilter": 2575,
-        "official_duplicates_suppressed": 381,
-        "retry_only_carried": 0,
-        "dropped": 5974
-      },
-      "output": {
-        "tier_a": 26,
-        "tier_b": 145,
-        "ab_before_cap": 171,
-        "shown": 171,
-        "new_jobs": 28,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 28,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3617,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 44,
-          "identity_needed": 41,
-          "identities_resolved": 28,
-          "cache_reused": 2,
-          "http_requests": 36,
-          "jds_resolved": 3,
-          "direct_http_resolved": 3,
-          "remaining_no_jd": 3617,
-          "failure_reasons": {
-            "no_direct_or_official_url": 3
-          }
-        },
-        "remaining_no_jd": 3586,
-        "failure_reasons": {
-          "no_enrichment_path": 2945,
-          "linkedin_rate_limited": 191,
-          "linkedin_http_429": 11,
-          "official_detail_deferred": 55,
-          "no_direct_or_official_url": 3,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::linkedin::4488430886",
-              "company": "Chewy",
-              "title": "Software Engineer I, Full Stack, Promotions"
-            },
-            {
-              "key": "id::indeed::in-f93aecd732fd8a84",
-              "company": "Kaiser Permanente",
-              "title": "IT Infrastructure Engineer VI"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.067,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 2,
-            "input_tokens": 3882,
-            "cached_input_tokens": 0,
-            "output_tokens": 283,
-            "reasoning_tokens": 155,
-            "estimated_usd": 0.00053
-          },
-          "decisions": [
-            {
-              "key": "id::linkedin::4488430886",
-              "match_score": 94.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "React full-stack development",
-                "API testing and reliability"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "id::indeed::in-f93aecd732fd8a84",
-              "match_score": 24.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud and distributed systems"
-              ],
-              "main_gaps": [
-                "10+ years IT operations",
-                "Infrastructure technical leadership"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
-              "company": "Anthropic",
-              "title": "Applied AI Architect, Financial Institutions (FSI)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.944,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3800,
-            "cached_input_tokens": 0,
-            "output_tokens": 289,
-            "reasoning_tokens": 201,
-            "estimated_usd": 0.000525
-          },
-          "decisions": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
-              "match_score": 48.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Hands-on LLM applications",
-                "Agent evaluation experience"
-              ],
-              "main_gaps": [
-                "Customer-facing technical experience",
-                "Enterprise discovery and workshops"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 3,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
-              "company": "Anthropic",
-              "title": "Commercial Counsel, Forward Deployed Engineering (FDE)"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.275,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 4510,
-            "cached_input_tokens": 0,
-            "output_tokens": 240,
-            "reasoning_tokens": 158,
-            "estimated_usd": 0.000571
-          },
-          "decisions": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
-              "match_score": 5.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AI deployment experience"
-              ],
-              "main_gaps": [
-                "Law degree and bar license",
-                "Technology transaction negotiation"
               ]
             }
           ]

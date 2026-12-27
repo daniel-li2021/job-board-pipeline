@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-27 08:21 PST
-- Snapshot (UTC): 2026-12-27T16:21:02.292711+00:00
-- Jobs: 40 (Tier A/B only)
+- Updated (PT): 2026-12-27 12:03 PST
+- Snapshot (UTC): 2026-12-27T20:03:37.288539+00:00
+- Jobs: 39 (Tier A/B only)
 - Last 24 hours: 6
-- Last 3 days: 40
+- Last 3 days: 39
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -42,7 +42,6 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Boom Supersonic | Software Engineer, Full Stack - Powertrain (Austin, TX) | Austin, TX | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-full-stack-powertrain-austin-tx-at-boom-supersonic-4503895951) |
 | B | 75 | linkedin | Celonis | Software Engineer | Cambridge, MA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-celonis-4487818224) |
 | B | 75 | linkedin | Iron EagleX, Inc. | Software Engineer-Jr | Tampa, FL | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-jr-at-iron-eaglex-inc-4506157770) |
-| B | 75 | linkedin | Pump.co | Backend Engineer | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-pump-co-4481293870) |
 | B | 75 | linkedin | Zelis | Agentic AI Engineer | Boston, MA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/agentic-ai-engineer-at-zelis-4473097133) |
 | B | 75 | linkedin | TalentHop | Remote Full-Stack Developer | United States | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/remote-full-stack-developer-at-talenthop-4504246930) |
 | B | 75 | linkedin | TalentHop | Software Engineer | United States | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-talenthop-4504265113) |
