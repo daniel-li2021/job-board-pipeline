@@ -2,6 +2,363 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-27T01:21:30.288609+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 10,
+      "cache_reused": 46,
+      "peer_reused": 0,
+      "same_content_reused": 1,
+      "non_material_change_reused": 0,
+      "new_or_changed": 10,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 10
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2018,
+      "requests": 3,
+      "input_tokens": 11183,
+      "cached_input_tokens": 0,
+      "output_tokens": 2505,
+      "reasoning_tokens": 1799,
+      "estimated_usd": 0.002371,
+      "latency_seconds": 19.818,
+      "latency_measured": true,
+      "effective_rpm": 9.08,
+      "effective_tpm": 41441.11,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 10,
+      "funnel": {
+        "after_dedup": 8301,
+        "after_company": 7827,
+        "after_hard_filter": 7180,
+        "after_prefilter": 2438,
+        "official_duplicates_suppressed": 364,
+        "retry_only_carried": 0,
+        "dropped": 5695
+      },
+      "output": {
+        "tier_a": 19,
+        "tier_b": 145,
+        "ab_before_cap": 164,
+        "shown": 164,
+        "new_jobs": 23,
+        "new_jobs_added": 4,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 1,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 22,
+            "added": 4
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3716,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 2,
+          "identity_needed": 2,
+          "http_requests": 2,
+          "identities_resolved": 1,
+          "remaining_no_jd": 3716,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3680,
+        "failure_reasons": {
+          "no_enrichment_path": 3031,
+          "linkedin_rate_limited": 202,
+          "linkedin_http_429": 10,
+          "official_detail_deferred": 56,
+          "linkedin_http_network_error": 2,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-c123521c16a4a100",
+              "company": "",
+              "title": "Functional Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-2966a61de3326ba3",
+              "company": "FortyAu",
+              "title": "Software Developer"
+            },
+            {
+              "key": "id::indeed::in-c9458a2a63e39dfc",
+              "company": "Prescient Edge",
+              "title": "Junior Software Developer"
+            },
+            {
+              "key": "id::indeed::in-149b1fab25c5eed4",
+              "company": "Settlor",
+              "title": "Jr Web Application Developer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 7.516,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 4,
+            "input_tokens": 3701,
+            "cached_input_tokens": 0,
+            "output_tokens": 979,
+            "reasoning_tokens": 717,
+            "estimated_usd": 0.00086
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-c123521c16a4a100",
+              "match_score": 78.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "API and systems integration",
+                "Cloud and CI/CD delivery"
+              ],
+              "main_gaps": [
+                "Salesforce/Pega integration"
+              ]
+            },
+            {
+              "key": "id::indeed::in-2966a61de3326ba3",
+              "match_score": 89.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development",
+                "REST APIs and cloud"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-c9458a2a63e39dfc",
+              "match_score": 96.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Junior-level software development",
+                "React, APIs, and SQL"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-149b1fab25c5eed4",
+              "match_score": 96.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Junior web application development",
+                "React, APIs, and AWS"
+              ],
+              "main_gaps": []
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-7157f17df422924a",
+              "company": "CLERA",
+              "title": "Research Engineer, AI Evals"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.129,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 2402,
+            "cached_input_tokens": 0,
+            "output_tokens": 475,
+            "reasoning_tokens": 391,
+            "estimated_usd": 0.000478
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-7157f17df422924a",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM evaluation platform",
+                "Human study experience"
+              ],
+              "main_gaps": [
+                "Model-card and evaluation-gaming knowledge",
+                "Study design methodology"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-b8a63b902e08e17b",
+              "company": "CLERA",
+              "title": "Forward Deployed Engineer"
+            },
+            {
+              "key": "id::indeed::in-ce639cf57d732299",
+              "company": "",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-e0e9a3dac800bb52",
+              "company": "CLERA",
+              "title": "Founding Applied AI Engineer"
+            },
+            {
+              "key": "id::indeed::in-b154112f62804a0e",
+              "company": "CLERA",
+              "title": "Founding Cloud Infrastructure Engineer"
+            },
+            {
+              "key": "id::indeed::in-1341c9770ab1fbda",
+              "company": "RadCube",
+              "title": "AI Solution Architect"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 8.173,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 5,
+            "input_tokens": 5080,
+            "cached_input_tokens": 0,
+            "output_tokens": 1051,
+            "reasoning_tokens": 691,
+            "estimated_usd": 0.001033
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-b8a63b902e08e17b",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production integrations and services",
+                "TypeScript, React, AWS"
+              ],
+              "main_gaps": [
+                "3+ years production ownership",
+                "Customer-facing deployment scoping"
+              ]
+            },
+            {
+              "key": "id::indeed::in-ce639cf57d732299",
+              "match_score": 44.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python backend development",
+                "AWS production deployment"
+              ],
+              "main_gaps": [
+                "5+ years experience",
+                "Cloud security controls"
+              ]
+            },
+            {
+              "key": "id::indeed::in-e0e9a3dac800bb52",
+              "match_score": 67.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production agents and evaluations",
+                "Search and retrieval systems"
+              ],
+              "main_gaps": [
+                "3+ years production AI",
+                "AI team leadership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-b154112f62804a0e",
+              "match_score": 43.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS deployment automation",
+                "Terraform and observability"
+              ],
+              "main_gaps": [
+                "5+ years cloud infrastructure",
+                "Production Kubernetes ownership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-1341c9770ab1fbda",
+              "match_score": 42.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "LLM and agent systems",
+                "Evaluation and governance tooling"
+              ],
+              "main_gaps": [
+                "8+ years architecture",
+                "Enterprise AI governance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-26T16:20:58.896045+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -15936,157 +16293,6 @@
                 "Five to eight years experience",
                 "Enterprise RPA platform experience"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-22T14:56:54.651795+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 1,
-      "cache_reused": 198,
-      "peer_reused": 0,
-      "same_content_reused": 3,
-      "non_material_change_reused": 0,
-      "new_or_changed": 1,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1952,
-      "requests": 1,
-      "input_tokens": 3296,
-      "cached_input_tokens": 0,
-      "output_tokens": 548,
-      "reasoning_tokens": 131,
-      "estimated_usd": 0.000604,
-      "latency_seconds": 4.498,
-      "latency_measured": true,
-      "effective_rpm": 13.34,
-      "effective_tpm": 51276.12,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 1,
-      "funnel": {
-        "after_dedup": 8618,
-        "after_company": 8132,
-        "after_hard_filter": 7486,
-        "after_prefilter": 2532,
-        "official_duplicates_suppressed": 381,
-        "retry_only_carried": 0,
-        "dropped": 5911
-      },
-      "output": {
-        "tier_a": 25,
-        "tier_b": 148,
-        "ab_before_cap": 173,
-        "shown": 173,
-        "new_jobs": 14,
-        "new_jobs_added": 4,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 4,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 10,
-            "added": 4
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3618,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 34,
-          "identity_needed": 31,
-          "identities_resolved": 19,
-          "cache_reused": 2,
-          "http_requests": 29,
-          "jds_resolved": 1,
-          "direct_http_resolved": 1,
-          "remaining_no_jd": 3618,
-          "failure_reasons": {
-            "no_direct_or_official_url": 3
-          }
-        },
-        "remaining_no_jd": 3586,
-        "failure_reasons": {
-          "no_enrichment_path": 2946,
-          "linkedin_rate_limited": 190,
-          "linkedin_http_429": 11,
-          "official_detail_deferred": 55,
-          "no_direct_or_official_url": 3,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Software-Engineer_JR213466?jobFamilyGroup=f42bff05a41401005720023245d70000&jobFamilyGroup=f42bff05a414010057201443a10c0000&jobFamilyGroup=f42bff05a414010057201577dbc80000&jobFamilyGroup=f42bff05a414010057201612153c0000&jobFamilyGroup=f42bff05a414010057201b7ebefa0000&jobFamilyGroup=f42bff05a4140100572017e0fa9c0000&jobFamilyGroup=f42bff05a414010057201cb386eb0000&jobFamilyGroup=f42bff05a414010057201f1c4a500000&jobFamilyGroup=f42bff05a41401005720205097570000&jobFamilyGroup=f42bff05a4140100572025ba11940000&jobFamilyGroup=f42bff05a4140100572026ed96ca0000&jobFamilyGroup=f42bff05a41401005720282156820000&jobFamilyGroup=f42bff05a414010057202a88febe0000&jobFamilyGroup=f42bff05a414010057202c5662160000&jobFamilyGroup=f42bff05a4140100572032f6d82d0000&jobFamilyGroup=f42bff05a414010057202d8a075b0000",
-              "company": "Elevance Health",
-              "title": "Software Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.498,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3296,
-            "cached_input_tokens": 0,
-            "output_tokens": 548,
-            "reasoning_tokens": 131,
-            "estimated_usd": 0.000604
-          },
-          "decisions": [
-            {
-              "key": "url::https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Software-Engineer_JR213466?jobFamilyGroup=f42bff05a41401005720023245d70000&jobFamilyGroup=f42bff05a414010057201443a10c0000&jobFamilyGroup=f42bff05a414010057201577dbc80000&jobFamilyGroup=f42bff05a414010057201612153c0000&jobFamilyGroup=f42bff05a414010057201b7ebefa0000&jobFamilyGroup=f42bff05a4140100572017e0fa9c0000&jobFamilyGroup=f42bff05a414010057201cb386eb0000&jobFamilyGroup=f42bff05a414010057201f1c4a500000&jobFamilyGroup=f42bff05a41401005720205097570000&jobFamilyGroup=f42bff05a4140100572025ba11940000&jobFamilyGroup=f42bff05a4140100572026ed96ca0000&jobFamilyGroup=f42bff05a41401005720282156820000&jobFamilyGroup=f42bff05a414010057202a88febe0000&jobFamilyGroup=f42bff05a414010057202c5662160000&jobFamilyGroup=f42bff05a4140100572032f6d82d0000&jobFamilyGroup=f42bff05a414010057202d8a075b0000",
-              "match_score": 78.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "End-to-end application development",
-                "Production software delivery"
-              ],
-              "main_gaps": []
             }
           ]
         }
