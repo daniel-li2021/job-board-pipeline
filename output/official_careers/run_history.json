@@ -2,6 +2,128 @@
   "runs": [
     {
       "pipeline": "official",
+      "run_at": "2026-12-27T15:37:07.886485+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 136,
+      "peer_reused": 0,
+      "same_content_reused": 2,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2048,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 12635,
+        "after_company": 12635,
+        "after_hard_filter": 9926,
+        "after_prefilter": 2184,
+        "dropped": 10451
+      },
+      "output": {
+        "tier_a": 0,
+        "tier_b": 9,
+        "shown": 9,
+        "new_jobs": 0,
+        "new_jobs_added": 0
+      },
+      "enrichment": {
+        "discovered": 12696,
+        "needed": 249,
+        "source_jds_available": 12447,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 249
+      },
+      "comparison": {},
+      "batches": [],
+      "scrape_failure_sources": [
+        "nvidia",
+        "adobe",
+        "meta",
+        "jpmorgan",
+        "walmart",
+        "cisco",
+        "hpe",
+        "ebay",
+        "amd",
+        "zoom",
+        "intel",
+        "redhat",
+        "visa",
+        "workday",
+        "zillow",
+        "cvs",
+        "f5",
+        "wells-fargo",
+        "yahoo",
+        "flex",
+        "iqvia",
+        "johnson-johnson",
+        "nasdaq",
+        "stryker",
+        "transunion",
+        "travelers"
+      ],
+      "scrape_failure_causes": {
+        "nvidia": "429",
+        "adobe": "429",
+        "meta": "error",
+        "jpmorgan": "error",
+        "walmart": "429",
+        "cisco": "429",
+        "hpe": "429",
+        "ebay": "429",
+        "amd": "timeout",
+        "zoom": "429",
+        "intel": "429",
+        "redhat": "429",
+        "visa": "429",
+        "workday": "429",
+        "zillow": "429",
+        "cvs": "429",
+        "f5": "429",
+        "wells-fargo": "429",
+        "yahoo": "429",
+        "flex": "429",
+        "iqvia": "429",
+        "johnson-johnson": "429",
+        "nasdaq": "429",
+        "stryker": "429",
+        "transunion": "429",
+        "travelers": "429"
+      }
+    },
+    {
+      "pipeline": "official",
       "run_at": "2026-12-27T00:37:12.124455+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -9997,538 +10119,6 @@
         "hpe": "429",
         "ebay": "429",
         "amd": "timeout",
-        "zoom": "429",
-        "intel": "429",
-        "redhat": "429",
-        "visa": "429",
-        "workday": "429",
-        "zillow": "429",
-        "cvs": "429",
-        "f5": "429",
-        "wells-fargo": "429",
-        "yahoo": "429",
-        "flex": "429",
-        "iqvia": "429",
-        "johnson-johnson": "429",
-        "nasdaq": "429",
-        "stryker": "429",
-        "transunion": "429",
-        "travelers": "429"
-      }
-    },
-    {
-      "pipeline": "official",
-      "run_at": "2026-12-17T15:37:31.407788+00:00",
-      "mode": "pipeline",
-      "health": "degraded",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 18,
-      "cache_reused": 329,
-      "peer_reused": 0,
-      "same_content_reused": 2,
-      "non_material_change_reused": 0,
-      "new_or_changed": 18,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 15,
-        "material_jd_change": 3
-      },
-      "rescored_within_24h": 3,
-      "fallback_count": 0,
-      "rule_count": 2024,
-      "requests": 3,
-      "input_tokens": 24555,
-      "cached_input_tokens": 1851,
-      "output_tokens": 4491,
-      "reasoning_tokens": 2830,
-      "estimated_usd": 0.004534,
-      "latency_seconds": 39.082,
-      "latency_measured": true,
-      "effective_rpm": 4.61,
-      "effective_tpm": 44592.4,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 3,
-      "primary_batches_total": 3,
-      "batches_attempted": 3,
-      "batches_succeeded": 3,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 18,
-      "funnel": {
-        "after_dedup": 13021,
-        "after_company": 13021,
-        "after_hard_filter": 10292,
-        "after_prefilter": 2371,
-        "dropped": 10650
-      },
-      "output": {
-        "tier_a": 5,
-        "tier_b": 43,
-        "shown": 48,
-        "new_jobs": 97,
-        "new_jobs_added": 0
-      },
-      "enrichment": {
-        "discovered": 13083,
-        "needed": 361,
-        "source_jds_available": 12722,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 361
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007859-1",
-              "company": "Capital One",
-              "title": "Full-stack Engineer 4"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1007827-1",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 4"
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--AWS-_R1007623-1",
-              "company": "Capital One",
-              "title": "Full Stack Engineer 4 (Java, AWS)"
-            },
-            {
-              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354142",
-              "company": "Oracle",
-              "title": "Software Developer 3"
-            },
-            {
-              "key": "url::https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
-              "company": "Palantir",
-              "title": "Software Engineer - Connectivity Platform and Product"
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/131206514940486342-network-implementation-engineer-network-delivery-implementation",
-              "company": "Google",
-              "title": "Network Implementation Engineer, Network Delivery Implementation"
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots",
-              "company": "Amazon",
-              "title": "Software Development Engineer II, EBS Snapshots"
-            },
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200700596/software-engineer-accessibility",
-              "company": "Apple",
-              "title": "Software Engineer, Accessibility"
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10631666/software-dev-engineer-iii-amazon-interactive-video-service-ivs",
-              "company": "Amazon",
-              "title": "Software Dev Engineer III, Amazon Interactive Video Service (IVS)"
-            },
-            {
-              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354525",
-              "company": "Oracle",
-              "title": "Site Reliability Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 14.555,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 10,
-            "input_tokens": 12229,
-            "cached_input_tokens": 0,
-            "output_tokens": 1633,
-            "reasoning_tokens": 819,
-            "estimated_usd": 0.002039
-          },
-          "decisions": [
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007859-1",
-              "match_score": 35.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack development",
-                "Cloud-based services"
-              ],
-              "main_gaps": [
-                "4 years software engineering",
-                "Technical leadership and mentoring"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1007827-1",
-              "match_score": 35.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack development",
-                "Cloud-based services"
-              ],
-              "main_gaps": [
-                "4 years software engineering",
-                "Technical leadership and mentoring"
-              ]
-            },
-            {
-              "key": "url::https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--AWS-_R1007623-1",
-              "match_score": 35.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack development",
-                "AWS services"
-              ],
-              "main_gaps": [
-                "4 years software engineering",
-                "Technical leadership and mentoring"
-              ]
-            },
-            {
-              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354142",
-              "match_score": 62.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Java and Python",
-                "Distributed systems"
-              ],
-              "main_gaps": [
-                "48 months professional experience"
-              ]
-            },
-            {
-              "key": "url::https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
-              "match_score": 55.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Data ingestion systems",
-                "Backend APIs"
-              ],
-              "main_gaps": [
-                "4 years connector development",
-                "Streaming connector experience"
-              ]
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/131206514940486342-network-implementation-engineer-network-delivery-implementation",
-              "match_score": 25.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Technical project coordination"
-              ],
-              "main_gaps": [
-                "Layer 1 and Layer 2/3 networking",
-                "Field deployment experience"
-              ]
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots",
-              "match_score": 60.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Distributed backend services",
-                "Reliability and testing"
-              ],
-              "main_gaps": [
-                "3 years non-internship experience",
-                "Large-scale distributed systems tenure"
-              ]
-            },
-            {
-              "key": "url::https://jobs.apple.com/en-us/details/200700596/software-engineer-accessibility",
-              "match_score": 66.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Software engineering",
-                "Full-stack application development"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10631666/software-dev-engineer-iii-amazon-interactive-video-service-ivs",
-              "match_score": 20.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Distributed systems experience",
-                "Performance optimization"
-              ],
-              "main_gaps": [
-                "5 years software development",
-                "WebRTC protocol expertise"
-              ]
-            },
-            {
-              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354525",
-              "match_score": 50.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Cloud deployments",
-                "CI/CD and observability"
-              ],
-              "main_gaps": [
-                "4 years SRE or systems experience",
-                "Windows/Linux administration"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768",
-              "company": "Amazon",
-              "title": "Software Dev Engineer II – AMZ004768"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.152,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2441,
-            "cached_input_tokens": 1851,
-            "output_tokens": 313,
-            "reasoning_tokens": 220,
-            "estimated_usd": 0.000234
-          },
-          "decisions": [
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10630783/software-dev-engineer-ii-amz004768",
-              "match_score": 75.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Distributed backend services",
-                "Object-oriented software experience"
-              ],
-              "main_gaps": [
-                "Java/C++ production experience",
-                "Multithreaded systems experience"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 3,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://mycareer.verizon.com/jobs/r-1104959/forward-deployed-ai-engineer",
-              "company": "Verizon",
-              "title": "Forward Deployed AI Engineer"
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/144066128061047494-software-engineer-iii-ai-ml-genai",
-              "company": "Google",
-              "title": "Software Engineer III, AI/ML GenAI"
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/89341510201287366-software-engineer-iii-ai-ml-genai",
-              "company": "Google",
-              "title": "Software Engineer III, AI/ML GenAI"
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/115769371686511302-software-engineer-iii-ai-machine-learning-google-distributed-cloud",
-              "company": "Google",
-              "title": "Software Engineer III, AI/Machine Learning, Google Distributed Cloud"
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra",
-              "company": "Amazon",
-              "title": "Software Development Engineer, Ads AI Core Infra"
-            },
-            {
-              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354139",
-              "company": "Oracle",
-              "title": "Software Developer 3"
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/verkada/jobs/5329463007",
-              "company": "Verkada",
-              "title": "Enterprise Solutions Engineer, Muni"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 20.375,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 7,
-            "input_tokens": 9885,
-            "cached_input_tokens": 0,
-            "output_tokens": 2545,
-            "reasoning_tokens": 1791,
-            "estimated_usd": 0.002261
-          },
-          "decisions": [
-            {
-              "key": "url::https://mycareer.verizon.com/jobs/r-1104959/forward-deployed-ai-engineer",
-              "match_score": 76.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production AI agents",
-                "Business-impact retrieval systems"
-              ],
-              "main_gaps": [
-                "4+ years relevant experience",
-                "3+ years production software"
-              ]
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/144066128061047494-software-engineer-iii-ai-ml-genai",
-              "match_score": 48.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production LLM systems",
-                "Retrieval and evaluation"
-              ],
-              "main_gaps": [
-                "C++ software development",
-                "AdTech/monetization experience"
-              ]
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/89341510201287366-software-engineer-iii-ai-ml-genai",
-              "match_score": 68.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production AI systems",
-                "End-to-end ML work"
-              ],
-              "main_gaps": [
-                "C++ software development"
-              ]
-            },
-            {
-              "key": "url::https://www.google.com/about/careers/applications/jobs/results/115769371686511302-software-engineer-iii-ai-machine-learning-google-distributed-cloud",
-              "match_score": 58.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Distributed backend systems",
-                "Cloud and Kubernetes deployment"
-              ],
-              "main_gaps": [
-                "GDC/virtualization experience",
-                "Large-scale AI/ML systems"
-              ]
-            },
-            {
-              "key": "url::https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra",
-              "match_score": 65.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend platform engineering",
-                "Production AI workflows"
-              ],
-              "main_gaps": [
-                "3+ years non-internship experience",
-                "2+ years system architecture"
-              ]
-            },
-            {
-              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354139",
-              "match_score": 18.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Java and REST APIs",
-                "React/Node development"
-              ],
-              "main_gaps": [
-                "8 years post-baccalaureate experience",
-                "Oracle Forms/ADF/DB 19c"
-              ]
-            },
-            {
-              "key": "url::https://job-boards.greenhouse.io/verkada/jobs/5329463007",
-              "match_score": 22.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Technical software background",
-                "Python and API familiarity"
-              ],
-              "main_gaps": [
-                "Sales engineering experience",
-                "Networking/security systems expertise"
-              ]
-            }
-          ]
-        }
-      ],
-      "scrape_failure_sources": [
-        "nvidia",
-        "adobe",
-        "meta",
-        "jpmorgan",
-        "walmart",
-        "cisco",
-        "hpe",
-        "ebay",
-        "zoom",
-        "intel",
-        "redhat",
-        "visa",
-        "workday",
-        "zillow",
-        "cvs",
-        "f5",
-        "wells-fargo",
-        "yahoo",
-        "flex",
-        "iqvia",
-        "johnson-johnson",
-        "nasdaq",
-        "stryker",
-        "transunion",
-        "travelers"
-      ],
-      "scrape_failure_causes": {
-        "nvidia": "429",
-        "adobe": "429",
-        "meta": "error",
-        "jpmorgan": "error",
-        "walmart": "429",
-        "cisco": "429",
-        "hpe": "429",
-        "ebay": "429",
         "zoom": "429",
         "intel": "429",
         "redhat": "429",
