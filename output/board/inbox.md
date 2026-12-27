@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-26 17:21 PST
-- Snapshot (UTC): 2026-12-27T01:21:30.288609+00:00
-- Jobs: 41 (Tier A/B only)
-- Last 24 hours: 5
-- Last 3 days: 41
+- Updated (PT): 2026-12-27 08:21 PST
+- Snapshot (UTC): 2026-12-27T16:21:02.292711+00:00
+- Jobs: 40 (Tier A/B only)
+- Last 24 hours: 6
+- Last 3 days: 40
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -14,18 +14,18 @@ The 7-day dump is `latest.md`.
 | A | 96 | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c9458a2a63e39dfc) |
 | A | 96 | indeed | Settlor | Jr Web Application Developer | Denver, CO, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=149b1fab25c5eed4) |
 | A | 96 | linkedin | Emonics LLC | Junior LLM Application Engineer / Entry-Level Generative AI Engineer | Atlanta, GA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-llm-application-engineer-entry-level-generative-ai-engineer-at-emonics-llc-4504992712) |
+| A | 92 | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d9e1b0892bbaddc3) |
 | A | 91 | linkedin | Emonics LLC | Associate AI Engineer | Washington, DC | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-ai-engineer-at-emonics-llc-4505204232) |
 | A | 87 | linkedin | CarParts.com | Junior AI/ML Engineer | Long Beach, CA | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-ai-ml-engineer-at-carparts-com-4505692584) |
 | A | 89 | indeed | FortyAu | Software Developer | Nashville, TN, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2966a61de3326ba3) |
-| B | 88 | indeed | CLERA | Mid-Level AI Engineer | San Francisco, CA, US | 2026-12-25 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=26d694c277606439) |
-| B | 84 | indeed |  | Software Engineer II | Lafayette, CO, US | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=0531ffd836972920) |
+| B | 86 | indeed | Point Multimedia | Software Engineer | Dallas, TX, US | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2bf38b90f8afb6ed) |
+| B | 88 | indeed | CLERA | Mid-Level AI Engineer | San Francisco, CA, US | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=26d694c277606439) |
 | B | 80 | linkedin | Garmin | .Net Core Software Engineer 2 | Chandler, AZ | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/net-core-software-engineer-2-at-garmin-4482068061) |
 | B | 80 | linkedin | Garmin | Software Engineer 2 (C++) | Olathe, KS | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-c%2B%2B-at-garmin-4440811398) |
 | B | 80 | linkedin | Archer | Software Engineer II - C# .Net | Irvine, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-c%23-net-at-archer-4504963825) |
 | B | 80 | linkedin | Archer | Software Engineer II .Net (Global Payments of Healthcare payments) | Irvine, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-net-global-payments-of-healthcare-payments-at-archer-4504973398) |
 | B | 80 | linkedin | Deloitte | Software Engineer II - Full Stack | Columbus, OH | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-at-deloitte-4506353443) |
 | B | 80 | linkedin | Deloitte | Software Engineer II - Full Stack | Cincinnati, OH | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-full-stack-at-deloitte-4506340839) |
-| B | 84 | indeed | Hewlett Packard Enterprise / HPE | Software Engineer I | Sunnyvale, CA, US | 2026-12-24 | 1to3d | - | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=94b4b59622198c3b) |
 | B | 75 | linkedin | Thomson Reuters | Software Engineer | Frisco, TX | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-thomson-reuters-4481174807) |
 | B | 75 | linkedin | Otter | Software Engineer - Customer Lifecycle | Mountain View, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-customer-lifecycle-at-otter-4504946982) |
 | B | 75 | linkedin | John Deere | Software Engineer | Urbandale, IA | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4497348736) |
@@ -51,4 +51,3 @@ The 7-day dump is `latest.md`.
 | B | 77 | linkedin | Twitch | Software Engineer I, Commerce | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/twitch/jobs/8934067002) |
 | B | 77 | linkedin | Twitch | Software Engineer I, Commerce | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-commerce-at-twitch-4489055013) |
 | B | 78 | indeed | CLERA | Research Engineer, AI Evals | Palo Alto, CA, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7157f17df422924a) |
-| B | 76 | indeed | Red Canoe Credit Union | Core Developer I (Hybrid preferred/Remote may be considered) | Longview, WA, US | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=5baeb0cd2f82374f) |
