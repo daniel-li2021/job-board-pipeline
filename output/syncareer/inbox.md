@@ -1,10 +1,10 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-26 16:51 PST
-- Snapshot (UTC): 2026-12-27T00:51:57.940146+00:00
-- Jobs: 23
+- Updated (PT): 2026-12-27 07:51 PST
+- Snapshot (UTC): 2026-12-27T15:51:41.500333+00:00
+- Jobs: 21
 - Last 24 hours: 0
-- Last 3 days: 23
+- Last 3 days: 21
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
@@ -29,7 +29,5 @@ If you check every 1–2 days, **only open this file**. Dated run files are in `
 | B | 84.0 | Syncareer | Wipro | Azure Data Engineer | Minneapolis, Minnesota, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.wipro.com/job/Azure-Data-Engineer/219047-en_US) |
 | A | 90.0 | Syncareer | Trimble | Software Engineer | Westminster, Colorado, United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531) |
 | B | 78.0 | Syncareer | Boomi | Data Engineer I | United States | 2026-12-23 | Sponsor | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/boomilp/jobs/6303431004) |
-| B | 75.0 | Syncareer | Johnson Controls | NextGen Software Engineer | Westford, Massachusetts, United States | 2026-12-22 | No sponsor | - | unreviewed | not_dedicated | [open](https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
-| A | 93.0 | Syncareer | Nextracker | Forward Deployed Engineer (AI) | Fremont, California, United States | 2026-12-22 | Sponsor | - | unreviewed | not_dedicated | [open](https://nextracker.wd5.myworkdayjobs.com/nextpower_careers/job/Fremont-South-Bldg-California---USA/Forward-Deployed-Engineer--AI-_NX-4260) |
-| B | 82.0 | Syncareer | Dow | Associate Software Engineer | Midland, Michigan, United States | 2026-12-22 | No sponsor | - | unreviewed | not_dedicated | [open](https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479?Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=6cb77610a8a543aea2d6bc10457e35d4&Location_Country=80938777cac5440fab50d729f9634969&Location_Country=d4afdeb461d446e4babd204bd102dba8&Location_Country=a4e08b475d6a4176853c9d1cb9854e02&Location_Country=d903bb3fedad45039383f6de334ad4db) |
+| B | 73.0 | Syncareer | Oracle | Software Developer 2 | Austin, TX, United States | 2026-12-24 | Sponsor | YES (Oracle) | unreviewed | official_identity_unmatched | [open](https://careers.oracle.com/en/sites/jobsearch/job/355411/?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000149325%253B300000000106863) |
 | B | 78.0 | Syncareer | Meta | Software Engineer, Product | Burlingame, California, United States | 2026-12-23 | Sponsor | YES (Meta) | unreviewed | official_identity_unmatched | [open](https://www.metacareers.com/profile/job_details/2640447616470444) |
