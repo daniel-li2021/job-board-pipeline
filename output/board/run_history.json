@@ -2,6 +2,385 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-28T01:21:34.332934+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 11,
+      "cache_reused": 41,
+      "peer_reused": 0,
+      "same_content_reused": 2,
+      "non_material_change_reused": 0,
+      "new_or_changed": 11,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 11
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2021,
+      "requests": 3,
+      "input_tokens": 13918,
+      "cached_input_tokens": 0,
+      "output_tokens": 2195,
+      "reasoning_tokens": 1441,
+      "estimated_usd": 0.00249,
+      "latency_seconds": 19.326,
+      "latency_measured": true,
+      "effective_rpm": 9.31,
+      "effective_tpm": 50024.84,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 11,
+      "funnel": {
+        "after_dedup": 8347,
+        "after_company": 7866,
+        "after_hard_filter": 7220,
+        "after_prefilter": 2435,
+        "official_duplicates_suppressed": 362,
+        "retry_only_carried": 0,
+        "dropped": 5736
+      },
+      "output": {
+        "tier_a": 22,
+        "tier_b": 143,
+        "ab_before_cap": 165,
+        "shown": 165,
+        "new_jobs": 49,
+        "new_jobs_added": 4,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 49,
+            "added": 4
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3720,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 9,
+          "identity_needed": 6,
+          "http_requests": 6,
+          "identities_resolved": 3,
+          "remaining_no_jd": 3720,
+          "failure_reasons": {
+            "no_direct_or_official_url": 3
+          }
+        },
+        "remaining_no_jd": 3684,
+        "failure_reasons": {
+          "no_enrichment_path": 3029,
+          "linkedin_rate_limited": 202,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 56,
+          "no_direct_or_official_url": 3,
+          "linkedin_http_network_error": 4,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-80a2b2a5f84ca029",
+              "company": "Prescient Edge",
+              "title": "Junior Software Developer"
+            },
+            {
+              "key": "id::indeed::in-87cb6b3e39420adc",
+              "company": "Medical Mutual of Ohio",
+              "title": "Software Developer - OnBase"
+            },
+            {
+              "key": "id::indeed::in-4cd7ff0dd0a3cb30",
+              "company": "Planetary Science Institute",
+              "title": "Web Developer and Site Administrator"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 6.184,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 3,
+            "input_tokens": 4202,
+            "cached_input_tokens": 0,
+            "output_tokens": 659,
+            "reasoning_tokens": 455,
+            "estimated_usd": 0.00075
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-80a2b2a5f84ca029",
+              "match_score": 90.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development",
+                "REST APIs and CI/CD"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-87cb6b3e39420adc",
+              "match_score": 77.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Application development and testing",
+                "Programming fundamentals and SDLC"
+              ],
+              "main_gaps": [
+                "OnBase application experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-4cd7ff0dd0a3cb30",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack web development",
+                "REST APIs and deployment"
+              ],
+              "main_gaps": [
+                "Site/CMS administration"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-7d6ffbaed1d876e3",
+              "company": "CLERA",
+              "title": "Research Engineer, Privacy and Anonymization"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 2.411,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 2508,
+            "cached_input_tokens": 0,
+            "output_tokens": 232,
+            "reasoning_tokens": 144,
+            "estimated_usd": 0.000367
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-7d6ffbaed1d876e3",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production Python data pipelines",
+                "ML evaluation and benchmarking"
+              ],
+              "main_gaps": [
+                "PII detection and anonymization",
+                "Privacy-enhancing technologies"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-f4be8c839c49de87",
+              "company": "Medical Mutual of Ohio",
+              "title": "Software Developer - AI Transformation"
+            },
+            {
+              "key": "id::indeed::in-2cd990b8989c0b21",
+              "company": "CLERA",
+              "title": "Founding Engineer, Infrastructure"
+            },
+            {
+              "key": "id::indeed::in-1d7df6cb21eb929f",
+              "company": "CLERA",
+              "title": "Full-Stack Software Engineer, Reinforcement Learning"
+            },
+            {
+              "key": "id::indeed::in-2cede43ebbdf1bf1",
+              "company": "CLERA",
+              "title": "Mid-Level Machine Learning Engineer"
+            },
+            {
+              "key": "id::indeed::in-7af59d94d9431222",
+              "company": "CLERA",
+              "title": "Mid-Level Product Engineer"
+            },
+            {
+              "key": "id::indeed::in-33f08211ade020fe",
+              "company": "CLERA",
+              "title": "AI Forward Deployed Strategist"
+            },
+            {
+              "key": "id::indeed::in-48dcd61cdc82d75d",
+              "company": "BV Teck",
+              "title": "Agentic AI Architect"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 10.731,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 7,
+            "input_tokens": 7208,
+            "cached_input_tokens": 0,
+            "output_tokens": 1304,
+            "reasoning_tokens": 842,
+            "estimated_usd": 0.001373
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-f4be8c839c49de87",
+              "match_score": 85.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production application development",
+                "Testing and deployment"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-2cd990b8989c0b21",
+              "match_score": 42.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud infrastructure",
+                "Observability"
+              ],
+              "main_gaps": [
+                "Kubernetes operations ownership",
+                "Startup infrastructure leadership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-1d7df6cb21eb929f",
+              "match_score": 75.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack production tools",
+                "Evaluation platform experience"
+              ],
+              "main_gaps": [
+                "Three years’ experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-2cede43ebbdf1bf1",
+              "match_score": 67.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Model evaluation and deployment",
+                "Python and PyTorch"
+              ],
+              "main_gaps": [
+                "Production ML lifecycle",
+                "A/B testing"
+              ]
+            },
+            {
+              "key": "id::indeed::in-7af59d94d9431222",
+              "match_score": 77.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "End-to-end product delivery",
+                "Production LLM integration"
+              ],
+              "main_gaps": [
+                "Two years’ software experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-33f08211ade020fe",
+              "match_score": 43.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Workflow analysis",
+                "Technical implementation experience"
+              ],
+              "main_gaps": [
+                "Strategy and operations experience",
+                "Change management"
+              ]
+            },
+            {
+              "key": "id::indeed::in-48dcd61cdc82d75d",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic AI and RAG",
+                "Python AI development"
+              ],
+              "main_gaps": [
+                "14+ years’ experience",
+                "Enterprise architecture leadership"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-27T23:40:23.963566+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -11887,113 +12266,6 @@
           ]
         }
       ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-23T05:09:29.752915+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 283,
-      "peer_reused": 0,
-      "same_content_reused": 1,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1957,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8851,
-        "after_company": 8342,
-        "after_hard_filter": 7690,
-        "after_prefilter": 2624,
-        "official_duplicates_suppressed": 384,
-        "retry_only_carried": 0,
-        "dropped": 6046
-      },
-      "output": {
-        "tier_a": 31,
-        "tier_b": 154,
-        "ab_before_cap": 185,
-        "shown": 185,
-        "new_jobs": 2,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 2,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3625,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 56,
-          "identity_needed": 48,
-          "identities_resolved": 19,
-          "cache_reused": 1,
-          "http_requests": 41,
-          "jds_resolved": 5,
-          "direct_http_resolved": 5,
-          "remaining_no_jd": 3625,
-          "failure_reasons": {
-            "linkedin_rate_limited": 8
-          }
-        },
-        "remaining_no_jd": 3593,
-        "failure_reasons": {
-          "no_enrichment_path": 2939,
-          "linkedin_rate_limited": 207,
-          "linkedin_http_429": 11,
-          "official_detail_deferred": 55,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": []
     }
   ]
 }

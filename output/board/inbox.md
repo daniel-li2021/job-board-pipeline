@@ -1,27 +1,26 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-27 15:40 PST
-- Snapshot (UTC): 2026-12-27T23:40:23.963566+00:00
-- Jobs: 42 (Tier A/B only)
-- Last 24 hours: 9
-- Last 3 days: 42
+- Updated (PT): 2026-12-27 17:21 PST
+- Snapshot (UTC): 2026-12-28T01:21:34.332934+00:00
+- Jobs: 43 (Tier A/B only)
+- Last 24 hours: 7
+- Last 3 days: 43
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Recency | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| A | 96 | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c9458a2a63e39dfc) |
-| A | 96 | indeed | Settlor | Jr Web Application Developer | Denver, CO, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=149b1fab25c5eed4) |
+| A | 96 | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=c9458a2a63e39dfc) |
+| A | 96 | indeed | Settlor | Jr Web Application Developer | Denver, CO, US | 2026-12-26 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=149b1fab25c5eed4) |
 | A | 95 | linkedin | ATC | AI Engineer (Python, Machine Learning & Generative AI) | Madison, WI | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-python-machine-learning-generative-ai-at-atc-4505202517) |
 | A | 95 | linkedin | ATC | Artificial Intelligence Engineer | Dallas, TX | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/artificial-intelligence-engineer-at-atc-4505210254) |
 | A | 96 | linkedin | Emonics LLC | Junior LLM Application Engineer / Entry-Level Generative AI Engineer | Atlanta, GA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-llm-application-engineer-entry-level-generative-ai-engineer-at-emonics-llc-4504992712) |
-| A | 92 | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d9e1b0892bbaddc3) |
+| A | 90 | indeed | Prescient Edge | Junior Software Developer | McLean, VA, US | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=80a2b2a5f84ca029) |
 | A | 91 | linkedin | Emonics LLC | Associate AI Engineer | Washington, DC | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-ai-engineer-at-emonics-llc-4505204232) |
 | A | 87 | linkedin | CarParts.com | Junior AI/ML Engineer | Long Beach, CA | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-ai-ml-engineer-at-carparts-com-4505692584) |
-| A | 89 | indeed | FortyAu | Software Developer | Nashville, TN, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2966a61de3326ba3) |
-| B | 86 | indeed | Point Multimedia | Software Engineer | Dallas, TX, US | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2bf38b90f8afb6ed) |
-| B | 88 | indeed | CLERA | Mid-Level AI Engineer | San Francisco, CA, US | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=26d694c277606439) |
+| A | 89 | indeed | FortyAu | Software Developer | Nashville, TN, US | 2026-12-26 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2966a61de3326ba3) |
+| B | 85 | indeed | Medical Mutual of Ohio | Software Developer - AI Transformation | Cleveland, OH, US | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f4be8c839c49de87) |
 | B | 80 | linkedin | Garmin | .Net Core Software Engineer 2 | Chandler, AZ | 2026-12-25 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/net-core-software-engineer-2-at-garmin-4482068061) |
 | B | 80 | linkedin | Garmin | Software Engineer 2 (C++) | Olathe, KS | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-2-c%2B%2B-at-garmin-4440811398) |
 | B | 80 | linkedin | Ancile Inc | Jr AI Engineer | Dallas, TX | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/jr-ai-engineer-at-ancile-inc-4505517337) |
@@ -52,4 +51,6 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Fonzi AI | Backend Engineer | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/backend-engineer-at-fonzi-ai-4506134916) |
 | B | 77 | linkedin | Twitch | Software Engineer I, Commerce | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://job-boards.greenhouse.io/twitch/jobs/8934067002) |
 | B | 77 | linkedin | Twitch | Software Engineer I, Commerce | San Francisco, CA | 2026-12-24 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-i-commerce-at-twitch-4489055013) |
-| B | 78 | indeed | CLERA | Research Engineer, AI Evals | Palo Alto, CA, US | 2026-12-26 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7157f17df422924a) |
+| B | 78 | indeed | Planetary Science Institute | Web Developer and Site Administrator | Tucson, AZ, US | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4cd7ff0dd0a3cb30) |
+| B | 77 | indeed | Medical Mutual of Ohio | Software Developer - OnBase | Cleveland, OH, US | 2026-12-27 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=87cb6b3e39420adc) |
+| B | 78 | indeed | CLERA | Research Engineer, AI Evals | Palo Alto, CA, US | 2026-12-26 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7157f17df422924a) |
