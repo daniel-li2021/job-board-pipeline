@@ -1,75 +1,51 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4643,
+  "count": 4652,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-28T20:09:28.082617+00:00",
+    "scraped_at": "2026-12-28T23:00:13.122726+00:00",
     "collector": {
-      "commit": "72e6dd26a98c6837460512e0f85ca219e39ae93b",
+      "commit": "800333afff0bf2f5e98a13c5911ae081f5727751",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 52.687,
+    "elapsed_seconds": 41.278,
     "query_stats": [
-      {
-        "query": "full-stack engineer",
-        "group": "primary",
-        "page_budget": 2,
-        "pages_fetched": 2,
-        "stop_reason": "page_budget",
-        "raw_jobs": 20,
-        "unique_jobs": 20,
-        "unique_contribution": 18,
-        "first_pass_survivors": 18,
-        "original_postings_resolved": 0,
-        "jds_resolved": 3,
-        "elapsed_seconds": 11.259,
-        "new_to_ledger": 15,
-        "rediscovered": 5,
-        "page_yields": [
-          {
-            "page": 0,
-            "raw": 10,
-            "new_to_ledger": 7,
-            "known": 3
-          },
-          {
-            "page": 1,
-            "raw": 10,
-            "new_to_ledger": 8,
-            "known": 2
-          }
-        ]
-      },
       {
         "query": "software engineer",
         "group": "primary",
         "page_budget": 5,
-        "pages_fetched": 2,
-        "stop_reason": "recovery_search_budget",
-        "raw_jobs": 20,
-        "unique_jobs": 20,
-        "unique_contribution": 15,
-        "first_pass_survivors": 19,
+        "pages_fetched": 3,
+        "stop_reason": "blocked_http_429",
+        "raw_jobs": 30,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 28,
         "original_postings_resolved": 0,
-        "jds_resolved": 3,
-        "elapsed_seconds": 24.982,
-        "new_to_ledger": 8,
-        "rediscovered": 9,
+        "jds_resolved": 5,
+        "elapsed_seconds": 39.404,
+        "new_to_ledger": 10,
+        "rediscovered": 20,
         "page_yields": [
           {
             "page": 0,
             "raw": 10,
             "new_to_ledger": 2,
-            "known": 6
+            "known": 8
           },
           {
             "page": 1,
             "raw": 10,
-            "new_to_ledger": 6,
+            "new_to_ledger": 1,
+            "known": 9
+          },
+          {
+            "page": 2,
+            "raw": 10,
+            "new_to_ledger": 7,
             "known": 3
           }
         ]
@@ -79,122 +55,131 @@
         "group": "primary",
         "page_budget": 3,
         "pages_fetched": 0,
-        "stop_reason": "recovery_search_budget",
+        "stop_reason": "source_unavailable",
         "raw_jobs": 0,
         "unique_jobs": 0,
         "unique_contribution": 0,
         "first_pass_survivors": 0,
         "original_postings_resolved": 0,
         "jds_resolved": 0,
-        "elapsed_seconds": 0.0,
-        "new_to_ledger": 0,
-        "rediscovered": 0,
-        "page_yields": []
+        "elapsed_seconds": 0.0
+      },
+      {
+        "query": "backend engineer",
+        "group": "primary",
+        "page_budget": 2,
+        "pages_fetched": 0,
+        "stop_reason": "source_unavailable",
+        "raw_jobs": 0,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 0,
+        "original_postings_resolved": 0,
+        "jds_resolved": 0,
+        "elapsed_seconds": 0.0
       }
     ],
     "search_collection": {
       "cooldown_active": false,
       "probe": false,
-      "query_cursor": 137,
+      "query_cursor": 138,
       "requests": 4,
       "responses": 4,
-      "pages_fetched": 4,
-      "http_status": 0,
-      "rate_limited": false,
+      "pages_fetched": 3,
+      "http_status": 429,
+      "rate_limited": true,
       "budget_exhausted": false,
-      "rate_limit_event": {},
+      "rate_limit_event": {
+        "at": "2026-12-28T23:00:52.506591+00:00",
+        "endpoint": "search",
+        "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+        "query": "software engineer",
+        "page": 3,
+        "retry_after": "",
+        "retry_after_until": "2026-12-28T23:00:52.506591+00:00",
+        "request_ordinal": 4,
+        "endpoint_ordinal": 4,
+        "round_counts": {
+          "search": 4,
+          "detail": 0
+        },
+        "rolling_counts": {
+          "60": {
+            "search": 4,
+            "detail": 0
+          },
+          "3600": {
+            "search": 4,
+            "detail": 0
+          },
+          "86400": {
+            "search": 10,
+            "detail": 1
+          }
+        }
+      },
       "transport_stop_reason": "",
-      "new_to_ledger": 23,
-      "rediscovered": 14,
-      "coverage_limited": true
+      "new_to_ledger": 10,
+      "rediscovered": 20,
+      "coverage_limited": false
     },
     "detail_enrichment": {
-      "eligible": 7,
+      "eligible": 6,
       "cache_reused": 0,
-      "requests": 1,
-      "responses": 1,
-      "successful_responses": 1,
-      "attempted_ids": [
-        "4505572913"
-      ],
-      "http_status_counts": {
-        "200": 1
-      },
-      "request_limit": 1,
-      "budget_deferred": 6,
-      "budget_exhausted": true,
+      "requests": 0,
+      "responses": 0,
+      "successful_responses": 0,
+      "attempted_ids": [],
+      "http_status_counts": {},
+      "request_limit": 12,
+      "budget_deferred": 0,
+      "budget_exhausted": false,
       "retry_deferred": 0,
       "retry_attempts": 0,
       "exact_official": 0,
       "official_deferred": 0,
       "rate_limited": false,
-      "jds_resolved": 1,
+      "jds_resolved": 0,
       "external_apply_urls": 0,
       "failed": 0,
-      "detail_jds_fetched": 1,
+      "detail_jds_fetched": 0,
       "intentional_skips": 0,
-      "blocked": "",
+      "blocked": "rate_limited_no_further_requests",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
       "remaining_no_jd": 6,
       "failure_reasons": {
-        "no_description": 6
+        "linkedin_rate_limited": 6
       },
       "protected_requests": 0,
       "protected_jds_resolved": 0,
       "protected_deferred": 6,
       "queue": [
         {
-          "job_id": "4505587540",
-          "first_seen": "2026-12-28T20:09:28.082617+00:00",
+          "job_id": "4505028164",
+          "first_seen": "2026-12-28T23:00:13.122726+00:00",
           "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-12-28T20:09:28.082617+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4506825303",
-          "first_seen": "2026-12-28T20:09:28.082617+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": "2026-12-28T20:09:28.082617+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4505572913",
-          "first_seen": "2026-12-28T20:09:28.082617+00:00",
-          "priority": "high",
-          "needs_jd": true,
+          "needs_jd": null,
           "deferred_at": null,
-          "attempted_at": "2026-12-28T20:10:20.000512+00:00",
-          "attempted_this_phase": true,
+          "attempted_at": null,
+          "attempted_this_phase": false,
           "resolved": true,
-          "method": "linkedin_http",
+          "method": "remote_exact_peer",
           "deferred_reason": null,
           "past_fresh": false
         },
         {
-          "job_id": "4505585754",
-          "first_seen": "2026-12-28T20:09:28.082617+00:00",
+          "job_id": "4505028165",
+          "first_seen": "2026-12-28T23:00:13.122726+00:00",
           "priority": "normal",
-          "needs_jd": true,
-          "deferred_at": "2026-12-28T20:09:28.082617+00:00",
+          "needs_jd": null,
+          "deferred_at": null,
           "attempted_at": null,
           "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "resolved": true,
+          "method": "remote_exact_peer",
+          "deferred_reason": null,
           "past_fresh": false
         },
         {
@@ -207,11 +192,11 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": false
         },
         {
-          "job_id": "4315979563",
+          "job_id": "4505585754",
           "first_seen": "2026-12-28T20:09:28.082617+00:00",
           "priority": "normal",
           "needs_jd": true,
@@ -220,7 +205,20 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4505587540",
+          "first_seen": "2026-12-28T20:09:28.082617+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-28T20:09:28.082617+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": false
         },
         {
@@ -233,47 +231,71 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_detail_round_budget",
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4506825303",
+          "first_seen": "2026-12-28T20:09:28.082617+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-28T20:09:28.082617+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4315979563",
+          "first_seen": "2026-12-28T20:09:28.082617+00:00",
+          "priority": "normal",
+          "needs_jd": true,
+          "deferred_at": "2026-12-28T20:09:28.082617+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_rate_limited",
           "past_fresh": false
         }
       ],
       "admission": {
-        "candidates": 20,
+        "candidates": 21,
         "rules_skipped": 13,
         "rule_reasons": {
-          "company_excluded": 3,
-          "prefilter:senior": 10
+          "company_excluded": 2,
+          "prefilter:senior": 11
         },
         "cache_reused": 0,
-        "non_linkedin_resolved": 0,
-        "triage_evaluated": 7,
-        "triage_deferred": 0,
-        "worth_detail": 7
+        "non_linkedin_resolved": 2,
+        "worth_detail": 6
       },
       "cooldown_active": false,
-      "probe": true,
-      "round_request_limit": 1,
-      "round_requests": 1,
-      "status": "probe"
+      "probe": false,
+      "round_request_limit": 12,
+      "round_requests": 0,
+      "status": "active"
     },
     "official_enrichment": {
       "exact_indeed_peer": 1,
       "cache": 2,
-      "search_provider_failures": 1,
-      "no_match": 7,
-      "search_requests": 8,
-      "search_provider": "bing",
+      "dedicated_matches": 3,
+      "remote_exact_peer": 3,
+      "search_requests": 0,
+      "search_provider": "duckduckgo",
       "official_page_requests": 0,
-      "remaining_no_jd": 30
+      "remaining_no_jd": 23
     },
     "partial": true,
-    "blocked_reason": "focused query coverage",
-    "collected_count": 33,
-    "carried_count": 4610,
+    "blocked_reason": "blocked with HTTP 429",
+    "collected_count": 29,
+    "carried_count": 4624,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-28T20:10:22.358309+00:00"
+    "jd_recovery_at": "2026-12-28T23:00:54.821046+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -5009,7 +5031,16 @@
     "linkedin|id|4505027458": "2026-12-28T20:09:28.082617+00:00",
     "linkedin|id|4503852340": "2026-12-28T20:09:28.082617+00:00",
     "linkedin|id|4505595709": "2026-12-28T20:09:28.082617+00:00",
-    "linkedin|id|4506690001": "2026-12-28T20:09:28.082617+00:00"
+    "linkedin|id|4506690001": "2026-12-28T20:09:28.082617+00:00",
+    "linkedin|id|4504764551": "2026-12-28T23:00:13.122726+00:00",
+    "linkedin|id|4504754679": "2026-12-28T23:00:13.122726+00:00",
+    "linkedin|id|4499273040": "2026-12-28T23:00:13.122726+00:00",
+    "linkedin|id|4499268193": "2026-12-28T23:00:13.122726+00:00",
+    "linkedin|id|4505028164": "2026-12-28T23:00:13.122726+00:00",
+    "linkedin|id|4436881374": "2026-09-11T05:05:58.910117+00:00",
+    "linkedin|id|4506810958": "2026-12-28T23:00:13.122726+00:00",
+    "linkedin|id|4505028165": "2026-12-28T23:00:13.122726+00:00",
+    "linkedin|id|4473387544": "2026-12-28T23:00:13.122726+00:00"
   },
   "jobs": [
     {
@@ -9130,12 +9161,11 @@
       "first_seen": "2026-09-12T13:04:55.284183+00:00",
       "discovery_queries": {
         "linkedin": [
-          "full-stack engineer",
           "software engineer"
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -9256,12 +9286,11 @@
       "first_seen": "2026-09-12T10:56:55.979723+00:00",
       "discovery_queries": {
         "linkedin": [
-          "full-stack engineer",
           "software engineer"
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -11759,7 +11788,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -19006,10 +19035,11 @@
       "recovery_candidates": [],
       "official_search_attempted_at": "2026-12-28T20:10:22.358309+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "deferred",
+      "enrichment_status": "unresolved",
       "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-27T23:23:11.812782+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4496524048",
@@ -24265,6 +24295,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4506810958",
+      "source": "linkedin",
+      "company": "Baxter International Inc.",
+      "title": "Principal Engineer, Software,",
+      "location": "Raleigh, NC",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/principal-engineer-software-at-baxter-international-inc-4506810958",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-28T23:00:13.122726+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4471824767",
       "source": "linkedin",
       "company": "Baxter International Inc.",
@@ -25040,9 +25096,10 @@
       "linkedin_detail_triage_hash": "98644227301e6a6cba5e",
       "linkedin_detail_deferred_at": "2026-12-28T20:09:28.082617+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4470469634",
@@ -29824,7 +29881,7 @@
       "title": "Software Developer III",
       "location": "Marlborough, MA",
       "posted_date": "2026-12-25",
-      "aggregator_posted_date": "2026-12-25",
+      "aggregator_posted_date": "2026-12-28",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-developer-iii-at-boston-scientific-4505494694",
@@ -29838,6 +29895,13 @@
           "software engineer"
         ]
       },
+      "linkedin_detail_triage": {
+        "needs_jd": false,
+        "priority": "low",
+        "reason": "Developer III title suggests seniority; full JD is lower-value enrichment."
+      },
+      "linkedin_detail_triage_hash": "69634cc192bddf229ebe",
+      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "recovery_methods": {
         "generic_search": {
           "input_hash": "09efdc77224464cb2c6e",
@@ -29845,19 +29909,8 @@
           "outcome": "no_match"
         }
       },
-      "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-25T23:00:34.332602+00:00",
-      "official_search_status": "no_match",
-      "linkedin_detail_triage": {
-        "needs_jd": false,
-        "priority": "low",
-        "reason": "Developer III title suggests seniority; full JD is lower-value enrichment."
-      },
-      "linkedin_detail_triage_hash": "69634cc192bddf229ebe",
-      "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
-      "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4470671979",
@@ -30560,7 +30613,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4478576870",
@@ -40996,7 +41049,7 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -41521,6 +41574,58 @@
       "recovery_methods": {},
       "source_verified_at": "2026-11-04T20:00:16.973103+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4499268193",
+      "source": "linkedin",
+      "company": "Cloudbeds",
+      "title": "Senior Software Engineer",
+      "location": "Columbus, OH",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-cloudbeds-4499268193",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-28T23:00:13.122726+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
+    },
+    {
+      "job_id": "4499273040",
+      "source": "linkedin",
+      "company": "Cloudbeds",
+      "title": "Senior Software Engineer",
+      "location": "Nashville, TN",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-cloudbeds-4499273040",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-28T23:00:13.122726+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4425546787",
@@ -43393,7 +43498,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -46595,9 +46700,10 @@
       "linkedin_detail_triage_hash": "d43332e2881e20f50a0a",
       "linkedin_detail_deferred_at": "2026-12-28T20:09:28.082617+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4495035380",
@@ -46725,9 +46831,10 @@
       "linkedin_detail_triage_hash": "12b088bb521d88f22d51",
       "linkedin_detail_deferred_at": "2026-12-28T20:09:28.082617+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4443436655",
@@ -47759,9 +47866,10 @@
       "linkedin_detail_triage_hash": "c1ffa127a2f17a68643a",
       "linkedin_detail_deferred_at": "2026-12-28T20:09:28.082617+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4451253302",
@@ -52495,7 +52603,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -54316,7 +54424,7 @@
       "enrichment_status": "resolved",
       "direct_original_fetched": true,
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468108425",
@@ -54978,7 +55086,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -55466,7 +55574,7 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -56900,10 +57008,11 @@
       "recovery_candidates": [],
       "official_search_attempted_at": "2026-12-28T20:10:22.358309+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "deferred",
+      "enrichment_status": "unresolved",
       "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-27T23:23:11.812782+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4469486457",
@@ -57349,10 +57458,11 @@
       "recovery_candidates": [],
       "official_search_attempted_at": "2026-12-28T20:10:22.358309+00:00",
       "official_search_status": "no_match",
-      "enrichment_status": "deferred",
+      "enrichment_status": "unresolved",
       "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-27T23:23:11.812782+00:00",
-      "verified_this_run": false
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4469935653",
@@ -83219,7 +83329,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:company_excluded",
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4488959800",
@@ -83418,6 +83528,32 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:company_excluded",
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "verified_this_run": false
+    },
+    {
+      "job_id": "4504754679",
+      "source": "linkedin",
+      "company": "Lockheed Martin",
+      "title": "Software Engineer - E2",
+      "location": "Fort Worth, TX",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-e2-at-lockheed-martin-4504754679",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-28T23:00:13.122726+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:company_excluded",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -84155,6 +84291,32 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:company_excluded",
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "verified_this_run": false
+    },
+    {
+      "job_id": "4504764551",
+      "source": "linkedin",
+      "company": "Lockheed Martin",
+      "title": "Software Engineer Sr - E3",
+      "location": "Boulder, CO",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-sr-e3-at-lockheed-martin-4504764551",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-28T23:00:13.122726+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:company_excluded",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -87014,9 +87176,10 @@
       "linkedin_detail_triage_hash": "c033be30303af38157ac",
       "linkedin_detail_deferred_at": "2026-12-28T20:09:28.082617+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4432336518",
@@ -92165,6 +92328,40 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4505028164",
+      "source": "linkedin",
+      "company": "NetApp",
+      "title": "Software Engineer - Cloud Engineering (C++)",
+      "location": "Waltham, MA",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-cloud-engineering-c%2B%2B-at-netapp-4505028164",
+      "official_url": "",
+      "description": "Job Summary Join our innovative and dynamic Cloud Engineering team at NetApp, where we are dedicated to pushing the boundaries of cloud technology. We are looking for a passionate and experienced Software Development Engineer to join us in developing industry leading data management solutions for NetApp’s customers in all major Clouds. If you have hands-on experience with AWS, GCP, Azure, or OCI, we want to hear from you! As a Software Development Engineer in NetApp’s Cloud Platforms organization, you will play a critical role in the team responsible for designing, developing, and maintaining scalable, secure and robust operating systems and capabilities that run NetApp data management applications in the Cloud As part of the Research and Development function, the overall focus of the group is on competitive market and customer requirements, technology advances and innovation, product quality, product cost and time-to-market. To achieve these goals, software engineers in this organization leverage their technical strengths and teamwork skills via collaboration with Cloud partners and internal Engineering partners. Job Requirements Develop a strong technical understanding of NetApp’s existing data management and storage solutions in the Cloud, their interdependencies, and limitations. Participate in all phases of the product development cycle including product design and development, test automation, debugging and support, and supporting resolution of impactful customer issues. Collaborate with cross-functional teams to define, design, and ship new features. Handle unstructured tasks and conducting research to convert vague/undefined requirements into clearly articulated ones. Operate under limited supervision and direction, as this individual can operate, drive results and set priorities independently. Engage in a peer-to-peer collaboration and learning model, fostering a culture of continuous learning and improvement. Education Minimum Qualifications: 5+ years of hands-on experience in software development and cloud engineering. Proficiency in one or more programming languages such as C/C++ or equivalent, and additionally, Python. Strong hands-on operational knowledge in at least one major cloud platform (AWS, GCP, or OCI). Strong knowledge of cloud architecture, services, and best practices. Familiarity with CI/CD pipelines and DevOps practices. Excellent problem-solving skills and attention to detail. Strong verbal and written communication skills, and collaboration skills are a must. Ability to work with limited supervision and operate and drive results independently. Preferred Qualifications: Experience in software development of distributed data management systems (E.g.: NetApp ONTAP or similar systems). Advanced certifications in AWS, GCP, or OCI. Experience with infrastructure-as-code tools such as Terraform or CloudFormation. Experience with Cloud monitoring and logging tools. Compensation: The target salary range for this position is 147,900 - 220,000 USD. The salary offered will be determined by the candidate's location, qualifications, experience, and education and may be outside of this range. The range is based on 'On Target Earnings’ (OTE) representing the total potential earnings, which is the sum of the base salary and potential commission earned when performance targets are achieved. Final compensation packages are competitive and in line with industry standards, reflecting a variety of factors, and include a comprehensive benefits package. This may cover Health Insurance, Life Insurance, Retirement or Pension Plans, Paid Time Off, various Leave options, employee stock purchase plan, and/or restricted stocks (RSU’s). These offerings are subject to regional variations and governed by local laws, regulations, and company policies. We will provide detailed information about the specific benefits for your region during the recruitment process. At NetApp, we embrace a hybrid working environment designed to strengthen connection, collaboration, and culture for all employees. This means that most roles will have some level of in-office and/or in-person expectations, which will be shared during the recruitment process. Equal Opportunity Employer: NetApp is firmly committed to Equal Employment Opportunity (EEO) and to compliance with all federal, state and local laws that prohibit employment discrimination based on age, race, color, gender, sexual orientation, gender identity, national origin, religion, disability or genetic information, pregnancy, protected veteran status, and any other protected classification. Why You'll Thrive at NetApp At NetApp, you won't wait for the perfect moment—you'll make it. The early planning, the extra thought, the bold idea that turns good into great: That's how our people operate and how we continue to push the boundaries of data infrastructure. NetApp is the trusted partner for organizations transforming data into opportunity. As the only enterprise-grade storage service natively embedded in Google Cloud, AWS, and Microsoft Azure, we empower customers to run everything from traditional workloads to enterprise AI with unmatched performance, resilience, and security. Our culture We celebrate mold breakers, bold thinkers, and problem solvers. We reward initiative, impact, and ownership. We provide flexibility so you can balance professional ambition with your personal life. Here, differences are not just welcomed—they drive everything we do. If you're ready to innovate, rise to the challenge, and own every moment - make your next move your best one. Apply now. Submitting an Application To ensure a streamlined and fair hiring process for all candidates, our team only reviews applications submitted through our company website. This practice allows us to track, assess, and respond to applicants efficiently. Emailing our employees, recruiters, or Human Resources personnel directly will not influence your application. AI Disclosure For select roles, some stages of our hiring process may use artificial intelligence tools to help evaluate applications and candidate selection. These tools support—rather than replace—human decision-making.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-28T23:00:13.122726+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "application_url": "https://careers.netapp.com/en/job/morrisville/software-engineer-cloud-engineering-c/27600/98077204592",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-28T23:00:13.122726+00:00",
+      "jd_recovery_at": "2026-12-28T23:00:13.122726+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-28T23:00:13.122726+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4504223466",
       "source": "linkedin",
       "company": "NetApp",
@@ -92197,6 +92394,40 @@
       "direct_original_fetched_at": "2026-12-25T02:10:10.927837+00:00",
       "source_verified_at": "2026-12-25T02:10:10.927837+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4505028165",
+      "source": "linkedin",
+      "company": "NetApp",
+      "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
+      "location": "Morrisville, NC",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-core-systems-and-storage-roles-multiple-individual-contributor-levels-at-netapp-4505028165",
+      "official_url": "",
+      "description": "Job Summary We are hiring experienced Systems Software Engineers across multiple NetApp engineering organizations. This pipeline posting is designed to attract strong C/C++ systems-level engineers who can contribute to core storage and data management technologies across ONTAP and other NetApp products. Candidates will be considered for roles on several teams, including ONTAP, WAFL, Replication/HA, Protocols (NFS/SMB/SAN/NVMe), Distributed Systems, Cloud Platforms, and Performance Engineering. Engineers in these roles design, build, and optimize foundational components of NetApp’s storage stack. You will work on real-world problems involving filesystems, storage internals, distributed systems, performance, scalability, reliability, and data integrity. Work may include developing new features, enhancing subsystems, analyzing complex code paths, improving throughput and latency, debugging customer issues, or driving proofs of concept. You will collaborate with senior engineers, product teams, hardware teams, and cloud engineering groups to deliver high-quality software used globally by enterprise customers. This posting can support multiple levels (3, 4, and 5). Team and level placement will be determined during the interview process based on experience, technical depth, and demonstrated capabilities. Job Requirements Core Responsibilities (All Levels) Design, implement, and enhance features within ONTAP and related NetApp storage systems Write high-quality C/C++ code that is efficient, reliable, and maintainable Analyze and improve existing code paths for performance, scalability, and correctness Debug complex issues using system-level tools, logs, tracing, and profiling Collaborate across engineering teams, including filesystem, protocol, cloud, hardware, and QA Participate in design and code reviews, contributing to engineering best practices Investigate performance bottlenecks and implement optimizations Support prototyping, research, and feasibility analysis for new ideas and features Communicate design decisions, technical findings, and progress clearly with peers Use AI-assisted tools to accelerate design, development, testing, and troubleshooting Level‑Specific Requirements Software Engineer 3 (5–8 years) Owns well-defined components or features Implements end-to-end functionality with guidance Performs profiling, debugging, and testing across subsystems Contributes to design discussions and supports cross-team integration Ramps quickly on ONTAP, WAFL, protocols, or storage technologies Software Engineer 4 (9–15 years ) Designs and owns complex subsystems or multi-sprint epics Drives cross-team delivery with minimal supervision Mentors junior and mid-level engineers Leads deep-dive debugging and performance analysis Improves reliability, observability, and architecture patterns Software Engineer 5 (12–16 years) Leads major technical initiatives across teams or product line Defines long-term architectural direction and technical strategy Resolves highly complex system-wide issues in performance, data integrity, HA, scale, or protocols Mentors senior engineers and influences engineering culture Demonstrates deep domain expertise in filesystems, operating systems, HA/replication, or distributed systems Qualifications Required Technical Qualifications Strong proficiency in C/C++ for systems-level development Understanding of data structures, algorithms, memory management, and concurrency Experience with Unix/Linux systems programming Experience with one or more: filesystems, storage systems, networking/protocol stacks, distributed systems, high-availability architectures Strong debugging and performance analysis skills (gdb, perf, tracing, profiling tools) Ability to write maintainable, well-documented code Effective communication and collaboration skills Qualifications that make you stand out: Experience with ONTAP, WAFL, or similar storage operating systems Experience with NFS, SMB, SAN (iSCSI/FC), NVMe/TCP, NVMe-oF Experience with replication, clustering, HA, or consistency protocols Familiarity with cloud platforms (AWS, Azure, GCP, OCI) Exposure to kernel subsystems, VFS, IO schedulers, caching, or media management Experience with distributed systems design and large-scale performance tuning Knowledge of CI/CD, test automation, and modern development practices Education Bachelor’s or Master’s degree in Computer Science, Computer Engineering, or a related field Equivalent practical experience considered Compensation: The target salary range for this position is $120,000 - $280,000. The salary offered will be determined by the candidate's location, qualifications, experience, and education and may be outside of this range. The range is based on 'On Target Earnings’ (OTE) representing the total potential earnings, which is the sum of the base salary and potential commission earned when performance targets are achieved. Final compensation packages are competitive and in line with industry standards, reflecting a variety of factors, and include a comprehensive benefits package. This may cover Health Insurance, Life Insurance, Retirement or Pension Plans, Paid Time Off, various Leave options, employee stock purchase plan, and/or restricted stocks (RSU’s). These offerings are subject to regional variations and governed by local laws, regulations, and company policies. We will provide detailed information about the specific benefits for your region during the recruitment process. At NetApp, we embrace a hybrid working environment designed to strengthen connection, collaboration, and culture for all employees. This means that most roles will have some level of in-office and/or in-person expectations, which will be shared during the recruitment process. Equal Opportunity Employer: NetApp is firmly committed to Equal Employment Opportunity (EEO) and to compliance with all federal, state and local laws that prohibit employment discrimination based on age, race, color, gender, sexual orientation, gender identity, national origin, religion, disability or genetic information, pregnancy, protected veteran status, and any other protected classification. Why You'll Thrive at NetApp At NetApp, you won't wait for the perfect moment—you'll make it. The early planning, the extra thought, the bold idea that turns good into great: That's how our people operate and how we continue to push the boundaries of data infrastructure. NetApp is the trusted partner for organizations transforming data into opportunity. As the only enterprise-grade storage service natively embedded in Google Cloud, AWS, and Microsoft Azure, we empower customers to run everything from traditional workloads to enterprise AI with unmatched performance, resilience, and security. Our culture We celebrate mold breakers, bold thinkers, and problem solvers. We reward initiative, impact, and ownership. We provide flexibility so you can balance professional ambition with your personal life. Here, differences are not just welcomed—they drive everything we do. If you're ready to innovate, rise to the challenge, and own every moment - make your next move your best one. Apply now. Submitting an Application To ensure a streamlined and fair hiring process for all candidates, our team only reviews applications submitted through our company website. This practice allows us to track, assess, and respond to applicants efficiently. Emailing our employees, recruiters, or Human Resources personnel directly will not influence your application. AI Disclosure For select roles, some stages of our hiring process may use artificial intelligence tools to help evaluate applications and candidate selection. These tools support—rather than replace—human decision-making.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-28T23:00:13.122726+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "application_url": "https://careers.netapp.com/en/job/san-jose/software-engineer-core-systems-and-storage-roles-multiple-individual-contributor-levels/27600/92614166496",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-28T23:00:13.122726+00:00",
+      "jd_recovery_at": "2026-12-28T23:00:13.122726+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-28T23:00:13.122726+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4473368880",
@@ -97090,7 +97321,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -97811,7 +98042,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -104424,7 +104655,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4475050756",
@@ -110420,7 +110651,7 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -111250,7 +111481,7 @@
       "title": "Staff Full Stack Software Engineer (Backend) - Scheduling",
       "location": "Seattle, WA",
       "posted_date": "2026-11-15",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-28",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/staff-full-stack-software-engineer-backend-scheduling-at-rippling-4438195852",
@@ -111265,8 +111496,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4456302204",
@@ -112698,7 +112929,6 @@
       "first_seen": "2026-10-03T19:00:17.057219+00:00",
       "discovery_queries": {
         "linkedin": [
-          "full-stack engineer",
           "software engineer"
         ]
       },
@@ -112711,7 +112941,7 @@
       "official_jd_fetched_at": "2026-11-15T21:57:24.043710+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-10-03T19:00:17.057219+00:00",
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -116298,7 +116528,7 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -116688,7 +116918,7 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -116790,7 +117020,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4454906217",
@@ -118972,7 +119202,7 @@
       "official_jd_fetched_at": "2026-10-24T19:00:36.401270+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-10-03T01:08:25.545414+00:00",
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -121242,7 +121472,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4453599999",
@@ -122629,7 +122859,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4473126983",
@@ -125260,9 +125490,10 @@
       "linkedin_detail_triage_hash": "c00a44499bbb6fa22609",
       "linkedin_detail_deferred_at": "2026-12-28T20:09:28.082617+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "enrichment_deferred_reason": "linkedin_rate_limited",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
       "job_id": "4396244313",
@@ -128506,6 +128737,32 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4473387544",
+      "source": "linkedin",
+      "company": "Thomson Reuters",
+      "title": "Senior Software Engineer",
+      "location": "Eagan, MN",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-thomson-reuters-4473387544",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-28T23:00:13.122726+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4481147850",
       "source": "linkedin",
       "company": "Thomson Reuters",
@@ -128654,7 +128911,7 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -136931,7 +137188,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4462097571",
@@ -141533,17 +141790,16 @@
       "first_seen": "2026-12-28T20:09:28.082617+00:00",
       "discovery_queries": {
         "linkedin": [
-          "full-stack engineer",
           "software engineer"
         ]
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "jd_recovery_at": "2026-12-28T20:09:28.082617+00:00",
+      "jd_recovery_at": "2026-12-28T23:00:13.122726+00:00",
       "enrichment_method": "exact_indeed_peer",
       "enrichment_status": "resolved",
       "direct_original_fetched": true,
-      "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
       "verified_this_run": true
     },
     {
@@ -141900,6 +142156,31 @@
       "recovery_methods": {},
       "source_verified_at": "2026-11-14T08:24:22.168358+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4436881374",
+      "source": "linkedin",
+      "company": "Whatnot",
+      "title": "Senior Software Engineer",
+      "location": "New York, NY",
+      "posted_date": "2026-12-28",
+      "aggregator_posted_date": "2026-12-28",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-whatnot-4436881374",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-09-11T05:05:58.910117+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-28T23:00:13.122726+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4460087902",
