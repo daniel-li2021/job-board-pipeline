@@ -1,15 +1,5 @@
-Syncareer alert — 2026-12-27_1551
+Syncareer alert — 2026-12-28_0051
 
-Updated (PT): 2026-12-27 07:51 PST
-Snapshot (UTC): 2026-12-27T15:51:41.444611+00:00
+0 new jobs this run.
 
-2 new matching job(s) this run (hard-filtered).
-
-If you skipped a day, **do not read every Issue**. Open `output/syncareer/inbox.md` in the repo (last 3 days, one file).
-
-| Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| A | 94.0 | Syncareer | Imperative Care | AI Agentic Engineer II | Campbell, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Agentic-Engineer-II) |
-| A | 89.0 | Syncareer | Aflac | IT Data Engineer I (AI/LLM) | Georgia, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM%29-GA-31999/1459299500/) |
-
-Inbox CSV: `output/syncareer/inbox.csv`. This-run snapshot: `output/syncareer/runs/2026-12-27_1551.csv`.
+Open `output/syncareer/inbox.md` for the last 3 days.
