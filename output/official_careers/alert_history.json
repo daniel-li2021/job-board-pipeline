@@ -935,6 +935,51 @@
           "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027"
         }
       ]
+    },
+    {
+      "pipeline": "official",
+      "stamp": "2026-12-29_1538",
+      "emitted_at": "2026-12-29T15:40:30.225184+00:00",
+      "event_kind": "new_or_promoted_ab",
+      "count": 2,
+      "jobs": [
+        {
+          "canonical_job_key": "url::https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
+          "job_id": "10638334",
+          "tier": "B",
+          "match_score": 78.0,
+          "company": "Amazon",
+          "title": "Data Engineer I, Workplace Health and Safety (WHS)",
+          "location": "Bellevue, Washington, USA",
+          "posted_date": "2026-12-29",
+          "date_confidence": "high",
+          "first_seen": "2026-12-29T15:38:42.970952+00:00",
+          "referral_name": "Amazon",
+          "review_status": "unreviewed",
+          "official_url": "https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
+          "source_url": "https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
+          "source": "amazon_official_careers",
+          "url": "https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs"
+        },
+        {
+          "canonical_job_key": "url::https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering",
+          "job_id": "74757914387980998",
+          "tier": "B",
+          "match_score": 74.0,
+          "company": "Google",
+          "title": "Data Engineer, Users and Products Engineering",
+          "location": "Boulder, CO, USA",
+          "posted_date": "2026-12-29",
+          "date_confidence": "high",
+          "first_seen": "2026-12-29T15:38:42.970952+00:00",
+          "referral_name": "Google",
+          "review_status": "unreviewed",
+          "official_url": "https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering",
+          "source_url": "https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering",
+          "source": "google_official_careers",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering"
+        }
+      ]
     }
   ]
 }
