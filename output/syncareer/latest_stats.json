@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-12-28T15:51:30.998955+00:00",
-  "elapsed_seconds": 17.297,
-  "remote_elapsed_seconds": 8.856,
+  "run_at": "2026-12-29T00:51:47.891369+00:00",
+  "elapsed_seconds": 15.178,
+  "remote_elapsed_seconds": 9.731,
   "funnel": {
-    "scoring_candidates": 2
+    "scoring_candidates": 3
   },
   "llm": {
-    "reused": 0,
-    "llm": 2,
-    "new_or_changed": 2,
+    "reused": 2,
+    "llm": 1,
+    "new_or_changed": 1,
     "rule": 0,
-    "sent": 2,
-    "api_requests": 2,
+    "sent": 1,
+    "api_requests": 1,
     "recency_skipped": 0,
     "overflow": 0,
     "peer_reused": 0,
@@ -23,21 +23,21 @@
     "same_content_reused": 0,
     "rescored_within_24h": 0,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 2
+      "genuinely_new_job": 1
     },
     "batch_size": 10,
-    "primary_batches_total": 2,
-    "batches_total": 2,
-    "batches_succeeded": 2,
-    "batches_attempted": 2,
+    "primary_batches_total": 1,
+    "batches_total": 1,
+    "batches_succeeded": 1,
+    "batches_attempted": 1,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 7.045,
-    "json_results": 2,
+    "latency_seconds": 4.099,
+    "json_results": 1,
     "batches": [
       {
         "batch": 1,
@@ -45,107 +45,64 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=149748",
-            "company": "IBM",
-            "title": "Photolithography Infrastructure Engineer"
+            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137483990019&sort_by=relevance",
+            "company": "John Deere",
+            "title": "Part-Time Student - Software Engineer, Embedded OS - Cary, NC"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 3.905,
+        "latency_seconds": 4.099,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
           "jobs_scored": 1,
-          "input_tokens": 2602,
-          "cached_input_tokens": 0,
-          "output_tokens": 348,
-          "reasoning_tokens": 261,
-          "estimated_usd": 0.000434
+          "input_tokens": 3026,
+          "cached_input_tokens": 1851,
+          "output_tokens": 542,
+          "reasoning_tokens": 430,
+          "estimated_usd": 0.000407
         },
         "decisions": [
           {
-            "key": "url::https://careers.ibm.com/en_US/careers/JobDetail?jobId=149748",
-            "match_score": 18.0,
-            "seniority_fit": "mismatch",
+            "key": "url::https://careers.deere.com/careers?domain=johndeere.com&hl=en&triggerGoButton=false&start=0&pid=137483990019&sort_by=relevance",
+            "match_score": 56.0,
+            "seniority_fit": "good",
             "hard_constraint_status": "other",
             "top_match_reasons": [
-              "Python data analysis",
-              "Technical troubleshooting"
+              "Python automation",
+              "Software testing workflows"
             ],
             "main_gaps": [
-              "Semiconductor equipment experience",
-              "Manufacturing operations"
-            ]
-          }
-        ]
-      },
-      {
-        "batch": 2,
-        "route": "both",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://jobs.teradyne.com/Teradyne/job/San-Jose-Software-Engineer-Embedded-Firmware-%28LitePoint%2C-San-Jose%2C-CA%29-CA-95101/1446583300",
-            "company": "Teradyne",
-            "title": "Software Engineer Embedded Firmware (LitePoint, San Jose, CA)"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 3.14,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 1,
-          "input_tokens": 3542,
-          "cached_input_tokens": 0,
-          "output_tokens": 421,
-          "reasoning_tokens": 299,
-          "estimated_usd": 0.000565
-        },
-        "decisions": [
-          {
-            "key": "url::https://jobs.teradyne.com/Teradyne/job/San-Jose-Software-Engineer-Embedded-Firmware-%28LitePoint%2C-San-Jose%2C-CA%29-CA-95101/1446583300",
-            "match_score": 28.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "other",
-            "top_match_reasons": [
-              "Python automation experience",
-              "C++ programming background"
-            ],
-            "main_gaps": [
-              "Embedded firmware experience",
-              "RF and optical systems"
+              "Spring 2028 enrollment eligibility",
+              "Embedded C and RTOS testing"
             ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 2,
-    "input_tokens": 6144,
-    "cached_input_tokens": 0,
-    "output_tokens": 769,
-    "reasoning_tokens": 560,
-    "estimated_usd": 0.000999,
+    "jobs_scored": 1,
+    "input_tokens": 3026,
+    "cached_input_tokens": 1851,
+    "output_tokens": 542,
+    "reasoning_tokens": 430,
+    "estimated_usd": 0.000407,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 2
+    "scored": 1
   },
   "output": {
     "tier_a": 0,
     "tier_b": 0,
-    "tier_c": 2,
+    "tier_c": 3,
     "shown": 0,
-    "new_jobs": 3,
+    "new_jobs": 7,
     "new_jobs_added": 0
   },
-  "screen_method": "llm",
+  "screen_method": "cache+llm",
   "failures": {
     "llm": []
   },
@@ -156,41 +113,41 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 1,
-      "unique_jobs": 1,
-      "unique_contribution": 1,
-      "first_pass_survivors": 1,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 2,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.581
+      "elapsed_seconds": 0.691
     },
     {
       "query": "Full Stack",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 1,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 0,
-      "unique_jobs": 0,
-      "unique_contribution": 0,
+      "raw_jobs": 1,
+      "unique_jobs": 1,
+      "unique_contribution": 1,
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.074
+      "elapsed_seconds": 0.482
     },
     {
       "query": "AI",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 23,
-      "unique_jobs": 23,
-      "unique_contribution": 23,
+      "raw_jobs": 8,
+      "unique_jobs": 8,
+      "unique_contribution": 8,
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.885
+      "elapsed_seconds": 0.541
     },
     {
       "query": "Machine Learning",
@@ -204,7 +161,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.102
+      "elapsed_seconds": 0.087
     },
     {
       "query": "Infrastructure",
@@ -218,21 +175,21 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.459
+      "elapsed_seconds": 0.481
     },
     {
       "query": "Forward Deployed",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 2,
+      "pages_fetched": 1,
       "stop_reason": "empty_page",
-      "raw_jobs": 2,
-      "unique_jobs": 2,
-      "unique_contribution": 2,
+      "raw_jobs": 0,
+      "unique_jobs": 0,
+      "unique_contribution": 0,
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.472
+      "elapsed_seconds": 0.099
     },
     {
       "query": "DevOps",
@@ -246,7 +203,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.06
+      "elapsed_seconds": 0.069
     },
     {
       "query": "Backend",
@@ -260,7 +217,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.087
+      "elapsed_seconds": 0.067
     },
     {
       "query": "Platform",
@@ -274,7 +231,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.067
+      "elapsed_seconds": 0.071
     },
     {
       "query": "New Grad",
@@ -288,7 +245,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.062
+      "elapsed_seconds": 0.08
     },
     {
       "query": "LLM",
@@ -302,7 +259,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.061
+      "elapsed_seconds": 0.087
     },
     {
       "query": "Data Engineer",
@@ -316,7 +273,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.139
+      "elapsed_seconds": 0.075
     },
     {
       "query": "Site Reliability",
@@ -330,12 +287,12 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.084
+      "elapsed_seconds": 0.068
     }
   ],
   "enrichment": {
     "needed": 0,
-    "detail_api_resolved": 3,
+    "detail_api_resolved": 9,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
     "remaining_no_jd": 0
