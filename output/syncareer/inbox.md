@@ -1,15 +1,17 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-28 16:51 PST
-- Snapshot (UTC): 2026-12-29T00:51:48.382152+00:00
-- Jobs: 3
-- Last 24 hours: 0
-- Last 3 days: 3
+- Updated (PT): 2026-12-29 07:52 PST
+- Snapshot (UTC): 2026-12-29T15:52:26.166809+00:00
+- Jobs: 5
+- Last 24 hours: 5
+- Last 3 days: 5
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| A | 89.0 | Syncareer | Aflac | IT Data Engineer I (AI/LLM) | Georgia, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM%29-GA-31999/1459299500/) |
-| B | 73.0 | Syncareer | Q2 Software | Software Engineer - Fraud Detection | Cary, North Carolina, United States | 2026-12-24 | No sponsor | - | unreviewed | not_dedicated | [open](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) |
-| A | 94.0 | Syncareer | Imperative Care | AI Agentic Engineer II | Campbell, California, United States | 2026-12-24 | Sponsor | - | unreviewed | not_dedicated | [open](https://imperativecare.applytojob.com/apply/8T4kZv19Ih/AI-Agentic-Engineer-II) |
+| A | 89.0 | Syncareer | Elevance Health | Software Engineer | Atlanta, Georgia, United States | 2026-12-28 | Sponsor | - | unreviewed | not_dedicated | [open](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Software-Engineer_JR213466) |
+| A | 85.0 | Syncareer | Schneider | Junior Software Engineer | Green Bay, Wisconsin, United States | 2026-12-28 | Sponsor | - | unreviewed | not_dedicated | [open](https://schneiderjobs.com/search-office-jobs/details/262968) |
+| A | 85.0 | Syncareer | Dollar General | Software Engineer II | Goodlettsville, Tennessee, United States | 2026-12-28 | Sponsor | - | unreviewed | not_dedicated | [open](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5190) |
+| B | 84.0 | Syncareer | Xylem | AI and Automation Solutions Analyst - Entry Level | Clackamas, Oregon, United States | 2026-12-28 | Sponsor | - | unreviewed | not_dedicated | [open](https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250) |
+| A | 89.0 | Syncareer | Snail Inc | DevOps / Backend Engineer (Junior to Mid-Level) – Egofold | Culver City, California, United States | 2026-12-28 | No sponsor | - | unreviewed | not_dedicated | [open](https://snail-games-usa-inc.hiringthing.com/job/1071258/devops-backend-engineer-junior-to-mid-level-egofold) |
