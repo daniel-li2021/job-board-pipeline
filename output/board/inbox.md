@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-29 08:21 PST
-- Snapshot (UTC): 2026-12-29T16:21:12.885904+00:00
+- Updated (PT): 2026-12-29 12:03 PST
+- Snapshot (UTC): 2026-12-29T20:03:14.247615+00:00
 - Jobs: 35 (Tier A/B only)
 - Last 24 hours: 25
 - Last 3 days: 35
@@ -27,14 +27,14 @@ The 7-day dump is `latest.md`.
 | B | 85 | indeed | Infosys | Java Microservices Developer with Reactive Programming | Austin, TX, US | 2026-12-22 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=349cbb01b663fbaf) |
 | B | 83 | indeed | Visa | Data Engineer | Foster City, CA, US | 2026-12-28 | 1to3d | Visa | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=526563591cc068b9) |
 | B | 84 | indeed | Schneider | Junior Software Engineer | Green Bay, WI, US | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f30bdb3481e97512) |
-| B | 80 | linkedin | Meow | Software Engineer - December 2026 Graduates | New York, NY | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-december-2026-graduates-at-meow-4506825303) |
 | B | 84 | indeed | Gemology | AI Implementation Engineer | New Britain, CT, US | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=eda0ee5ff89263a4) |
 | B | 82 | indeed | Canvas Credit Union | Symitar Programmer Analyst I | Lone Tree, CO, US | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4eb848e13205fc64) |
 | B | 75 | linkedin | TENEX.AI | Software Engineer | San Jose, CA | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-tenex-ai-4315979563) |
 | B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Austin, TX | 2026-12-27 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4505525668) |
 | B | 75 | linkedin | Evlo AI | Machine Learning Engineer | New York, NY | 2026-12-27 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4505537140) |
-| B | 79 | linkedin | Evolution USA | Applied AI Engineer - Build and Ship Next-Generation AI Products | San Francisco Bay Area | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-engineer-build-and-ship-next-generation-ai-products-at-evolution-usa-4505802918) |
+| B | 75 | linkedin | Meow | Software Engineer - December 2026 Graduates | New York, NY | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-december-2026-graduates-at-meow-4506825303) |
 | B | 75 | linkedin | Aevius Labs | Machine Learning Engineer | San Francisco Bay Area | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-aevius-labs-4506802837) |
+| B | 75 | linkedin | Evolution USA | Applied AI Engineer - Build and Ship Next-Generation AI Products | San Francisco Bay Area | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-engineer-build-and-ship-next-generation-ai-products-at-evolution-usa-4505802918) |
 | B | 75 | linkedin | Berkley Hunt | Full Stack Engineer | San Francisco, CA | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-engineer-at-berkley-hunt-4490372265) |
 | B | 75 | linkedin | Craftbridge Digital | Software Engineer | San Diego, CA | 2026-12-28 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4505587540) |
 | B | 75 | linkedin | Ancile Inc | Jr AI Engineer | Dallas, TX | 2026-12-27 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/jr-ai-engineer-at-ancile-inc-4505517337) |
