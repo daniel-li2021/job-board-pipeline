@@ -1,14 +1,14 @@
-# Official careers scrape report — 2026-12-28_1531
+# Official careers scrape report — 2026-12-29_0031
 
 Discovery only. Matching/ranking is applied afterwards by the shared board pipeline.
 
 ## Runtime metrics
 
-- Wall time: 408.848s
-- HTTP requests/cumulative request time: 3561 / 1331.289s
-- Listing pages/detail fetched/cache reused/prefilter skipped: 805 / 2644 / 45 / 183
-- Detail cache statuses: {'fetched:missing_detail': 95, 'fetched:new': 2375, 'reuse_after_error:stale': 13, 'reused': 32}
-- Relevant JD coverage: 4085 / 4100; added detail requests 15 / 150; deferred 0
+- Wall time: 350.151s
+- HTTP requests/cumulative request time: 3444 / 1162.044s
+- Listing pages/detail fetched/cache reused/prefilter skipped: 781 / 2599 / 45 / 184
+- Detail cache statuses: {'fetched:missing_detail': 97, 'fetched:new': 2328, 'reuse_after_error:stale': 13, 'reused': 32}
+- Relevant JD coverage: 4087 / 4103; added detail requests 16 / 150; deferred 0
 
 ## Google
 
@@ -16,36 +16,49 @@ Discovery only. Matching/ranking is applied afterwards by the shared board pipel
 - Scraping method: HTTP GET HTML + AF_initDataCallback ds:1 JSON
 - Search URL/API: `https://www.google.com/about/careers/applications/jobs/results?sort_by=date&q=%22Ai+Engineer%22&location=United+States&page=1&target_level=MID&target_level=EARLY&target_level=INTERN_AND_APPRENTICE`
 - Pagination: newest-first; minimum 2 pages, then two seen pages + one overlap page; otherwise total/cap
-- Pages/requests fetched: 39
-- HTTP requests/cumulative request time: 39 / 9.075s
-- Company elapsed time: 22.892s
+- Pages/requests fetched: 38
+- HTTP requests/cumulative request time: 38 / 10.668s
+- Company elapsed time: 23.648s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 102, 'usable_jd': 102}
-- Raw jobs found: 735
-- After US/location filtering: 202
-- With trustworthy posted_date: 202
+- Relevant JD recovery: {'eligible': 101, 'usable_jd': 101}
+- Raw jobs found: 715
+- After US/location filtering: 192
+- With trustworthy posted_date: 192
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 3.589, "first_pass_survivors": 120, "group": "official", "jds_resolved": 120, "original_postings_resolved": 120, "page_budget": 6, "pages_fetched": 6, "query": "\"Ai Engineer\"", "raw_jobs": 120, "stop_reason": "page_budget", "unique_contribution": 120, "unique_jobs": 120}
-- Query diagnostic: {"elapsed_seconds": 1.898, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "\"Machine Learning Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 1.82, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "\"Data Scientist\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 0.163, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "\"Solutions Architect\"", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 2}
-- Query diagnostic: {"elapsed_seconds": 0.143, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "\"Data Engineer\"", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 3}
-- Query diagnostic: {"elapsed_seconds": 2.028, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 3, "query": "\"Platform Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 1.941, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "\"Full Stack Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 1.998, "first_pass_survivors": 24, "group": "official", "jds_resolved": 24, "original_postings_resolved": 24, "page_budget": 3, "pages_fetched": 3, "query": "\"Forward Deployed Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 24, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 3.331, "first_pass_survivors": 24, "group": "official", "jds_resolved": 24, "original_postings_resolved": 24, "page_budget": 12, "pages_fetched": 6, "query": "\"Software Engineer\"", "raw_jobs": 120, "stop_reason": "early_stop", "unique_contribution": 24, "unique_jobs": 120}
-- Query diagnostic: {"elapsed_seconds": 1.99, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "\"Infrastructure Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 1.458, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 5, "pages_fetched": 3, "query": "\"Software Engineer III\"", "raw_jobs": 50, "stop_reason": "early_stop", "unique_contribution": 7, "unique_jobs": 50}
-- Query diagnostic: {"elapsed_seconds": 1.312, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 2, "pages_fetched": 2, "query": "\"Web Solutions Engineer\"", "raw_jobs": 40, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 40}
-- Query diagnostic: {"elapsed_seconds": 1.22, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 2, "pages_fetched": 2, "query": "\"DeepMind\"", "raw_jobs": 40, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 40}
+- Query diagnostic: {"elapsed_seconds": 3.923, "first_pass_survivors": 120, "group": "official", "jds_resolved": 120, "original_postings_resolved": 120, "page_budget": 6, "pages_fetched": 6, "query": "\"Ai Engineer\"", "raw_jobs": 120, "stop_reason": "page_budget", "unique_contribution": 120, "unique_jobs": 120}
+- Query diagnostic: {"elapsed_seconds": 1.908, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "\"Machine Learning Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.021, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "\"Data Scientist\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 0.211, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "\"Solutions Architect\"", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 2}
+- Query diagnostic: {"elapsed_seconds": 0.353, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "\"Data Engineer\"", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 3}
+- Query diagnostic: {"elapsed_seconds": 2.092, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 3, "query": "\"Platform Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.031, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "\"Full Stack Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.016, "first_pass_survivors": 25, "group": "official", "jds_resolved": 25, "original_postings_resolved": 25, "page_budget": 3, "pages_fetched": 3, "query": "\"Forward Deployed Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 25, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.871, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 12, "pages_fetched": 5, "query": "\"Software Engineer\"", "raw_jobs": 100, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 100}
+- Query diagnostic: {"elapsed_seconds": 1.983, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "\"Infrastructure Engineer\"", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.577, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 5, "pages_fetched": 3, "query": "\"Software Engineer III\"", "raw_jobs": 50, "stop_reason": "early_stop", "unique_contribution": 15, "unique_jobs": 50}
+- Query diagnostic: {"elapsed_seconds": 1.388, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 2, "pages_fetched": 2, "query": "\"Web Solutions Engineer\"", "raw_jobs": 40, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 40}
+- Query diagnostic: {"elapsed_seconds": 1.275, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 2, "pages_fetched": 2, "query": "\"DeepMind\"", "raw_jobs": 40, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 40}
 
 Sample normalized records:
 
 ```json
 [
+  {
+    "company": "Google",
+    "source": "google_official_careers",
+    "job_id": "135157146118431430",
+    "title": "Senior Test Engineer, CMOS Backplane, Raxium",
+    "location": "Fremont, CA, USA",
+    "official_url": "https://www.google.com/about/careers/applications/jobs/results/135157146118431430-senior-test-engineer-cmos-backplane-raxium",
+    "posted_date": "2026-12-28",
+    "updated_date": "2026-12-28",
+    "fetched_at": "2026-12-29T00:31:28.526572+00:00",
+    "date_confidence": "high",
+    "description": "Google's custom-designed machines make up one of the largest and most powerful computing infrastructures in the world. The Hardware Testing Engineering team ensures that this cutti"
+  },
   {
     "company": "Google",
     "source": "google_official_careers",
@@ -55,7 +68,7 @@ Sample normalized records:
     "official_url": "https://www.google.com/about/careers/applications/jobs/results/78607292685001414-senior-software-engineer-infrastructure-ai-and-infrastructure",
     "posted_date": "2025-11-06",
     "updated_date": "2026-12-24",
-    "fetched_at": "2026-12-28T15:31:17.147718+00:00",
+    "fetched_at": "2026-12-29T00:31:28.526572+00:00",
     "date_confidence": "high",
     "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products"
   },
@@ -68,7 +81,7 @@ Sample normalized records:
     "official_url": "https://www.google.com/about/careers/applications/jobs/results/139135058928640710-senior-software-engineer-ai-ml-youtube-ads-creative-optimization",
     "posted_date": "2026-12-23",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:31:17.147718+00:00",
+    "fetched_at": "2026-12-29T00:31:28.526572+00:00",
     "date_confidence": "high",
     "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products"
   },
@@ -81,7 +94,7 @@ Sample normalized records:
     "official_url": "https://www.google.com/about/careers/applications/jobs/results/114576367210635974-cloud-platforms-and-infrastructure-engineer-pso-northam",
     "posted_date": "2026-12-23",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:31:17.147718+00:00",
+    "fetched_at": "2026-12-29T00:31:28.526572+00:00",
     "date_confidence": "high",
     "description": "The Google Cloud Consulting Professional Services team guides customers through the moments that matter most in their cloud journey to help businesses thrive. We help customers tra"
   },
@@ -94,22 +107,9 @@ Sample normalized records:
     "official_url": "https://www.google.com/about/careers/applications/jobs/results/106950154560381638-senior-data-engineer-merchant-shopping",
     "posted_date": "2026-12-23",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:31:17.147718+00:00",
+    "fetched_at": "2026-12-29T00:31:28.526572+00:00",
     "date_confidence": "high",
     "description": "The Merchant Data Science team is a global group of data scientists and engineers across the US, London, and Zurich within Google's Merchant Shopping organization. Our mission is t"
-  },
-  {
-    "company": "Google",
-    "source": "google_official_careers",
-    "job_id": "73147318831850182",
-    "title": "Software Engineer, BigQuery Workload Management",
-    "location": "Kirkland, WA, USA",
-    "official_url": "https://www.google.com/about/careers/applications/jobs/results/73147318831850182-software-engineer-bigquery-workload-management",
-    "posted_date": "2026-12-23",
-    "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:31:17.147718+00:00",
-    "date_confidence": "high",
-    "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products"
   }
 ]
 ```
@@ -121,30 +121,30 @@ Sample normalized records:
 - Search URL/API: `https://www.amazon.jobs/en/search?base_query=software+engineer&country=USA&offset=0&result_limit=10&sort=recent`
 - Pagination: newest-first offset by 20; minimum 2 pages, then two seen pages + one overlap page; otherwise hits/cap
 - Pages/requests fetched: 48
-- HTTP requests/cumulative request time: 48 / 23.320s
-- Company elapsed time: 37.326s
+- HTTP requests/cumulative request time: 48 / 15.942s
+- Company elapsed time: 29.436s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 513, 'usable_jd': 513}
+- Relevant JD recovery: {'eligible': 511, 'usable_jd': 511}
 - Raw jobs found: 933
-- After US/location filtering: 799
-- With trustworthy posted_date: 799
+- After US/location filtering: 797
+- With trustworthy posted_date: 797
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 5.1, "first_pass_survivors": 120, "group": "official", "jds_resolved": 120, "original_postings_resolved": 120, "page_budget": 6, "pages_fetched": 6, "query": "ai engineer", "raw_jobs": 120, "stop_reason": "page_budget", "unique_contribution": 120, "unique_jobs": 120}
-- Query diagnostic: {"elapsed_seconds": 1.776, "first_pass_survivors": 50, "group": "official", "jds_resolved": 50, "original_postings_resolved": 50, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 54, "stop_reason": "page_budget", "unique_contribution": 50, "unique_jobs": 54}
-- Query diagnostic: {"elapsed_seconds": 2.311, "first_pass_survivors": 60, "group": "official", "jds_resolved": 60, "original_postings_resolved": 60, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 60, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.047, "first_pass_survivors": 58, "group": "official", "jds_resolved": 58, "original_postings_resolved": 58, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 58, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.369, "first_pass_survivors": 56, "group": "official", "jds_resolved": 56, "original_postings_resolved": 56, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 56, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.863, "first_pass_survivors": 44, "group": "official", "jds_resolved": 44, "original_postings_resolved": 44, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 47, "stop_reason": "page_budget", "unique_contribution": 44, "unique_jobs": 47}
-- Query diagnostic: {"elapsed_seconds": 0.818, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 12, "stop_reason": "early_stop", "unique_contribution": 12, "unique_jobs": 12}
-- Query diagnostic: {"elapsed_seconds": 2.907, "first_pass_survivors": 59, "group": "official", "jds_resolved": 59, "original_postings_resolved": 59, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 59, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 9.055, "first_pass_survivors": 210, "group": "official", "jds_resolved": 210, "original_postings_resolved": 210, "page_budget": 12, "pages_fetched": 12, "query": "software engineer", "raw_jobs": 240, "stop_reason": "page_budget", "unique_contribution": 210, "unique_jobs": 240}
-- Query diagnostic: {"elapsed_seconds": 2.2, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software development engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.149, "first_pass_survivors": 53, "group": "official", "jds_resolved": 53, "original_postings_resolved": 53, "page_budget": 3, "pages_fetched": 3, "query": "systems development engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 53, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.242, "first_pass_survivors": 45, "group": "official", "jds_resolved": 45, "original_postings_resolved": 45, "page_budget": 3, "pages_fetched": 3, "query": "site reliability engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 45, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 1.487, "first_pass_survivors": 32, "group": "official", "jds_resolved": 32, "original_postings_resolved": 32, "page_budget": 2, "pages_fetched": 2, "query": "applied scientist", "raw_jobs": 40, "stop_reason": "page_budget", "unique_contribution": 32, "unique_jobs": 40}
+- Query diagnostic: {"elapsed_seconds": 3.662, "first_pass_survivors": 120, "group": "official", "jds_resolved": 120, "original_postings_resolved": 120, "page_budget": 6, "pages_fetched": 6, "query": "ai engineer", "raw_jobs": 120, "stop_reason": "page_budget", "unique_contribution": 120, "unique_jobs": 120}
+- Query diagnostic: {"elapsed_seconds": 1.646, "first_pass_survivors": 50, "group": "official", "jds_resolved": 50, "original_postings_resolved": 50, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 54, "stop_reason": "page_budget", "unique_contribution": 50, "unique_jobs": 54}
+- Query diagnostic: {"elapsed_seconds": 1.875, "first_pass_survivors": 60, "group": "official", "jds_resolved": 60, "original_postings_resolved": 60, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 60, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.927, "first_pass_survivors": 58, "group": "official", "jds_resolved": 58, "original_postings_resolved": 58, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 58, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.946, "first_pass_survivors": 56, "group": "official", "jds_resolved": 56, "original_postings_resolved": 56, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 56, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.552, "first_pass_survivors": 44, "group": "official", "jds_resolved": 44, "original_postings_resolved": 44, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 48, "stop_reason": "page_budget", "unique_contribution": 44, "unique_jobs": 48}
+- Query diagnostic: {"elapsed_seconds": 0.293, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 11, "stop_reason": "early_stop", "unique_contribution": 11, "unique_jobs": 11}
+- Query diagnostic: {"elapsed_seconds": 1.868, "first_pass_survivors": 59, "group": "official", "jds_resolved": 59, "original_postings_resolved": 59, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 59, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 8.341, "first_pass_survivors": 210, "group": "official", "jds_resolved": 210, "original_postings_resolved": 210, "page_budget": 12, "pages_fetched": 12, "query": "software engineer", "raw_jobs": 240, "stop_reason": "page_budget", "unique_contribution": 210, "unique_jobs": 240}
+- Query diagnostic: {"elapsed_seconds": 1.511, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software development engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.923, "first_pass_survivors": 53, "group": "official", "jds_resolved": 53, "original_postings_resolved": 53, "page_budget": 3, "pages_fetched": 3, "query": "systems development engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 53, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.839, "first_pass_survivors": 44, "group": "official", "jds_resolved": 44, "original_postings_resolved": 44, "page_budget": 3, "pages_fetched": 3, "query": "site reliability engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 44, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.053, "first_pass_survivors": 32, "group": "official", "jds_resolved": 32, "original_postings_resolved": 32, "page_budget": 2, "pages_fetched": 2, "query": "applied scientist", "raw_jobs": 40, "stop_reason": "page_budget", "unique_contribution": 32, "unique_jobs": 40}
 
 Sample normalized records:
 
@@ -159,7 +159,7 @@ Sample normalized records:
     "official_url": "https://www.amazon.jobs/en/jobs/10634060/sr-network-development-engineer-ai-ml-systems-trainium-systems",
     "posted_date": "2026-12-22",
     "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:31:17.149513+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527244+00:00",
     "date_confidence": "high",
     "description": "Have you ever wondered what it takes to build the software systems that turn a rack of AI accelerators from inert silicon into a system a customer can run workloads on? Do you want"
   },
@@ -171,8 +171,8 @@ Sample normalized records:
     "location": "Redmond, Washington, USA",
     "official_url": "https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations",
     "posted_date": "2026-12-24",
-    "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:31:17.149513+00:00",
+    "updated_date": "2026-12-24",
+    "fetched_at": "2026-12-29T00:31:28.527244+00:00",
     "date_confidence": "high",
     "description": "Amazon Leo is Amazon’s low Earth orbit satellite network. Our mission is to deliver fast, reliable internet connectivity to customers beyond the reach of existing networks. From in"
   },
@@ -184,8 +184,8 @@ Sample normalized records:
     "location": "Seattle, Washington, USA",
     "official_url": "https://www.amazon.jobs/en/jobs/10635481/systems-development-engineer-aws-generative-ai-ml-servers",
     "posted_date": "2026-12-22",
-    "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:31:17.149513+00:00",
+    "updated_date": "2026-12-23",
+    "fetched_at": "2026-12-29T00:31:28.527244+00:00",
     "date_confidence": "high",
     "description": "AWS runs the world's largest fleet of AI/ML accelerator servers. When a model with billions of parameters trains across a large scale of GPUs, every minute of downtime costs real p"
   },
@@ -197,8 +197,8 @@ Sample normalized records:
     "location": "Seattle, Washington, USA",
     "official_url": "https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs",
     "posted_date": "2026-12-17",
-    "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:31:17.149513+00:00",
+    "updated_date": "2026-12-18",
+    "fetched_at": "2026-12-29T00:31:28.527244+00:00",
     "date_confidence": "high",
     "description": "The Velocity Labs team mission is to think beyond the confines of the normal product-orientated approach and to discover new ways to apply and embrace agentic AI. We have noticed h"
   },
@@ -210,8 +210,8 @@ Sample normalized records:
     "location": "Seattle, Washington, USA",
     "official_url": "https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training",
     "posted_date": "2026-12-18",
-    "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:31:17.149513+00:00",
+    "updated_date": "2026-12-19",
+    "fetched_at": "2026-12-29T00:31:28.527244+00:00",
     "date_confidence": "high",
     "description": "The Annapurna Labs team at Amazon Web Services (AWS) builds AWS Neuron, the software development kit used to accelerate deep learning and GenAI workloads on AWS Trainium, Amazon's "
   }
@@ -225,32 +225,45 @@ Sample normalized records:
 - Search URL/API: `https://jobs.apple.com/en-us/search?search=ai+engineer&location=united-states-USA&sort=newest&page=1`
 - Pagination: newest-first; minimum 2 pages, then two seen pages + one overlap page; otherwise total/cap
 - Pages/requests fetched: 42
-- HTTP requests/cumulative request time: 43 / 19.297s
-- Company elapsed time: 34.391s
+- HTTP requests/cumulative request time: 43 / 16.910s
+- Company elapsed time: 31.903s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 1 / 0 / 3
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 127, 'deterministic_skip': 1, 'ai_skip': 2, 'detail_requests': 1, 'detail_failure': 1, 'budget_deferred': 0, 'usable_jd': 126}
+- Relevant JD recovery: {'eligible': 132, 'deterministic_skip': 1, 'ai_skip': 2, 'detail_requests': 1, 'detail_failure': 1, 'budget_deferred': 0, 'usable_jd': 131}
 - Raw jobs found: 840
-- After US/location filtering: 282
-- With trustworthy posted_date: 282
+- After US/location filtering: 284
+- With trustworthy posted_date: 284
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 4.511, "first_pass_survivors": 120, "group": "official", "jds_resolved": 120, "original_postings_resolved": 120, "page_budget": 6, "pages_fetched": 6, "query": "ai engineer", "raw_jobs": 120, "stop_reason": "page_budget", "unique_contribution": 120, "unique_jobs": 120}
-- Query diagnostic: {"elapsed_seconds": 2.13, "first_pass_survivors": 23, "group": "official", "jds_resolved": 23, "original_postings_resolved": 23, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 23, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.091, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.035, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.487, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.09, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.201, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.086, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 8.799, "first_pass_survivors": 112, "group": "official", "jds_resolved": 112, "original_postings_resolved": 112, "page_budget": 12, "pages_fetched": 12, "query": "software engineer", "raw_jobs": 240, "stop_reason": "page_budget", "unique_contribution": 112, "unique_jobs": 240}
-- Query diagnostic: {"elapsed_seconds": 2.099, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 3, "query": "apps-and-frameworks-SFTWR-AF", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 15, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 4.288, "first_pass_survivors": 120, "group": "official", "jds_resolved": 120, "original_postings_resolved": 120, "page_budget": 6, "pages_fetched": 6, "query": "ai engineer", "raw_jobs": 120, "stop_reason": "page_budget", "unique_contribution": 120, "unique_jobs": 120}
+- Query diagnostic: {"elapsed_seconds": 2.118, "first_pass_survivors": 23, "group": "official", "jds_resolved": 23, "original_postings_resolved": 23, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 23, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.091, "first_pass_survivors": 8, "group": "official", "jds_resolved": 8, "original_postings_resolved": 8, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 8, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.059, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.223, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.228, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.241, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.187, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 8.6, "first_pass_survivors": 112, "group": "official", "jds_resolved": 112, "original_postings_resolved": 112, "page_budget": 12, "pages_fetched": 12, "query": "software engineer", "raw_jobs": 240, "stop_reason": "page_budget", "unique_contribution": 112, "unique_jobs": 240}
+- Query diagnostic: {"elapsed_seconds": 2.27, "first_pass_survivors": 16, "group": "official", "jds_resolved": 16, "original_postings_resolved": 16, "page_budget": 3, "pages_fetched": 3, "query": "apps-and-frameworks-SFTWR-AF", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 16, "unique_jobs": 60}
 
 Sample normalized records:
 
 ```json
 [
+  {
+    "company": "Apple",
+    "source": "apple_official_careers",
+    "job_id": "200702868-0836",
+    "title": "Visual Merchandising 3D Producer",
+    "location": "Cupertino, United States of America",
+    "official_url": "https://jobs.apple.com/en-us/details/200702868/visual-merchandising-3d-producer",
+    "posted_date": "2026-12-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:31:28.527469+00:00",
+    "date_confidence": "high",
+    "description": "Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of t"
+  },
   {
     "company": "Apple",
     "source": "apple_official_careers",
@@ -260,7 +273,7 @@ Sample normalized records:
     "official_url": "https://jobs.apple.com/en-us/details/200701863/sr-developer-tools-product-designer-human-interface-design-pa-t",
     "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.150912+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527469+00:00",
     "date_confidence": "high",
     "description": "Imagine what you could make at Apple. The Developer Experience Human Interface Design team conceptualizes, designs, and ships the tools that bring Apple’s platforms to life, from t"
   },
@@ -273,7 +286,7 @@ Sample normalized records:
     "official_url": "https://jobs.apple.com/en-us/details/200699627/developer-event-and-broadcast-producer-wwdr",
     "posted_date": "2026-12-24",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.150912+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527469+00:00",
     "date_confidence": "high",
     "description": "Imagine what you could do here! At Apple, live moments become extraordinary developer experiences and enduring content that reaches audiences around the world long after a show end"
   },
@@ -286,7 +299,7 @@ Sample normalized records:
     "official_url": "https://jobs.apple.com/en-us/details/200702260/sr-software-engineer-spatial-media-frameworks-vision-products-software",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.150912+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527469+00:00",
     "date_confidence": "high",
     "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience w"
   },
@@ -299,22 +312,9 @@ Sample normalized records:
     "official_url": "https://jobs.apple.com/en-us/details/200702560/health-sensing-hw-sensor-engineer",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.150912+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527469+00:00",
     "date_confidence": "high",
     "description": "The Health Sensing HW team develops groundbreaking health sensors that are central to helping our customers live a healthier lifestyle. We are looking for a sensor engineer with a "
-  },
-  {
-    "company": "Apple",
-    "source": "apple_official_careers",
-    "job_id": "200702527-3956",
-    "title": "RealityKit Framework Engineer, Vision Products Software",
-    "location": "Sunnyvale, United States of America",
-    "official_url": "https://jobs.apple.com/en-us/details/200702527/realitykit-framework-engineer-vision-products-software",
-    "posted_date": "2026-12-23",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.150912+00:00",
-    "date_confidence": "high",
-    "description": "Shape how apps come to life in spatial computing by building RealityKit, the framework developers use to bring 3D content into their apps. As part of the RealityKit team, you'll de"
   }
 ]
 ```
@@ -326,26 +326,26 @@ Sample normalized records:
 - Search URL/API: `https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=software+engineer&location=United+States&sort_by=timestamp&start=0&num=10`
 - Pagination: newest-first; minimum 2 pages, then two seen pages + one overlap page; otherwise count/cap
 - Pages/requests fetched: 39
-- HTTP requests/cumulative request time: 237 / 73.839s
-- Company elapsed time: 108.426s
+- HTTP requests/cumulative request time: 235 / 64.442s
+- Company elapsed time: 98.501s
 - Incremental mode/page cap: incremental / 12
-- Detail pages fetched/cache reused/prefilter skipped: 197 / 0 / 0
-- Detail cache statuses: {'fetched:new': 196, 'fetched:missing_detail': 1}
+- Detail pages fetched/cache reused/prefilter skipped: 195 / 0 / 0
+- Detail cache statuses: {'fetched:new': 194, 'fetched:missing_detail': 1}
 - Relevant JD recovery: {'eligible': 39, 'usable_jd': 39}
 - Raw jobs found: 390
-- After US/location filtering: 197
-- With trustworthy posted_date: 197
+- After US/location filtering: 195
+- With trustworthy posted_date: 195
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 27.469, "first_pass_survivors": 60, "group": "official", "jds_resolved": 60, "original_postings_resolved": 60, "page_budget": 6, "pages_fetched": 6, "query": "ai engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 60, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 9.838, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 16.085, "first_pass_survivors": 29, "group": "official", "jds_resolved": 29, "original_postings_resolved": 29, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 29, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 9.278, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 1.708, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.909, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 3.481, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 7.788, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 15, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 29.268, "first_pass_survivors": 52, "group": "official", "jds_resolved": 52, "original_postings_resolved": 52, "page_budget": 12, "pages_fetched": 12, "query": "software engineer", "raw_jobs": 120, "stop_reason": "page_budget", "unique_contribution": 52, "unique_jobs": 120}
+- Query diagnostic: {"elapsed_seconds": 26.485, "first_pass_survivors": 60, "group": "official", "jds_resolved": 60, "original_postings_resolved": 60, "page_budget": 6, "pages_fetched": 6, "query": "ai engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 60, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 7.566, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 13.358, "first_pass_survivors": 29, "group": "official", "jds_resolved": 29, "original_postings_resolved": 29, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 29, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 7.722, "first_pass_survivors": 17, "group": "official", "jds_resolved": 17, "original_postings_resolved": 17, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 17, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 1.243, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 1.645, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 6.801, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 12, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 6.611, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 26.674, "first_pass_survivors": 48, "group": "official", "jds_resolved": 48, "original_postings_resolved": 48, "page_budget": 12, "pages_fetched": 12, "query": "software engineer", "raw_jobs": 120, "stop_reason": "page_budget", "unique_contribution": 48, "unique_jobs": 120}
 
 Sample normalized records:
 
@@ -354,67 +354,67 @@ Sample normalized records:
   {
     "company": "Microsoft",
     "source": "microsoft_official_careers",
-    "job_id": "200072105",
-    "title": "Senior Software Engineer",
+    "job_id": "200069396",
+    "title": "Senior Hardware Engineer",
+    "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro; United States, Washington, Redmond; United States, California, Mountain View; United States, Texas, Austin",
+    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557110379",
+    "posted_date": "2026-12-29",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:31:28.527711+00:00",
+    "date_confidence": "high",
+    "description": "Overview Microsoft Silicon Cloud Hardware Infrastructure Engineering (SCHIE) is the team behind Microsoft’s expanding Cloud Infrastructure and responsible for powering Microsoft’s "
+  },
+  {
+    "company": "Microsoft",
+    "source": "microsoft_official_careers",
+    "job_id": "200067396",
+    "title": "Software Engineer",
     "location": "United States, Washington, Redmond",
-    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557145984",
+    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557073452",
     "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.151894+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527711+00:00",
     "date_confidence": "high",
-    "description": "Overview Microsoft is a company where passionate innovators come to collaborate, envision what can be and take their careers further. This is a world of more possibilities, more in"
+    "description": "Overview Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empow"
   },
   {
     "company": "Microsoft",
     "source": "microsoft_official_careers",
-    "job_id": "200067055",
-    "title": "Software Engineer II - XBOX",
-    "location": "United States, Washington, Redmond",
-    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557072549",
-    "posted_date": "2026-12-27",
+    "job_id": "200071705",
+    "title": "Senior Validation Engineer - Power and Performance",
+    "location": "United States, California, Mountain View",
+    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557139937",
+    "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.151894+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527711+00:00",
     "date_confidence": "high",
-    "description": "Overview Microsoft's Consumer Commerce Platform organization builds and operates the backend services that power content ingestion, publishing, and commerce experiences across Micr"
+    "description": "Overview Microsoft Silicon, Cloud Hardware, and Infrastructure Engineering (SCHIE) is the team behind Microsoft’s expanding Cloud Infrastructure and responsible for powering Micros"
   },
   {
     "company": "Microsoft",
     "source": "microsoft_official_careers",
-    "job_id": "200067053",
-    "title": "Senior Software Engineer - XBOX",
-    "location": "United States, Washington, Redmond",
-    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557072536",
-    "posted_date": "2026-12-27",
+    "job_id": "200066973",
+    "title": "Senior Silicon Validation Engineer - Reset & Recovery",
+    "location": "United States, California, Mountain View",
+    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557071337",
+    "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.151894+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527711+00:00",
     "date_confidence": "high",
-    "description": "Overview Microsoft's Consumer Commerce Platform organization builds and operates the backend services that power content ingestion, publishing, and commerce experiences across Micr"
+    "description": "Overview Microsoft Silicon, Cloud Hardware, and Infrastructure Engineering (SCHIE) is the team behind Microsoft’s expanding Cloud Infrastructure and responsible for powering Micros"
   },
   {
     "company": "Microsoft",
     "source": "microsoft_official_careers",
-    "job_id": "200070094",
-    "title": "Fiber Delivery Engineer",
-    "location": "United States, Illinois, Chicago; United States, Washington, Redmond; United States, Multiple Locations, Multiple Locations",
-    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557115403",
-    "posted_date": "2026-12-24",
+    "job_id": "200068224",
+    "title": "Software Engineer II - CTJ - Poly",
+    "location": "United States, Virginia, Reston; United States, Washington, Redmond; United States, Maryland, Annapolis Junction",
+    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557076233",
+    "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.151894+00:00",
+    "fetched_at": "2026-12-29T00:31:28.527711+00:00",
     "date_confidence": "high",
-    "description": "Overview Microsoft’s Cloud Operations & Innovation (CO+I) is the engine that powers our cloud services. Our infrastructure is comprised of a large global portfolio of more than 200"
-  },
-  {
-    "company": "Microsoft",
-    "source": "microsoft_official_careers",
-    "job_id": "200072142",
-    "title": "Senior Business Program Manager",
-    "location": "United States, Washington, Redmond",
-    "official_url": "https://apply.careers.microsoft.com/careers/job/1970393557147351",
-    "posted_date": "2026-12-23",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.151894+00:00",
-    "date_confidence": "high",
-    "description": "Overview Datacenter Portfolio Efficiency (DCPE) within Cloud Operations + Innovation (CO+I) drives measurable productivity, quality, and reliability outcomes across datacenter oper"
+    "description": "Overview Microsoft has an exciting opportunity for a Software Engineer II in the Cloud+AI Azure Data team. As part of a core product engineering group, you will develop features, i"
   }
 ]
 ```
@@ -426,8 +426,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.091s
-- Company elapsed time: 0.092s
+- HTTP requests/cumulative request time: 1 / 0.050s
+- Company elapsed time: 0.051s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -444,32 +444,58 @@ Sample normalized records:
 - Search URL/API: `https://salesforce.wd12.myworkdayjobs.com/External_Career_Site`
 - Pagination: offset=0,20,40,... ; limit=20; stop on empty/repeat or total
 - Pages/requests fetched: 28
-- HTTP requests/cumulative request time: 200 / 60.778s
-- Company elapsed time: 88.308s
+- HTTP requests/cumulative request time: 201 / 45.994s
+- Company elapsed time: 73.425s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 171 / 0 / 0
-- Detail cache statuses: {'fetched:new': 170, 'fetched:missing_detail': 1}
-- Relevant JD recovery: {'eligible': 38, 'usable_jd': 38}
-- Raw jobs found: 430
-- After US/location filtering: 171
-- With trustworthy posted_date: 171
+- Detail pages fetched/cache reused/prefilter skipped: 172 / 0 / 0
+- Detail cache statuses: {'fetched:new': 171, 'fetched:missing_detail': 1}
+- Relevant JD recovery: {'eligible': 39, 'usable_jd': 39}
+- Raw jobs found: 429
+- After US/location filtering: 172
+- With trustworthy posted_date: 172
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 33.696, "first_pass_survivors": 77, "group": "official", "jds_resolved": 77, "original_postings_resolved": 77, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 77, "unique_jobs": 80}
-- Query diagnostic: {"elapsed_seconds": 7.222, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 21, "stop_reason": "page_budget", "unique_contribution": 12, "unique_jobs": 21}
-- Query diagnostic: {"elapsed_seconds": 1.946, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 11, "stop_reason": "early_stop", "unique_contribution": 4, "unique_jobs": 11}
-- Query diagnostic: {"elapsed_seconds": 16.978, "first_pass_survivors": 39, "group": "official", "jds_resolved": 39, "original_postings_resolved": 39, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 39, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.259, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.336, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 6.682, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 27, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 27}
-- Query diagnostic: {"elapsed_seconds": 7.25, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 24, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 24}
-- Query diagnostic: {"elapsed_seconds": 6.791, "first_pass_survivors": 10, "group": "official", "jds_resolved": 10, "original_postings_resolved": 10, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 80}
-- Query diagnostic: {"elapsed_seconds": 2.287, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "software engineering mts", "raw_jobs": 7, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 7}
+- Query diagnostic: {"elapsed_seconds": 27.002, "first_pass_survivors": 77, "group": "official", "jds_resolved": 77, "original_postings_resolved": 77, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 77, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 6.36, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 21, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 21}
+- Query diagnostic: {"elapsed_seconds": 1.631, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 11, "stop_reason": "early_stop", "unique_contribution": 4, "unique_jobs": 11}
+- Query diagnostic: {"elapsed_seconds": 14.18, "first_pass_survivors": 39, "group": "official", "jds_resolved": 39, "original_postings_resolved": 39, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 39, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.211, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.103, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 5.624, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 26, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 26}
+- Query diagnostic: {"elapsed_seconds": 6.036, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 24, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 24}
+- Query diagnostic: {"elapsed_seconds": 5.801, "first_pass_survivors": 10, "group": "official", "jds_resolved": 10, "original_postings_resolved": 10, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 1.947, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "software engineering mts", "raw_jobs": 7, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 7}
 
 Sample normalized records:
 
 ```json
 [
+  {
+    "company": "Salesforce",
+    "source": "salesforce_official_careers",
+    "job_id": "JR362155",
+    "title": "Staff iOS Developer Experience Engineer - Slack",
+    "location": "California - San Francisco; Washington - Seattle; Mississippi - Remote; Washington - Bellevue",
+    "official_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1",
+    "posted_date": "2026-12-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:31:28.580891+00:00",
+    "date_confidence": "high",
+    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Software Engineerin"
+  },
+  {
+    "company": "Salesforce",
+    "source": "salesforce_official_careers",
+    "job_id": "JR372278",
+    "title": "Sr. Staff Software Engineer, Client Backend - Slack",
+    "location": "California - San Francisco; Washington - Seattle; New York - New York",
+    "official_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1",
+    "posted_date": "2026-12-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:31:28.580891+00:00",
+    "date_confidence": "high",
+    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Software Engineerin"
+  },
   {
     "company": "Salesforce",
     "source": "salesforce_official_careers",
@@ -479,7 +505,7 @@ Sample normalized records:
     "official_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Named-Account-Executive--Federal-Civilian_JR361795-1",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.244933+00:00",
+    "fetched_at": "2026-12-29T00:31:28.580891+00:00",
     "date_confidence": "high",
     "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Sales Job Details A"
   },
@@ -492,7 +518,7 @@ Sample normalized records:
     "official_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Product-Marketing-Senior-Manager_JR370459",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.244933+00:00",
+    "fetched_at": "2026-12-29T00:31:28.580891+00:00",
     "date_confidence": "high",
     "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Marketing & Communi"
   },
@@ -505,33 +531,7 @@ Sample normalized records:
     "official_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/AVP-Sales--Data-Foundations----US-Federal_JR371884",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.244933+00:00",
-    "date_confidence": "high",
-    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Sales Job Details A"
-  },
-  {
-    "company": "Salesforce",
-    "source": "salesforce_official_careers",
-    "job_id": "JR371883",
-    "title": "AVP Sales, Data Foundations+ - State, Local & Canada",
-    "location": "Virginia - Mclean",
-    "official_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/AVP-Sales--Data-Foundations----State--Local---Canada_JR371883",
-    "posted_date": "2026-12-23",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.244933+00:00",
-    "date_confidence": "high",
-    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Sales Job Details A"
-  },
-  {
-    "company": "Salesforce",
-    "source": "salesforce_official_careers",
-    "job_id": "JR373810",
-    "title": "Enterprise Account Executive - Listen Labs",
-    "location": "New York - New York; Texas - Austin; California - San Francisco",
-    "official_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810",
-    "posted_date": "2026-12-23",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:17.244933+00:00",
+    "fetched_at": "2026-12-29T00:31:28.580891+00:00",
     "date_confidence": "high",
     "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Sales Job Details A"
   }
@@ -545,8 +545,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.091s
-- Company elapsed time: 0.092s
+- HTTP requests/cumulative request time: 1 / 0.050s
+- Company elapsed time: 0.050s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -563,8 +563,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 11 / 0.853s
-- Company elapsed time: 0.869s
+- HTTP requests/cumulative request time: 11 / 1.341s
+- Company elapsed time: 1.352s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -581,26 +581,26 @@ Sample normalized records:
 - Search URL/API: `https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts`
 - Pagination: offset=0,50,...; limit=50; US city filter
 - Pages/requests fetched: 26
-- HTTP requests/cumulative request time: 26 / 20.487s
-- Company elapsed time: 24.792s
+- HTTP requests/cumulative request time: 26 / 20.742s
+- Company elapsed time: 24.881s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 396, 'usable_jd': 396}
-- Raw jobs found: 1233
-- After US/location filtering: 679
+- Relevant JD recovery: {'eligible': 397, 'usable_jd': 397}
+- Raw jobs found: 1231
+- After US/location filtering: 680
 - With trustworthy posted_date: 0
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 3.911, "first_pass_survivors": 199, "group": "official", "jds_resolved": 199, "original_postings_resolved": 199, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 200, "stop_reason": "page_budget", "unique_contribution": 199, "unique_jobs": 200}
-- Query diagnostic: {"elapsed_seconds": 2.757, "first_pass_survivors": 126, "group": "official", "jds_resolved": 126, "original_postings_resolved": 126, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 126, "unique_jobs": 150}
-- Query diagnostic: {"elapsed_seconds": 3.29, "first_pass_survivors": 106, "group": "official", "jds_resolved": 106, "original_postings_resolved": 106, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 106, "unique_jobs": 150}
-- Query diagnostic: {"elapsed_seconds": 2.673, "first_pass_survivors": 80, "group": "official", "jds_resolved": 80, "original_postings_resolved": 80, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 80, "unique_jobs": 150}
-- Query diagnostic: {"elapsed_seconds": 3.266, "first_pass_survivors": 60, "group": "official", "jds_resolved": 60, "original_postings_resolved": 60, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 60, "unique_jobs": 150}
-- Query diagnostic: {"elapsed_seconds": 3.125, "first_pass_survivors": 57, "group": "official", "jds_resolved": 57, "original_postings_resolved": 57, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 57, "unique_jobs": 150}
-- Query diagnostic: {"elapsed_seconds": 1.652, "first_pass_survivors": 21, "group": "official", "jds_resolved": 21, "original_postings_resolved": 21, "page_budget": 3, "pages_fetched": 2, "query": "full stack engineer", "raw_jobs": 79, "stop_reason": "early_stop", "unique_contribution": 21, "unique_jobs": 79}
-- Query diagnostic: {"elapsed_seconds": 0.664, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 4, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 4}
-- Query diagnostic: {"elapsed_seconds": 3.454, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 200, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 200}
+- Query diagnostic: {"elapsed_seconds": 3.693, "first_pass_survivors": 199, "group": "official", "jds_resolved": 199, "original_postings_resolved": 199, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 200, "stop_reason": "page_budget", "unique_contribution": 199, "unique_jobs": 200}
+- Query diagnostic: {"elapsed_seconds": 3.631, "first_pass_survivors": 125, "group": "official", "jds_resolved": 125, "original_postings_resolved": 125, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 125, "unique_jobs": 150}
+- Query diagnostic: {"elapsed_seconds": 3.5, "first_pass_survivors": 106, "group": "official", "jds_resolved": 106, "original_postings_resolved": 106, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 106, "unique_jobs": 150}
+- Query diagnostic: {"elapsed_seconds": 2.62, "first_pass_survivors": 79, "group": "official", "jds_resolved": 79, "original_postings_resolved": 79, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 79, "unique_jobs": 150}
+- Query diagnostic: {"elapsed_seconds": 2.537, "first_pass_survivors": 60, "group": "official", "jds_resolved": 60, "original_postings_resolved": 60, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 60, "unique_jobs": 150}
+- Query diagnostic: {"elapsed_seconds": 3.509, "first_pass_survivors": 60, "group": "official", "jds_resolved": 60, "original_postings_resolved": 60, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 60, "unique_jobs": 150}
+- Query diagnostic: {"elapsed_seconds": 1.507, "first_pass_survivors": 21, "group": "official", "jds_resolved": 21, "original_postings_resolved": 21, "page_budget": 3, "pages_fetched": 2, "query": "full stack engineer", "raw_jobs": 77, "stop_reason": "early_stop", "unique_contribution": 21, "unique_jobs": 77}
+- Query diagnostic: {"elapsed_seconds": 0.594, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 4, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 4}
+- Query diagnostic: {"elapsed_seconds": 3.288, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 200, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 200}
 
 Sample normalized records:
 
@@ -615,7 +615,7 @@ Sample normalized records:
     "official_url": "https://lifeattiktok.com/search/7668578318295386373",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:41.002678+00:00",
+    "fetched_at": "2026-12-29T00:31:53.579537+00:00",
     "date_confidence": "unknown",
     "description": "Our team focuses on the R&D of algorithm for TikTok international advertising customer growth. We leverage deep learning and large language model technologies to build an algorithm"
   },
@@ -628,7 +628,7 @@ Sample normalized records:
     "official_url": "https://lifeattiktok.com/search/7688211031676979509",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:41.002678+00:00",
+    "fetched_at": "2026-12-29T00:31:53.579537+00:00",
     "date_confidence": "unknown",
     "description": "The TikTok Engineering Intelligent Creation team develops the tools that help people turn creative ideas into content worth sharing. We support the full creation journey, from shoo"
   },
@@ -641,7 +641,7 @@ Sample normalized records:
     "official_url": "https://lifeattiktok.com/search/7669702702763018501",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:41.002678+00:00",
+    "fetched_at": "2026-12-29T00:31:53.579537+00:00",
     "date_confidence": "unknown",
     "description": "The Commercial AI-CRM and Transaction team focuses on TikTok advertiser growth algorithms. Leveraging deep learning and large language model technologies, the team builds an algori"
   },
@@ -654,7 +654,7 @@ Sample normalized records:
     "official_url": "https://lifeattiktok.com/search/7669702699627661573",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:41.002678+00:00",
+    "fetched_at": "2026-12-29T00:31:53.579537+00:00",
     "date_confidence": "unknown",
     "description": "The Commercial AI-CRM and Transaction team focuses on TikTok advertiser growth algorithms. Leveraging deep learning and large language model technologies, the team builds an algori"
   },
@@ -667,7 +667,7 @@ Sample normalized records:
     "official_url": "https://lifeattiktok.com/search/7678497203258919221",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:41.002678+00:00",
+    "fetched_at": "2026-12-29T00:31:53.579537+00:00",
     "date_confidence": "unknown",
     "description": "The TikTok Engineering Intelligent Creation team develops the tools that help people turn creative ideas into content worth sharing. We support the full creation journey, from shoo"
   }
@@ -681,26 +681,26 @@ Sample normalized records:
 - Search URL/API: `https://jobs.uber.com/en/jobs/?search=software%20engineer&page=1&pagesize=10`
 - Pagination: HCM finder offset=(page-1)*limit ; limit=20; stop on empty/repeat or TotalJobsCount (do not stop at pages 1–7)
 - Pages/requests fetched: 29
-- HTTP requests/cumulative request time: 228 / 67.549s
-- Company elapsed time: 99.133s
+- HTTP requests/cumulative request time: 232 / 64.306s
+- Company elapsed time: 96.171s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 199 / 0 / 0
-- Detail cache statuses: {'fetched:new': 199}
+- Detail pages fetched/cache reused/prefilter skipped: 203 / 0 / 0
+- Detail cache statuses: {'fetched:new': 203}
 - Relevant JD recovery: {'eligible': 29, 'usable_jd': 29}
 - Raw jobs found: 570
-- After US/location filtering: 199
-- With trustworthy posted_date: 199
+- After US/location filtering: 203
+- With trustworthy posted_date: 203
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 28.048, "first_pass_survivors": 63, "group": "official", "jds_resolved": 63, "original_postings_resolved": 63, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 63, "unique_jobs": 80}
-- Query diagnostic: {"elapsed_seconds": 11.766, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 9.352, "first_pass_survivors": 23, "group": "official", "jds_resolved": 23, "original_postings_resolved": 23, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 51, "stop_reason": "page_budget", "unique_contribution": 23, "unique_jobs": 51}
-- Query diagnostic: {"elapsed_seconds": 15.592, "first_pass_survivors": 28, "group": "official", "jds_resolved": 28, "original_postings_resolved": 28, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 59, "stop_reason": "page_budget", "unique_contribution": 28, "unique_jobs": 59}
-- Query diagnostic: {"elapsed_seconds": 7.207, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 12, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 4.382, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 9.418, "first_pass_survivors": 17, "group": "official", "jds_resolved": 17, "original_postings_resolved": 17, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 17, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 5.851, "first_pass_survivors": 10, "group": "official", "jds_resolved": 10, "original_postings_resolved": 10, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 7.517, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 12, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 25.916, "first_pass_survivors": 63, "group": "official", "jds_resolved": 63, "original_postings_resolved": 63, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 63, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 13.032, "first_pass_survivors": 31, "group": "official", "jds_resolved": 31, "original_postings_resolved": 31, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 31, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 9.914, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 51, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 51}
+- Query diagnostic: {"elapsed_seconds": 10.936, "first_pass_survivors": 29, "group": "official", "jds_resolved": 29, "original_postings_resolved": 29, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 59, "stop_reason": "page_budget", "unique_contribution": 29, "unique_jobs": 59}
+- Query diagnostic: {"elapsed_seconds": 9.936, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 3.707, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 8.855, "first_pass_survivors": 19, "group": "official", "jds_resolved": 19, "original_postings_resolved": 19, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 19, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 5.618, "first_pass_survivors": 9, "group": "official", "jds_resolved": 9, "original_postings_resolved": 9, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 9, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 8.257, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 12, "unique_jobs": 80}
 
 Sample normalized records:
 
@@ -715,7 +715,7 @@ Sample normalized records:
     "official_url": "https://jobs.uber.com/en/jobs/306231",
     "posted_date": "2026-12-17",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:47.681539+00:00",
+    "fetched_at": "2026-12-29T00:31:57.964578+00:00",
     "date_confidence": "high",
     "description": "About the Role Engineering at Uber means building for real-world impact under real-world constraints. The problems are complex, the systems are massive, and the pace is fast. You’l"
   },
@@ -728,7 +728,7 @@ Sample normalized records:
     "official_url": "https://jobs.uber.com/en/jobs/145860",
     "posted_date": "2026-07-17",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:47.681539+00:00",
+    "fetched_at": "2026-12-29T00:31:57.964578+00:00",
     "date_confidence": "high",
     "description": "About the Team: The Applied AI team collaborates with product teams across Uber to deliver innovative AI solutions for core business problems. We work closely with engineering, pro"
   },
@@ -741,7 +741,7 @@ Sample normalized records:
     "official_url": "https://jobs.uber.com/en/jobs/146988",
     "posted_date": "2026-06-19",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:47.681539+00:00",
+    "fetched_at": "2026-12-29T00:31:57.964578+00:00",
     "date_confidence": "high",
     "description": "About the Team The Applied AI team collaborates with product teams across Uber to deliver innovative AI solutions for core business problems. We work closely with engineering, prod"
   },
@@ -754,7 +754,7 @@ Sample normalized records:
     "official_url": "https://jobs.uber.com/en/jobs/305364",
     "posted_date": "2026-11-30",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:47.681539+00:00",
+    "fetched_at": "2026-12-29T00:31:57.964578+00:00",
     "date_confidence": "high",
     "description": "The Team Uber’s security organization enables safe and secure innovation while protecting the people and communities we serve. As AI agents become increasingly integrated into how "
   },
@@ -767,7 +767,7 @@ Sample normalized records:
     "official_url": "https://jobs.uber.com/en/jobs/303785",
     "posted_date": "2026-10-19",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:47.681539+00:00",
+    "fetched_at": "2026-12-29T00:31:57.964578+00:00",
     "date_confidence": "high",
     "description": "About the role and team At Uber, machine learning powers some of the most complex real-time decisions in the world — from matching riders with drivers and optimizing marketplace ef"
   }
@@ -781,12 +781,12 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.347s
-- Company elapsed time: 2.255s
+- HTTP requests/cumulative request time: 1 / 0.356s
+- Company elapsed time: 1.889s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 83, 'usable_jd': 83}
+- Relevant JD recovery: {'eligible': 82, 'usable_jd': 82}
 - Raw jobs found: 395
 - After US/location filtering: 395
 - With trustworthy posted_date: 395
@@ -805,20 +805,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502147",
     "posted_date": "2026-12-18",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:31:54.476843+00:00",
-    "date_confidence": "high",
-    "description": "<div class=\"content-intro\"><p><img style=\"display: none; max-width: 100%;\" src=\"https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806\" width=\"1px\">"
-  },
-  {
-    "company": "DoorDash",
-    "source": "doordash_official_careers",
-    "job_id": "7467955",
-    "title": "Account Executive",
-    "location": "Philadelphia, PA; Pittsburgh, PA; Allentown, PA; Buffalo, NY; Rochester, NY; Syracuse, NY; Trenton, NJ; Atlantic City, NJ; Hartford, CT; New Haven, CT; Boston, MA; Worcester, MA; Springfield, MA; Providence, RI; Manchester, NH; Nashua, NH; Portland, ME; Burlington, VT; Charlotte, NC; Raleigh, NC; Greensboro, NC; Charleston, SC; Columbia, SC; Greenville, SC; Nashville, TN; Memphis, TN; Knoxville, TN; Tempe, AZ",
-    "official_url": "https://job-boards.greenhouse.io/doordashusa/jobs/7467955",
-    "posted_date": "2025-12-12",
-    "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:31:54.476843+00:00",
+    "fetched_at": "2026-12-29T00:31:58.834699+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><img style=\"display: none; max-width: 100%;\" src=\"https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806\" width=\"1px\">"
   },
@@ -831,7 +818,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498637",
     "posted_date": "2026-12-17",
     "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:31:54.476843+00:00",
+    "fetched_at": "2026-12-29T00:31:58.834699+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><img style=\"display: none; max-width: 100%;\" src=\"https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806\" width=\"1px\">"
   },
@@ -844,7 +831,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8493290",
     "posted_date": "2026-12-16",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:31:54.476843+00:00",
+    "fetched_at": "2026-12-29T00:31:58.834699+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><img style=\"display: none; max-width: 100%;\" src=\"https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806\" width=\"1px\">"
   },
@@ -857,7 +844,20 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8068432",
     "posted_date": "2026-07-15",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:31:54.476843+00:00",
+    "fetched_at": "2026-12-29T00:31:58.834699+00:00",
+    "date_confidence": "high",
+    "description": "<div class=\"content-intro\"><p><img style=\"display: none; max-width: 100%;\" src=\"https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806\" width=\"1px\">"
+  },
+  {
+    "company": "DoorDash",
+    "source": "doordash_official_careers",
+    "job_id": "8498038",
+    "title": "Account Executive Enterprise - Ad Sales",
+    "location": "Los Angeles, CA; Atlanta, GA; Chicago, IL; Seattle, WA; Los Angeles, CA",
+    "official_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498038",
+    "posted_date": "2026-12-17",
+    "updated_date": "2026-12-17",
+    "fetched_at": "2026-12-29T00:31:58.834699+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><img style=\"display: none; max-width: 100%;\" src=\"https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806\" width=\"1px\">"
   }
@@ -871,26 +871,26 @@ Sample normalized records:
 - Search URL/API: `https://wd1.myworkdaysite.com/recruiting/snapchat/snap`
 - Pagination: offset=0,20,40,... ; limit=20; stop on empty/repeat or total
 - Pages/requests fetched: 23
-- HTTP requests/cumulative request time: 116 / 42.740s
-- Company elapsed time: 58.892s
+- HTTP requests/cumulative request time: 116 / 41.601s
+- Company elapsed time: 57.620s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 92 / 0 / 0
 - Detail cache statuses: {'fetched:new': 91, 'fetched:missing_detail': 1}
-- Relevant JD recovery: {'eligible': 17, 'usable_jd': 17}
-- Raw jobs found: 357
+- Relevant JD recovery: {'eligible': 18, 'usable_jd': 18}
+- Raw jobs found: 358
 - After US/location filtering: 92
 - With trustworthy posted_date: 92
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 25.472, "first_pass_survivors": 52, "group": "official", "jds_resolved": 52, "original_postings_resolved": 52, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 67, "stop_reason": "page_budget", "unique_contribution": 52, "unique_jobs": 67}
-- Query diagnostic: {"elapsed_seconds": 5.089, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 33, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 33}
-- Query diagnostic: {"elapsed_seconds": 0.866, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 10, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 7.246, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 31, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 31}
-- Query diagnostic: {"elapsed_seconds": 7.009, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 4.729, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 1.42, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 14, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 14}
-- Query diagnostic: {"elapsed_seconds": 0.73, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 2}
-- Query diagnostic: {"elapsed_seconds": 5.576, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 24.557, "first_pass_survivors": 51, "group": "official", "jds_resolved": 51, "original_postings_resolved": 51, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 66, "stop_reason": "page_budget", "unique_contribution": 51, "unique_jobs": 66}
+- Query diagnostic: {"elapsed_seconds": 5.367, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 34, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 34}
+- Query diagnostic: {"elapsed_seconds": 0.611, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 11, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 11}
+- Query diagnostic: {"elapsed_seconds": 7.029, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 31, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 31}
+- Query diagnostic: {"elapsed_seconds": 6.975, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 4.746, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.47, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 14, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 14}
+- Query diagnostic: {"elapsed_seconds": 0.601, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 2}
+- Query diagnostic: {"elapsed_seconds": 5.48, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 80}
 
 Sample normalized records:
 
@@ -905,7 +905,7 @@ Sample normalized records:
     "official_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Director--ML---AI-Platform-Engineering_R0047688-1",
     "posted_date": "2026-12-04",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:56.733378+00:00",
+    "fetched_at": "2026-12-29T00:32:00.724948+00:00",
     "date_confidence": "high",
     "description": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empo"
   },
@@ -918,7 +918,7 @@ Sample normalized records:
     "official_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Manager--Software-Engineering_H226EM8-1",
     "posted_date": "2026-11-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:56.733378+00:00",
+    "fetched_at": "2026-12-29T00:32:00.724948+00:00",
     "date_confidence": "high",
     "description": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empo"
   },
@@ -931,7 +931,7 @@ Sample normalized records:
     "official_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Senior-Principal-Software-Engineer_R0047786",
     "posted_date": "2026-12-14",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:56.733378+00:00",
+    "fetched_at": "2026-12-29T00:32:00.724948+00:00",
     "date_confidence": "high",
     "description": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empo"
   },
@@ -944,7 +944,7 @@ Sample normalized records:
     "official_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Design-Engineer--Core-Snapchat_R0046158-1",
     "posted_date": "2026-11-10",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:56.733378+00:00",
+    "fetched_at": "2026-12-29T00:32:00.724948+00:00",
     "date_confidence": "high",
     "description": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empo"
   },
@@ -957,7 +957,7 @@ Sample normalized records:
     "official_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Quality-Engineer--Level-4_R0047306-1",
     "posted_date": "2026-11-10",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:31:56.733378+00:00",
+    "fetched_at": "2026-12-29T00:32:00.724948+00:00",
     "date_confidence": "high",
     "description": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empo"
   }
@@ -971,8 +971,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/pinterest/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.211s
-- Company elapsed time: 0.619s
+- HTTP requests/cumulative request time: 1 / 0.123s
+- Company elapsed time: 0.444s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -995,7 +995,7 @@ Sample normalized records:
     "official_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348",
     "posted_date": "2026-12-14",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:32:05.795627+00:00",
+    "fetched_at": "2026-12-29T00:32:18.461489+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p> <p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilitie"
   },
@@ -1008,7 +1008,7 @@ Sample normalized records:
     "official_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399210",
     "posted_date": "2026-11-25",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:32:05.795627+00:00",
+    "fetched_at": "2026-12-29T00:32:18.461489+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p> <p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilitie"
   },
@@ -1021,7 +1021,7 @@ Sample normalized records:
     "official_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
     "posted_date": "2026-12-03",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:32:05.795627+00:00",
+    "fetched_at": "2026-12-29T00:32:18.461489+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p> <p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilitie"
   },
@@ -1034,7 +1034,7 @@ Sample normalized records:
     "official_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746",
     "posted_date": "2026-12-03",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:32:05.795627+00:00",
+    "fetched_at": "2026-12-29T00:32:18.461489+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p> <p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilitie"
   },
@@ -1047,7 +1047,7 @@ Sample normalized records:
     "official_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8027430",
     "posted_date": "2026-10-15",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:32:05.795627+00:00",
+    "fetched_at": "2026-12-29T00:32:18.461489+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p> <p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilitie"
   }
@@ -1061,15 +1061,15 @@ Sample normalized records:
 - Search URL/API: `https://api.ashbyhq.com/posting-api/job-board/snowflake`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.176s
-- Company elapsed time: 0.727s
+- HTTP requests/cumulative request time: 1 / 0.133s
+- Company elapsed time: 0.567s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 57, 'usable_jd': 57}
-- Raw jobs found: 396
-- After US/location filtering: 285
-- With trustworthy posted_date: 285
+- Raw jobs found: 391
+- After US/location filtering: 281
+- With trustworthy posted_date: 281
 - Errors/403s: none
 
 Sample normalized records:
@@ -1085,7 +1085,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/snowflake/326397e8-63fe-4b32-aba3-62b1a732b3c4",
     "posted_date": "2026-12-21",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:06.415765+00:00",
+    "fetched_at": "2026-12-29T00:32:18.906527+00:00",
     "date_confidence": "high",
     "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to "
   },
@@ -1098,7 +1098,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/snowflake/57131f28-cdf8-4776-aa87-8f9339e494ab",
     "posted_date": "2026-11-13",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:06.415765+00:00",
+    "fetched_at": "2026-12-29T00:32:18.906527+00:00",
     "date_confidence": "high",
     "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to "
   },
@@ -1111,7 +1111,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/snowflake/826a07d2-ed38-4861-9442-8e687d9ba061",
     "posted_date": "2026-12-09",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:06.415765+00:00",
+    "fetched_at": "2026-12-29T00:32:18.906527+00:00",
     "date_confidence": "high",
     "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to "
   },
@@ -1124,7 +1124,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/snowflake/db1375f0-ea5d-404a-b640-259f94dbc995",
     "posted_date": "2026-07-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:06.415765+00:00",
+    "fetched_at": "2026-12-29T00:32:18.906527+00:00",
     "date_confidence": "high",
     "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to "
   },
@@ -1137,7 +1137,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/snowflake/3eb872af-0ab1-4986-8f72-e7321fcd1538",
     "posted_date": "2026-02-06",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:06.415765+00:00",
+    "fetched_at": "2026-12-29T00:32:18.906527+00:00",
     "date_confidence": "high",
     "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to "
   }
@@ -1151,8 +1151,8 @@ Sample normalized records:
 - Search URL/API: `https://careers.smartrecruiters.com/ServiceNow`
 - Pagination: offset=0,100,... ; country=us; stop on empty/repeat or totalFound
 - Pages/requests fetched: 9
-- HTTP requests/cumulative request time: 9 / 1.613s
-- Company elapsed time: 1.613s
+- HTTP requests/cumulative request time: 9 / 1.999s
+- Company elapsed time: 2.000s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -1162,15 +1162,15 @@ Sample normalized records:
 - With trustworthy posted_date: 0
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 0.253, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.179, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.165, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.161, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.173, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.172, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.172, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.171, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.169, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.227, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.248, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.205, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.213, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.219, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.214, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.234, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.209, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.23, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
 
 ## LinkedIn
 
@@ -1197,26 +1197,26 @@ Sample normalized records:
 - Search URL/API: `https://bloomberg.avature.net/careers/SearchJobs?q=software+engineer&jobRecordsPerPage=12&jobOffset=0`
 - Pagination: jobOffset=0,12,... ; stop on empty/repeat or short page
 - Pages/requests fetched: 29
-- HTTP requests/cumulative request time: 53 / 58.720s
-- Company elapsed time: 71.555s
+- HTTP requests/cumulative request time: 52 / 62.425s
+- Company elapsed time: 74.761s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 24 / 0 / 0
-- Detail cache statuses: {'fetched:missing_detail': 24}
-- Relevant JD recovery: {'eligible': 8, 'usable_jd': 8}
+- Detail pages fetched/cache reused/prefilter skipped: 23 / 0 / 0
+- Detail cache statuses: {'fetched:missing_detail': 23}
+- Relevant JD recovery: {'eligible': 7, 'usable_jd': 7}
 - Raw jobs found: 348
-- After US/location filtering: 24
+- After US/location filtering: 23
 - With trustworthy posted_date: 0
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 34.202, "first_pass_survivors": 24, "group": "official", "jds_resolved": 24, "original_postings_resolved": 24, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 48, "stop_reason": "page_budget", "unique_contribution": 24, "unique_jobs": 48}
-- Query diagnostic: {"elapsed_seconds": 4.417, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
-- Query diagnostic: {"elapsed_seconds": 4.495, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
-- Query diagnostic: {"elapsed_seconds": 4.561, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
-- Query diagnostic: {"elapsed_seconds": 4.536, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
-- Query diagnostic: {"elapsed_seconds": 4.414, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
-- Query diagnostic: {"elapsed_seconds": 4.546, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
-- Query diagnostic: {"elapsed_seconds": 4.41, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
-- Query diagnostic: {"elapsed_seconds": 5.974, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 48, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 48}
+- Query diagnostic: {"elapsed_seconds": 36.081, "first_pass_survivors": 23, "group": "official", "jds_resolved": 23, "original_postings_resolved": 23, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 48, "stop_reason": "page_budget", "unique_contribution": 23, "unique_jobs": 48}
+- Query diagnostic: {"elapsed_seconds": 4.781, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
+- Query diagnostic: {"elapsed_seconds": 4.616, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
+- Query diagnostic: {"elapsed_seconds": 4.537, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
+- Query diagnostic: {"elapsed_seconds": 4.555, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
+- Query diagnostic: {"elapsed_seconds": 4.769, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
+- Query diagnostic: {"elapsed_seconds": 4.593, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
+- Query diagnostic: {"elapsed_seconds": 4.586, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
+- Query diagnostic: {"elapsed_seconds": 6.243, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 48, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 48}
 
 Sample normalized records:
 
@@ -1231,7 +1231,7 @@ Sample normalized records:
     "official_url": "https://bloomberg.avature.net/careers/JobDetail/Bloomberg-Intelligence-Technology-Hardware-Equity-Research-Associate-7-Month-Contract/46719",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:08.758136+00:00",
+    "fetched_at": "2026-12-29T00:32:21.475174+00:00",
     "date_confidence": "unknown",
     "description": "Description & Requirements Bloomberg brings transparency to global markets and the decisions that move them. More than 375,000 professionals — from the world’s top banks, financial"
   },
@@ -1244,7 +1244,7 @@ Sample normalized records:
     "official_url": "https://bloomberg.avature.net/careers/JobDetail/Index-Relationship-Manager-Asset-Owners-Enterprise-Sales/46718",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:08.758136+00:00",
+    "fetched_at": "2026-12-29T00:32:21.475174+00:00",
     "date_confidence": "unknown",
     "description": "Description & Requirements Bloomberg brings transparency to global markets and the decisions that move them. More than 375,000 professionals — from the world’s top banks, financial"
   },
@@ -1257,7 +1257,7 @@ Sample normalized records:
     "official_url": "https://bloomberg.avature.net/careers/JobDetail/Market-Specialist-Digital-Infrastructure-AI-Power-BloombergNEF/46709",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:08.758136+00:00",
+    "fetched_at": "2026-12-29T00:32:21.475174+00:00",
     "date_confidence": "unknown",
     "description": "Description & Requirements Bloomberg brings transparency to global markets and the decisions that move them. More than 375,000 professionals — from the world’s top banks, financial"
   },
@@ -1270,7 +1270,7 @@ Sample normalized records:
     "official_url": "https://bloomberg.avature.net/careers/JobDetail/Client-Marketer-Bloomberg-Media/46684",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:08.758136+00:00",
+    "fetched_at": "2026-12-29T00:32:21.475174+00:00",
     "date_confidence": "unknown",
     "description": "Description & Requirements Bloomberg brings transparency to global markets and the decisions that move them. More than 375,000 professionals — from the world’s top banks, financial"
   },
@@ -1283,7 +1283,7 @@ Sample normalized records:
     "official_url": "https://bloomberg.avature.net/careers/JobDetail/Senior-Producer-Technology/46678",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:08.758136+00:00",
+    "fetched_at": "2026-12-29T00:32:21.475174+00:00",
     "date_confidence": "unknown",
     "description": "Description & Requirements Bloomberg brings transparency to global markets and the decisions that move them. More than 375,000 professionals — from the world’s top banks, financial"
   }
@@ -1297,41 +1297,41 @@ Sample normalized records:
 - Search URL/API: `https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?keyword=software+engineer`
 - Pagination: finder offset=0,20,... ; limit=20; stop on empty/repeat or TotalJobsCount
 - Pages/requests fetched: 63
-- HTTP requests/cumulative request time: 593 / 160.421s
-- Company elapsed time: 241.971s
+- HTTP requests/cumulative request time: 600 / 127.579s
+- Company elapsed time: 209.509s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 530 / 0 / 0
-- Detail cache statuses: {'fetched:new': 519, 'fetched:missing_detail': 10}
-- Relevant JD recovery: {'eligible': 126, 'usable_jd': 126}
+- Detail pages fetched/cache reused/prefilter skipped: 537 / 0 / 0
+- Detail cache statuses: {'fetched:new': 524, 'fetched:missing_detail': 13}
+- Relevant JD recovery: {'eligible': 124, 'usable_jd': 124}
 - Raw jobs found: 1255
-- After US/location filtering: 529
-- With trustworthy posted_date: 529
+- After US/location filtering: 537
+- With trustworthy posted_date: 537
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 19.725, "first_pass_survivors": 53, "group": "official", "jds_resolved": 53, "original_postings_resolved": 53, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 53, "unique_jobs": 80}
-- Query diagnostic: {"elapsed_seconds": 14.224, "first_pass_survivors": 38, "group": "official", "jds_resolved": 38, "original_postings_resolved": 38, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 38, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 17.124, "first_pass_survivors": 40, "group": "official", "jds_resolved": 40, "original_postings_resolved": 40, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 40, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 14.961, "first_pass_survivors": 38, "group": "official", "jds_resolved": 38, "original_postings_resolved": 38, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 38, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 15.492, "first_pass_survivors": 29, "group": "official", "jds_resolved": 29, "original_postings_resolved": 29, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 29, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 10.488, "first_pass_survivors": 25, "group": "official", "jds_resolved": 25, "original_postings_resolved": 25, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 25, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 11.987, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 8.85, "first_pass_survivors": 19, "group": "official", "jds_resolved": 19, "original_postings_resolved": 19, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 19, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 8.284, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 80}
-- Query diagnostic: {"elapsed_seconds": 15.211, "first_pass_survivors": 41, "group": "official", "jds_resolved": 41, "original_postings_resolved": 41, "page_budget": 3, "pages_fetched": 3, "query": "full stack", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 41, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 11.945, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "python react", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 12.956, "first_pass_survivors": 16, "group": "official", "jds_resolved": 16, "original_postings_resolved": 16, "page_budget": 3, "pages_fetched": 2, "query": "pyspark databricks", "raw_jobs": 35, "stop_reason": "early_stop", "unique_contribution": 16, "unique_jobs": 35}
-- Query diagnostic: {"elapsed_seconds": 9.256, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "experienced software engineer java python", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 8.637, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 3, "pages_fetched": 3, "query": "agentic ai", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 12.861, "first_pass_survivors": 33, "group": "official", "jds_resolved": 33, "original_postings_resolved": 33, "page_budget": 3, "pages_fetched": 3, "query": "site reliability engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 33, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 5.957, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "software engineer ii", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 14.925, "first_pass_survivors": 35, "group": "official", "jds_resolved": 35, "original_postings_resolved": 35, "page_budget": 3, "pages_fetched": 3, "query": "infrastructure engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 35, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 6.316, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "security engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 10.829, "first_pass_survivors": 26, "group": "official", "jds_resolved": 26, "original_postings_resolved": 26, "page_budget": 3, "pages_fetched": 3, "query": "quantitative developer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 26, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 4.274, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 1, "pages_fetched": 1, "query": "software engineer java spring", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 20}
-- Query diagnostic: {"elapsed_seconds": 1.524, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 1, "pages_fetched": 1, "query": "software engineer python authe", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 20}
-- Query diagnostic: {"elapsed_seconds": 1.477, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 1, "pages_fetched": 1, "query": "aws data platform engineer", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 20}
-- Query diagnostic: {"elapsed_seconds": 1.867, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 1, "pages_fetched": 1, "query": "data engineer applied ai", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 20}
-- Query diagnostic: {"elapsed_seconds": 2.799, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 1, "pages_fetched": 1, "query": "asset management technology", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 20}
+- Query diagnostic: {"elapsed_seconds": 18.586, "first_pass_survivors": 53, "group": "official", "jds_resolved": 53, "original_postings_resolved": 53, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 53, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 13.333, "first_pass_survivors": 38, "group": "official", "jds_resolved": 38, "original_postings_resolved": 38, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 38, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 13.627, "first_pass_survivors": 40, "group": "official", "jds_resolved": 40, "original_postings_resolved": 40, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 40, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 17.142, "first_pass_survivors": 40, "group": "official", "jds_resolved": 40, "original_postings_resolved": 40, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 40, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 10.783, "first_pass_survivors": 29, "group": "official", "jds_resolved": 29, "original_postings_resolved": 29, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 29, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 9.442, "first_pass_survivors": 24, "group": "official", "jds_resolved": 24, "original_postings_resolved": 24, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 24, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 8.539, "first_pass_survivors": 21, "group": "official", "jds_resolved": 21, "original_postings_resolved": 21, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 21, "unique_jobs": 59}
+- Query diagnostic: {"elapsed_seconds": 8.974, "first_pass_survivors": 23, "group": "official", "jds_resolved": 23, "original_postings_resolved": 23, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 23, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 7.81, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 15, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 14.569, "first_pass_survivors": 41, "group": "official", "jds_resolved": 41, "original_postings_resolved": 41, "page_budget": 3, "pages_fetched": 3, "query": "full stack", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 41, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 6.682, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "python react", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 5.897, "first_pass_survivors": 16, "group": "official", "jds_resolved": 16, "original_postings_resolved": 16, "page_budget": 3, "pages_fetched": 2, "query": "pyspark databricks", "raw_jobs": 35, "stop_reason": "early_stop", "unique_contribution": 16, "unique_jobs": 35}
+- Query diagnostic: {"elapsed_seconds": 8.731, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "experienced software engineer java python", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 7.336, "first_pass_survivors": 17, "group": "official", "jds_resolved": 17, "original_postings_resolved": 17, "page_budget": 3, "pages_fetched": 3, "query": "agentic ai", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 17, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 11.63, "first_pass_survivors": 33, "group": "official", "jds_resolved": 33, "original_postings_resolved": 33, "page_budget": 3, "pages_fetched": 3, "query": "site reliability engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 33, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 5.755, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "software engineer ii", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 12.933, "first_pass_survivors": 37, "group": "official", "jds_resolved": 37, "original_postings_resolved": 37, "page_budget": 3, "pages_fetched": 3, "query": "infrastructure engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 37, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 5.399, "first_pass_survivors": 9, "group": "official", "jds_resolved": 9, "original_postings_resolved": 9, "page_budget": 3, "pages_fetched": 3, "query": "security engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 9, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 11.331, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "quantitative developer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 4.033, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 1, "pages_fetched": 1, "query": "software engineer java spring", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 20}
+- Query diagnostic: {"elapsed_seconds": 1.41, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 1, "pages_fetched": 1, "query": "software engineer python authe", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 20}
+- Query diagnostic: {"elapsed_seconds": 1.383, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 1, "pages_fetched": 1, "query": "aws data platform engineer", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 20}
+- Query diagnostic: {"elapsed_seconds": 1.67, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 1, "pages_fetched": 1, "query": "data engineer applied ai", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 20}
+- Query diagnostic: {"elapsed_seconds": 2.511, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 1, "pages_fetched": 1, "query": "asset management technology", "raw_jobs": 20, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 20}
 
 Sample normalized records:
 
@@ -1346,7 +1346,7 @@ Sample normalized records:
     "official_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573",
     "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:45.554012+00:00",
+    "fetched_at": "2026-12-29T00:32:42.007097+00:00",
     "date_confidence": "high",
     "description": "JPMC is hiring to join the growing Asset and Wealth Management AI Engineering team. We are executing like a startup and building next-generation technology that combines JPMC uniqu"
   },
@@ -1359,7 +1359,7 @@ Sample normalized records:
     "official_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210770041",
     "posted_date": "2026-08-26",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:45.554012+00:00",
+    "fetched_at": "2026-12-29T00:32:42.007097+00:00",
     "date_confidence": "high",
     "description": "If you are excited about shaping the future of technology and driving significant business impact in financial services, we are looking for people just like you. Join our team and "
   },
@@ -1372,7 +1372,7 @@ Sample normalized records:
     "official_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210771550",
     "posted_date": "2026-08-05",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:45.554012+00:00",
+    "fetched_at": "2026-12-29T00:32:42.007097+00:00",
     "date_confidence": "high",
     "description": "We have an exciting opportunity to advance your career and drive meaningful impact by pushing the limits of modern engineering. As a Lead Software Engineer at JPMorganChase within "
   },
@@ -1385,7 +1385,7 @@ Sample normalized records:
     "official_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807023",
     "posted_date": "2026-11-20",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:45.554012+00:00",
+    "fetched_at": "2026-12-29T00:32:42.007097+00:00",
     "date_confidence": "high",
     "description": "We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Lead Software Engineer at JPMorganChase within the Cons"
   },
@@ -1398,7 +1398,7 @@ Sample normalized records:
     "official_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760835",
     "posted_date": "2026-10-06",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:45.554012+00:00",
+    "fetched_at": "2026-12-29T00:32:42.007097+00:00",
     "date_confidence": "high",
     "description": "Take on a crucial role where you'll be a key part of a high-performing team delivering secure software solutions. Make a real impact as you help shape the future of software securi"
   }
@@ -1412,26 +1412,26 @@ Sample normalized records:
 - Search URL/API: `https://capitalone.wd12.myworkdayjobs.com/Capital_One`
 - Pagination: offset=0,20,40,... ; limit=20; stop on empty/repeat or total
 - Pages/requests fetched: 27
-- HTTP requests/cumulative request time: 188 / 69.863s
-- Company elapsed time: 96.590s
+- HTTP requests/cumulative request time: 187 / 54.433s
+- Company elapsed time: 80.991s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 160 / 0 / 0
-- Detail cache statuses: {'fetched:new': 155, 'fetched:missing_detail': 5}
-- Relevant JD recovery: {'eligible': 57, 'usable_jd': 57}
+- Detail pages fetched/cache reused/prefilter skipped: 159 / 0 / 0
+- Detail cache statuses: {'fetched:new': 154, 'fetched:missing_detail': 5}
+- Relevant JD recovery: {'eligible': 62, 'usable_jd': 62}
 - Raw jobs found: 524
-- After US/location filtering: 160
-- With trustworthy posted_date: 160
+- After US/location filtering: 159
+- With trustworthy posted_date: 159
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 41.444, "first_pass_survivors": 74, "group": "official", "jds_resolved": 74, "original_postings_resolved": 74, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 74, "unique_jobs": 80}
-- Query diagnostic: {"elapsed_seconds": 16.894, "first_pass_survivors": 31, "group": "official", "jds_resolved": 31, "original_postings_resolved": 31, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 31, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 15.55, "first_pass_survivors": 28, "group": "official", "jds_resolved": 28, "original_postings_resolved": 28, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 28, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 5.395, "first_pass_survivors": 8, "group": "official", "jds_resolved": 8, "original_postings_resolved": 8, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 8, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 5.911, "first_pass_survivors": 8, "group": "official", "jds_resolved": 8, "original_postings_resolved": 8, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 8, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.027, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 3.084, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.557, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 4, "stop_reason": "early_stop", "unique_contribution": 4, "unique_jobs": 4}
-- Query diagnostic: {"elapsed_seconds": 3.333, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 31.574, "first_pass_survivors": 74, "group": "official", "jds_resolved": 74, "original_postings_resolved": 74, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 74, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 17.232, "first_pass_survivors": 33, "group": "official", "jds_resolved": 33, "original_postings_resolved": 33, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 33, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 13.971, "first_pass_survivors": 28, "group": "official", "jds_resolved": 28, "original_postings_resolved": 28, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 28, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 4.62, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 4.535, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.221, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 1.684, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 2.014, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 4, "stop_reason": "early_stop", "unique_contribution": 4, "unique_jobs": 4}
+- Query diagnostic: {"elapsed_seconds": 2.934, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 80}
 
 Sample normalized records:
 
@@ -1440,67 +1440,67 @@ Sample normalized records:
   {
     "company": "Capital One",
     "source": "capital_one_official_careers",
-    "job_id": "R1001554",
-    "title": "Full-Stack Engineer 4 (Python, AWS)",
-    "location": "McLean, VA; Plano, TX; Richmond, VA",
-    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--AWS--Network-Automation-_R1001554-1",
+    "job_id": "R1005391",
+    "title": "Director, Full-Stack Engineer",
+    "location": "New York, NY; McLean, VA; Cambridge, MA",
+    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Director--Full-Stack-Engineer---AML--Anti-Money-Laundering-_R1005391-1",
     "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:55.626758+00:00",
+    "fetched_at": "2026-12-29T00:32:58.346042+00:00",
     "date_confidence": "high",
-    "description": "Full-Stack Engineer 4 (Python, AWS) Do you love building and pioneering in the technology space? Do you enjoy solving complex business problems in a fast-paced, collaborative, incl"
+    "description": "Director, Full-Stack Engineer As a Director, Full-stack Engineer at Capital One, you will lead high-performing engineering teams working to define the future of banking in the clou"
   },
   {
     "company": "Capital One",
     "source": "capital_one_official_careers",
-    "job_id": "R1007628",
-    "title": "Manager, Product Manager-Small Business Bank Associate",
-    "location": "New York, NY; McLean, VA; Richmond, VA",
-    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Product-Manager-Small-Business-Bank-Associate_R1007628-1",
-    "posted_date": "2026-12-26",
+    "job_id": "R1004091",
+    "title": "Full Stack Engineer 4 (Bank Tech)",
+    "location": "McLean, VA",
+    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004091-1",
+    "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:55.626758+00:00",
+    "fetched_at": "2026-12-29T00:32:58.346042+00:00",
     "date_confidence": "high",
-    "description": "Manager, Product Manager-Small Business Bank Associate Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creatio"
+    "description": "Full Stack Engineer 4 (Bank Tech) Do you love building and pioneering in the technology space? Do you enjoy solving complex business problems in a fast-paced, collaborative, inclus"
   },
   {
     "company": "Capital One",
     "source": "capital_one_official_careers",
-    "job_id": "R1004284",
-    "title": "Senior Associate, Product Manager-Small Business Bank Associate Servicing",
-    "location": "New York, NY; McLean, VA; Richmond, VA",
-    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Product-Manager-Small-Business-Bank-Associate-Servicing_R1004284",
-    "posted_date": "2026-12-26",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:55.626758+00:00",
-    "date_confidence": "high",
-    "description": "Senior Associate, Product Manager-Small Business Bank Associate Servicing Product Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, fi"
-  },
-  {
-    "company": "Capital One",
-    "source": "capital_one_official_careers",
-    "job_id": "R1002483",
-    "title": "Full-stack Engineer 5",
+    "job_id": "R1008135",
+    "title": "Full-stack Engineer 4 (Go, AWS)",
     "location": "McLean, VA; Richmond, VA",
-    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002483-2",
-    "posted_date": "2026-12-24",
+    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Go--AWS-_R1008135-1",
+    "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:55.626758+00:00",
+    "fetched_at": "2026-12-29T00:32:58.346042+00:00",
     "date_confidence": "high",
-    "description": "Full-stack Engineer 5 Do you love building and pioneering in the technology space? Do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iter"
+    "description": "Full-stack Engineer 4 (Go, AWS) Do you love building and pioneering in the technology space? Do you enjoy solving complex business problems in a fast-paced, collaborative, inclusiv"
   },
   {
     "company": "Capital One",
     "source": "capital_one_official_careers",
-    "job_id": "R1004243",
-    "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
-    "location": "Cambridge, MA",
-    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1",
-    "posted_date": "2026-12-24",
+    "job_id": "R1008134",
+    "title": "Full-stack Engineer 4 (Go, AWS)",
+    "location": "McLean, VA",
+    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Go--AWS-_R1008134-1",
+    "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:32:55.626758+00:00",
+    "fetched_at": "2026-12-29T00:32:58.346042+00:00",
     "date_confidence": "high",
-    "description": "Full-stack Engineer 4 (Python, PySpark, AWS) Do you love building and pioneering in the technology space? Do you enjoy solving complex business problems in a fast-paced, collaborat"
+    "description": "Full-stack Engineer 4 (Go, AWS) Do you love building and pioneering in the technology space? Do you enjoy solving complex business problems in a fast-paced, collaborative, inclusiv"
+  },
+  {
+    "company": "Capital One",
+    "source": "capital_one_official_careers",
+    "job_id": "R1008085",
+    "title": "Senior Manager, Data Scientist - Credit & Sales Intelligence",
+    "location": "McLean, VA; New York, NY",
+    "official_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Manager--Data-Scientist_R1008085-1",
+    "posted_date": "2026-12-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:32:58.346042+00:00",
+    "date_confidence": "high",
+    "description": "Senior Manager, Data Scientist - Credit & Sales Intelligence Data is at the center of everything we do. As a startup, we disrupted the credit card industry by individually personal"
   }
 ]
 ```
@@ -1512,48 +1512,35 @@ Sample normalized records:
 - Search URL/API: `https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/requisitions?keyword=software+engineer`
 - Pagination: finder offset=0,20,... ; limit=20; stop on empty/repeat or TotalJobsCount
 - Pages/requests fetched: 41
-- HTTP requests/cumulative request time: 477 / 160.829s
-- Company elapsed time: 226.386s
+- HTTP requests/cumulative request time: 476 / 156.941s
+- Company elapsed time: 221.635s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 436 / 0 / 0
-- Detail cache statuses: {'fetched:new': 431, 'fetched:missing_detail': 5}
+- Detail pages fetched/cache reused/prefilter skipped: 435 / 0 / 0
+- Detail cache statuses: {'fetched:new': 430, 'fetched:missing_detail': 5}
 - Relevant JD recovery: {'eligible': 50, 'usable_jd': 50}
-- Raw jobs found: 817
-- After US/location filtering: 436
-- With trustworthy posted_date: 436
+- Raw jobs found: 818
+- After US/location filtering: 435
+- With trustworthy posted_date: 435
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 36.752, "first_pass_survivors": 65, "group": "official", "jds_resolved": 65, "original_postings_resolved": 65, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 65, "unique_jobs": 80}
-- Query diagnostic: {"elapsed_seconds": 22.281, "first_pass_survivors": 47, "group": "official", "jds_resolved": 47, "original_postings_resolved": 47, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 47, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 11.038, "first_pass_survivors": 19, "group": "official", "jds_resolved": 19, "original_postings_resolved": 19, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 59, "stop_reason": "page_budget", "unique_contribution": 19, "unique_jobs": 59}
-- Query diagnostic: {"elapsed_seconds": 17.581, "first_pass_survivors": 35, "group": "official", "jds_resolved": 35, "original_postings_resolved": 35, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 35, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 18.458, "first_pass_survivors": 39, "group": "official", "jds_resolved": 39, "original_postings_resolved": 39, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 39, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 18.124, "first_pass_survivors": 40, "group": "official", "jds_resolved": 40, "original_postings_resolved": 40, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 40, "unique_jobs": 59}
-- Query diagnostic: {"elapsed_seconds": 12.743, "first_pass_survivors": 24, "group": "official", "jds_resolved": 24, "original_postings_resolved": 24, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 24, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 14.138, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 16.894, "first_pass_survivors": 21, "group": "official", "jds_resolved": 21, "original_postings_resolved": 21, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 79, "stop_reason": "page_budget", "unique_contribution": 21, "unique_jobs": 79}
-- Query diagnostic: {"elapsed_seconds": 23.038, "first_pass_survivors": 53, "group": "official", "jds_resolved": 53, "original_postings_resolved": 53, "page_budget": 3, "pages_fetched": 3, "query": "core infrastructure", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 53, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 18.506, "first_pass_survivors": 39, "group": "official", "jds_resolved": 39, "original_postings_resolved": 39, "page_budget": 3, "pages_fetched": 3, "query": "cleared site reliability engineer database", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 39, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 7.349, "first_pass_survivors": 9, "group": "official", "jds_resolved": 9, "original_postings_resolved": 9, "page_budget": 3, "pages_fetched": 3, "query": "software developer", "raw_jobs": 59, "stop_reason": "page_budget", "unique_contribution": 9, "unique_jobs": 59}
-- Query diagnostic: {"elapsed_seconds": 9.482, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 3, "query": "applications developer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 15, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 31.052, "first_pass_survivors": 62, "group": "official", "jds_resolved": 62, "original_postings_resolved": 62, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 80, "stop_reason": "page_budget", "unique_contribution": 62, "unique_jobs": 80}
+- Query diagnostic: {"elapsed_seconds": 22.149, "first_pass_survivors": 46, "group": "official", "jds_resolved": 46, "original_postings_resolved": 46, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 46, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 12.907, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 16.67, "first_pass_survivors": 36, "group": "official", "jds_resolved": 36, "original_postings_resolved": 36, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 36, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 19.736, "first_pass_survivors": 39, "group": "official", "jds_resolved": 39, "original_postings_resolved": 39, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 39, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 17.56, "first_pass_survivors": 39, "group": "official", "jds_resolved": 39, "original_postings_resolved": 39, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 39, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 12.234, "first_pass_survivors": 24, "group": "official", "jds_resolved": 24, "original_postings_resolved": 24, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 24, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 14.623, "first_pass_survivors": 29, "group": "official", "jds_resolved": 29, "original_postings_resolved": 29, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 29, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 13.207, "first_pass_survivors": 20, "group": "official", "jds_resolved": 20, "original_postings_resolved": 20, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 79, "stop_reason": "page_budget", "unique_contribution": 20, "unique_jobs": 79}
+- Query diagnostic: {"elapsed_seconds": 24.641, "first_pass_survivors": 53, "group": "official", "jds_resolved": 53, "original_postings_resolved": 53, "page_budget": 3, "pages_fetched": 3, "query": "core infrastructure", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 53, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 19.516, "first_pass_survivors": 39, "group": "official", "jds_resolved": 39, "original_postings_resolved": 39, "page_budget": 3, "pages_fetched": 3, "query": "cleared site reliability engineer database", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 39, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 7.313, "first_pass_survivors": 10, "group": "official", "jds_resolved": 10, "original_postings_resolved": 10, "page_budget": 3, "pages_fetched": 3, "query": "software developer", "raw_jobs": 59, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 58}
+- Query diagnostic: {"elapsed_seconds": 10.025, "first_pass_survivors": 16, "group": "official", "jds_resolved": 16, "original_postings_resolved": 16, "page_budget": 3, "pages_fetched": 3, "query": "applications developer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 16, "unique_jobs": 60}
 
 Sample normalized records:
 
 ```json
 [
-  {
-    "company": "Oracle",
-    "source": "oracle_official_careers",
-    "job_id": "353938",
-    "title": "Senior Principal Product Manager - Oracle RDBMS Storage, AI Engines & Applied AI",
-    "location": "United States",
-    "official_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353938",
-    "posted_date": "2026-12-14",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:05.579361+00:00",
-    "date_confidence": "high",
-    "description": "We are seeking a hands-on Product Manager to drive capabilities for Oracle’s mission-critical database, storage engines, and Applied AI technologies. The team's product and technol"
-  },
   {
     "company": "Oracle",
     "source": "oracle_official_careers",
@@ -1563,9 +1550,22 @@ Sample normalized records:
     "official_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347549",
     "posted_date": "2026-10-13",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:05.579361+00:00",
+    "fetched_at": "2026-12-29T00:33:07.029256+00:00",
     "date_confidence": "high",
     "description": "Oracle Health is seeking a Senior AI Agent Engineer to build production AI agents and workflow automation capabilities that accelerate analytics delivery, improve insight generatio"
+  },
+  {
+    "company": "Oracle",
+    "source": "oracle_official_careers",
+    "job_id": "353938",
+    "title": "Senior Principal Product Manager - Oracle RDBMS Storage, AI Engines & Applied AI",
+    "location": "United States",
+    "official_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353938",
+    "posted_date": "2026-12-14",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:33:07.029256+00:00",
+    "date_confidence": "high",
+    "description": "We are seeking a hands-on Product Manager to drive capabilities for Oracle’s mission-critical database, storage engines, and Applied AI technologies. The team's product and technol"
   },
   {
     "company": "Oracle",
@@ -1576,7 +1576,7 @@ Sample normalized records:
     "official_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353204",
     "posted_date": "2026-12-07",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:05.579361+00:00",
+    "fetched_at": "2026-12-29T00:33:07.029256+00:00",
     "date_confidence": "high",
     "description": "Oracle Hardware Platform Development Engineering is seeking a highly driven AI Systems Engineer to evaluate and characterize next-generation GPU and AI accelerator platforms for Or"
   },
@@ -1589,7 +1589,7 @@ Sample normalized records:
     "official_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354183",
     "posted_date": "2026-12-16",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:05.579361+00:00",
+    "fetched_at": "2026-12-29T00:33:07.029256+00:00",
     "date_confidence": "high",
     "description": "Oracle is seeking a Principal Software Engineer (IC4) to join our AI Networking team and help build the high-performance communication infrastructure that powers large-scale AI and"
   },
@@ -1602,7 +1602,7 @@ Sample normalized records:
     "official_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354022",
     "posted_date": "2026-12-15",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:05.579361+00:00",
+    "fetched_at": "2026-12-29T00:33:07.029256+00:00",
     "date_confidence": "high",
     "description": "Oracle's Forward Deployed Engineer (FDE) team is hiring a Principal Forward Deployed Engineer, AI Data Platform. The team sits within Oracle's Analytics and AI Service Excellence o"
   }
@@ -1616,8 +1616,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 23 / 13.328s
-- Company elapsed time: 15.726s
+- HTTP requests/cumulative request time: 22 / 6.822s
+- Company elapsed time: 7.911s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -1634,15 +1634,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.427s
-- Company elapsed time: 2.300s
+- HTTP requests/cumulative request time: 1 / 0.323s
+- Company elapsed time: 1.764s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 111, 'usable_jd': 111}
-- Raw jobs found: 537
-- After US/location filtering: 535
-- With trustworthy posted_date: 535
+- Raw jobs found: 536
+- After US/location filtering: 534
+- With trustworthy posted_date: 534
 - Errors/403s: none
 
 Sample normalized records:
@@ -1658,7 +1658,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
     "posted_date": "2026-12-15",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:26.815467+00:00",
+    "fetched_at": "2026-12-29T00:33:36.237161+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that "
   },
@@ -1671,7 +1671,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/cloudflare/jobs/8419243?gh_jid=8419243",
     "posted_date": "2026-12-07",
     "updated_date": "2026-12-07",
-    "fetched_at": "2026-12-28T15:33:26.815467+00:00",
+    "fetched_at": "2026-12-29T00:33:36.237161+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that "
   },
@@ -1684,7 +1684,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623",
     "posted_date": "2026-11-30",
     "updated_date": "2026-12-04",
-    "fetched_at": "2026-12-28T15:33:26.815467+00:00",
+    "fetched_at": "2026-12-29T00:33:36.237161+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that "
   },
@@ -1697,7 +1697,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/cloudflare/jobs/8392878?gh_jid=8392878",
     "posted_date": "2026-11-19",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:26.815467+00:00",
+    "fetched_at": "2026-12-29T00:33:36.237161+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that "
   },
@@ -1710,7 +1710,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889",
     "posted_date": "2026-12-07",
     "updated_date": "2026-12-08",
-    "fetched_at": "2026-12-28T15:33:26.815467+00:00",
+    "fetched_at": "2026-12-29T00:33:36.237161+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that "
   }
@@ -1724,15 +1724,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/stripe/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.309s
-- Company elapsed time: 1.295s
+- HTTP requests/cumulative request time: 1 / 0.212s
+- Company elapsed time: 0.979s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 117, 'usable_jd': 117}
-- Raw jobs found: 721
-- After US/location filtering: 384
-- With trustworthy posted_date: 384
+- Relevant JD recovery: {'eligible': 115, 'usable_jd': 115}
+- Raw jobs found: 720
+- After US/location filtering: 382
+- With trustworthy posted_date: 382
 - Errors/403s: none
 
 Sample normalized records:
@@ -1742,28 +1742,28 @@ Sample normalized records:
   {
     "company": "Stripe",
     "source": "stripe_official_careers",
-    "job_id": "8138044",
-    "title": "Account Executive, AI Sales",
-    "location": "San Francisco, CA; US",
-    "official_url": "https://stripe.com/jobs/search?gh_jid=8138044",
-    "posted_date": "2026-09-18",
-    "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:29.117289+00:00",
-    "date_confidence": "high",
-    "description": "<div class=\"JobPostPage-content ⚙ ⚙1opjj73\"> <h3 id=\"about-stripe\">About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from t"
-  },
-  {
-    "company": "Stripe",
-    "source": "stripe_official_careers",
     "job_id": "8332467",
     "title": "Account Executive, AI Sales",
     "location": "San Francisco, CA; US",
     "official_url": "https://stripe.com/jobs/search?gh_jid=8332467",
     "posted_date": "2026-11-06",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:29.117289+00:00",
+    "fetched_at": "2026-12-29T00:33:38.001794+00:00",
     "date_confidence": "high",
     "description": "<h2>Who we are</h2> <h3>About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most "
+  },
+  {
+    "company": "Stripe",
+    "source": "stripe_official_careers",
+    "job_id": "8138044",
+    "title": "Account Executive, AI Sales",
+    "location": "San Francisco, CA; US",
+    "official_url": "https://stripe.com/jobs/search?gh_jid=8138044",
+    "posted_date": "2026-09-18",
+    "updated_date": "2026-12-15",
+    "fetched_at": "2026-12-29T00:33:38.001794+00:00",
+    "date_confidence": "high",
+    "description": "<div class=\"JobPostPage-content ⚙ ⚙1opjj73\"> <h3 id=\"about-stripe\">About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from t"
   },
   {
     "company": "Stripe",
@@ -1774,7 +1774,7 @@ Sample normalized records:
     "official_url": "https://stripe.com/jobs/search?gh_jid=8404665",
     "posted_date": "2026-12-23",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:33:29.117289+00:00",
+    "fetched_at": "2026-12-29T00:33:38.001794+00:00",
     "date_confidence": "high",
     "description": "<h2>Who we are</h2> <h3>About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most am"
   },
@@ -1787,7 +1787,7 @@ Sample normalized records:
     "official_url": "https://stripe.com/jobs/search?gh_jid=8274927",
     "posted_date": "2026-11-19",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:29.117289+00:00",
+    "fetched_at": "2026-12-29T00:33:38.001794+00:00",
     "date_confidence": "high",
     "description": "<h2><strong>About Stripe</strong></h2> <div>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most amb"
   },
@@ -1800,7 +1800,7 @@ Sample normalized records:
     "official_url": "https://stripe.com/jobs/search?gh_jid=8215824",
     "posted_date": "2026-10-15",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:29.117289+00:00",
+    "fetched_at": "2026-12-29T00:33:38.001794+00:00",
     "date_confidence": "high",
     "description": "<h2>Who we are</h2> <h3>About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most "
   }
@@ -1814,15 +1814,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/coinbase/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.214s
-- Company elapsed time: 0.843s
+- HTTP requests/cumulative request time: 1 / 0.116s
+- Company elapsed time: 0.618s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 41, 'usable_jd': 41}
-- Raw jobs found: 214
-- After US/location filtering: 183
-- With trustworthy posted_date: 183
+- Raw jobs found: 213
+- After US/location filtering: 182
+- With trustworthy posted_date: 182
 - Errors/403s: none
 
 Sample normalized records:
@@ -1838,7 +1838,7 @@ Sample normalized records:
     "official_url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991",
     "posted_date": "2026-09-08",
     "updated_date": "2026-11-19",
-    "fetched_at": "2026-12-28T15:33:30.413796+00:00",
+    "fetched_at": "2026-12-29T00:33:38.982526+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coin"
   },
@@ -1851,7 +1851,7 @@ Sample normalized records:
     "official_url": "https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494",
     "posted_date": "2026-12-02",
     "updated_date": "2026-12-03",
-    "fetched_at": "2026-12-28T15:33:30.413796+00:00",
+    "fetched_at": "2026-12-29T00:33:38.982526+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coin"
   },
@@ -1864,7 +1864,7 @@ Sample normalized records:
     "official_url": "https://www.coinbase.com/careers/positions/8281622?gh_jid=8281622",
     "posted_date": "2026-10-22",
     "updated_date": "2026-10-30",
-    "fetched_at": "2026-12-28T15:33:30.413796+00:00",
+    "fetched_at": "2026-12-29T00:33:38.982526+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coin"
   },
@@ -1877,7 +1877,7 @@ Sample normalized records:
     "official_url": "https://www.coinbase.com/careers/positions/8394348?gh_jid=8394348",
     "posted_date": "2026-11-17",
     "updated_date": "2026-11-17",
-    "fetched_at": "2026-12-28T15:33:30.413796+00:00",
+    "fetched_at": "2026-12-29T00:33:38.982526+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coin"
   },
@@ -1890,7 +1890,7 @@ Sample normalized records:
     "official_url": "https://www.coinbase.com/careers/positions/8249920?gh_jid=8249920",
     "posted_date": "2026-10-02",
     "updated_date": "2026-10-30",
-    "fetched_at": "2026-12-28T15:33:30.413796+00:00",
+    "fetched_at": "2026-12-29T00:33:38.982526+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coin"
   }
@@ -1904,15 +1904,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/robinhood/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.233s
-- Company elapsed time: 1.106s
+- HTTP requests/cumulative request time: 1 / 0.149s
+- Company elapsed time: 0.825s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 75, 'usable_jd': 75}
-- Raw jobs found: 218
-- After US/location filtering: 205
-- With trustworthy posted_date: 205
+- Relevant JD recovery: {'eligible': 74, 'usable_jd': 74}
+- Raw jobs found: 214
+- After US/location filtering: 201
+- With trustworthy posted_date: 201
 - Errors/403s: none
 
 Sample normalized records:
@@ -1928,7 +1928,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/robinhood/jobs/8379685?t=gh_src=&gh_jid=8379685",
     "posted_date": "2026-11-12",
     "updated_date": "2026-12-02",
-    "fetched_at": "2026-12-28T15:33:31.258103+00:00",
+    "fetched_at": "2026-12-29T00:33:39.606559+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cer"
   },
@@ -1941,7 +1941,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/robinhood/jobs/8259642?t=gh_src=&gh_jid=8259642",
     "posted_date": "2026-11-12",
     "updated_date": "2026-11-13",
-    "fetched_at": "2026-12-28T15:33:31.258103+00:00",
+    "fetched_at": "2026-12-29T00:33:39.606559+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cer"
   },
@@ -1954,7 +1954,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636",
     "posted_date": "2026-12-21",
     "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:33:31.258103+00:00",
+    "fetched_at": "2026-12-29T00:33:39.606559+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cer"
   },
@@ -1967,7 +1967,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
     "posted_date": "2026-12-22",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:31.258103+00:00",
+    "fetched_at": "2026-12-29T00:33:39.606559+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cer"
   },
@@ -1980,7 +1980,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674",
     "posted_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "fetched_at": "2026-12-28T15:33:31.258103+00:00",
+    "fetched_at": "2026-12-29T00:33:39.606559+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cer"
   }
@@ -1994,8 +1994,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/figma/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.226s
-- Company elapsed time: 0.674s
+- HTTP requests/cumulative request time: 1 / 0.108s
+- Company elapsed time: 0.466s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -2018,7 +2018,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/figma/jobs/6280374004?gh_jid=6280374004",
     "posted_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "fetched_at": "2026-12-28T15:33:32.365756+00:00",
+    "fetched_at": "2026-12-29T00:33:40.428459+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas"
   },
@@ -2031,7 +2031,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004",
     "posted_date": "2025-01-28",
     "updated_date": "2026-10-27",
-    "fetched_at": "2026-12-28T15:33:32.365756+00:00",
+    "fetched_at": "2026-12-29T00:33:40.428459+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas"
   },
@@ -2044,7 +2044,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/figma/jobs/6230952004?gh_jid=6230952004",
     "posted_date": "2026-10-22",
     "updated_date": "2026-10-28",
-    "fetched_at": "2026-12-28T15:33:32.365756+00:00",
+    "fetched_at": "2026-12-29T00:33:40.428459+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas"
   },
@@ -2057,7 +2057,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/figma/jobs/5694259004?gh_jid=5694259004",
     "posted_date": "2025-11-01",
     "updated_date": "2026-10-27",
-    "fetched_at": "2026-12-28T15:33:32.365756+00:00",
+    "fetched_at": "2026-12-29T00:33:40.428459+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas"
   },
@@ -2070,7 +2070,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/figma/jobs/5558737004?gh_jid=5558737004",
     "posted_date": "2025-06-16",
     "updated_date": "2026-10-27",
-    "fetched_at": "2026-12-28T15:33:32.365756+00:00",
+    "fetched_at": "2026-12-29T00:33:40.428459+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas"
   }
@@ -2084,8 +2084,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/gitlab/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.215s
-- Company elapsed time: 0.779s
+- HTTP requests/cumulative request time: 1 / 0.165s
+- Company elapsed time: 0.597s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -2108,7 +2108,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002",
     "posted_date": "2026-05-01",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:33.045240+00:00",
+    "fetched_at": "2026-12-29T00:33:40.895751+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational e"
   },
@@ -2121,7 +2121,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8782471002",
     "posted_date": "2026-09-08",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:33.045240+00:00",
+    "fetched_at": "2026-12-29T00:33:40.895751+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational e"
   },
@@ -2134,7 +2134,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8897543002",
     "posted_date": "2026-11-18",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:33.045240+00:00",
+    "fetched_at": "2026-12-29T00:33:40.895751+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational e"
   },
@@ -2147,20 +2147,20 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8891752002",
     "posted_date": "2026-11-24",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:33.045240+00:00",
+    "fetched_at": "2026-12-29T00:33:40.895751+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational e"
   },
   {
     "company": "GitLab",
     "source": "gitlab_official_careers",
-    "job_id": "8974387002",
+    "job_id": "8976375002",
     "title": "Community & Belonging Partner",
-    "location": "Remote; United States of America",
-    "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+    "location": "Remote; India",
+    "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
     "posted_date": "2026-12-18",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:33.045240+00:00",
+    "fetched_at": "2026-12-29T00:33:40.895751+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational e"
   }
@@ -2174,15 +2174,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/discord/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.110s
-- Company elapsed time: 0.206s
+- HTTP requests/cumulative request time: 1 / 0.066s
+- Company elapsed time: 0.137s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 3, 'usable_jd': 3}
-- Raw jobs found: 27
-- After US/location filtering: 27
-- With trustworthy posted_date: 27
+- Raw jobs found: 26
+- After US/location filtering: 26
+- With trustworthy posted_date: 26
 - Errors/403s: none
 
 Sample normalized records:
@@ -2198,20 +2198,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
     "posted_date": "2026-11-19",
     "updated_date": "2026-12-08",
-    "fetched_at": "2026-12-28T15:33:33.825602+00:00",
-    "date_confidence": "high",
-    "description": "<div class=\"content-intro\"><p>Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that n"
-  },
-  {
-    "company": "Discord",
-    "source": "discord_official_careers",
-    "job_id": "8927168002",
-    "title": "Account Executive, Mobile Gaming & Apps",
-    "location": "San Francisco Bay Area, Los Angeles; San Francisco, California, United States",
-    "official_url": "https://job-boards.greenhouse.io/discord/jobs/8927168002",
-    "posted_date": "2026-11-13",
-    "updated_date": "2026-12-08",
-    "fetched_at": "2026-12-28T15:33:33.825602+00:00",
+    "fetched_at": "2026-12-29T00:33:41.493813+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that n"
   },
@@ -2224,7 +2211,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/discord/jobs/8992991002",
     "posted_date": "2026-12-22",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:33:33.825602+00:00",
+    "fetched_at": "2026-12-29T00:33:41.493813+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that n"
   },
@@ -2237,7 +2224,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/discord/jobs/8917177002",
     "posted_date": "2026-11-03",
     "updated_date": "2026-12-08",
-    "fetched_at": "2026-12-28T15:33:33.825602+00:00",
+    "fetched_at": "2026-12-29T00:33:41.493813+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that n"
   },
@@ -2250,7 +2237,20 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
     "posted_date": "2026-11-25",
     "updated_date": "2026-12-08",
-    "fetched_at": "2026-12-28T15:33:33.825602+00:00",
+    "fetched_at": "2026-12-29T00:33:41.493813+00:00",
+    "date_confidence": "high",
+    "description": "<div class=\"content-intro\"><p>Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that n"
+  },
+  {
+    "company": "Discord",
+    "source": "discord_official_careers",
+    "job_id": "8979876002",
+    "title": "Director, Business Development - Platform Partnerships",
+    "location": "San Francisco Bay Area; San Francisco, California, United States",
+    "official_url": "https://job-boards.greenhouse.io/discord/jobs/8979876002",
+    "posted_date": "2026-12-21",
+    "updated_date": "2026-12-21",
+    "fetched_at": "2026-12-29T00:33:41.493813+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that n"
   }
@@ -2264,8 +2264,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/asana/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.165s
-- Company elapsed time: 0.513s
+- HTTP requests/cumulative request time: 1 / 0.110s
+- Company elapsed time: 0.394s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -2288,7 +2288,7 @@ Sample normalized records:
     "official_url": "https://www.asana.com/jobs/apply/8092044?gh_jid=8092044",
     "posted_date": "2026-07-30",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:33:34.036507+00:00",
+    "fetched_at": "2026-12-29T00:33:41.631209+00:00",
     "date_confidence": "high",
     "description": "<p>The Data Science &amp; Analytics team at Asana is how the company turns data into decisions — defining the questions that matter, surfacing the answers, and making sure insight "
   },
@@ -2301,7 +2301,7 @@ Sample normalized records:
     "official_url": "https://www.asana.com/jobs/apply/8221174?gh_jid=8221174",
     "posted_date": "2026-10-07",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:33:34.036507+00:00",
+    "fetched_at": "2026-12-29T00:33:41.631209+00:00",
     "date_confidence": "high",
     "description": "<p>As a Developer Support Engineer, you’ll be a trusted technical partner for developers and customers integrating with the Asana platform. You’ll focus on API-related troubleshoot"
   },
@@ -2314,7 +2314,7 @@ Sample normalized records:
     "official_url": "https://www.asana.com/jobs/apply/7964297?gh_jid=7964297",
     "posted_date": "2026-07-22",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:33:34.036507+00:00",
+    "fetched_at": "2026-12-29T00:33:41.631209+00:00",
     "date_confidence": "high",
     "description": "<p>We’re looking for an experienced backend engineer with a passion for learning and working on systems. You will work with a world-class team of engineers on deploying and operati"
   },
@@ -2327,7 +2327,7 @@ Sample normalized records:
     "official_url": "https://www.asana.com/jobs/apply/8137748?gh_jid=8137748",
     "posted_date": "2026-08-31",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:33:34.036507+00:00",
+    "fetched_at": "2026-12-29T00:33:41.631209+00:00",
     "date_confidence": "high",
     "description": "<p id=\"p-rc_10838ec6a95bc2d4-72\" data-path-to-node=\"3\"><span data-path-to-node=\"3,0\">We are looking for a detail-oriented, strategic team player to join as a Benefits Manager on As"
   },
@@ -2340,7 +2340,7 @@ Sample normalized records:
     "official_url": "https://www.asana.com/jobs/apply/8293698?gh_jid=8293698",
     "posted_date": "2026-10-19",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:33:34.036507+00:00",
+    "fetched_at": "2026-12-29T00:33:41.631209+00:00",
     "date_confidence": "high",
     "description": "<p id=\"p-rc_e9f8d4da83f206eb-54\" data-path-to-node=\"3\"><span data-path-to-node=\"3,0\">The Legal team at Asana works collaboratively across functions to achieve our ambitious mission"
   }
@@ -2354,8 +2354,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/brex/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.178s
-- Company elapsed time: 1.096s
+- HTTP requests/cumulative request time: 1 / 0.145s
+- Company elapsed time: 0.868s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -2372,13 +2372,13 @@ Sample normalized records:
   {
     "company": "Brex",
     "source": "brex_official_careers",
-    "job_id": "8983539002",
+    "job_id": "8987132002",
     "title": "Account Executive, Mid Market",
-    "location": "San Francisco, California, United States; New York, New York, United States; Remote; Seattle, Washington, United States; Vancouver, British Columbia, Canada",
-    "official_url": "https://www.brex.com/careers/8983539002?gh_jid=8983539002",
+    "location": "New York, New York, United States; Remote; San Francisco, California, United States; Seattle, Washington, United States; Vancouver, British Columbia, Canada",
+    "official_url": "https://www.brex.com/careers/8987132002?gh_jid=8987132002",
     "posted_date": "2026-12-15",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:34.549630+00:00",
+    "fetched_at": "2026-12-29T00:33:42.026497+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 "
   },
@@ -2391,20 +2391,20 @@ Sample normalized records:
     "official_url": "https://www.brex.com/careers/8987139002?gh_jid=8987139002",
     "posted_date": "2026-12-15",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:34.549630+00:00",
+    "fetched_at": "2026-12-29T00:33:42.026497+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 "
   },
   {
     "company": "Brex",
     "source": "brex_official_careers",
-    "job_id": "8987132002",
+    "job_id": "8983539002",
     "title": "Account Executive, Mid Market",
-    "location": "New York, New York, United States; Remote; San Francisco, California, United States; Seattle, Washington, United States; Vancouver, British Columbia, Canada",
-    "official_url": "https://www.brex.com/careers/8987132002?gh_jid=8987132002",
+    "location": "San Francisco, California, United States; New York, New York, United States; Remote; Seattle, Washington, United States; Vancouver, British Columbia, Canada",
+    "official_url": "https://www.brex.com/careers/8983539002?gh_jid=8983539002",
     "posted_date": "2026-12-15",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:34.549630+00:00",
+    "fetched_at": "2026-12-29T00:33:42.026497+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 "
   },
@@ -2417,20 +2417,20 @@ Sample normalized records:
     "official_url": "https://www.brex.com/careers/8987131002?gh_jid=8987131002",
     "posted_date": "2026-12-15",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:33:34.549630+00:00",
+    "fetched_at": "2026-12-29T00:33:42.026497+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 "
   },
   {
     "company": "Brex",
     "source": "brex_official_careers",
-    "job_id": "8950781002",
+    "job_id": "8981942002",
     "title": "Accounting Partnerships Manager",
-    "location": "San Francisco, California, United States; New York, New York, United States",
-    "official_url": "https://www.brex.com/careers/8950781002?gh_jid=8950781002",
-    "posted_date": "2026-11-18",
-    "updated_date": "2026-12-01",
-    "fetched_at": "2026-12-28T15:33:34.549630+00:00",
+    "location": "Seattle, Washington, United States; New York, New York, United States; San Francisco, California, United States",
+    "official_url": "https://www.brex.com/careers/8981942002?gh_jid=8981942002",
+    "posted_date": "2026-12-10",
+    "updated_date": "2026-12-10",
+    "fetched_at": "2026-12-29T00:33:42.026497+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>Why join us</strong></p> <p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 "
   }
@@ -2444,15 +2444,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/samsara/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 1.153s
-- Company elapsed time: 2.547s
+- HTTP requests/cumulative request time: 1 / 1.238s
+- Company elapsed time: 2.328s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 50, 'usable_jd': 50}
-- Raw jobs found: 320
-- After US/location filtering: 278
-- With trustworthy posted_date: 278
+- Raw jobs found: 319
+- After US/location filtering: 275
+- With trustworthy posted_date: 275
 - Errors/403s: none
 
 Sample normalized records:
@@ -2468,7 +2468,7 @@ Sample normalized records:
     "official_url": "https://www.samsara.com/company/careers/roles/8332753?gh_jid=8332753",
     "posted_date": "2026-10-28",
     "updated_date": "2026-12-27",
-    "fetched_at": "2026-12-28T15:33:35.646433+00:00",
+    "fetched_at": "2026-12-29T00:33:42.048207+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, "
   },
@@ -2481,7 +2481,7 @@ Sample normalized records:
     "official_url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
     "posted_date": "2026-09-17",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:33:35.646433+00:00",
+    "fetched_at": "2026-12-29T00:33:42.048207+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, "
   },
@@ -2494,7 +2494,7 @@ Sample normalized records:
     "official_url": "https://www.samsara.com/company/careers/roles/8094367?gh_jid=8094367",
     "posted_date": "2026-08-12",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:35.646433+00:00",
+    "fetched_at": "2026-12-29T00:33:42.048207+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, "
   },
@@ -2507,7 +2507,7 @@ Sample normalized records:
     "official_url": "https://www.samsara.com/company/careers/roles/8319771?gh_jid=8319771",
     "posted_date": "2026-10-23",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:35.646433+00:00",
+    "fetched_at": "2026-12-29T00:33:42.048207+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, "
   },
@@ -2520,7 +2520,7 @@ Sample normalized records:
     "official_url": "https://www.samsara.com/company/careers/roles/8325046?gh_jid=8325046",
     "posted_date": "2026-10-26",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:35.646433+00:00",
+    "fetched_at": "2026-12-29T00:33:42.048207+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, "
   }
@@ -2534,15 +2534,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/lyft/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.281s
-- Company elapsed time: 0.545s
+- HTTP requests/cumulative request time: 1 / 0.115s
+- Company elapsed time: 0.335s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 21, 'usable_jd': 21}
-- Raw jobs found: 153
-- After US/location filtering: 85
-- With trustworthy posted_date: 85
+- Raw jobs found: 149
+- After US/location filtering: 84
+- With trustworthy posted_date: 84
 - Errors/403s: none
 
 Sample normalized records:
@@ -2552,26 +2552,26 @@ Sample normalized records:
   {
     "company": "Lyft",
     "source": "lyft_official_careers",
-    "job_id": "8927798002",
-    "title": "Accountant, Lease & Fleet",
-    "location": "New York, NY; New York, New York, United States; San Francisco, California, United States",
-    "official_url": "https://app.careerpuck.com/job-board/lyft/job/8927798002?gh_jid=8927798002",
-    "posted_date": "2026-11-03",
-    "updated_date": "2026-12-14",
-    "fetched_at": "2026-12-28T15:33:36.040617+00:00",
-    "date_confidence": "high",
-    "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>L"
-  },
-  {
-    "company": "Lyft",
-    "source": "lyft_official_careers",
     "job_id": "8927794002",
     "title": "Accountant, Lease & Fleet",
     "location": "San Francisco, CA; New York, New York, United States; San Francisco, California, United States",
     "official_url": "https://app.careerpuck.com/job-board/lyft/job/8927794002?gh_jid=8927794002",
     "posted_date": "2026-11-03",
     "updated_date": "2026-12-14",
-    "fetched_at": "2026-12-28T15:33:36.040617+00:00",
+    "fetched_at": "2026-12-29T00:33:42.895755+00:00",
+    "date_confidence": "high",
+    "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>L"
+  },
+  {
+    "company": "Lyft",
+    "source": "lyft_official_careers",
+    "job_id": "8927798002",
+    "title": "Accountant, Lease & Fleet",
+    "location": "New York, NY; New York, New York, United States; San Francisco, California, United States",
+    "official_url": "https://app.careerpuck.com/job-board/lyft/job/8927798002?gh_jid=8927798002",
+    "posted_date": "2026-11-03",
+    "updated_date": "2026-12-14",
+    "fetched_at": "2026-12-29T00:33:42.895755+00:00",
     "date_confidence": "high",
     "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>L"
   },
@@ -2584,22 +2584,9 @@ Sample normalized records:
     "official_url": "https://app.careerpuck.com/job-board/lyft/job/8995065002?gh_jid=8995065002",
     "posted_date": "2026-12-22",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:33:36.040617+00:00",
+    "fetched_at": "2026-12-29T00:33:42.895755+00:00",
     "date_confidence": "high",
     "description": "<p>Lyft started with a single ride in San Francisco in 2012. Today, we’re a global mobility platform shaping the future of transportation. We connect millions of riders and drivers"
-  },
-  {
-    "company": "Lyft",
-    "source": "lyft_official_careers",
-    "job_id": "8948773002",
-    "title": "Analytics Lead, Growth Strategy & Analytics",
-    "location": "New York, NY; New York, New York, United States; San Francisco, California, United States",
-    "official_url": "https://app.careerpuck.com/job-board/lyft/job/8948773002?gh_jid=8948773002",
-    "posted_date": "2026-11-17",
-    "updated_date": "2026-12-14",
-    "fetched_at": "2026-12-28T15:33:36.040617+00:00",
-    "date_confidence": "high",
-    "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>T"
   },
   {
     "company": "Lyft",
@@ -2610,7 +2597,20 @@ Sample normalized records:
     "official_url": "https://app.careerpuck.com/job-board/lyft/job/8948757002?gh_jid=8948757002",
     "posted_date": "2026-11-17",
     "updated_date": "2026-12-14",
-    "fetched_at": "2026-12-28T15:33:36.040617+00:00",
+    "fetched_at": "2026-12-29T00:33:42.895755+00:00",
+    "date_confidence": "high",
+    "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>T"
+  },
+  {
+    "company": "Lyft",
+    "source": "lyft_official_careers",
+    "job_id": "8948773002",
+    "title": "Analytics Lead, Growth Strategy & Analytics",
+    "location": "New York, NY; New York, New York, United States; San Francisco, California, United States",
+    "official_url": "https://app.careerpuck.com/job-board/lyft/job/8948773002?gh_jid=8948773002",
+    "posted_date": "2026-11-17",
+    "updated_date": "2026-12-14",
+    "fetched_at": "2026-12-29T00:33:42.895755+00:00",
     "date_confidence": "high",
     "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>T"
   }
@@ -2624,8 +2624,8 @@ Sample normalized records:
 - Search URL/API: `https://api.lever.co/v0/postings/spotify`
 - Pagination: single JSON payload
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.307s
-- Company elapsed time: 0.308s
+- HTTP requests/cumulative request time: 1 / 0.082s
+- Company elapsed time: 0.083s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -2642,8 +2642,8 @@ Sample normalized records:
 - Search URL/API: `https://api.ashbyhq.com/posting-api/job-board/ramp`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 1.301s
-- Company elapsed time: 1.690s
+- HTTP requests/cumulative request time: 1 / 1.062s
+- Company elapsed time: 1.382s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -2666,7 +2666,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245",
     "posted_date": "2026-04-07",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:36.912322+00:00",
+    "fetched_at": "2026-12-29T00:33:43.331128+00:00",
     "date_confidence": "high",
     "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized"
   },
@@ -2679,7 +2679,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040",
     "posted_date": "2025-07-31",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:36.912322+00:00",
+    "fetched_at": "2026-12-29T00:33:43.331128+00:00",
     "date_confidence": "high",
     "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized"
   },
@@ -2692,7 +2692,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/ramp/707d5f91-bcf7-42b2-a0e6-8130bf13e56b",
     "posted_date": "2026-08-11",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:36.912322+00:00",
+    "fetched_at": "2026-12-29T00:33:43.331128+00:00",
     "date_confidence": "high",
     "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized"
   },
@@ -2705,7 +2705,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
     "posted_date": "2025-07-31",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:36.912322+00:00",
+    "fetched_at": "2026-12-29T00:33:43.331128+00:00",
     "date_confidence": "high",
     "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized"
   },
@@ -2718,7 +2718,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/ramp/b55447c0-4adc-42eb-9ca2-f88fd44e0e5b",
     "posted_date": "2026-09-30",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:36.912322+00:00",
+    "fetched_at": "2026-12-29T00:33:43.331128+00:00",
     "date_confidence": "high",
     "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized"
   }
@@ -2732,8 +2732,8 @@ Sample normalized records:
 - Search URL/API: `https://api.ashbyhq.com/posting-api/job-board/notion`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.426s
-- Company elapsed time: 0.681s
+- HTTP requests/cumulative request time: 1 / 0.342s
+- Company elapsed time: 0.544s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -2756,7 +2756,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
     "posted_date": "2026-11-25",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.195183+00:00",
+    "fetched_at": "2026-12-29T00:33:44.377670+00:00",
     "date_confidence": "high",
     "description": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge"
   },
@@ -2769,7 +2769,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/notion/1fc309c8-da20-4ff2-84c7-8b863ece2b0a",
     "posted_date": "2026-08-24",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.195183+00:00",
+    "fetched_at": "2026-12-29T00:33:44.377670+00:00",
     "date_confidence": "high",
     "description": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge"
   },
@@ -2782,7 +2782,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb",
     "posted_date": "2026-12-21",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.195183+00:00",
+    "fetched_at": "2026-12-29T00:33:44.377670+00:00",
     "date_confidence": "high",
     "description": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge"
   },
@@ -2795,7 +2795,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13",
     "posted_date": "2026-04-02",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.195183+00:00",
+    "fetched_at": "2026-12-29T00:33:44.377670+00:00",
     "date_confidence": "high",
     "description": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge"
   },
@@ -2808,7 +2808,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
     "posted_date": "2026-12-21",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.195183+00:00",
+    "fetched_at": "2026-12-29T00:33:44.377670+00:00",
     "date_confidence": "high",
     "description": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge"
   }
@@ -2822,15 +2822,15 @@ Sample normalized records:
 - Search URL/API: `https://api.ashbyhq.com/posting-api/job-board/linear`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.284s
-- Company elapsed time: 0.337s
+- HTTP requests/cumulative request time: 1 / 0.221s
+- Company elapsed time: 0.263s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 9, 'usable_jd': 9}
-- Raw jobs found: 30
-- After US/location filtering: 23
-- With trustworthy posted_date: 23
+- Raw jobs found: 31
+- After US/location filtering: 24
+- With trustworthy posted_date: 24
 - Errors/403s: none
 
 Sample normalized records:
@@ -2846,7 +2846,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
     "posted_date": "2021-04-27",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.594298+00:00",
+    "fetched_at": "2026-12-29T00:33:44.703461+00:00",
     "date_confidence": "high",
     "description": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requir"
   },
@@ -2859,7 +2859,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/linear/cd5ae036-0223-427a-b038-ba16ef9dcb32",
     "posted_date": "2021-08-18",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.594298+00:00",
+    "fetched_at": "2026-12-29T00:33:44.703461+00:00",
     "date_confidence": "high",
     "description": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requir"
   },
@@ -2872,7 +2872,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/linear/069c4628-88d7-4e4d-b393-c996fc7f3076",
     "posted_date": "2022-01-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.594298+00:00",
+    "fetched_at": "2026-12-29T00:33:44.703461+00:00",
     "date_confidence": "high",
     "description": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requir"
   },
@@ -2885,7 +2885,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/linear/12f8f208-0b9c-4569-bb3d-41c8a197029e",
     "posted_date": "2026-03-04",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.594298+00:00",
+    "fetched_at": "2026-12-29T00:33:44.703461+00:00",
     "date_confidence": "high",
     "description": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requir"
   },
@@ -2898,7 +2898,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b",
     "posted_date": "2026-06-09",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.594298+00:00",
+    "fetched_at": "2026-12-29T00:33:44.703461+00:00",
     "date_confidence": "high",
     "description": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requir"
   }
@@ -2912,8 +2912,8 @@ Sample normalized records:
 - Search URL/API: `https://api.ashbyhq.com/posting-api/job-board/cohere`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.155s
-- Company elapsed time: 0.418s
+- HTTP requests/cumulative request time: 1 / 0.109s
+- Company elapsed time: 0.320s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -2936,7 +2936,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/cohere/3136a5a5-06fd-4c82-8b72-a43467e6b128",
     "posted_date": "2024-11-01",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.877645+00:00",
+    "fetched_at": "2026-12-29T00:33:44.923129+00:00",
     "date_confidence": "high",
     "description": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world bus"
   },
@@ -2949,7 +2949,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2",
     "posted_date": "2024-12-03",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.877645+00:00",
+    "fetched_at": "2026-12-29T00:33:44.923129+00:00",
     "date_confidence": "high",
     "description": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world bus"
   },
@@ -2962,7 +2962,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/cohere/acec6038-117b-400b-92e3-0745fbb4cf53",
     "posted_date": "2026-10-27",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.877645+00:00",
+    "fetched_at": "2026-12-29T00:33:44.923129+00:00",
     "date_confidence": "high",
     "description": "Who are we? Our mission is to scale intelligence to serve humanity. We’re training and deploying frontier models for developers and enterprises who are building AI systems to power"
   },
@@ -2975,7 +2975,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6",
     "posted_date": "2025-02-20",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.877645+00:00",
+    "fetched_at": "2026-12-29T00:33:44.923129+00:00",
     "date_confidence": "high",
     "description": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world bus"
   },
@@ -2988,7 +2988,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/cohere/a13207e7-dc82-473f-8ca4-e832452fe8c3",
     "posted_date": "2025-02-20",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:38.877645+00:00",
+    "fetched_at": "2026-12-29T00:33:44.923129+00:00",
     "date_confidence": "high",
     "description": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world bus"
   }
@@ -3002,8 +3002,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 26 / 4.733s
-- Company elapsed time: 6.495s
+- HTTP requests/cumulative request time: 1 / 0.048s
+- Company elapsed time: 0.049s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -3020,27 +3020,27 @@ Sample normalized records:
 - Search URL/API: `https://careers.sap.com/search/?q=software+engineer&locationsearch=United+States`
 - Pagination: startrow=0,25,... ; stop on empty/repeat or short page
 - Pages/requests fetched: 27
-- HTTP requests/cumulative request time: 76 / 27.279s
-- Company elapsed time: 40.887s
+- HTTP requests/cumulative request time: 75 / 37.758s
+- Company elapsed time: 50.559s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 49 / 0 / 0
-- Detail cache statuses: {'fetched:new': 48, 'fetched:missing_detail': 1}
+- Detail pages fetched/cache reused/prefilter skipped: 48 / 0 / 0
+- Detail cache statuses: {'fetched:new': 47, 'fetched:missing_detail': 1}
 - Relevant JD recovery: {'eligible': 14, 'usable_jd': 14}
-- Raw jobs found: 513
-- After US/location filtering: 49
+- Raw jobs found: 503
+- After US/location filtering: 48
 - With trustworthy posted_date: 0
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 27.013, "first_pass_survivors": 49, "group": "official", "jds_resolved": 49, "original_postings_resolved": 49, "page_budget": 4, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 55, "stop_reason": "early_stop", "unique_contribution": 49, "unique_jobs": 55}
-- Query diagnostic: {"elapsed_seconds": 1.747, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 55, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 55}
-- Query diagnostic: {"elapsed_seconds": 1.037, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "data scientist", "raw_jobs": 41, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 41}
-- Query diagnostic: {"elapsed_seconds": 1.82, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 55, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 55}
-- Query diagnostic: {"elapsed_seconds": 1.085, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "data engineer", "raw_jobs": 45, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 45}
-- Query diagnostic: {"elapsed_seconds": 1.83, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 54, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 54}
-- Query diagnostic: {"elapsed_seconds": 1.752, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 55, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 55}
-- Query diagnostic: {"elapsed_seconds": 1.142, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "forward deployed engineer", "raw_jobs": 44, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 44}
-- Query diagnostic: {"elapsed_seconds": 1.741, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 54, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 54}
-- Query diagnostic: {"elapsed_seconds": 1.719, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "cloud developer", "raw_jobs": 55, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 55}
+- Query diagnostic: {"elapsed_seconds": 33.137, "first_pass_survivors": 48, "group": "official", "jds_resolved": 48, "original_postings_resolved": 48, "page_budget": 4, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 54, "stop_reason": "early_stop", "unique_contribution": 48, "unique_jobs": 54}
+- Query diagnostic: {"elapsed_seconds": 1.938, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 54, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 54}
+- Query diagnostic: {"elapsed_seconds": 1.135, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "data scientist", "raw_jobs": 40, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 40}
+- Query diagnostic: {"elapsed_seconds": 1.76, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 54, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 54}
+- Query diagnostic: {"elapsed_seconds": 1.08, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "data engineer", "raw_jobs": 44, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 44}
+- Query diagnostic: {"elapsed_seconds": 1.768, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 53, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 53}
+- Query diagnostic: {"elapsed_seconds": 3.868, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 54, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 54}
+- Query diagnostic: {"elapsed_seconds": 1.397, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "forward deployed engineer", "raw_jobs": 43, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 43}
+- Query diagnostic: {"elapsed_seconds": 2.261, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 53, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 53}
+- Query diagnostic: {"elapsed_seconds": 2.215, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "cloud developer", "raw_jobs": 54, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 54}
 
 Sample normalized records:
 
@@ -3055,7 +3055,7 @@ Sample normalized records:
     "official_url": "https://careers.sap.com/job/New-York-Forward-Deployed-Senior-AI-Engineer-NY-10001/1421516633/",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:39.296864+00:00",
+    "fetched_at": "2026-12-29T00:33:45.016535+00:00",
     "date_confidence": "unknown",
     "description": "We help the world run better At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global"
   },
@@ -3068,7 +3068,7 @@ Sample normalized records:
     "official_url": "https://careers.sap.com/job/New-York-Forward-Deployed-Chief-AI-Engineering-Expert-NY-10001/1450984933/",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:39.296864+00:00",
+    "fetched_at": "2026-12-29T00:33:45.016535+00:00",
     "date_confidence": "unknown",
     "description": "We help the world run better At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global"
   },
@@ -3081,7 +3081,7 @@ Sample normalized records:
     "official_url": "https://careers.sap.com/job/Palo-Alto-Principal-AI-Developer%2C-Industry-AI-CA-94304/1443337833/",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:39.296864+00:00",
+    "fetched_at": "2026-12-29T00:33:45.016535+00:00",
     "date_confidence": "unknown",
     "description": "We help the world run better At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global"
   },
@@ -3094,7 +3094,7 @@ Sample normalized records:
     "official_url": "https://careers.sap.com/job/New-York-Forward-Deployed-Chief-AI-Engineering-Expert-NY-10001/1442529933/",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:39.296864+00:00",
+    "fetched_at": "2026-12-29T00:33:45.016535+00:00",
     "date_confidence": "unknown",
     "description": "We help the world run better At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global"
   },
@@ -3107,7 +3107,7 @@ Sample normalized records:
     "official_url": "https://careers.sap.com/job/New-York-Senior-Forward-Deployed-Engineering-Manager-NY-10001/1442882333/",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:39.296864+00:00",
+    "fetched_at": "2026-12-29T00:33:45.016535+00:00",
     "date_confidence": "unknown",
     "description": "We help the world run better At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global"
   }
@@ -3121,8 +3121,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.077s
-- Company elapsed time: 0.078s
+- HTTP requests/cumulative request time: 1 / 0.072s
+- Company elapsed time: 0.072s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -3139,26 +3139,26 @@ Sample normalized records:
 - Search URL/API: `https://www.disneycareers.com/en/search-jobs/software%20engineer/United%20States/391/1/2/6252001/39x76/-98x5/100/2`
 - Pagination: ?p=1,2,3 per role query (intentional request cap)
 - Pages/requests fetched: 27
-- HTTP requests/cumulative request time: 41 / 20.272s
-- Company elapsed time: 27.266s
+- HTTP requests/cumulative request time: 42 / 23.260s
+- Company elapsed time: 29.468s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 14 / 5 / 111
+- Detail pages fetched/cache reused/prefilter skipped: 15 / 5 / 112
 - Detail cache statuses: {'reused': 5}
-- Relevant JD recovery: {'deterministic_skip': 102, 'cache_reused': 5, 'eligible': 19, 'ai_skip': 9, 'ai_recover': 1, 'detail_requests': 14, 'detail_failure': 14, 'budget_deferred': 0, 'usable_jd': 5}
+- Relevant JD recovery: {'deterministic_skip': 103, 'cache_reused': 5, 'eligible': 20, 'ai_skip': 9, 'ai_recover': 2, 'detail_requests': 15, 'detail_failure': 15, 'budget_deferred': 0, 'usable_jd': 5}
 - Raw jobs found: 270
-- After US/location filtering: 130
+- After US/location filtering: 132
 - With trustworthy posted_date: 0
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 2.377, "first_pass_survivors": 30, "group": "official", "jds_resolved": 0, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.088, "first_pass_survivors": 20, "group": "official", "jds_resolved": 0, "original_postings_resolved": 20, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 20, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 1.991, "first_pass_survivors": 16, "group": "official", "jds_resolved": 0, "original_postings_resolved": 16, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 16, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.087, "first_pass_survivors": 22, "group": "official", "jds_resolved": 0, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.185, "first_pass_survivors": 5, "group": "official", "jds_resolved": 0, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.742, "first_pass_survivors": 14, "group": "official", "jds_resolved": 0, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.112, "first_pass_survivors": 8, "group": "official", "jds_resolved": 0, "original_postings_resolved": 8, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 8, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.22, "first_pass_survivors": 5, "group": "official", "jds_resolved": 0, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.235, "first_pass_survivors": 10, "group": "official", "jds_resolved": 0, "original_postings_resolved": 10, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 2.628, "first_pass_survivors": 30, "group": "official", "jds_resolved": 0, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 2.905, "first_pass_survivors": 20, "group": "official", "jds_resolved": 0, "original_postings_resolved": 20, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 20, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 2.619, "first_pass_survivors": 17, "group": "official", "jds_resolved": 0, "original_postings_resolved": 17, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 17, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 2.898, "first_pass_survivors": 22, "group": "official", "jds_resolved": 0, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 2.432, "first_pass_survivors": 6, "group": "official", "jds_resolved": 0, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 29}
+- Query diagnostic: {"elapsed_seconds": 2.474, "first_pass_survivors": 14, "group": "official", "jds_resolved": 0, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 3.817, "first_pass_survivors": 8, "group": "official", "jds_resolved": 0, "original_postings_resolved": 8, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 8, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 2.172, "first_pass_survivors": 6, "group": "official", "jds_resolved": 0, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 2.827, "first_pass_survivors": 9, "group": "official", "jds_resolved": 0, "original_postings_resolved": 9, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 9, "unique_jobs": 30}
 
 Sample normalized records:
 
@@ -3173,7 +3173,7 @@ Sample normalized records:
     "official_url": "https://www.disneycareers.com/en/job/orlando/lead-software-engineer-java-ai/391/103118491568",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:45.505277+00:00",
+    "fetched_at": "2026-12-29T00:33:45.316242+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -3186,7 +3186,7 @@ Sample normalized records:
     "official_url": "https://www.disneycareers.com/en/job/new-york/sr-software-engineer-ai-and-observability/391/103431216976",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:45.505277+00:00",
+    "fetched_at": "2026-12-29T00:33:45.316242+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -3199,7 +3199,7 @@ Sample normalized records:
     "official_url": "https://www.disneycareers.com/en/job/orlando/senior-manager-ai-and-machine-learning-engineering/391/104000886512",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:45.505277+00:00",
+    "fetched_at": "2026-12-29T00:33:45.316242+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -3212,7 +3212,7 @@ Sample normalized records:
     "official_url": "https://www.disneycareers.com/en/job/orlando/lead-software-engineer-ai-licensing-and-publishing-systems/391/103435648512",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:45.505277+00:00",
+    "fetched_at": "2026-12-29T00:33:45.316242+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -3225,7 +3225,7 @@ Sample normalized records:
     "official_url": "https://www.disneycareers.com/en/job/san-francisco/multimodal-research-scientist-applied-ai/391/104619208400",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:33:45.505277+00:00",
+    "fetched_at": "2026-12-29T00:33:45.316242+00:00",
     "date_confidence": "high",
     "description": ""
   }
@@ -3239,8 +3239,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.115s
-- Company elapsed time: 0.117s
+- HTTP requests/cumulative request time: 1 / 0.071s
+- Company elapsed time: 0.071s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -3257,31 +3257,70 @@ Sample normalized records:
 - Search URL/API: `https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=software+engineer&location=United+States&sort_by=timestamp&start=0&num=10`
 - Pagination: newest-first; minimum 2 pages, then two seen pages + one overlap page; otherwise count/cap
 - Pages/requests fetched: 26
-- HTTP requests/cumulative request time: 159 / 35.534s
-- Company elapsed time: 58.679s
+- HTTP requests/cumulative request time: 156 / 24.295s
+- Company elapsed time: 46.766s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 132 / 0 / 0
-- Detail cache statuses: {'fetched:new': 130, 'fetched:missing_detail': 2}
-- Relevant JD recovery: {'eligible': 47, 'usable_jd': 47}
+- Detail pages fetched/cache reused/prefilter skipped: 129 / 0 / 0
+- Detail cache statuses: {'fetched:new': 127, 'fetched:missing_detail': 2}
+- Relevant JD recovery: {'eligible': 49, 'usable_jd': 49}
 - Raw jobs found: 259
-- After US/location filtering: 132
-- With trustworthy posted_date: 132
+- After US/location filtering: 129
+- With trustworthy posted_date: 129
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 11.076, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 8.038, "first_pass_survivors": 17, "group": "official", "jds_resolved": 17, "original_postings_resolved": 17, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 17, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 5.755, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 2, "query": "data scientist", "raw_jobs": 19, "stop_reason": "early_stop", "unique_contribution": 15, "unique_jobs": 19}
-- Query diagnostic: {"elapsed_seconds": 9.852, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 5.329, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 12, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 5.717, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 8.337, "first_pass_survivors": 21, "group": "official", "jds_resolved": 21, "original_postings_resolved": 21, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 21, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.549, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 1.56, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 9.329, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 6.251, "first_pass_survivors": 19, "group": "official", "jds_resolved": 19, "original_postings_resolved": 19, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 19, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 4.27, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 2, "query": "data scientist", "raw_jobs": 19, "stop_reason": "early_stop", "unique_contribution": 14, "unique_jobs": 19}
+- Query diagnostic: {"elapsed_seconds": 6.92, "first_pass_survivors": 21, "group": "official", "jds_resolved": 21, "original_postings_resolved": 21, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 21, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 6.26, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 4.235, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 11, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 5.958, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 2.135, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 1.216, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 30}
 
 Sample normalized records:
 
 ```json
 [
+  {
+    "company": "Qualcomm",
+    "source": "qualcomm_official_careers",
+    "job_id": "3100261",
+    "title": "Power Implementation Engineer",
+    "location": "Austin, Texas, United States of America",
+    "official_url": "https://careers.qualcomm.com/careers/job/446722754421",
+    "posted_date": "2026-12-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:34:10.164564+00:00",
+    "date_confidence": "high",
+    "description": "Company: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > DSP Architecture and Design General Summary: Our team develops high-performance, power-efficie"
+  },
+  {
+    "company": "Qualcomm",
+    "source": "qualcomm_official_careers",
+    "job_id": "3099426",
+    "title": "Senior Staff Modem Hardware Design Verification Engineer (AI Driven Next Gen Modem Hardware Development)",
+    "location": "San Diego, California, United States of America",
+    "official_url": "https://careers.qualcomm.com/careers/job/446722201352",
+    "posted_date": "2026-12-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:34:10.164564+00:00",
+    "date_confidence": "high",
+    "description": "Company: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > Modem Technologies General Summary: Qualcomm is the world’s largest fabless semiconductor comp"
+  },
+  {
+    "company": "Qualcomm",
+    "source": "qualcomm_official_careers",
+    "job_id": "3101347",
+    "title": "System Validation Framework & Content Architect",
+    "location": "San Diego, California, United States of America",
+    "official_url": "https://careers.qualcomm.com/careers/job/446722999495",
+    "posted_date": "2026-12-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:34:10.164564+00:00",
+    "date_confidence": "high",
+    "description": "Company: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > ASICS Engineering General Summary: System Validation Framework & Content Architect About the T"
+  },
   {
     "company": "Qualcomm",
     "source": "qualcomm_official_careers",
@@ -3291,7 +3330,7 @@ Sample normalized records:
     "official_url": "https://careers.qualcomm.com/careers/job/446722980571",
     "posted_date": "2026-12-24",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:05.660168+00:00",
+    "fetched_at": "2026-12-29T00:34:10.164564+00:00",
     "date_confidence": "high",
     "description": "Company: Qualcomm Technologies, Inc. Job Area: Engineering Group, Engineering Group > Cellular System Test Engineering General Summary: Qualcomm Technologies, Inc. is a company of "
   },
@@ -3304,48 +3343,9 @@ Sample normalized records:
     "official_url": "https://careers.qualcomm.com/careers/job/446722682543",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:05.660168+00:00",
+    "fetched_at": "2026-12-29T00:34:10.164564+00:00",
     "date_confidence": "high",
     "description": "Company: Qualcomm Technologies, Inc. Job Area: Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Business Development General Summary: "
-  },
-  {
-    "company": "Qualcomm",
-    "source": "qualcomm_official_careers",
-    "job_id": "3100465",
-    "title": "Associate Data Scientist_Supply Chain Analytics & AI",
-    "location": "San Diego, California, United States of America",
-    "official_url": "https://careers.qualcomm.com/careers/job/446722813261",
-    "posted_date": "2026-12-22",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:05.660168+00:00",
-    "date_confidence": "high",
-    "description": "Company: Qualcomm Technologies, Inc. Job Area: Information Technology Group, Information Technology Group > Data Science General Summary: Job Summary Qualcomm’s Supply Chain organi"
-  },
-  {
-    "company": "Qualcomm",
-    "source": "qualcomm_official_careers",
-    "job_id": "3101220",
-    "title": "Engineering Technician, HSIO & DDR Characterization",
-    "location": "San Diego, California, United States of America",
-    "official_url": "https://careers.qualcomm.com/careers/job/446722793480",
-    "posted_date": "2026-12-22",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:05.660168+00:00",
-    "date_confidence": "high",
-    "description": "Company: Qualcomm Technologies, Inc. Job Area: Engineering Services Group, Engineering Services Group > Engineering Technician General Summary: Qualcomm is seeking an Engineering T"
-  },
-  {
-    "company": "Qualcomm",
-    "source": "qualcomm_official_careers",
-    "job_id": "3095472",
-    "title": "Sr, Technical Program Manager",
-    "location": "Santa Clara, California, United States of America",
-    "official_url": "https://careers.qualcomm.com/careers/job/446720845422",
-    "posted_date": "2026-12-21",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:05.660168+00:00",
-    "date_confidence": "high",
-    "description": "Company: Qualcomm Technologies, Inc. Job Area: Engineering Services Group, Engineering Services Group > Program Management General Summary: The successful candidate will own techni"
   }
 ]
 ```
@@ -3357,8 +3357,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 90.233s
-- Company elapsed time: 90.233s
+- HTTP requests/cumulative request time: 1 / 90.083s
+- Company elapsed time: 90.084s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -3366,7 +3366,7 @@ Sample normalized records:
 - Raw jobs found: 0
 - After US/location filtering: 0
 - With trustworthy posted_date: 0
-- Errors/403s: ["AMD Jibe jobs API network error: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=software+engineer&country=United+States&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f52ea1d64b0>, 'Connection to careers.amd.com timed out. (connect timeout=30)'))"]
+- Errors/403s: ["AMD Jibe jobs API network error: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=software+engineer&country=United+States&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f164493d820>, 'Connection to careers.amd.com timed out. (connect timeout=30)'))"]
 
 ## Zoom
 
@@ -3375,8 +3375,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.071s
-- Company elapsed time: 0.071s
+- HTTP requests/cumulative request time: 1 / 0.056s
+- Company elapsed time: 0.057s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -3411,15 +3411,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/purestorage/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.314s
-- Company elapsed time: 1.392s
+- HTTP requests/cumulative request time: 1 / 0.185s
+- Company elapsed time: 1.027s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 58, 'usable_jd': 58}
-- Raw jobs found: 456
-- After US/location filtering: 262
-- With trustworthy posted_date: 262
+- Relevant JD recovery: {'eligible': 59, 'usable_jd': 59}
+- Raw jobs found: 457
+- After US/location filtering: 264
+- With trustworthy posted_date: 264
 - Errors/403s: none
 
 Sample normalized records:
@@ -3435,7 +3435,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/purestorage/jobs/8303174",
     "posted_date": "2026-10-20",
     "updated_date": "2026-11-01",
-    "fetched_at": "2026-12-28T15:34:32.289515+00:00",
+    "fetched_at": "2026-12-29T00:34:35.634128+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quart"
   },
@@ -3448,7 +3448,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/purestorage/jobs/8395558",
     "posted_date": "2026-11-17",
     "updated_date": "2026-11-17",
-    "fetched_at": "2026-12-28T15:34:32.289515+00:00",
+    "fetched_at": "2026-12-29T00:34:35.634128+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quart"
   },
@@ -3461,7 +3461,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/purestorage/jobs/8384262",
     "posted_date": "2026-11-17",
     "updated_date": "2026-11-17",
-    "fetched_at": "2026-12-28T15:34:32.289515+00:00",
+    "fetched_at": "2026-12-29T00:34:35.634128+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quart"
   },
@@ -3474,7 +3474,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/purestorage/jobs/8454872",
     "posted_date": "2026-12-09",
     "updated_date": "2026-12-09",
-    "fetched_at": "2026-12-28T15:34:32.289515+00:00",
+    "fetched_at": "2026-12-29T00:34:35.634128+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quart"
   },
@@ -3487,7 +3487,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/purestorage/jobs/8396658",
     "posted_date": "2026-11-17",
     "updated_date": "2026-11-17",
-    "fetched_at": "2026-12-28T15:34:32.289515+00:00",
+    "fetched_at": "2026-12-29T00:34:35.634128+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quart"
   }
@@ -3501,15 +3501,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/databricks/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.340s
-- Company elapsed time: 1.885s
+- HTTP requests/cumulative request time: 1 / 0.258s
+- Company elapsed time: 1.392s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 72, 'usable_jd': 72}
-- Raw jobs found: 715
-- After US/location filtering: 378
-- With trustworthy posted_date: 378
+- Relevant JD recovery: {'eligible': 71, 'usable_jd': 71}
+- Raw jobs found: 701
+- After US/location filtering: 365
+- With trustworthy posted_date: 365
 - Errors/403s: none
 
 Sample normalized records:
@@ -3525,7 +3525,7 @@ Sample normalized records:
     "official_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8688861002",
     "posted_date": "2026-10-12",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:34:33.685787+00:00",
+    "fetched_at": "2026-12-29T00:34:36.662272+00:00",
     "date_confidence": "high",
     "description": "<p data-pm-slice=\"1 1 []\">GAQ327R291</p> <p data-renderer-start-pos=\"2729\"><span style=\"font-size: 14pt;\"><strong>Accounting Data &amp; Technology Manager</strong></span></p> <h2><"
   },
@@ -3538,7 +3538,7 @@ Sample normalized records:
     "official_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8756154002",
     "posted_date": "2026-09-22",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:34:33.685787+00:00",
+    "fetched_at": "2026-12-29T00:34:36.662272+00:00",
     "date_confidence": "high",
     "description": "<p data-pm-slice=\"1 1 []\">GAQ327R240</p> <p data-renderer-start-pos=\"1648\">While candidates in the listed location(s) are encouraged for this role, candidates in other locations wi"
   },
@@ -3551,7 +3551,7 @@ Sample normalized records:
     "official_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
     "posted_date": "2026-12-14",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:34:33.685787+00:00",
+    "fetched_at": "2026-12-29T00:34:36.662272+00:00",
     "date_confidence": "high",
     "description": "<p><strong>AI Engineer – Forward Deployed Engineering (AI FDE) (ALL LEVELS)</strong></p> <p>CSQ227R222</p> <p><strong>Mission</strong></p> <p>The AI Forward Deployed Engineering (A"
   },
@@ -3564,7 +3564,7 @@ Sample normalized records:
     "official_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
     "posted_date": "2026-12-08",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:34:33.685787+00:00",
+    "fetched_at": "2026-12-29T00:34:36.662272+00:00",
     "date_confidence": "high",
     "description": "<p><span style=\"text-decoration: underline;\"><strong>PLEASE NOTE</strong></span><strong>: <br></strong>Due to federal contract requirements and client site access obligations, <str"
   },
@@ -3577,7 +3577,7 @@ Sample normalized records:
     "official_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
     "posted_date": "2026-12-23",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:34:33.685787+00:00",
+    "fetched_at": "2026-12-29T00:34:36.662272+00:00",
     "date_confidence": "high",
     "description": "<p><strong>Mission</strong></p> <p>The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We help our customers design, bu"
   }
@@ -3591,15 +3591,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/roblox/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.212s
-- Company elapsed time: 0.975s
+- HTTP requests/cumulative request time: 1 / 0.162s
+- Company elapsed time: 0.724s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 31, 'usable_jd': 31}
-- Raw jobs found: 254
-- After US/location filtering: 232
-- With trustworthy posted_date: 232
+- Raw jobs found: 252
+- After US/location filtering: 230
+- With trustworthy posted_date: 230
 - Errors/403s: none
 
 Sample normalized records:
@@ -3615,7 +3615,7 @@ Sample normalized records:
     "official_url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
     "posted_date": "2026-12-17",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:34:35.571677+00:00",
+    "fetched_at": "2026-12-29T00:34:38.055311+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-weight: 400;\">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D i"
   },
@@ -3628,7 +3628,7 @@ Sample normalized records:
     "official_url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621",
     "posted_date": "2026-10-08",
     "updated_date": "2026-12-01",
-    "fetched_at": "2026-12-28T15:34:35.571677+00:00",
+    "fetched_at": "2026-12-29T00:34:38.055311+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-weight: 400;\">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D i"
   },
@@ -3641,7 +3641,7 @@ Sample normalized records:
     "official_url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
     "posted_date": "2026-12-10",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:34:35.571677+00:00",
+    "fetched_at": "2026-12-29T00:34:38.055311+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-weight: 400;\">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D i"
   },
@@ -3654,7 +3654,7 @@ Sample normalized records:
     "official_url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
     "posted_date": "2026-11-16",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:34:35.571677+00:00",
+    "fetched_at": "2026-12-29T00:34:38.055311+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-weight: 400;\">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D i"
   },
@@ -3667,7 +3667,7 @@ Sample normalized records:
     "official_url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
     "posted_date": "2026-10-08",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:34:35.571677+00:00",
+    "fetched_at": "2026-12-29T00:34:38.055311+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-weight: 400;\">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D i"
   }
@@ -3681,8 +3681,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/airbnb/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.182s
-- Company elapsed time: 0.690s
+- HTTP requests/cumulative request time: 1 / 0.151s
+- Company elapsed time: 0.527s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -3705,7 +3705,7 @@ Sample normalized records:
     "official_url": "https://careers.airbnb.com/positions/8474208?gh_jid=8474208",
     "posted_date": "2026-12-16",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:34:36.547681+00:00",
+    "fetched_at": "2026-12-29T00:34:38.780582+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Fr"
   },
@@ -3718,7 +3718,7 @@ Sample normalized records:
     "official_url": "https://careers.airbnb.com/positions/8474214?gh_jid=8474214",
     "posted_date": "2026-12-16",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:34:36.547681+00:00",
+    "fetched_at": "2026-12-29T00:34:38.780582+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Fr"
   },
@@ -3731,7 +3731,7 @@ Sample normalized records:
     "official_url": "https://careers.airbnb.com/positions/8381807?gh_jid=8381807",
     "posted_date": "2026-11-12",
     "updated_date": "2026-12-09",
-    "fetched_at": "2026-12-28T15:34:36.547681+00:00",
+    "fetched_at": "2026-12-29T00:34:38.780582+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Fr"
   },
@@ -3744,20 +3744,20 @@ Sample normalized records:
     "official_url": "https://careers.airbnb.com/positions/8385577?gh_jid=8385577",
     "posted_date": "2026-11-18",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:34:36.547681+00:00",
+    "fetched_at": "2026-12-29T00:34:38.780582+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Fr"
   },
   {
     "company": "Airbnb",
     "source": "airbnb_official_careers",
-    "job_id": "8495429",
+    "job_id": "8495284",
     "title": "Complex Claims Manager",
-    "location": "Montréal, Quebec, Canada, Toronto, ON, Canada; Montréal, Quebec, Canada; San Francisco, CA; Toronto, ON, Canada",
-    "official_url": "https://careers.airbnb.com/positions/8495429?gh_jid=8495429",
+    "location": "San Francisco, United States; Montréal, Quebec, Canada; San Francisco, CA; Toronto, ON, Canada",
+    "official_url": "https://careers.airbnb.com/positions/8495284?gh_jid=8495284",
     "posted_date": "2026-12-17",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:34:36.547681+00:00",
+    "fetched_at": "2026-12-29T00:34:38.780582+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Fr"
   }
@@ -3771,15 +3771,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/anthropic/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.383s
-- Company elapsed time: 3.975s
+- HTTP requests/cumulative request time: 1 / 0.404s
+- Company elapsed time: 3.205s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 255, 'usable_jd': 255}
-- Raw jobs found: 737
-- After US/location filtering: 737
-- With trustworthy posted_date: 737
+- Relevant JD recovery: {'eligible': 256, 'usable_jd': 256}
+- Raw jobs found: 738
+- After US/location filtering: 738
+- With trustworthy posted_date: 738
 - Errors/403s: none
 
 Sample normalized records:
@@ -3795,7 +3795,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/4461450008",
     "posted_date": "2024-12-20",
     "updated_date": "2026-12-10",
-    "fetched_at": "2026-12-28T15:34:37.244459+00:00",
+    "fetched_at": "2026-12-29T00:34:39.308108+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe an"
   },
@@ -3808,7 +3808,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499991008",
     "posted_date": "2026-12-03",
     "updated_date": "2026-12-10",
-    "fetched_at": "2026-12-28T15:34:37.244459+00:00",
+    "fetched_at": "2026-12-29T00:34:39.308108+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe an"
   },
@@ -3821,7 +3821,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505190008",
     "posted_date": "2026-12-10",
     "updated_date": "2026-12-11",
-    "fetched_at": "2026-12-28T15:34:37.244459+00:00",
+    "fetched_at": "2026-12-29T00:34:39.308108+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe an"
   },
@@ -3834,7 +3834,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/4976314008",
     "posted_date": "2025-11-12",
     "updated_date": "2026-12-10",
-    "fetched_at": "2026-12-28T15:34:37.244459+00:00",
+    "fetched_at": "2026-12-29T00:34:39.308108+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe an"
   },
@@ -3847,7 +3847,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391381008",
     "posted_date": "2026-08-20",
     "updated_date": "2026-12-10",
-    "fetched_at": "2026-12-28T15:34:37.244459+00:00",
+    "fetched_at": "2026-12-29T00:34:39.308108+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe an"
   }
@@ -3861,8 +3861,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/applovin/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.146s
-- Company elapsed time: 0.267s
+- HTTP requests/cumulative request time: 1 / 0.095s
+- Company elapsed time: 0.188s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -3885,20 +3885,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/applovin/jobs/4568195006?gh_jid=4568195006",
     "posted_date": "2025-07-22",
     "updated_date": "2026-11-23",
-    "fetched_at": "2026-12-28T15:34:41.220801+00:00",
-    "date_confidence": "high",
-    "description": "<div class=\"content-intro\"><h3><span style=\"font-weight: 400;\"><strong>About AppLovin</strong></span></h3> <p><a href=\"https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=http%"
-  },
-  {
-    "company": "AppLovin",
-    "source": "applovin_official_careers",
-    "job_id": "4724999006",
-    "title": "Agency Development Lead - Independent Agencies",
-    "location": "Los Angeles/Santa Monica, CA; New York City, NY",
-    "official_url": "https://boards.greenhouse.io/applovin/jobs/4724999006?gh_jid=4724999006",
-    "posted_date": "2026-10-26",
-    "updated_date": "2026-11-05",
-    "fetched_at": "2026-12-28T15:34:41.220801+00:00",
+    "fetched_at": "2026-12-29T00:34:42.514662+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><span style=\"font-weight: 400;\"><strong>About AppLovin</strong></span></h3> <p><a href=\"https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=http%"
   },
@@ -3911,20 +3898,20 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/applovin/jobs/4724788006?gh_jid=4724788006",
     "posted_date": "2026-10-26",
     "updated_date": "2026-11-05",
-    "fetched_at": "2026-12-28T15:34:41.220801+00:00",
+    "fetched_at": "2026-12-29T00:34:42.514662+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><span style=\"font-weight: 400;\"><strong>About AppLovin</strong></span></h3> <p><a href=\"https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=http%"
   },
   {
     "company": "AppLovin",
     "source": "applovin_official_careers",
-    "job_id": "4723320006",
-    "title": "Business Operations Analyst",
-    "location": "Palo Alto, CA",
-    "official_url": "https://boards.greenhouse.io/applovin/jobs/4723320006?gh_jid=4723320006",
-    "posted_date": "2026-10-20",
+    "job_id": "4724999006",
+    "title": "Agency Development Lead - Independent Agencies",
+    "location": "Los Angeles/Santa Monica, CA; New York City, NY",
+    "official_url": "https://boards.greenhouse.io/applovin/jobs/4724999006?gh_jid=4724999006",
+    "posted_date": "2026-10-26",
     "updated_date": "2026-11-05",
-    "fetched_at": "2026-12-28T15:34:41.220801+00:00",
+    "fetched_at": "2026-12-29T00:34:42.514662+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><span style=\"font-weight: 400;\"><strong>About AppLovin</strong></span></h3> <p><a href=\"https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=http%"
   },
@@ -3937,7 +3924,20 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/applovin/jobs/4723470006?gh_jid=4723470006",
     "posted_date": "2026-10-21",
     "updated_date": "2026-11-05",
-    "fetched_at": "2026-12-28T15:34:41.220801+00:00",
+    "fetched_at": "2026-12-29T00:34:42.514662+00:00",
+    "date_confidence": "high",
+    "description": "<div class=\"content-intro\"><h3><span style=\"font-weight: 400;\"><strong>About AppLovin</strong></span></h3> <p><a href=\"https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=http%"
+  },
+  {
+    "company": "AppLovin",
+    "source": "applovin_official_careers",
+    "job_id": "4723320006",
+    "title": "Business Operations Analyst",
+    "location": "Palo Alto, CA",
+    "official_url": "https://boards.greenhouse.io/applovin/jobs/4723320006?gh_jid=4723320006",
+    "posted_date": "2026-10-20",
+    "updated_date": "2026-11-05",
+    "fetched_at": "2026-12-29T00:34:42.514662+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><span style=\"font-weight: 400;\"><strong>About AppLovin</strong></span></h3> <p><a href=\"https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=http%"
   }
@@ -3951,26 +3951,26 @@ Sample normalized records:
 - Search URL/API: `https://jobs.bytedance.com/api/v1/public/supplier/search/job/posts`
 - Pagination: offset=0,50,...; limit=50; US city filter
 - Pages/requests fetched: 23
-- HTTP requests/cumulative request time: 23 / 30.494s
-- Company elapsed time: 33.969s
+- HTTP requests/cumulative request time: 23 / 22.896s
+- Company elapsed time: 26.264s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 238, 'usable_jd': 238}
+- Relevant JD recovery: {'eligible': 236, 'usable_jd': 236}
 - Raw jobs found: 1059
-- After US/location filtering: 450
+- After US/location filtering: 442
 - With trustworthy posted_date: 0
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 5.353, "first_pass_survivors": 142, "group": "official", "jds_resolved": 142, "original_postings_resolved": 142, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 142, "unique_jobs": 146}
-- Query diagnostic: {"elapsed_seconds": 3.6, "first_pass_survivors": 99, "group": "official", "jds_resolved": 99, "original_postings_resolved": 99, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 99, "unique_jobs": 150}
-- Query diagnostic: {"elapsed_seconds": 3.254, "first_pass_survivors": 51, "group": "official", "jds_resolved": 51, "original_postings_resolved": 51, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 101, "stop_reason": "page_budget", "unique_contribution": 51, "unique_jobs": 101}
-- Query diagnostic: {"elapsed_seconds": 5.276, "first_pass_survivors": 68, "group": "official", "jds_resolved": 68, "original_postings_resolved": 68, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 68, "unique_jobs": 150}
-- Query diagnostic: {"elapsed_seconds": 3.787, "first_pass_survivors": 55, "group": "official", "jds_resolved": 55, "original_postings_resolved": 55, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 55, "unique_jobs": 150}
-- Query diagnostic: {"elapsed_seconds": 4.431, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 22, "unique_jobs": 146}
-- Query diagnostic: {"elapsed_seconds": 1.627, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 48, "stop_reason": "early_stop", "unique_contribution": 3, "unique_jobs": 48}
-- Query diagnostic: {"elapsed_seconds": 1.396, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 10, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 5.245, "first_pass_survivors": 10, "group": "official", "jds_resolved": 10, "original_postings_resolved": 10, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 148}
+- Query diagnostic: {"elapsed_seconds": 4.963, "first_pass_survivors": 144, "group": "official", "jds_resolved": 144, "original_postings_resolved": 144, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 144, "unique_jobs": 148}
+- Query diagnostic: {"elapsed_seconds": 3.251, "first_pass_survivors": 100, "group": "official", "jds_resolved": 100, "original_postings_resolved": 100, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 100, "unique_jobs": 150}
+- Query diagnostic: {"elapsed_seconds": 2.997, "first_pass_survivors": 53, "group": "official", "jds_resolved": 53, "original_postings_resolved": 53, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 101, "stop_reason": "page_budget", "unique_contribution": 53, "unique_jobs": 101}
+- Query diagnostic: {"elapsed_seconds": 3.166, "first_pass_survivors": 65, "group": "official", "jds_resolved": 65, "original_postings_resolved": 65, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 65, "unique_jobs": 150}
+- Query diagnostic: {"elapsed_seconds": 3.313, "first_pass_survivors": 52, "group": "official", "jds_resolved": 52, "original_postings_resolved": 52, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 52, "unique_jobs": 150}
+- Query diagnostic: {"elapsed_seconds": 3.357, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 15, "unique_jobs": 149}
+- Query diagnostic: {"elapsed_seconds": 0.956, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 48, "stop_reason": "early_stop", "unique_contribution": 3, "unique_jobs": 48}
+- Query diagnostic: {"elapsed_seconds": 0.904, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 10, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 3.355, "first_pass_survivors": 10, "group": "official", "jds_resolved": 10, "original_postings_resolved": 10, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 150, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 150}
 
 Sample normalized records:
 
@@ -3985,7 +3985,7 @@ Sample normalized records:
     "official_url": "https://joinbytedance.com/search/7721601232116353333",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:41.489601+00:00",
+    "fetched_at": "2026-12-29T00:34:42.703399+00:00",
     "date_confidence": "unknown",
     "description": "The Security Engineering team at ByteDance builds and operates the core systems that protect one of the world's largest internet platforms and its global user community. We tackle "
   },
@@ -3998,9 +3998,22 @@ Sample normalized records:
     "official_url": "https://joinbytedance.com/search/7475249601437780242",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:41.489601+00:00",
+    "fetched_at": "2026-12-29T00:34:42.703399+00:00",
     "date_confidence": "unknown",
     "description": "About the team: Compute division focuses on building large-scale and highly available cloud infrastructure, which supports both public cloud products (like VolcEngine ECS service) "
+  },
+  {
+    "company": "ByteDance",
+    "source": "bytedance_official_careers",
+    "job_id": "7642171416270260485",
+    "title": "Machine Learning Engineer - AI Compiler Optimization",
+    "location": "San Jose, California, United States of America",
+    "official_url": "https://joinbytedance.com/search/7642171416270260485",
+    "posted_date": "",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:34:42.703399+00:00",
+    "date_confidence": "unknown",
+    "description": "The mission of our AML team is to push the next-generation AI infrastructure and recommendation platform for the ads ranking, search ranking, live & ecom ranking in our company. We"
   },
   {
     "company": "ByteDance",
@@ -4011,7 +4024,7 @@ Sample normalized records:
     "official_url": "https://joinbytedance.com/search/7475252904493205768",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:41.489601+00:00",
+    "fetched_at": "2026-12-29T00:34:42.703399+00:00",
     "date_confidence": "unknown",
     "description": "About the team: Compute division focuses on building large-scale and highly available cloud infrastructure, which supports both public cloud products (like VolcEngine ECS service) "
   },
@@ -4024,22 +4037,9 @@ Sample normalized records:
     "official_url": "https://joinbytedance.com/search/7714123867033979141",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:41.489601+00:00",
+    "fetched_at": "2026-12-29T00:34:42.703399+00:00",
     "date_confidence": "unknown",
     "description": "The ByteDance Infrastructure Storage team builds storage products and services that support large-scale business workloads, including object storage, block storage, file storage, l"
-  },
-  {
-    "company": "ByteDance",
-    "source": "bytedance_official_careers",
-    "job_id": "7642171416270260485",
-    "title": "Machine Learning Engineer - AI Compiler Optimization",
-    "location": "San Jose, California, United States of America",
-    "official_url": "https://joinbytedance.com/search/7642171416270260485",
-    "posted_date": "",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:34:41.489601+00:00",
-    "date_confidence": "unknown",
-    "description": "The mission of our AML team is to push the next-generation AI infrastructure and recommendation platform for the ads ranking, search ranking, live & ecom ranking in our company. We"
   }
 ]
 ```
@@ -4051,8 +4051,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/chime/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.199s
-- Company elapsed time: 0.567s
+- HTTP requests/cumulative request time: 1 / 0.115s
+- Company elapsed time: 0.404s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -4075,7 +4075,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002",
     "posted_date": "2026-06-08",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:35:04.340363+00:00",
+    "fetched_at": "2026-12-29T00:34:56.932158+00:00",
     "date_confidence": "high",
     "description": "<h2>About the role</h2> <p>Chime's Data Science &amp; Machine Learning team builds the models, services, and platforms behind how millions of members manage and grow their financia"
   },
@@ -4088,7 +4088,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/chime/jobs/8904561002?gh_jid=8904561002",
     "posted_date": "2026-11-18",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:35:04.340363+00:00",
+    "fetched_at": "2026-12-29T00:34:56.932158+00:00",
     "date_confidence": "high",
     "description": "<h2>About the role&nbsp;</h2> <p>We are hiring an Associate on Chime’s Compliance Assurance &amp; Testing team. You will assess Chime’s compliance with regulatory requirements and "
   },
@@ -4101,7 +4101,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
     "posted_date": "2026-11-12",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:35:04.340363+00:00",
+    "fetched_at": "2026-12-29T00:34:56.932158+00:00",
     "date_confidence": "high",
     "description": "<h2><span style=\"font-family: helvetica, arial, sans-serif;\">About the role</span></h2> <p><span style=\"font-family: helvetica, arial, sans-serif;\">Data Engineering sits at the hea"
   },
@@ -4114,7 +4114,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002",
     "posted_date": "2026-11-13",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:35:04.340363+00:00",
+    "fetched_at": "2026-12-29T00:34:56.932158+00:00",
     "date_confidence": "high",
     "description": "<h2>About the role</h2> <p>Chime's Data Science &amp; Machine Learning team powers decisions across the company, from how we protect members to how we build products for them. We'r"
   },
@@ -4127,7 +4127,7 @@ Sample normalized records:
     "official_url": "https://boards.greenhouse.io/chime/jobs/8869139002?gh_jid=8869139002",
     "posted_date": "2026-10-05",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:35:04.340363+00:00",
+    "fetched_at": "2026-12-29T00:34:56.932158+00:00",
     "date_confidence": "high",
     "description": "<h2>About the role</h2> <p>Chime is on a mission to help millions of everyday people achieve financial progress — and we've built one of the strongest digital acquisition organizat"
   }
@@ -4159,26 +4159,26 @@ Sample normalized records:
 - Search URL/API: `https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?keyword=software+engineer`
 - Pagination: finder offset=0,20,... ; limit=20; stop on empty/repeat or TotalJobsCount
 - Pages/requests fetched: 25
-- HTTP requests/cumulative request time: 147 / 48.246s
-- Company elapsed time: 69.518s
+- HTTP requests/cumulative request time: 142 / 54.512s
+- Company elapsed time: 75.023s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 122 / 0 / 0
-- Detail cache statuses: {'fetched:new': 122}
+- Detail pages fetched/cache reused/prefilter skipped: 117 / 0 / 0
+- Detail cache statuses: {'fetched:new': 117}
 - Relevant JD recovery: {'eligible': 19, 'usable_jd': 19}
 - Raw jobs found: 491
-- After US/location filtering: 122
-- With trustworthy posted_date: 122
+- After US/location filtering: 117
+- With trustworthy posted_date: 117
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 11.22, "first_pass_survivors": 23, "group": "official", "jds_resolved": 23, "original_postings_resolved": 23, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 23, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 8.054, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 0.996, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 11, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 11}
-- Query diagnostic: {"elapsed_seconds": 13.239, "first_pass_survivors": 28, "group": "official", "jds_resolved": 28, "original_postings_resolved": 28, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 28, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 6.144, "first_pass_survivors": 9, "group": "official", "jds_resolved": 9, "original_postings_resolved": 9, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 9, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 9.459, "first_pass_survivors": 17, "group": "official", "jds_resolved": 17, "original_postings_resolved": 17, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 17, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 7.608, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 12, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 8.94, "first_pass_survivors": 16, "group": "official", "jds_resolved": 16, "original_postings_resolved": 16, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 16, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 3.858, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 14.089, "first_pass_survivors": 23, "group": "official", "jds_resolved": 23, "original_postings_resolved": 23, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 23, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 8.258, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 14, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 0.863, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 11, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 11}
+- Query diagnostic: {"elapsed_seconds": 13.722, "first_pass_survivors": 29, "group": "official", "jds_resolved": 29, "original_postings_resolved": 29, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 29, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 6.505, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 11.446, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 6.863, "first_pass_survivors": 10, "group": "official", "jds_resolved": 10, "original_postings_resolved": 10, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 59}
+- Query diagnostic: {"elapsed_seconds": 8.747, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 15, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 4.529, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 60}
 
 Sample normalized records:
 
@@ -4193,7 +4193,7 @@ Sample normalized records:
     "official_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303333",
     "posted_date": "2026-12-10",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:04.908183+00:00",
+    "fetched_at": "2026-12-29T00:34:57.337588+00:00",
     "date_confidence": "high",
     "description": "About the Role Agentic AI Development at Dell drives the next generation of intelligent business applications by leveraging large language models, AI agents, orchestration framewor"
   },
@@ -4206,7 +4206,7 @@ Sample normalized records:
     "official_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303396",
     "posted_date": "2026-12-16",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:04.908183+00:00",
+    "fetched_at": "2026-12-29T00:34:57.337588+00:00",
     "date_confidence": "high",
     "description": "Technical Staff, Software Engineer-IT The Enterprise Agentic AI Platform enables organizations to develop, deploy, operate, and govern AI agents securely and at scale. The platform"
   },
@@ -4219,7 +4219,7 @@ Sample normalized records:
     "official_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303990",
     "posted_date": "2026-12-27",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:04.908183+00:00",
+    "fetched_at": "2026-12-29T00:34:57.337588+00:00",
     "date_confidence": "high",
     "description": "Onsite Service Engineer At Dell Technologies, we take pride in providing our customers with a quality of service that more than matches the quality of our products. Our Field Servi"
   },
@@ -4232,7 +4232,7 @@ Sample normalized records:
     "official_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303989",
     "posted_date": "2026-12-27",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:04.908183+00:00",
+    "fetched_at": "2026-12-29T00:34:57.337588+00:00",
     "date_confidence": "high",
     "description": "Onsite Service Engineer At Dell Technologies, we take pride in providing our customers with a quality of service that more than matches the quality of our products. Our Field Servi"
   },
@@ -4245,7 +4245,7 @@ Sample normalized records:
     "official_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303995",
     "posted_date": "2026-12-27",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:04.908183+00:00",
+    "fetched_at": "2026-12-29T00:34:57.337588+00:00",
     "date_confidence": "high",
     "description": "Principal Engineer, Field Service At Dell Technologies, we take pride in providing our customers with a quality of service that more than matches the quality of our products. Our F"
   }
@@ -4259,15 +4259,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/dropbox/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.165s
-- Company elapsed time: 0.489s
+- HTTP requests/cumulative request time: 1 / 0.115s
+- Company elapsed time: 0.356s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 8, 'usable_jd': 8}
-- Raw jobs found: 82
-- After US/location filtering: 71
-- With trustworthy posted_date: 71
+- Raw jobs found: 84
+- After US/location filtering: 73
+- With trustworthy posted_date: 73
 - Errors/403s: none
 
 Sample normalized records:
@@ -4277,28 +4277,28 @@ Sample normalized records:
   {
     "company": "Dropbox",
     "source": "dropbox_official_careers",
-    "job_id": "8487913",
-    "title": "Account Executive, Growth",
+    "job_id": "8433783",
+    "title": "Account Executive, Acquisition",
     "location": "Remote - US: Select locations; Canada; US",
-    "official_url": "https://jobs.dropbox.com/listing/8487913?gh_jid=8487913",
-    "posted_date": "2026-12-17",
-    "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:35:15.459789+00:00",
+    "official_url": "https://jobs.dropbox.com/listing/8433783?gh_jid=8433783",
+    "posted_date": "2026-12-07",
+    "updated_date": "2026-12-28",
+    "fetched_at": "2026-12-29T00:35:08.968971+00:00",
     "date_confidence": "high",
     "description": "<h2 class=\"p1\"><span class=\"s1\">Role Description</span></h2> <p><span class=\" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z95gas6hz75zjz77zz90zpz71zz80zeoz80zz68zlz66z"
   },
   {
     "company": "Dropbox",
     "source": "dropbox_official_careers",
-    "job_id": "8328511",
-    "title": "Application Security Engineer",
-    "location": "Remote - US: Select locations; Mexico; US",
-    "official_url": "https://jobs.dropbox.com/listing/8328511?gh_jid=8328511",
-    "posted_date": "2026-11-12",
+    "job_id": "8487913",
+    "title": "Account Executive, Growth",
+    "location": "Remote - US: Select locations; Canada; US",
+    "official_url": "https://jobs.dropbox.com/listing/8487913?gh_jid=8487913",
+    "posted_date": "2026-12-17",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:35:15.459789+00:00",
+    "fetched_at": "2026-12-29T00:35:08.968971+00:00",
     "date_confidence": "high",
-    "description": "<h2>Role Description</h2> <p>As part of the Product Security Engineering team, you’ll focus on reducing risk at scale by building the security infrastructure, automation, and tooli"
+    "description": "<h2 class=\"p1\"><span class=\"s1\">Role Description</span></h2> <p><span class=\" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z95gas6hz75zjz77zz90zpz71zz80zeoz80zz68zlz66z"
   },
   {
     "company": "Dropbox",
@@ -4309,7 +4309,20 @@ Sample normalized records:
     "official_url": "https://jobs.dropbox.com/listing/8328516?gh_jid=8328516",
     "posted_date": "2026-11-12",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:35:15.459789+00:00",
+    "fetched_at": "2026-12-29T00:35:08.968971+00:00",
+    "date_confidence": "high",
+    "description": "<h2>Role Description</h2> <p>As part of the Product Security Engineering team, you’ll focus on reducing risk at scale by building the security infrastructure, automation, and tooli"
+  },
+  {
+    "company": "Dropbox",
+    "source": "dropbox_official_careers",
+    "job_id": "8328511",
+    "title": "Application Security Engineer",
+    "location": "Remote - US: Select locations; Mexico; US",
+    "official_url": "https://jobs.dropbox.com/listing/8328511?gh_jid=8328511",
+    "posted_date": "2026-11-12",
+    "updated_date": "2026-12-18",
+    "fetched_at": "2026-12-29T00:35:08.968971+00:00",
     "date_confidence": "high",
     "description": "<h2>Role Description</h2> <p>As part of the Product Security Engineering team, you’ll focus on reducing risk at scale by building the security infrastructure, automation, and tooli"
   },
@@ -4322,22 +4335,9 @@ Sample normalized records:
     "official_url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
     "posted_date": "2026-12-15",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:35:15.459789+00:00",
+    "fetched_at": "2026-12-29T00:35:08.968971+00:00",
     "date_confidence": "high",
     "description": "<h2>Role Description</h2> <p><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz80zt4z79z1z122zz77zaz88z3z82zpz77zz70z5y1ez89zz74zz69zqz73z1z80zz67z3z84zu5s\">As a Software En"
-  },
-  {
-    "company": "Dropbox",
-    "source": "dropbox_official_careers",
-    "job_id": "8457830",
-    "title": "Business Development Representative, DBX Agent Cloud",
-    "location": "Remote - Canada: Select locations; Canada; US",
-    "official_url": "https://jobs.dropbox.com/listing/8457830?gh_jid=8457830",
-    "posted_date": "2026-12-15",
-    "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:35:15.459789+00:00",
-    "date_confidence": "high",
-    "description": "<h2 class=\"p1\"><span class=\"s1\">Role Description</span></h2> <p><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz80zj1z90zygxz122z0jz80zz71zefqz80z9z71z8z66zz84zz88z7phz69z"
   }
 ]
 ```
@@ -4349,26 +4349,26 @@ Sample normalized records:
 - Search URL/API: `https://expedia.wd108.myworkdayjobs.com/search`
 - Pagination: offset=0,20,40,... ; limit=20; stop on empty/repeat or total
 - Pages/requests fetched: 18
-- HTTP requests/cumulative request time: 51 / 14.319s
-- Company elapsed time: 20.727s
+- HTTP requests/cumulative request time: 51 / 13.765s
+- Company elapsed time: 20.131s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 33 / 0 / 0
 - Detail cache statuses: {'fetched:new': 33}
 - Relevant JD recovery: {'eligible': 8, 'usable_jd': 8}
-- Raw jobs found: 264
+- Raw jobs found: 259
 - After US/location filtering: 33
 - With trustworthy posted_date: 33
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 15.34, "first_pass_survivors": 33, "group": "official", "jds_resolved": 33, "original_postings_resolved": 33, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 53, "stop_reason": "page_budget", "unique_contribution": 33, "unique_jobs": 53}
-- Query diagnostic: {"elapsed_seconds": 0.723, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "machine learning engineer", "raw_jobs": 23, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 23}
-- Query diagnostic: {"elapsed_seconds": 0.277, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 13, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 13}
-- Query diagnostic: {"elapsed_seconds": 0.731, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "solutions architect", "raw_jobs": 28, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 28}
-- Query diagnostic: {"elapsed_seconds": 1.212, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 54, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 54}
-- Query diagnostic: {"elapsed_seconds": 1.224, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 51, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 51}
-- Query diagnostic: {"elapsed_seconds": 0.233, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 9, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 9}
-- Query diagnostic: {"elapsed_seconds": 0.222, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 0.766, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "software engineer", "raw_jobs": 32, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 32}
+- Query diagnostic: {"elapsed_seconds": 14.497, "first_pass_survivors": 33, "group": "official", "jds_resolved": 33, "original_postings_resolved": 33, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 52, "stop_reason": "page_budget", "unique_contribution": 33, "unique_jobs": 52}
+- Query diagnostic: {"elapsed_seconds": 0.76, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "machine learning engineer", "raw_jobs": 23, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 23}
+- Query diagnostic: {"elapsed_seconds": 0.254, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 13, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 13}
+- Query diagnostic: {"elapsed_seconds": 0.773, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "solutions architect", "raw_jobs": 27, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 27}
+- Query diagnostic: {"elapsed_seconds": 1.286, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 53, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 53}
+- Query diagnostic: {"elapsed_seconds": 1.27, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 50, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 50}
+- Query diagnostic: {"elapsed_seconds": 0.271, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 9, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 9}
+- Query diagnostic: {"elapsed_seconds": 0.244, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
+- Query diagnostic: {"elapsed_seconds": 0.776, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "software engineer", "raw_jobs": 31, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 31}
 
 Sample normalized records:
 
@@ -4383,7 +4383,7 @@ Sample normalized records:
     "official_url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Sr-Product-Manager--EG-Advertising---Travel-Supply-Campaigns_R-111036",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:15.950066+00:00",
+    "fetched_at": "2026-12-29T00:35:09.326029+00:00",
     "date_confidence": "high",
     "description": "At Expedia Group, we help travelers explore the world, one journey at a time. As a global travel company powered by passionate people, trusted partnerships, and leading technology,"
   },
@@ -4396,7 +4396,7 @@ Sample normalized records:
     "official_url": "https://expedia.wd108.myworkdayjobs.com/search/job/Czech-Republic---Prague/Pricing-Analyst-II_R-111982",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:15.950066+00:00",
+    "fetched_at": "2026-12-29T00:35:09.326029+00:00",
     "date_confidence": "high",
     "description": "At Expedia Group, we help travelers explore the world, one journey at a time. As a global travel company powered by passionate people, trusted partnerships, and leading technology,"
   },
@@ -4409,7 +4409,7 @@ Sample normalized records:
     "official_url": "https://expedia.wd108.myworkdayjobs.com/search/job/Czech-Republic---Prague/Pricing-Engineer-II_R-111980-1",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:15.950066+00:00",
+    "fetched_at": "2026-12-29T00:35:09.326029+00:00",
     "date_confidence": "high",
     "description": "At Expedia Group, we help travelers explore the world, one journey at a time. As a global travel company powered by passionate people, trusted partnerships, and leading technology,"
   },
@@ -4422,7 +4422,7 @@ Sample normalized records:
     "official_url": "https://expedia.wd108.myworkdayjobs.com/search/job/Czech-Republic---Prague/Pricing-Operations-Analyst-I---Risk-Management_R-111760",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:15.950066+00:00",
+    "fetched_at": "2026-12-29T00:35:09.326029+00:00",
     "date_confidence": "high",
     "description": "At Expedia Group, we help travelers explore the world, one journey at a time. As a global travel company powered by passionate people, trusted partnerships, and leading technology,"
   },
@@ -4435,7 +4435,7 @@ Sample normalized records:
     "official_url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111567",
     "posted_date": "2026-12-17",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:15.950066+00:00",
+    "fetched_at": "2026-12-29T00:35:09.326029+00:00",
     "date_confidence": "high",
     "description": "At Expedia Group, we help travelers explore the world, one journey at a time. As a global travel company powered by passionate people, trusted partnerships, and leading technology,"
   }
@@ -4449,8 +4449,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/hubspotjobs/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.156s
-- Company elapsed time: 0.219s
+- HTTP requests/cumulative request time: 1 / 0.081s
+- Company elapsed time: 0.131s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -4473,7 +4473,7 @@ Sample normalized records:
     "official_url": "https://careers.hubspot.com/en/jobs/5990250?gh_jid=5990250",
     "posted_date": "2024-06-13",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:35:36.678701+00:00",
+    "fetched_at": "2026-12-29T00:35:29.458713+00:00",
     "date_confidence": "high",
     "description": "<h3>Our Mission: Helping Millions of Organizations Grow Better</h3> <h3>Team Overview</h3> <p>Our Enterprise Sales team drives growth by connecting large organizations (500–5,000 e"
   },
@@ -4486,7 +4486,7 @@ Sample normalized records:
     "official_url": "https://careers.hubspot.com/en/jobs/8044961?gh_jid=8044961",
     "posted_date": "2026-10-02",
     "updated_date": "2026-12-28",
-    "fetched_at": "2026-12-28T15:35:36.678701+00:00",
+    "fetched_at": "2026-12-29T00:35:29.458713+00:00",
     "date_confidence": "high",
     "description": "<p><strong>POS-24470</strong></p> <hr> <h2>About The Team</h2> <p>HubSpot’s mission is to help millions of organizations grow better.</p> <p>At HubSpot, strategy isn’t just a plan "
   },
@@ -4499,7 +4499,7 @@ Sample normalized records:
     "official_url": "https://careers.hubspot.com/en/jobs/8391693?gh_jid=8391693",
     "posted_date": "2026-12-10",
     "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:35:36.678701+00:00",
+    "fetched_at": "2026-12-29T00:35:29.458713+00:00",
     "date_confidence": "high",
     "description": "<p>&nbsp;</p> <h1><strong>Director, Trust Operations</strong></h1> <h2><strong>About the role</strong></h2> <p>Trust at HubSpot is the umbrella organization for security, privacy, "
   },
@@ -4512,7 +4512,7 @@ Sample normalized records:
     "official_url": "https://careers.hubspot.com/en/jobs/8507397?gh_jid=8507397",
     "posted_date": "2026-12-21",
     "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:35:36.678701+00:00",
+    "fetched_at": "2026-12-29T00:35:29.458713+00:00",
     "date_confidence": "high",
     "description": "<p><strong>POS-12452</strong></p> <hr> <p>HubSpot’s mission is to help millions of organizations grow better.</p> <p>The mission of HubSpot’s Corporate Development team is to expan"
   },
@@ -4525,7 +4525,7 @@ Sample normalized records:
     "official_url": "https://careers.hubspot.com/en/jobs/8409809?gh_jid=8409809",
     "posted_date": "2026-12-14",
     "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:35:36.678701+00:00",
+    "fetched_at": "2026-12-29T00:35:29.458713+00:00",
     "date_confidence": "high",
     "description": "<p><strong>POS-12452</strong></p> <hr> <p>HubSpot’s mission is to help millions of organizations grow better.</p> <p>The mission of HubSpot’s Corporate Development team is to expan"
   }
@@ -4539,8 +4539,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/instacart/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.172s
-- Company elapsed time: 0.411s
+- HTTP requests/cumulative request time: 1 / 0.104s
+- Company elapsed time: 0.291s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -4563,7 +4563,7 @@ Sample normalized records:
     "official_url": "https://instacart.careers/job/?gh_jid=8465037",
     "posted_date": "2026-12-08",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:35:36.899343+00:00",
+    "fetched_at": "2026-12-29T00:35:29.590553+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>We're transforming the grocery industry</strong></p> <p><span class=\"im\">At Instacart, we invite the world to share love through food because "
   },
@@ -4576,7 +4576,7 @@ Sample normalized records:
     "official_url": "https://instacart.careers/job/?gh_jid=8465330",
     "posted_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "fetched_at": "2026-12-28T15:35:36.899343+00:00",
+    "fetched_at": "2026-12-29T00:35:29.590553+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>We're transforming the grocery industry</strong></p> <p><span class=\"im\">At Instacart, we invite the world to share love through food because "
   },
@@ -4589,20 +4589,7 @@ Sample normalized records:
     "official_url": "https://instacart.careers/job/?gh_jid=8488275",
     "posted_date": "2026-12-16",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:35:36.899343+00:00",
-    "date_confidence": "high",
-    "description": "<div class=\"content-intro\"><p><strong>We're transforming the grocery industry</strong></p> <p><span class=\"im\">At Instacart, we invite the world to share love through food because "
-  },
-  {
-    "company": "Instacart",
-    "source": "instacart_official_careers",
-    "job_id": "8347897",
-    "title": "Deal Desk Specialist",
-    "location": "Canada - Remote (ON, AB, BC, or NS Only); Remote - United States",
-    "official_url": "https://instacart.careers/job/?gh_jid=8347897",
-    "posted_date": "2026-11-02",
-    "updated_date": "2026-12-04",
-    "fetched_at": "2026-12-28T15:35:36.899343+00:00",
+    "fetched_at": "2026-12-29T00:35:29.590553+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>We're transforming the grocery industry</strong></p> <p><span class=\"im\">At Instacart, we invite the world to share love through food because "
   },
@@ -4615,7 +4602,20 @@ Sample normalized records:
     "official_url": "https://instacart.careers/job/?gh_jid=8347895",
     "posted_date": "2026-11-02",
     "updated_date": "2026-12-04",
-    "fetched_at": "2026-12-28T15:35:36.899343+00:00",
+    "fetched_at": "2026-12-29T00:35:29.590553+00:00",
+    "date_confidence": "high",
+    "description": "<div class=\"content-intro\"><p><strong>We're transforming the grocery industry</strong></p> <p><span class=\"im\">At Instacart, we invite the world to share love through food because "
+  },
+  {
+    "company": "Instacart",
+    "source": "instacart_official_careers",
+    "job_id": "8347897",
+    "title": "Deal Desk Specialist",
+    "location": "Canada - Remote (ON, AB, BC, or NS Only); Remote - United States",
+    "official_url": "https://instacart.careers/job/?gh_jid=8347897",
+    "posted_date": "2026-11-02",
+    "updated_date": "2026-12-04",
+    "fetched_at": "2026-12-29T00:35:29.590553+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p><strong>We're transforming the grocery industry</strong></p> <p><span class=\"im\">At Instacart, we invite the world to share love through food because "
   }
@@ -4629,8 +4629,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.083s
-- Company elapsed time: 0.084s
+- HTTP requests/cumulative request time: 1 / 0.054s
+- Company elapsed time: 0.055s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -4647,8 +4647,8 @@ Sample normalized records:
 - Search URL/API: `https://www.mathworks.com/company/jobs/opportunities/search/`
 - Pagination: page=2,3,... after the unnumbered first page; stop on empty/repeat/short page
 - Pages/requests fetched: 12
-- HTTP requests/cumulative request time: 48 / 9.471s
-- Company elapsed time: 11.368s
+- HTTP requests/cumulative request time: 48 / 25.029s
+- Company elapsed time: 26.499s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 36 / 0 / 0
 - Detail cache statuses: none
@@ -4658,15 +4658,15 @@ Sample normalized records:
 - With trustworthy posted_date: 36
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 4.882, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 2, "query": "ai engineer", "raw_jobs": 22, "stop_reason": "early_stop", "unique_contribution": 22, "unique_jobs": 22}
-- Query diagnostic: {"elapsed_seconds": 0.774, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "machine learning engineer", "raw_jobs": 22, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 22}
-- Query diagnostic: {"elapsed_seconds": 0.33, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 3}
-- Query diagnostic: {"elapsed_seconds": 1.276, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 5, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 5}
-- Query diagnostic: {"elapsed_seconds": 1.231, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 16, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 16}
-- Query diagnostic: {"elapsed_seconds": 0.841, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 13, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 13}
-- Query diagnostic: {"elapsed_seconds": 0.35, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.409, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 1.274, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 2, "query": "software engineer", "raw_jobs": 27, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 27}
+- Query diagnostic: {"elapsed_seconds": 13.992, "first_pass_survivors": 22, "group": "official", "jds_resolved": 22, "original_postings_resolved": 22, "page_budget": 3, "pages_fetched": 2, "query": "ai engineer", "raw_jobs": 22, "stop_reason": "early_stop", "unique_contribution": 22, "unique_jobs": 22}
+- Query diagnostic: {"elapsed_seconds": 1.578, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "machine learning engineer", "raw_jobs": 22, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 22}
+- Query diagnostic: {"elapsed_seconds": 0.504, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 3}
+- Query diagnostic: {"elapsed_seconds": 2.721, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 5, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 5}
+- Query diagnostic: {"elapsed_seconds": 3.016, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 16, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 16}
+- Query diagnostic: {"elapsed_seconds": 1.313, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 13, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 13}
+- Query diagnostic: {"elapsed_seconds": 0.717, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.599, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 2.058, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 2, "query": "software engineer", "raw_jobs": 27, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 27}
 
 Sample normalized records:
 
@@ -4681,7 +4681,7 @@ Sample normalized records:
     "official_url": "https://www.mathworks.com/company/jobs/opportunities/16217-multiple-openings-engineering-development-group-u-s?keywords=ai+engineer",
     "posted_date": "2026-09-01",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:37.396304+00:00",
+    "fetched_at": "2026-12-29T00:35:29.937410+00:00",
     "date_confidence": "high",
     "description": "<p>About this Program</p> &lt;p&gt;MathWorks has a hybrid work model that enables staff members to split their time between office and home. The hybrid model provides the advantage"
   },
@@ -4694,7 +4694,7 @@ Sample normalized records:
     "official_url": "https://www.mathworks.com/company/jobs/opportunities/37797-principal-ai-security-engineer?keywords=ai+engineer",
     "posted_date": "2026-10-09",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:37.396304+00:00",
+    "fetched_at": "2026-12-29T00:35:29.937410+00:00",
     "date_confidence": "high",
     "description": "<p>Job Summary</p> &lt;p&gt;MathWorks has a hybrid work model that enables staff members to split their time between office and home. The hybrid model provides the advantage of hav"
   },
@@ -4707,7 +4707,7 @@ Sample normalized records:
     "official_url": "https://www.mathworks.com/company/jobs/opportunities/37377-senior-application-engineer-ai-and-embedded-systems?keywords=ai+engineer",
     "posted_date": "2026-10-05",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:37.396304+00:00",
+    "fetched_at": "2026-12-29T00:35:29.937410+00:00",
     "date_confidence": "high",
     "description": "<p>Job Summary</p> &lt;p&gt;MathWorks has a hybrid work model that enables staff members to split their time between office and home. The hybrid model provides the advantage of hav"
   },
@@ -4720,7 +4720,7 @@ Sample normalized records:
     "official_url": "https://www.mathworks.com/company/jobs/opportunities/37064-senior-application-engineer-embedded-controls-ai?keywords=ai+engineer",
     "posted_date": "2026-04-27",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:37.396304+00:00",
+    "fetched_at": "2026-12-29T00:35:29.937410+00:00",
     "date_confidence": "high",
     "description": "<p>Job Summary</p> &lt;p&gt;MathWorks has a hybrid work model that enables staff members to split their time between office and home. The hybrid model provides the advantage of hav"
   },
@@ -4733,7 +4733,7 @@ Sample normalized records:
     "official_url": "https://www.mathworks.com/company/jobs/opportunities/37817-software-engineer-in-test-edg-graduate-engineers?keywords=ai+engineer",
     "posted_date": "2026-10-08",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:37.396304+00:00",
+    "fetched_at": "2026-12-29T00:35:29.937410+00:00",
     "date_confidence": "high",
     "description": "<p>Job Summary</p> &lt;p&gt;MathWorks has a hybrid work model that enables staff members to split their time between office and home. The hybrid model provides the advantage of hav"
   }
@@ -4747,15 +4747,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/mongodb/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.614s
-- Company elapsed time: 1.569s
+- HTTP requests/cumulative request time: 1 / 0.201s
+- Company elapsed time: 0.970s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 1
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 47, 'deterministic_skip': 1, 'usable_jd': 47}
-- Raw jobs found: 437
-- After US/location filtering: 271
-- With trustworthy posted_date: 271
+- Relevant JD recovery: {'eligible': 48, 'deterministic_skip': 1, 'usable_jd': 48}
+- Raw jobs found: 436
+- After US/location filtering: 270
+- With trustworthy posted_date: 270
 - Errors/403s: none
 
 Sample normalized records:
@@ -4771,7 +4771,7 @@ Sample normalized records:
     "official_url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
     "posted_date": "2026-12-08",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:35:48.765276+00:00",
+    "fetched_at": "2026-12-29T00:35:49.421807+00:00",
     "date_confidence": "high",
     "description": "<p>We’re seeking a curious, analytical intern who brings a fresh perspective and is eager to help the Financial Planning &amp; Analysis team identify ways to improve. As a Financia"
   },
@@ -4784,7 +4784,7 @@ Sample normalized records:
     "official_url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
     "posted_date": "2026-12-22",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:35:48.765276+00:00",
+    "fetched_at": "2026-12-29T00:35:49.421807+00:00",
     "date_confidence": "high",
     "description": "<p>At MongoDB, our Sales Development team partners closely with Sales and Marketing to build fanatical customer enthusiasm and solve meaningful business and technology challenges.&"
   },
@@ -4797,22 +4797,9 @@ Sample normalized records:
     "official_url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
     "posted_date": "2026-12-08",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:35:48.765276+00:00",
+    "fetched_at": "2026-12-29T00:35:49.421807+00:00",
     "date_confidence": "high",
     "description": "<p>We're seeking someone who's curious, detail-oriented, and excited to learn how a modern tax department operates from the inside out. As a MongoDB Tax Intern, you’ll get hands-on"
-  },
-  {
-    "company": "MongoDB",
-    "source": "mongodb_official_careers",
-    "job_id": "7669637",
-    "title": "Account Development Representative",
-    "location": "Tysons; Tysons, Virginia, United States",
-    "official_url": "https://www.mongodb.com/careers/job/?gh_jid=7669637",
-    "posted_date": "2026-03-03",
-    "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:35:48.765276+00:00",
-    "date_confidence": "high",
-    "description": "<p>Headquartered in New York, MongoDB’s mission is to empower innovators to create, transform, and disrupt industries with software. MongoDB’s unified database platform was built t"
   },
   {
     "company": "MongoDB",
@@ -4823,9 +4810,22 @@ Sample normalized records:
     "official_url": "https://www.mongodb.com/careers/job/?gh_jid=7318558",
     "posted_date": "2026-07-27",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:35:48.765276+00:00",
+    "fetched_at": "2026-12-29T00:35:49.421807+00:00",
     "date_confidence": "high",
     "description": "<p>An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.&nbsp;</p> <p>This role is the foundation of our sales o"
+  },
+  {
+    "company": "MongoDB",
+    "source": "mongodb_official_careers",
+    "job_id": "7669637",
+    "title": "Account Development Representative",
+    "location": "Tysons; Tysons, Virginia, United States",
+    "official_url": "https://www.mongodb.com/careers/job/?gh_jid=7669637",
+    "posted_date": "2026-03-03",
+    "updated_date": "2026-12-22",
+    "fetched_at": "2026-12-29T00:35:49.421807+00:00",
+    "date_confidence": "high",
+    "description": "<p>Headquartered in New York, MongoDB’s mission is to empower innovators to create, transform, and disrupt industries with software. MongoDB’s unified database platform was built t"
   }
 ]
 ```
@@ -4837,26 +4837,26 @@ Sample normalized records:
 - Search URL/API: `https://morganstanley.eightfold.ai/api/pcsx/search?domain=morganstanley.com&query=software+engineer&location=United+States&sort_by=timestamp&start=0&num=10`
 - Pagination: newest-first; minimum 2 pages, then two seen pages + one overlap page; otherwise count/cap
 - Pages/requests fetched: 23
-- HTTP requests/cumulative request time: 134 / 38.557s
-- Company elapsed time: 57.399s
+- HTTP requests/cumulative request time: 133 / 20.865s
+- Company elapsed time: 39.419s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 110 / 0 / 0
-- Detail cache statuses: {'fetched:missing_detail': 1, 'fetched:new': 109}
-- Relevant JD recovery: {'eligible': 39, 'usable_jd': 39}
-- Raw jobs found: 223
-- After US/location filtering: 110
-- With trustworthy posted_date: 110
+- Detail pages fetched/cache reused/prefilter skipped: 109 / 0 / 0
+- Detail cache statuses: {'fetched:missing_detail': 1, 'fetched:new': 108}
+- Relevant JD recovery: {'eligible': 40, 'usable_jd': 40}
+- Raw jobs found: 222
+- After US/location filtering: 109
+- With trustworthy posted_date: 109
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 13.399, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 10.007, "first_pass_survivors": 21, "group": "official", "jds_resolved": 21, "original_postings_resolved": 21, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 21, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 5.574, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 2, "query": "data scientist", "raw_jobs": 20, "stop_reason": "early_stop", "unique_contribution": 11, "unique_jobs": 20}
-- Query diagnostic: {"elapsed_seconds": 5.553, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 2, "query": "solutions architect", "raw_jobs": 17, "stop_reason": "early_stop", "unique_contribution": 12, "unique_jobs": 17}
-- Query diagnostic: {"elapsed_seconds": 2.799, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 4.315, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 12.166, "first_pass_survivors": 24, "group": "official", "jds_resolved": 24, "original_postings_resolved": 24, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 24, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 1.176, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 6, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 6}
-- Query diagnostic: {"elapsed_seconds": 1.91, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 9.599, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 7.465, "first_pass_survivors": 21, "group": "official", "jds_resolved": 21, "original_postings_resolved": 21, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 21, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 3.403, "first_pass_survivors": 11, "group": "official", "jds_resolved": 11, "original_postings_resolved": 11, "page_budget": 3, "pages_fetched": 2, "query": "data scientist", "raw_jobs": 20, "stop_reason": "early_stop", "unique_contribution": 11, "unique_jobs": 20}
+- Query diagnostic: {"elapsed_seconds": 3.889, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 2, "query": "solutions architect", "raw_jobs": 17, "stop_reason": "early_stop", "unique_contribution": 12, "unique_jobs": 17}
+- Query diagnostic: {"elapsed_seconds": 2.23, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 3, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 3.121, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 7.844, "first_pass_survivors": 24, "group": "official", "jds_resolved": 24, "original_postings_resolved": 24, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 24, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 0.457, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 5, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 5}
+- Query diagnostic: {"elapsed_seconds": 1.218, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 30}
 
 Sample normalized records:
 
@@ -4871,7 +4871,7 @@ Sample normalized records:
     "official_url": "https://morganstanley.eightfold.ai/careers/job/549801797735",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.335760+00:00",
+    "fetched_at": "2026-12-29T00:35:50.392671+00:00",
     "date_confidence": "high",
     "description": "About us Morgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, investment management and wealth management services. "
   },
@@ -4884,7 +4884,7 @@ Sample normalized records:
     "official_url": "https://morganstanley.eightfold.ai/careers/job/549799534529",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.335760+00:00",
+    "fetched_at": "2026-12-29T00:35:50.392671+00:00",
     "date_confidence": "high",
     "description": "ABOUT MORGAN STANLEY Morgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, wealth management and investment managemen"
   },
@@ -4897,7 +4897,7 @@ Sample normalized records:
     "official_url": "https://morganstanley.eightfold.ai/careers/job/549801901971",
     "posted_date": "2026-12-21",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.335760+00:00",
+    "fetched_at": "2026-12-29T00:35:50.392671+00:00",
     "date_confidence": "high",
     "description": "In the Technology division, we leverage innovation to build the connections and capabilities that power our Firm, enabling our clients and colleagues to redefine markets and shape "
   },
@@ -4910,7 +4910,7 @@ Sample normalized records:
     "official_url": "https://morganstanley.eightfold.ai/careers/job/549799201782",
     "posted_date": "2026-12-18",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.335760+00:00",
+    "fetched_at": "2026-12-29T00:35:50.392671+00:00",
     "date_confidence": "high",
     "description": "Morgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, investment management and wealth management services. The Firm'"
   },
@@ -4923,7 +4923,7 @@ Sample normalized records:
     "official_url": "https://morganstanley.eightfold.ai/careers/job/549801797611",
     "posted_date": "2026-12-17",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.335760+00:00",
+    "fetched_at": "2026-12-29T00:35:50.392671+00:00",
     "date_confidence": "high",
     "description": "We are seeking a Senior Infrastructure Engineer, VP as a senior individual contributor, to join our Enterprise Computing, Data & Analytics Technology Team. This is a hands-on devel"
   }
@@ -4937,8 +4937,8 @@ Sample normalized records:
 - Search URL/API: `https://careers.netapp.com/en/search-jobs`
 - Pagination: p=1,2,...; stop on empty/repeat/short page
 - Pages/requests fetched: 29
-- HTTP requests/cumulative request time: 122 / 33.932s
-- Company elapsed time: 53.088s
+- HTTP requests/cumulative request time: 122 / 48.278s
+- Company elapsed time: 66.633s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 93 / 0 / 0
 - Detail cache statuses: none
@@ -4948,15 +4948,15 @@ Sample normalized records:
 - With trustworthy posted_date: 93
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 18.505, "first_pass_survivors": 32, "group": "official", "jds_resolved": 32, "original_postings_resolved": 32, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 32, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 5.805, "first_pass_survivors": 12, "group": "official", "jds_resolved": 12, "original_postings_resolved": 12, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 12, "unique_jobs": 42}
-- Query diagnostic: {"elapsed_seconds": 5.553, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 45}
-- Query diagnostic: {"elapsed_seconds": 7.946, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 15, "unique_jobs": 45}
-- Query diagnostic: {"elapsed_seconds": 1.83, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 45}
-- Query diagnostic: {"elapsed_seconds": 3.806, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 44}
-- Query diagnostic: {"elapsed_seconds": 3.678, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 45}
-- Query diagnostic: {"elapsed_seconds": 2.454, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 45}
-- Query diagnostic: {"elapsed_seconds": 3.51, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 21.679, "first_pass_survivors": 32, "group": "official", "jds_resolved": 32, "original_postings_resolved": 32, "page_budget": 4, "pages_fetched": 4, "query": "ai engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 32, "unique_jobs": 60}
+- Query diagnostic: {"elapsed_seconds": 8.002, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 42}
+- Query diagnostic: {"elapsed_seconds": 8.876, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 45}
+- Query diagnostic: {"elapsed_seconds": 8.009, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 15, "unique_jobs": 45}
+- Query diagnostic: {"elapsed_seconds": 3.311, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 1, "unique_jobs": 45}
+- Query diagnostic: {"elapsed_seconds": 6.483, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 45}
+- Query diagnostic: {"elapsed_seconds": 2.936, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 3, "query": "full stack engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 45}
+- Query diagnostic: {"elapsed_seconds": 3.543, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 45, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 45}
+- Query diagnostic: {"elapsed_seconds": 3.793, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 60}
 
 Sample normalized records:
 
@@ -4971,7 +4971,7 @@ Sample normalized records:
     "official_url": "https://careers.netapp.com/en/job/san-jose/distinguished-engineer-ai/27600/102797213808",
     "posted_date": "2026-11-03",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.418317+00:00",
+    "fetched_at": "2026-12-29T00:35:56.438007+00:00",
     "date_confidence": "high",
     "description": "Job Summary ONTAP is NetApp’s flagship storage operating system. The ONTAP team drives the product strategy, roadmap, and engineering delivery for ONTAP software and systems. You a"
   },
@@ -4984,7 +4984,7 @@ Sample normalized records:
     "official_url": "https://careers.netapp.com/en/job/san-jose/ai-intern/27600/104973090896",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.418317+00:00",
+    "fetched_at": "2026-12-29T00:35:56.438007+00:00",
     "date_confidence": "high",
     "description": "Job Summary We are looking for motivated students with backgrounds in Computer Science, AI/ML, or Data Analytics to help develop advanced AI-driven tools for manufacturing test eng"
   },
@@ -4997,7 +4997,7 @@ Sample normalized records:
     "official_url": "https://careers.netapp.com/en/job/morrisville/director-ai-native-operations/27600/104330624032",
     "posted_date": "2026-12-08",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.418317+00:00",
+    "fetched_at": "2026-12-29T00:35:56.438007+00:00",
     "date_confidence": "high",
     "description": "Job Summary This role runs the operations of the Data Intelligence Division and builds them to be AI-native from the start. It designs how the division plans, sets goals, reviews i"
   },
@@ -5010,7 +5010,7 @@ Sample normalized records:
     "official_url": "https://careers.netapp.com/en/job/united-states/technology-director-data-and-ai-strategy/27600/104956380784",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.418317+00:00",
+    "fetched_at": "2026-12-29T00:35:56.438007+00:00",
     "date_confidence": "high",
     "description": "Job Summary NETAPP is seeking a Technology Director, Data & AI Strategy to help shape the long-term strategic direction across rapidly evolving areas of Data, Governance and AI ena"
   },
@@ -5023,7 +5023,7 @@ Sample normalized records:
     "official_url": "https://careers.netapp.com/en/job/united-states/principal-technologist-data-and-ai-infrastructure-research/27600/103379198784",
     "posted_date": "2026-11-16",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:35:50.418317+00:00",
+    "fetched_at": "2026-12-29T00:35:56.438007+00:00",
     "date_confidence": "high",
     "description": "Job Summary NetApp is seeking a senior individual contributor in its Chief Product & Technology Office (CPTO) to inform product strategy, engineering priorities, and technology inv"
   }
@@ -5037,8 +5037,8 @@ Sample normalized records:
 - Search URL/API: `https://explore.jobs.netflix.net/careers`
 - Pagination: first 10 embedded positions per focused role query; PCSX remains disabled
 - Pages/requests fetched: 9
-- HTTP requests/cumulative request time: 9 / 2.383s
-- Company elapsed time: 3.406s
+- HTTP requests/cumulative request time: 9 / 2.091s
+- Company elapsed time: 3.130s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 32 / 33
 - Detail cache statuses: {'reused': 21, 'reuse_after_error:stale': 11}
@@ -5048,15 +5048,15 @@ Sample normalized records:
 - With trustworthy posted_date: 54
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 0.468, "first_pass_survivors": 10, "group": "official", "jds_resolved": 0, "original_postings_resolved": 10, "page_budget": 1, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 0.37, "first_pass_survivors": 7, "group": "official", "jds_resolved": 0, "original_postings_resolved": 7, "page_budget": 1, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 0.374, "first_pass_survivors": 6, "group": "official", "jds_resolved": 0, "original_postings_resolved": 6, "page_budget": 1, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 0.354, "first_pass_survivors": 6, "group": "official", "jds_resolved": 0, "original_postings_resolved": 6, "page_budget": 1, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 0.357, "first_pass_survivors": 8, "group": "official", "jds_resolved": 0, "original_postings_resolved": 8, "page_budget": 1, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 8, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 0.335, "first_pass_survivors": 6, "group": "official", "jds_resolved": 0, "original_postings_resolved": 6, "page_budget": 1, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 0.366, "first_pass_survivors": 4, "group": "official", "jds_resolved": 0, "original_postings_resolved": 4, "page_budget": 1, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 0.395, "first_pass_survivors": 5, "group": "official", "jds_resolved": 0, "original_postings_resolved": 5, "page_budget": 1, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 10}
-- Query diagnostic: {"elapsed_seconds": 0.389, "first_pass_survivors": 2, "group": "official", "jds_resolved": 0, "original_postings_resolved": 2, "page_budget": 1, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.407, "first_pass_survivors": 10, "group": "official", "jds_resolved": 0, "original_postings_resolved": 10, "page_budget": 1, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 10, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.303, "first_pass_survivors": 7, "group": "official", "jds_resolved": 0, "original_postings_resolved": 7, "page_budget": 1, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 7, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.288, "first_pass_survivors": 6, "group": "official", "jds_resolved": 0, "original_postings_resolved": 6, "page_budget": 1, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.365, "first_pass_survivors": 6, "group": "official", "jds_resolved": 0, "original_postings_resolved": 6, "page_budget": 1, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.431, "first_pass_survivors": 8, "group": "official", "jds_resolved": 0, "original_postings_resolved": 8, "page_budget": 1, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 8, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.376, "first_pass_survivors": 6, "group": "official", "jds_resolved": 0, "original_postings_resolved": 6, "page_budget": 1, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.365, "first_pass_survivors": 4, "group": "official", "jds_resolved": 0, "original_postings_resolved": 4, "page_budget": 1, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.314, "first_pass_survivors": 5, "group": "official", "jds_resolved": 0, "original_postings_resolved": 5, "page_budget": 1, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 10}
+- Query diagnostic: {"elapsed_seconds": 0.28, "first_pass_survivors": 2, "group": "official", "jds_resolved": 0, "original_postings_resolved": 2, "page_budget": 1, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 10, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 10}
 
 Sample normalized records:
 
@@ -5071,7 +5071,7 @@ Sample normalized records:
     "official_url": "https://explore.jobs.netflix.net/careers/job/790298014263",
     "posted_date": "2024-07-23",
     "updated_date": "2026-05-19",
-    "fetched_at": "2026-12-28T15:36:14.427193+00:00",
+    "fetched_at": "2026-12-29T00:36:11.516973+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -5084,7 +5084,7 @@ Sample normalized records:
     "official_url": "https://explore.jobs.netflix.net/careers/job/790319819644",
     "posted_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "fetched_at": "2026-12-28T15:36:14.427193+00:00",
+    "fetched_at": "2026-12-29T00:36:11.516973+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -5097,7 +5097,7 @@ Sample normalized records:
     "official_url": "https://explore.jobs.netflix.net/careers/job/790318706848",
     "posted_date": "2026-09-29",
     "updated_date": "2026-09-29",
-    "fetched_at": "2026-12-28T15:36:14.427193+00:00",
+    "fetched_at": "2026-12-29T00:36:11.516973+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -5110,7 +5110,7 @@ Sample normalized records:
     "official_url": "https://explore.jobs.netflix.net/careers/job/790318706851",
     "posted_date": "2026-09-29",
     "updated_date": "2026-09-29",
-    "fetched_at": "2026-12-28T15:36:14.427193+00:00",
+    "fetched_at": "2026-12-29T00:36:11.516973+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -5123,7 +5123,7 @@ Sample normalized records:
     "official_url": "https://explore.jobs.netflix.net/careers/job/790318708699",
     "posted_date": "2026-09-29",
     "updated_date": "2026-09-29",
-    "fetched_at": "2026-12-28T15:36:14.427193+00:00",
+    "fetched_at": "2026-12-29T00:36:11.516973+00:00",
     "date_confidence": "high",
     "description": ""
   }
@@ -5137,15 +5137,15 @@ Sample normalized records:
 - Search URL/API: `https://api.ashbyhq.com/posting-api/job-board/openai`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.221s
-- Company elapsed time: 1.980s
+- HTTP requests/cumulative request time: 1 / 0.231s
+- Company elapsed time: 1.531s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 380, 'usable_jd': 380}
-- Raw jobs found: 877
-- After US/location filtering: 660
-- With trustworthy posted_date: 660
+- Relevant JD recovery: {'eligible': 378, 'usable_jd': 378}
+- Raw jobs found: 874
+- After US/location filtering: 657
+- With trustworthy posted_date: 657
 - Errors/403s: none
 
 Sample normalized records:
@@ -5161,7 +5161,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/openai/8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3",
     "posted_date": "2026-11-05",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:17.834882+00:00",
+    "fetched_at": "2026-12-29T00:36:12.362152+00:00",
     "date_confidence": "high",
     "description": "ABOUT THE TEAM The Compute Infrastructure team runs the GPU fleet and large-scale compute clusters that serve the models backing ChatGPT and the API, while also supporting training"
   },
@@ -5174,7 +5174,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/openai/240d459b-696d-43eb-8497-fab3e56ecd9b",
     "posted_date": "2025-04-05",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:17.834882+00:00",
+    "fetched_at": "2026-12-29T00:36:12.362152+00:00",
     "date_confidence": "high",
     "description": "By applying to this role, you will be considered for Research Engineer roles across all teams at OpenAI. About the Role As a Research Engineer here, you will be responsible for bui"
   },
@@ -5187,7 +5187,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/openai/2560ed50-5535-42b8-b069-9ebc28ce7493",
     "posted_date": "2023-05-25",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:17.834882+00:00",
+    "fetched_at": "2026-12-29T00:36:12.362152+00:00",
     "date_confidence": "high",
     "description": "ABOUT THE TEAM Safety Research at OpenAI is responsible for ensuring our most capable models can be safely deployed in the real world. The Safety Training team develops the researc"
   },
@@ -5200,7 +5200,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/openai/3c67f712-697d-48d8-b05c-01be896e61da",
     "posted_date": "2026-06-08",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:17.834882+00:00",
+    "fetched_at": "2026-12-29T00:36:12.362152+00:00",
     "date_confidence": "high",
     "description": "ABOUT THE TEAM The Applied team safely brings OpenAI's technology to the world. We released ChatGPT; Plugins; DALL·E; and the APIs for GPT-5, embeddings, and fine-tuning. We also o"
   },
@@ -5213,7 +5213,7 @@ Sample normalized records:
     "official_url": "https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156",
     "posted_date": "2024-06-27",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:17.834882+00:00",
+    "fetched_at": "2026-12-29T00:36:12.362152+00:00",
     "date_confidence": "high",
     "description": "About the Team Data Platform at OpenAI owns the foundational data stack powering critical product, research, and analytics workflows. We operate some of the largest Spark compute f"
   }
@@ -5227,8 +5227,8 @@ Sample normalized records:
 - Search URL/API: `https://api.lever.co/v0/postings/palantir`
 - Pagination: single JSON payload
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.683s
-- Company elapsed time: 1.069s
+- HTTP requests/cumulative request time: 1 / 0.792s
+- Company elapsed time: 1.066s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 2 / 2
 - Detail cache statuses: {'reuse_after_error:stale': 2}
@@ -5251,7 +5251,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
     "posted_date": "2024-03-11",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:19.818481+00:00",
+    "fetched_at": "2026-12-29T00:36:13.894726+00:00",
     "date_confidence": "high",
     "description": "Architecting, developing, and maintaining high-performance, scalable backend services that underpin our our operational data and AI systems Maintaining high coding standards throug"
   },
@@ -5264,7 +5264,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0",
     "posted_date": "2026-11-04",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:19.818481+00:00",
+    "fetched_at": "2026-12-29T00:36:13.894726+00:00",
     "date_confidence": "high",
     "description": "Java and Python for connectors, backend services, and developer SDKs Open-source technologies like Kafka, Kubernetes, Flink, Debezium, Iceberg Industry-standard build tooling, incl"
   },
@@ -5277,7 +5277,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c",
     "posted_date": "2025-02-24",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:19.818481+00:00",
+    "fetched_at": "2026-12-29T00:36:13.894726+00:00",
     "date_confidence": "high",
     "description": "Build for high-scale, collaborative, geospatial workflows ( Gaia ) Design sophisticated frameworks to enable complex workflows across applications in a single workspace Develop the"
   },
@@ -5290,7 +5290,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/palantir/a8174f9c-6f46-46b4-8e15-d1ff9e37c9eb",
     "posted_date": "2025-02-24",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:19.818481+00:00",
+    "fetched_at": "2026-12-29T00:36:13.894726+00:00",
     "date_confidence": "high",
     "description": "Build for high-scale, collaborative, geospatial workflows ( Gaia ) Design sophisticated frameworks to enable complex workflows across applications in a single workspace Develop the"
   },
@@ -5303,7 +5303,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
     "posted_date": "2025-02-24",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:19.818481+00:00",
+    "fetched_at": "2026-12-29T00:36:13.894726+00:00",
     "date_confidence": "high",
     "description": "Build for high-scale, collaborative, geospatial workflows ( Gaia ) Design sophisticated frameworks to enable complex workflows across applications in a single workspace Develop the"
   }
@@ -5316,27 +5316,27 @@ Sample normalized records:
 - Scraping method: HTTP GET Eightfold PCSX /api/pcsx/search (+ optional position_details)
 - Search URL/API: `https://paypal.eightfold.ai/api/pcsx/search?domain=paypal.com&query=software+engineer&location=United+States&sort_by=timestamp&start=0&num=10`
 - Pagination: newest-first; minimum 2 pages, then two seen pages + one overlap page; otherwise count/cap
-- Pages/requests fetched: 26
-- HTTP requests/cumulative request time: 129 / 36.156s
-- Company elapsed time: 54.937s
+- Pages/requests fetched: 25
+- HTTP requests/cumulative request time: 132 / 22.491s
+- Company elapsed time: 41.433s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 102 / 0 / 0
-- Detail cache statuses: {'fetched:new': 101, 'fetched:missing_detail': 1}
-- Relevant JD recovery: {'eligible': 9, 'usable_jd': 9}
-- Raw jobs found: 250
-- After US/location filtering: 102
-- With trustworthy posted_date: 102
+- Detail pages fetched/cache reused/prefilter skipped: 106 / 0 / 0
+- Detail cache statuses: {'fetched:new': 105, 'fetched:missing_detail': 1}
+- Relevant JD recovery: {'eligible': 10, 'usable_jd': 10}
+- Raw jobs found: 249
+- After US/location filtering: 106
+- With trustworthy posted_date: 106
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 14.474, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 8.073, "first_pass_survivors": 16, "group": "official", "jds_resolved": 16, "original_postings_resolved": 16, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 16, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 5.35, "first_pass_survivors": 9, "group": "official", "jds_resolved": 9, "original_postings_resolved": 9, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 9, "unique_jobs": 29}
-- Query diagnostic: {"elapsed_seconds": 8.523, "first_pass_survivors": 16, "group": "official", "jds_resolved": 16, "original_postings_resolved": 16, "page_budget": 3, "pages_fetched": 3, "query": "solutions architect", "raw_jobs": 21, "stop_reason": "page_budget", "unique_contribution": 16, "unique_jobs": 21}
-- Query diagnostic: {"elapsed_seconds": 3.019, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 5, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 2.32, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 3.087, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 2, "query": "full stack engineer", "raw_jobs": 19, "stop_reason": "early_stop", "unique_contribution": 6, "unique_jobs": 19}
-- Query diagnostic: {"elapsed_seconds": 7.916, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 1.615, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 9.537, "first_pass_survivors": 30, "group": "official", "jds_resolved": 30, "original_postings_resolved": 30, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 30, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 6.183, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 3, "pages_fetched": 3, "query": "machine learning engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 4.125, "first_pass_survivors": 9, "group": "official", "jds_resolved": 9, "original_postings_resolved": 9, "page_budget": 3, "pages_fetched": 3, "query": "data scientist", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 9, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 4.909, "first_pass_survivors": 15, "group": "official", "jds_resolved": 15, "original_postings_resolved": 15, "page_budget": 3, "pages_fetched": 2, "query": "solutions architect", "raw_jobs": 20, "stop_reason": "early_stop", "unique_contribution": 15, "unique_jobs": 20}
+- Query diagnostic: {"elapsed_seconds": 2.905, "first_pass_survivors": 6, "group": "official", "jds_resolved": 6, "original_postings_resolved": 6, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 6, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 1.873, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 2, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 3.292, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 2, "query": "full stack engineer", "raw_jobs": 19, "stop_reason": "early_stop", "unique_contribution": 7, "unique_jobs": 19}
+- Query diagnostic: {"elapsed_seconds": 6.975, "first_pass_survivors": 19, "group": "official", "jds_resolved": 19, "original_postings_resolved": 19, "page_budget": 3, "pages_fetched": 3, "query": "forward deployed engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 19, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 1.315, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 30}
 
 Sample normalized records:
 
@@ -5351,20 +5351,7 @@ Sample normalized records:
     "official_url": "https://paypal.eightfold.ai/careers/job/274924266782",
     "posted_date": "2026-12-28",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:20.889242+00:00",
-    "date_confidence": "high",
-    "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personal"
-  },
-  {
-    "company": "PayPal",
-    "source": "paypal_official_careers",
-    "job_id": "R0139107",
-    "title": "Staff Database Engineer",
-    "location": "San Jose, California, United States of America",
-    "official_url": "https://paypal.eightfold.ai/careers/job/274923483899",
-    "posted_date": "2026-12-23",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:20.889242+00:00",
+    "fetched_at": "2026-12-29T00:36:14.647895+00:00",
     "date_confidence": "high",
     "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personal"
   },
@@ -5377,7 +5364,7 @@ Sample normalized records:
     "official_url": "https://paypal.eightfold.ai/careers/job/274924228622",
     "posted_date": "2026-12-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:20.889242+00:00",
+    "fetched_at": "2026-12-29T00:36:14.647895+00:00",
     "date_confidence": "high",
     "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personal"
   },
@@ -5390,7 +5377,7 @@ Sample normalized records:
     "official_url": "https://paypal.eightfold.ai/careers/job/274923558988",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:20.889242+00:00",
+    "fetched_at": "2026-12-29T00:36:14.647895+00:00",
     "date_confidence": "high",
     "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personal"
   },
@@ -5403,7 +5390,20 @@ Sample normalized records:
     "official_url": "https://paypal.eightfold.ai/careers/job/274923957841",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:20.889242+00:00",
+    "fetched_at": "2026-12-29T00:36:14.647895+00:00",
+    "date_confidence": "high",
+    "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personal"
+  },
+  {
+    "company": "PayPal",
+    "source": "paypal_official_careers",
+    "job_id": "R0139930",
+    "title": "Sr Data Scientist",
+    "location": "Chicago, Illinois, United States of America; San Jose, California, United States of America; Austin, Texas, United States of America; Omaha, Nebraska, United States of America",
+    "official_url": "https://paypal.eightfold.ai/careers/job/274924214070",
+    "posted_date": "2026-12-22",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:36:14.647895+00:00",
     "date_confidence": "high",
     "description": "The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personal"
   }
@@ -5417,15 +5417,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/reddit/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.451s
-- Company elapsed time: 1.092s
+- HTTP requests/cumulative request time: 1 / 0.207s
+- Company elapsed time: 0.680s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 16, 'usable_jd': 16}
-- Raw jobs found: 171
-- After US/location filtering: 144
-- With trustworthy posted_date: 144
+- Relevant JD recovery: {'eligible': 15, 'usable_jd': 15}
+- Raw jobs found: 167
+- After US/location filtering: 140
+- With trustworthy posted_date: 140
 - Errors/403s: none
 
 Sample normalized records:
@@ -5441,20 +5441,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/reddit/jobs/8404171",
     "posted_date": "2026-12-02",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:36:43.507980+00:00",
-    "date_confidence": "high",
-    "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"> <div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa="
-  },
-  {
-    "company": "Reddit",
-    "source": "reddit_official_careers",
-    "job_id": "8282760",
-    "title": "Analytics Engineer",
-    "location": "Remote - United States",
-    "official_url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
-    "posted_date": "2026-10-14",
-    "updated_date": "2026-12-28",
-    "fetched_at": "2026-12-28T15:36:43.507980+00:00",
+    "fetched_at": "2026-12-29T00:36:14.961879+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"> <div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa="
   },
@@ -5467,7 +5454,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/reddit/jobs/8473292",
     "posted_date": "2026-12-10",
     "updated_date": "2026-12-28",
-    "fetched_at": "2026-12-28T15:36:43.507980+00:00",
+    "fetched_at": "2026-12-29T00:36:14.961879+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"> <div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa="
   },
@@ -5480,7 +5467,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
     "posted_date": "2026-12-15",
     "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:36:43.507980+00:00",
+    "fetched_at": "2026-12-29T00:36:14.961879+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"> <div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa="
   },
@@ -5493,7 +5480,20 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/reddit/jobs/8444116",
     "posted_date": "2026-12-04",
     "updated_date": "2026-12-28",
-    "fetched_at": "2026-12-28T15:36:43.507980+00:00",
+    "fetched_at": "2026-12-29T00:36:14.961879+00:00",
+    "date_confidence": "high",
+    "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"> <div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa="
+  },
+  {
+    "company": "Reddit",
+    "source": "reddit_official_careers",
+    "job_id": "8337440",
+    "title": "Client Account Manager, Large Customer Sales (Big Box Retail)",
+    "location": "Chicago, IL; Chicago",
+    "official_url": "https://job-boards.greenhouse.io/reddit/jobs/8337440",
+    "posted_date": "2026-11-10",
+    "updated_date": "2026-12-28",
+    "fetched_at": "2026-12-29T00:36:14.961879+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"> <div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa="
   }
@@ -5507,8 +5507,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.102s
-- Company elapsed time: 0.103s
+- HTTP requests/cumulative request time: 1 / 0.052s
+- Company elapsed time: 0.053s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -5525,15 +5525,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/roku/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.234s
-- Company elapsed time: 0.586s
+- HTTP requests/cumulative request time: 1 / 0.112s
+- Company elapsed time: 0.387s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 11, 'usable_jd': 11}
-- Raw jobs found: 93
-- After US/location filtering: 74
-- With trustworthy posted_date: 74
+- Raw jobs found: 91
+- After US/location filtering: 72
+- With trustworthy posted_date: 72
 - Errors/403s: none
 
 Sample normalized records:
@@ -5543,13 +5543,13 @@ Sample normalized records:
   {
     "company": "Roku",
     "source": "roku_official_careers",
-    "job_id": "8474050",
+    "job_id": "8474060",
     "title": "Account Executive",
-    "location": "Santa Monica, California; Chicago, IL, U.S.",
-    "official_url": "https://www.weareroku.com/jobs/8474050?gh_jid=8474050",
+    "location": "Austin, Texas; Chicago, IL, U.S.",
+    "official_url": "https://www.weareroku.com/jobs/8474060?gh_jid=8474060",
     "posted_date": "2026-12-10",
     "updated_date": "2026-12-12",
-    "fetched_at": "2026-12-28T15:36:44.704240+00:00",
+    "fetched_at": "2026-12-29T00:36:15.695348+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2 style=\"font-family: GothamBold,Helvetica,Arial,sans-serif; color: #662d91;\">Teamwork makes the stream work.</h2> <p>&nbsp;</p> <h3 style=\"font-family"
   },
@@ -5562,33 +5562,20 @@ Sample normalized records:
     "official_url": "https://www.weareroku.com/jobs/8464336?gh_jid=8464336",
     "posted_date": "2026-12-10",
     "updated_date": "2026-12-12",
-    "fetched_at": "2026-12-28T15:36:44.704240+00:00",
+    "fetched_at": "2026-12-29T00:36:15.695348+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2 style=\"font-family: GothamBold,Helvetica,Arial,sans-serif; color: #662d91;\">Teamwork makes the stream work.</h2> <p>&nbsp;</p> <h3 style=\"font-family"
   },
   {
     "company": "Roku",
     "source": "roku_official_careers",
-    "job_id": "8474060",
+    "job_id": "8474050",
     "title": "Account Executive",
-    "location": "Austin, Texas; Chicago, IL, U.S.",
-    "official_url": "https://www.weareroku.com/jobs/8474060?gh_jid=8474060",
+    "location": "Santa Monica, California; Chicago, IL, U.S.",
+    "official_url": "https://www.weareroku.com/jobs/8474050?gh_jid=8474050",
     "posted_date": "2026-12-10",
     "updated_date": "2026-12-12",
-    "fetched_at": "2026-12-28T15:36:44.704240+00:00",
-    "date_confidence": "high",
-    "description": "<div class=\"content-intro\"><h2 style=\"font-family: GothamBold,Helvetica,Arial,sans-serif; color: #662d91;\">Teamwork makes the stream work.</h2> <p>&nbsp;</p> <h3 style=\"font-family"
-  },
-  {
-    "company": "Roku",
-    "source": "roku_official_careers",
-    "job_id": "8473987",
-    "title": "Account Manager",
-    "location": "Santa Monica, California; New York, New York, U.S.",
-    "official_url": "https://www.weareroku.com/jobs/8473987?gh_jid=8473987",
-    "posted_date": "2026-12-21",
-    "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:36:44.704240+00:00",
+    "fetched_at": "2026-12-29T00:36:15.695348+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2 style=\"font-family: GothamBold,Helvetica,Arial,sans-serif; color: #662d91;\">Teamwork makes the stream work.</h2> <p>&nbsp;</p> <h3 style=\"font-family"
   },
@@ -5601,7 +5588,20 @@ Sample normalized records:
     "official_url": "https://www.weareroku.com/jobs/8473886?gh_jid=8473886",
     "posted_date": "2026-12-21",
     "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:36:44.704240+00:00",
+    "fetched_at": "2026-12-29T00:36:15.695348+00:00",
+    "date_confidence": "high",
+    "description": "<div class=\"content-intro\"><h2 style=\"font-family: GothamBold,Helvetica,Arial,sans-serif; color: #662d91;\">Teamwork makes the stream work.</h2> <p>&nbsp;</p> <h3 style=\"font-family"
+  },
+  {
+    "company": "Roku",
+    "source": "roku_official_careers",
+    "job_id": "8473987",
+    "title": "Account Manager",
+    "location": "Santa Monica, California; New York, New York, U.S.",
+    "official_url": "https://www.weareroku.com/jobs/8473987?gh_jid=8473987",
+    "posted_date": "2026-12-21",
+    "updated_date": "2026-12-21",
+    "fetched_at": "2026-12-29T00:36:15.695348+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h2 style=\"font-family: GothamBold,Helvetica,Arial,sans-serif; color: #662d91;\">Teamwork makes the stream work.</h2> <p>&nbsp;</p> <h3 style=\"font-family"
   }
@@ -5615,15 +5615,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/block/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.410s
-- Company elapsed time: 1.158s
+- HTTP requests/cumulative request time: 1 / 0.280s
+- Company elapsed time: 0.875s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 30, 'usable_jd': 30}
-- Raw jobs found: 174
-- After US/location filtering: 159
-- With trustworthy posted_date: 159
+- Raw jobs found: 172
+- After US/location filtering: 158
+- With trustworthy posted_date: 158
 - Errors/403s: none
 
 Sample normalized records:
@@ -5639,7 +5639,7 @@ Sample normalized records:
     "official_url": "http://block.xyz/careers/jobs/5410307008?gh_jid=5410307008",
     "posted_date": "2026-11-09",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:36:45.291821+00:00",
+    "fetched_at": "2026-12-29T00:36:16.083092+00:00",
     "date_confidence": "high",
     "description": "<h2><strong>The Role</strong></h2> <p>As a Sales Manager, you'll lead a team of Account Executives and own one of our most critical growth levers in-market: developing talent that "
   },
@@ -5652,7 +5652,7 @@ Sample normalized records:
     "official_url": "http://block.xyz/careers/jobs/5495676008?gh_jid=5495676008",
     "posted_date": "2026-12-01",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:36:45.291821+00:00",
+    "fetched_at": "2026-12-29T00:36:16.083092+00:00",
     "date_confidence": "high",
     "description": "<p>We started a movement in which everyone can win – shoppers, retailers, society and every person on our team. To play fair, trust people and reward them for doing the right thing"
   },
@@ -5665,7 +5665,7 @@ Sample normalized records:
     "official_url": "http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008",
     "posted_date": "2026-06-09",
     "updated_date": "2026-12-18",
-    "fetched_at": "2026-12-28T15:36:45.291821+00:00",
+    "fetched_at": "2026-12-29T00:36:16.083092+00:00",
     "date_confidence": "high",
     "description": "<p><strong>Team:</strong> Apollo — Block Applied R&amp;D<br><strong>Location:</strong> Remote (US / Canada)<br><strong>Duration:</strong> Spring/Summer 2027 co-op — 8 months, flexi"
   },
@@ -5678,20 +5678,20 @@ Sample normalized records:
     "official_url": "http://block.xyz/careers/jobs/5415993008?gh_jid=5415993008",
     "posted_date": "2026-09-15",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:36:45.291821+00:00",
+    "fetched_at": "2026-12-29T00:36:16.083092+00:00",
     "date_confidence": "high",
     "description": "<p>Block is building a new generation of AI-powered products with the potential to create entirely new ways for businesses to operate, engage with customers, and grow. We are looki"
   },
   {
     "company": "Block / Square",
     "source": "block_/_square_official_careers",
-    "job_id": "5232006008",
+    "job_id": "5232001008",
     "title": "Business Development Rep Associate",
-    "location": "Saint Louis, MO, United States of America; US - MO - St Louis City - Remote",
-    "official_url": "http://block.xyz/careers/jobs/5232006008?gh_jid=5232006008",
-    "posted_date": "2026-05-27",
+    "location": "Los Angeles, CA, United States of America; US - CA - SoCal - Remote",
+    "official_url": "http://block.xyz/careers/jobs/5232001008?gh_jid=5232001008",
+    "posted_date": "2026-05-26",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:36:45.291821+00:00",
+    "fetched_at": "2026-12-29T00:36:16.083092+00:00",
     "date_confidence": "high",
     "description": "<p>Square is looking for high-energy, motivated professionals with sound business insight and natural sales instincts. You will be joining our Restaurant or Generalist team to help"
   }
@@ -5723,8 +5723,8 @@ Sample normalized records:
 - Search URL/API: `https://careers.twosigma.com/careers/OpenRoles?search=software+engineer&jobRecordsPerPage=10&jobOffset=0`
 - Pagination: jobOffset=0,10,... ; stop on empty/repeat or short page
 - Pages/requests fetched: 17
-- HTTP requests/cumulative request time: 60 / 46.945s
-- Company elapsed time: 56.951s
+- HTTP requests/cumulative request time: 60 / 45.178s
+- Company elapsed time: 54.698s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 43 / 0 / 0
 - Detail cache statuses: {'fetched:missing_detail': 43}
@@ -5734,15 +5734,15 @@ Sample normalized records:
 - With trustworthy posted_date: 0
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 15.113, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 4, "pages_fetched": 2, "query": "ai engineer", "raw_jobs": 16, "stop_reason": "early_stop", "unique_contribution": 14, "unique_jobs": 16}
-- Query diagnostic: {"elapsed_seconds": 8.273, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 2, "query": "machine learning engineer", "raw_jobs": 13, "stop_reason": "early_stop", "unique_contribution": 7, "unique_jobs": 13}
-- Query diagnostic: {"elapsed_seconds": 1.694, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 8, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 8}
-- Query diagnostic: {"elapsed_seconds": 5.207, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 8, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 8}
-- Query diagnostic: {"elapsed_seconds": 15.473, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 30}
-- Query diagnostic: {"elapsed_seconds": 4.896, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 2, "query": "platform engineer", "raw_jobs": 14, "stop_reason": "early_stop", "unique_contribution": 3, "unique_jobs": 14}
-- Query diagnostic: {"elapsed_seconds": 0.82, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 2}
-- Query diagnostic: {"elapsed_seconds": 0.597, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 4.877, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 34, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 34}
+- Query diagnostic: {"elapsed_seconds": 14.208, "first_pass_survivors": 14, "group": "official", "jds_resolved": 14, "original_postings_resolved": 14, "page_budget": 4, "pages_fetched": 2, "query": "ai engineer", "raw_jobs": 16, "stop_reason": "early_stop", "unique_contribution": 14, "unique_jobs": 16}
+- Query diagnostic: {"elapsed_seconds": 8.092, "first_pass_survivors": 7, "group": "official", "jds_resolved": 7, "original_postings_resolved": 7, "page_budget": 3, "pages_fetched": 2, "query": "machine learning engineer", "raw_jobs": 13, "stop_reason": "early_stop", "unique_contribution": 7, "unique_jobs": 13}
+- Query diagnostic: {"elapsed_seconds": 1.652, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 8, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 8}
+- Query diagnostic: {"elapsed_seconds": 5.126, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 8, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 8}
+- Query diagnostic: {"elapsed_seconds": 14.994, "first_pass_survivors": 13, "group": "official", "jds_resolved": 13, "original_postings_resolved": 13, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 30, "stop_reason": "page_budget", "unique_contribution": 13, "unique_jobs": 30}
+- Query diagnostic: {"elapsed_seconds": 4.664, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 2, "query": "platform engineer", "raw_jobs": 14, "stop_reason": "early_stop", "unique_contribution": 3, "unique_jobs": 14}
+- Query diagnostic: {"elapsed_seconds": 0.79, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 2}
+- Query diagnostic: {"elapsed_seconds": 0.572, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 4.598, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 4, "query": "software engineer", "raw_jobs": 34, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 34}
 
 Sample normalized records:
 
@@ -5757,7 +5757,7 @@ Sample normalized records:
     "official_url": "https://careers.twosigma.com/careers/JobDetail/New-York-City-United-States-Quantitative-Software-Engineer-Generative-AI/13079",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:46.451313+00:00",
+    "fetched_at": "2026-12-29T00:36:16.958663+00:00",
     "date_confidence": "unknown",
     "description": "Two Sigma is a leading quantitative investment management and trading firm. For 25 years, we have taken a scientific approach to investing, combining cutting-edge technology, AI, d"
   },
@@ -5770,7 +5770,7 @@ Sample normalized records:
     "official_url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-AI-Solutions-Developer/14102",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:46.451313+00:00",
+    "fetched_at": "2026-12-29T00:36:16.958663+00:00",
     "date_confidence": "unknown",
     "description": "Two Sigma is a leading quantitative investment management and trading firm. For 25 years, we have taken a scientific approach to investing, combining cutting-edge technology, AI, d"
   },
@@ -5783,7 +5783,7 @@ Sample normalized records:
     "official_url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-AI-Research-Scientist-Intern-2027-Summer/14096",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:46.451313+00:00",
+    "fetched_at": "2026-12-29T00:36:16.958663+00:00",
     "date_confidence": "unknown",
     "description": "Two Sigma is a financial sciences company, combining data analysis, invention, and rigorous inquiry to help solve the toughest challenges in investment management, securities, priv"
   },
@@ -5796,7 +5796,7 @@ Sample normalized records:
     "official_url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-AI-Research-Scientist-Campus-Full-Time/13671",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:46.451313+00:00",
+    "fetched_at": "2026-12-29T00:36:16.958663+00:00",
     "date_confidence": "unknown",
     "description": "Two Sigma is a leading quantitative investment management and trading firm. The company applies a scientific approach to investing, combining cutting-edge technology, artificial in"
   },
@@ -5809,7 +5809,7 @@ Sample normalized records:
     "official_url": "https://careers.twosigma.com/careers/JobDetail/New-York-City-United-States-Quantitative-Software-Engineer-Techniques-Engineering/13080",
     "posted_date": "",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:46.451313+00:00",
+    "fetched_at": "2026-12-29T00:36:16.958663+00:00",
     "date_confidence": "unknown",
     "description": "Two Sigma is a leading quantitative investment management and trading firm. For 25 years, we have taken a scientific approach to investing, combining cutting-edge technology, AI, d"
   }
@@ -5823,8 +5823,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/verkada/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.259s
-- Company elapsed time: 1.341s
+- HTTP requests/cumulative request time: 1 / 0.195s
+- Company elapsed time: 0.961s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -5847,7 +5847,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/verkada/jobs/4866484007",
     "posted_date": "2025-09-22",
     "updated_date": "2026-12-23",
-    "fetched_at": "2026-12-28T15:36:47.526123+00:00",
+    "fetched_at": "2026-12-29T00:36:29.812591+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive A"
   },
@@ -5860,7 +5860,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/verkada/jobs/4248001007",
     "posted_date": "2025-02-21",
     "updated_date": "2026-12-09",
-    "fetched_at": "2026-12-28T15:36:47.526123+00:00",
+    "fetched_at": "2026-12-29T00:36:29.812591+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive A"
   },
@@ -5873,7 +5873,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/verkada/jobs/4248006007",
     "posted_date": "2026-07-28",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:36:47.526123+00:00",
+    "fetched_at": "2026-12-29T00:36:29.812591+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive A"
   },
@@ -5886,7 +5886,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/verkada/jobs/4247993007",
     "posted_date": "2026-03-31",
     "updated_date": "2026-12-09",
-    "fetched_at": "2026-12-28T15:36:47.526123+00:00",
+    "fetched_at": "2026-12-29T00:36:29.812591+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive A"
   },
@@ -5899,7 +5899,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/verkada/jobs/4247996007",
     "posted_date": "2025-09-23",
     "updated_date": "2026-12-15",
-    "fetched_at": "2026-12-28T15:36:47.526123+00:00",
+    "fetched_at": "2026-12-29T00:36:29.812591+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive A"
   }
@@ -5913,8 +5913,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.247s
-- Company elapsed time: 0.249s
+- HTTP requests/cumulative request time: 1 / 0.067s
+- Company elapsed time: 0.068s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -5931,8 +5931,8 @@ Sample normalized records:
 - Search URL/API: `https://api.lever.co/v0/postings/weride`
 - Pagination: single JSON payload
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.378s
-- Company elapsed time: 0.383s
+- HTTP requests/cumulative request time: 1 / 0.708s
+- Company elapsed time: 0.712s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -5955,7 +5955,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/weride/012c818d-4ad8-4096-80b0-386cdf79f8d5",
     "posted_date": "2024-03-27",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:47.985268+00:00",
+    "fetched_at": "2026-12-29T00:36:30.842081+00:00",
     "date_confidence": "high",
     "description": "Act as a frontline technical owner for the deployment and operation of L4 autonomous driving systems in real-world environments Lead and execute system-level testing and validation"
   },
@@ -5968,7 +5968,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/weride/0f19452c-ba1b-4d94-ae6d-53ac530bd820",
     "posted_date": "2026-11-10",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:47.985268+00:00",
+    "fetched_at": "2026-12-29T00:36:30.842081+00:00",
     "date_confidence": "high",
     "description": "Lead WeRide’s EU public policy and government affairs strategy. Build and manage relationships with the European Commission, European Parliament, EU agencies, Member State governme"
   }
@@ -5982,8 +5982,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.206s
-- Company elapsed time: 0.207s
+- HTTP requests/cumulative request time: 1 / 0.052s
+- Company elapsed time: 0.053s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -5995,103 +5995,21 @@ Sample normalized records:
 
 ## Zillow
 
-- Status: ok
-- Scraping method: HTTP POST Workday CXS /wday/cxs/{tenant}/{site}/jobs (+ optional job detail GET)
-- Search URL/API: `https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External`
-- Pagination: offset=0,20,40,... ; limit=20; stop on empty/repeat or total
-- Pages/requests fetched: 17
-- HTTP requests/cumulative request time: 85 / 54.142s
-- Company elapsed time: 65.385s
-- Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 67 / 0 / 0
-- Detail cache statuses: {'fetched:new': 67}
-- Relevant JD recovery: {'eligible': 7, 'usable_jd': 7}
-- Raw jobs found: 295
-- After US/location filtering: 67
-- With trustworthy posted_date: 67
-- Errors/403s: none
-
-- Query diagnostic: {"elapsed_seconds": 35.926, "first_pass_survivors": 60, "group": "official", "jds_resolved": 60, "original_postings_resolved": 60, "page_budget": 3, "pages_fetched": 3, "query": "ai engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 60, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 0.772, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 18, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 18}
-- Query diagnostic: {"elapsed_seconds": 1.332, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 17, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 17}
-- Query diagnostic: {"elapsed_seconds": 1.972, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 16, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 16}
-- Query diagnostic: {"elapsed_seconds": 17.544, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 3, "query": "data engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 4, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 2.544, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "platform engineer", "raw_jobs": 60, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 60}
-- Query diagnostic: {"elapsed_seconds": 0.714, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 9, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 9}
-- Query diagnostic: {"elapsed_seconds": 0.763, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 19, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 19}
-- Query diagnostic: {"elapsed_seconds": 2.861, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 3, "query": "software engineer", "raw_jobs": 36, "stop_reason": "page_budget", "unique_contribution": 0, "unique_jobs": 36}
-
-Sample normalized records:
-
-```json
-[
-  {
-    "company": "Zillow",
-    "source": "zillow_official_careers",
-    "job_id": "P751850",
-    "title": "Senior Enterprise AI Platform Administrator",
-    "location": "Remote-USA",
-    "official_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Enterprise-AI-Platform-Administrator_P751850-1",
-    "posted_date": "2026-11-15",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:48.587532+00:00",
-    "date_confidence": "high",
-    "description": "About the team The Senior Enterprise AI Platform Administrator leverages deep expertise in enterprise platforms and cross-functional collaboration to design, configure, and optimiz"
-  },
-  {
-    "company": "Zillow",
-    "source": "zillow_official_careers",
-    "job_id": "P751648",
-    "title": "Senior Applied Scientist, Agentic AI",
-    "location": "Remote-USA",
-    "official_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Applied-Scientist--Agentic-AI_P751648-1",
-    "posted_date": "2026-11-09",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:48.587532+00:00",
-    "date_confidence": "high",
-    "description": "About the team The Agentic AI team at Zillow is at the forefront of transforming the real estate industry by helping millions of people use AI assistants to find their next home. W"
-  },
-  {
-    "company": "Zillow",
-    "source": "zillow_official_careers",
-    "job_id": "P751403",
-    "title": "Senior Applied Scientist, Shopping AI",
-    "location": "Remote-USA",
-    "official_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Applied-Scientist_P751403",
-    "posted_date": "2026-10-02",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:48.587532+00:00",
-    "date_confidence": "high",
-    "description": "About the team The Shopping AI team is at the heart of Zillow Group’s mission to create a seamless digital real estate marketplace. We build and own the machine learning systems th"
-  },
-  {
-    "company": "Zillow",
-    "source": "zillow_official_careers",
-    "job_id": "P751533",
-    "title": "Principal Product Manager, Agentic AI Platform",
-    "location": "Remote-USA",
-    "official_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager---Agentic-AI-Platform_P751533-1",
-    "posted_date": "2026-11-03",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:48.587532+00:00",
-    "date_confidence": "high",
-    "description": "About the team The Product AI team is building the shared intelligence, capabilities, and foundation that let every Zillow experience become truly agentic, for the people searching"
-  },
-  {
-    "company": "Zillow",
-    "source": "zillow_official_careers",
-    "job_id": "P752342",
-    "title": "Senior Technical Program Manager, Agentic AI",
-    "location": "Remote-USA",
-    "official_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Technical-Program-Manager--Agentic-AI_P752342-1",
-    "posted_date": "2026-12-18",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:48.587532+00:00",
-    "date_confidence": "high",
-    "description": "About the team At Zillow, our mission is to give people the power to unlock life's next chapter. Zillow's AI Org plays an important part in delivering unique AI-powered experiences"
-  }
-]
-```
+- Status: blocked
+- Scraping method: workday
+- Search URL/API: `-`
+- Pagination: -
+- Pages/requests fetched: 0
+- HTTP requests/cumulative request time: 1 / 0.053s
+- Company elapsed time: 0.054s
+- Incremental mode/page cap: - / -
+- Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
+- Detail cache statuses: none
+- Relevant JD recovery: {'usable_jd': 0}
+- Raw jobs found: 0
+- After US/location filtering: 0
+- With trustworthy posted_date: 0
+- Errors/403s: ['Zillow workday probe blocked with HTTP 429']
 
 ## Zscaler
 
@@ -6100,15 +6018,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/zscaler/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.228s
-- Company elapsed time: 1.072s
+- HTTP requests/cumulative request time: 1 / 0.181s
+- Company elapsed time: 0.905s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 14, 'usable_jd': 14}
-- Raw jobs found: 314
-- After US/location filtering: 186
-- With trustworthy posted_date: 186
+- Raw jobs found: 310
+- After US/location filtering: 184
+- With trustworthy posted_date: 184
 - Errors/403s: none
 
 Sample normalized records:
@@ -6124,7 +6042,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/zscaler/jobs/5324882007",
     "posted_date": "2026-12-16",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:36:48.868514+00:00",
+    "fetched_at": "2026-12-29T00:36:31.661256+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Z"
   },
@@ -6137,7 +6055,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/zscaler/jobs/5324884007",
     "posted_date": "2026-12-16",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:36:48.868514+00:00",
+    "fetched_at": "2026-12-29T00:36:31.661256+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Z"
   },
@@ -6150,7 +6068,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/zscaler/jobs/5324874007",
     "posted_date": "2026-12-16",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:36:48.868514+00:00",
+    "fetched_at": "2026-12-29T00:36:31.661256+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Z"
   },
@@ -6163,7 +6081,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/zscaler/jobs/5273283007",
     "posted_date": "2026-10-26",
     "updated_date": "2026-12-14",
-    "fetched_at": "2026-12-28T15:36:48.868514+00:00",
+    "fetched_at": "2026-12-29T00:36:31.661256+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Z"
   },
@@ -6176,7 +6094,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/zscaler/jobs/5324878007",
     "posted_date": "2026-12-16",
     "updated_date": "2026-12-21",
-    "fetched_at": "2026-12-28T15:36:48.868514+00:00",
+    "fetched_at": "2026-12-29T00:36:31.661256+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Z"
   }
@@ -6190,8 +6108,8 @@ Sample normalized records:
 - Search URL/API: `https://wd5.myworkdaysite.com/recruiting/chewy/External`
 - Pagination: offset=0,20,40,... ; limit=20; stop on empty/repeat or total
 - Pages/requests fetched: 9
-- HTTP requests/cumulative request time: 13 / 6.164s
-- Company elapsed time: 6.540s
+- HTTP requests/cumulative request time: 13 / 4.912s
+- Company elapsed time: 5.285s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 3 / 0 / 0
 - Detail cache statuses: {'fetched:new': 3}
@@ -6201,15 +6119,15 @@ Sample normalized records:
 - With trustworthy posted_date: 3
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 1.271, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 4, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 2}
-- Query diagnostic: {"elapsed_seconds": 0.488, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.488, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.499, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 0.986, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 3}
-- Query diagnostic: {"elapsed_seconds": 0.509, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 2}
-- Query diagnostic: {"elapsed_seconds": 0.478, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.515, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.561, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
+- Query diagnostic: {"elapsed_seconds": 1.049, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 4, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 2}
+- Query diagnostic: {"elapsed_seconds": 0.427, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.418, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.425, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
+- Query diagnostic: {"elapsed_seconds": 0.738, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 3}
+- Query diagnostic: {"elapsed_seconds": 0.415, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 2}
+- Query diagnostic: {"elapsed_seconds": 0.409, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.394, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.419, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
 
 Sample normalized records:
 
@@ -6224,7 +6142,7 @@ Sample normalized records:
     "official_url": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Plantation-FL/IAM-Engineer-III--Identity---Access-Management_R31317",
     "posted_date": "2026-11-06",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:49.942000+00:00",
+    "fetched_at": "2026-12-29T00:36:32.567192+00:00",
     "date_confidence": "high",
     "description": "Job Description: Our Opportunity Chewy's IAM team keeps the right people, services, and AI agents connected to the right access, from someone's first day to their last. As an IAM E"
   },
@@ -6237,7 +6155,7 @@ Sample normalized records:
     "official_url": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/USA---MA---Boston---BOS1/Principal-Software-Engineer_R31804",
     "posted_date": "2026-12-14",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:49.942000+00:00",
+    "fetched_at": "2026-12-29T00:36:32.567192+00:00",
     "date_confidence": "high",
     "description": "At Chewy, taking care of pets and the people who love them through the highs, the lows, and the everyday is what drives us. Grounded in that purpose and focused on our mission to b"
   },
@@ -6250,7 +6168,7 @@ Sample normalized records:
     "official_url": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Plantation-FL/Direct--Transportation_R30895-1",
     "posted_date": "2026-10-01",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:49.942000+00:00",
+    "fetched_at": "2026-12-29T00:36:32.567192+00:00",
     "date_confidence": "high",
     "description": "At Chewy, taking care of pets and the people who love them through the highs, the lows, and the everyday is what drives us. Grounded in that purpose and focused on our mission to b"
   }
@@ -6264,8 +6182,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.082s
-- Company elapsed time: 0.083s
+- HTTP requests/cumulative request time: 1 / 0.053s
+- Company elapsed time: 0.053s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6282,8 +6200,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/duolingo/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.139s
-- Company elapsed time: 0.336s
+- HTTP requests/cumulative request time: 1 / 0.097s
+- Company elapsed time: 0.241s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6306,7 +6224,7 @@ Sample normalized records:
     "official_url": "https://careers.duolingo.com/jobs/8851677002?gh_jid=8851677002",
     "posted_date": "2026-09-28",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:36:52.049527+00:00",
+    "fetched_at": "2026-12-29T00:36:37.906951+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best edu"
   },
@@ -6319,7 +6237,7 @@ Sample normalized records:
     "official_url": "https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002",
     "posted_date": "2026-10-12",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:36:52.049527+00:00",
+    "fetched_at": "2026-12-29T00:36:37.906951+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best edu"
   },
@@ -6332,7 +6250,7 @@ Sample normalized records:
     "official_url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
     "posted_date": "2026-11-06",
     "updated_date": "2026-12-11",
-    "fetched_at": "2026-12-28T15:36:52.049527+00:00",
+    "fetched_at": "2026-12-29T00:36:37.906951+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best edu"
   },
@@ -6345,7 +6263,7 @@ Sample normalized records:
     "official_url": "https://careers.duolingo.com/jobs/8943317002?gh_jid=8943317002",
     "posted_date": "2026-11-13",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:36:52.049527+00:00",
+    "fetched_at": "2026-12-29T00:36:37.906951+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best edu"
   },
@@ -6358,7 +6276,7 @@ Sample normalized records:
     "official_url": "https://careers.duolingo.com/jobs/8576434002?gh_jid=8576434002",
     "posted_date": "2026-06-03",
     "updated_date": "2026-12-17",
-    "fetched_at": "2026-12-28T15:36:52.049527+00:00",
+    "fetched_at": "2026-12-29T00:36:37.906951+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best edu"
   }
@@ -6372,8 +6290,8 @@ Sample normalized records:
 - Search URL/API: `https://careers.equinix.com/jobs/search`
 - Pagination: page=1,2,...; stop on empty/repeat/short page
 - Pages/requests fetched: 9
-- HTTP requests/cumulative request time: 9 / 4.566s
-- Company elapsed time: 5.142s
+- HTTP requests/cumulative request time: 9 / 5.156s
+- Company elapsed time: 5.513s
 - Incremental mode/page cap: incremental / 4
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6383,63 +6301,33 @@ Sample normalized records:
 - With trustworthy posted_date: 0
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 0.84, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.54, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.549, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.488, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.55, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.543, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.584, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.5, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 0.548, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.934, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.59, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.528, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.642, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.523, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.545, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.572, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.59, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.589, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 2, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
 
 ## F5
 
-- Status: ok
-- Scraping method: HTTP POST Workday CXS /wday/cxs/{tenant}/{site}/jobs (+ optional job detail GET)
-- Search URL/API: `https://ffive.wd5.myworkdayjobs.com/f5jobs`
-- Pagination: offset=0,20,40,... ; limit=20; stop on empty/repeat or total
-- Pages/requests fetched: 14
-- HTTP requests/cumulative request time: 16 / 7.944s
-- Company elapsed time: 9.323s
-- Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 1 / 0 / 0
-- Detail cache statuses: {'fetched:new': 1}
-- Relevant JD recovery: {'eligible': 1, 'usable_jd': 1}
-- Raw jobs found: 112
-- After US/location filtering: 1
-- With trustworthy posted_date: 1
-- Errors/403s: none
-
-- Query diagnostic: {"elapsed_seconds": 1.856, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 4, "pages_fetched": 2, "query": "ai engineer", "raw_jobs": 20, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 0.518, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 0.449, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 1.234, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "solutions architect", "raw_jobs": 20, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 1.296, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "data engineer", "raw_jobs": 20, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 1.259, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 2, "query": "platform engineer", "raw_jobs": 20, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 0.448, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 6, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 0.467, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 4, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 1.192, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 2, "query": "software engineer", "raw_jobs": 20, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
-
-Sample normalized records:
-
-```json
-[
-  {
-    "company": "F5",
-    "source": "f5_official_careers",
-    "job_id": "RP1038167",
-    "title": "Software Development Engineer III — Salesforce",
-    "location": "San Jose; Seattle; F5 Tower",
-    "official_url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/Software-Development-Engineer-III---Salesforce_RP1038167",
-    "posted_date": "2026-12-23",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:56.482862+00:00",
-    "date_confidence": "high",
-    "description": "At F5, we strive to bring a better digital world to life. Our teams empower organizations across the globe to create, secure, and run applications that enhance how we experience ou"
-  }
-]
-```
+- Status: blocked
+- Scraping method: workday
+- Search URL/API: `-`
+- Pagination: -
+- Pages/requests fetched: 0
+- HTTP requests/cumulative request time: 1 / 0.055s
+- Company elapsed time: 0.055s
+- Incremental mode/page cap: - / -
+- Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
+- Detail cache statuses: none
+- Relevant JD recovery: {'usable_jd': 0}
+- Raw jobs found: 0
+- After US/location filtering: 0
+- With trustworthy posted_date: 0
+- Errors/403s: ['F5 workday probe blocked with HTTP 429']
 
 ## IXL Learning
 
@@ -6448,15 +6336,15 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/ixllearning/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.162s
-- Company elapsed time: 0.471s
+- HTTP requests/cumulative request time: 1 / 0.097s
+- Company elapsed time: 0.294s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 50, 'usable_jd': 50}
-- Raw jobs found: 110
-- After US/location filtering: 99
-- With trustworthy posted_date: 99
+- Relevant JD recovery: {'eligible': 49, 'usable_jd': 49}
+- Raw jobs found: 109
+- After US/location filtering: 98
+- With trustworthy posted_date: 98
 - Errors/403s: none
 
 Sample normalized records:
@@ -6472,7 +6360,7 @@ Sample normalized records:
     "official_url": "https://www.ixl.com/company/jobs?gh_jid=8969159002",
     "posted_date": "2026-12-02",
     "updated_date": "2026-12-16",
-    "fetched_at": "2026-12-28T15:36:57.529002+00:00",
+    "fetched_at": "2026-12-29T00:36:43.718255+00:00",
     "date_confidence": "high",
     "description": "<p>IXL Learning, developer of personalized learning products used by millions of people globally, is seeking Account Managers to join our growing team. The ideal candidate will hav"
   },
@@ -6485,22 +6373,9 @@ Sample normalized records:
     "official_url": "https://www.ixl.com/company/jobs?gh_jid=8765546002",
     "posted_date": "2026-09-01",
     "updated_date": "2026-11-16",
-    "fetched_at": "2026-12-28T15:36:57.529002+00:00",
+    "fetched_at": "2026-12-29T00:36:43.718255+00:00",
     "date_confidence": "high",
     "description": "<p><span style=\"font-weight: 400;\">IXL Learning, a global edtech leader with personalized learning products used by millions of students worldwide, is seeking a US English Language"
-  },
-  {
-    "company": "IXL Learning",
-    "source": "ixl_learning_official_careers",
-    "job_id": "8953765002",
-    "title": "Associate Customer Support Analyst, New Grad",
-    "location": "San Mateo, CA; San Mateo, California, United States",
-    "official_url": "https://www.ixl.com/company/jobs?gh_jid=8953765002",
-    "posted_date": "2026-11-19",
-    "updated_date": "2026-12-14",
-    "fetched_at": "2026-12-28T15:36:57.529002+00:00",
-    "date_confidence": "high",
-    "description": "<p>IXL Learning, a global edtech leader with personalized learning products used by millions of students worldwide, is seeking an upbeat, customer-focused, and analytical individua"
   },
   {
     "company": "IXL Learning",
@@ -6511,7 +6386,20 @@ Sample normalized records:
     "official_url": "https://www.ixl.com/company/jobs?gh_jid=8952868002",
     "posted_date": "2026-11-19",
     "updated_date": "2026-12-14",
-    "fetched_at": "2026-12-28T15:36:57.529002+00:00",
+    "fetched_at": "2026-12-29T00:36:43.718255+00:00",
+    "date_confidence": "high",
+    "description": "<p>IXL Learning, a global edtech leader with personalized learning products used by millions of students worldwide, is seeking an upbeat, customer-focused, and analytical individua"
+  },
+  {
+    "company": "IXL Learning",
+    "source": "ixl_learning_official_careers",
+    "job_id": "8953765002",
+    "title": "Associate Customer Support Analyst, New Grad",
+    "location": "San Mateo, CA; San Mateo, California, United States",
+    "official_url": "https://www.ixl.com/company/jobs?gh_jid=8953765002",
+    "posted_date": "2026-11-19",
+    "updated_date": "2026-12-14",
+    "fetched_at": "2026-12-29T00:36:43.718255+00:00",
     "date_confidence": "high",
     "description": "<p>IXL Learning, a global edtech leader with personalized learning products used by millions of students worldwide, is seeking an upbeat, customer-focused, and analytical individua"
   },
@@ -6524,7 +6412,7 @@ Sample normalized records:
     "official_url": "https://www.ixl.com/company/jobs?gh_jid=8856961002",
     "posted_date": "2026-10-13",
     "updated_date": "2026-12-09",
-    "fetched_at": "2026-12-28T15:36:57.529002+00:00",
+    "fetched_at": "2026-12-29T00:36:43.718255+00:00",
     "date_confidence": "high",
     "description": "<p>IXL Learning, developer of personalized learning products used by millions of people globally, is seeking an enthusiastic, highly motivated Associate Digital Designer to join ou"
   }
@@ -6556,8 +6444,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.108s
-- Company elapsed time: 0.109s
+- HTTP requests/cumulative request time: 1 / 0.056s
+- Company elapsed time: 0.057s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6574,8 +6462,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.077s
-- Company elapsed time: 0.078s
+- HTTP requests/cumulative request time: 1 / 0.062s
+- Company elapsed time: 0.062s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6592,36 +6480,23 @@ Sample normalized records:
 - Search URL/API: `https://careers.synopsys.com/search-jobs`
 - Pagination: p=1,2,...; stop on empty/repeat/short page
 - Pages/requests fetched: 3
-- HTTP requests/cumulative request time: 22 / 3.090s
-- Company elapsed time: 5.992s
+- HTTP requests/cumulative request time: 21 / 5.495s
+- Company elapsed time: 8.189s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 19 / 0 / 0
+- Detail pages fetched/cache reused/prefilter skipped: 18 / 0 / 0
 - Detail cache statuses: none
 - Relevant JD recovery: {'eligible': 3, 'usable_jd': 3}
-- Raw jobs found: 44
-- After US/location filtering: 19
-- With trustworthy posted_date: 19
+- Raw jobs found: 43
+- After US/location filtering: 18
+- With trustworthy posted_date: 18
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 5.992, "first_pass_survivors": 19, "group": "official", "jds_resolved": 19, "original_postings_resolved": 19, "page_budget": 3, "pages_fetched": 3, "query": "Ansys", "raw_jobs": 44, "stop_reason": "page_budget", "unique_contribution": 19, "unique_jobs": 44}
+- Query diagnostic: {"elapsed_seconds": 8.189, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 3, "pages_fetched": 3, "query": "Ansys", "raw_jobs": 43, "stop_reason": "page_budget", "unique_contribution": 18, "unique_jobs": 43}
 
 Sample normalized records:
 
 ```json
 [
-  {
-    "company": "Ansys",
-    "source": "ansys_official_careers",
-    "job_id": "103142961312",
-    "title": "Sales Account Management (Ansys), Senior Staff",
-    "location": "United States Off-site",
-    "official_url": "https://careers.synopsys.com/job/irvine/sales-account-management-ansys-senior-staff/44408/103142961312",
-    "posted_date": "2026-11-10",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:58.189397+00:00",
-    "date_confidence": "high",
-    "description": "We Are Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon desi"
-  },
   {
     "company": "Ansys",
     "source": "ansys_official_careers",
@@ -6631,7 +6506,7 @@ Sample normalized records:
     "official_url": "https://careers.synopsys.com/job/canonsburg/senior-technical-support-engineer-thermal-management/44408/104007407520",
     "posted_date": "2026-11-30",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:58.189397+00:00",
+    "fetched_at": "2026-12-29T00:36:44.133225+00:00",
     "date_confidence": "high",
     "description": "We are: At Synopsys, we drive the innovations that shape the way we live and connect. Our technology is central to the Era of Pervasive Intelligence, from self-driving cars to lear"
   },
@@ -6644,7 +6519,7 @@ Sample normalized records:
     "official_url": "https://careers.synopsys.com/job/ohio/professional-services-consulting-staff-consultant/44408/103700873856",
     "posted_date": "2026-11-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:58.189397+00:00",
+    "fetched_at": "2026-12-29T00:36:44.133225+00:00",
     "date_confidence": "high",
     "description": "We Are Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon desi"
   },
@@ -6657,7 +6532,7 @@ Sample normalized records:
     "official_url": "https://careers.synopsys.com/job/michigan/staff-applications-engineer-electromagnetics/44408/103724938144",
     "posted_date": "2026-11-24",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:58.189397+00:00",
+    "fetched_at": "2026-12-29T00:36:44.133225+00:00",
     "date_confidence": "high",
     "description": "We Are Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon desi"
   },
@@ -6670,9 +6545,22 @@ Sample normalized records:
     "official_url": "https://careers.synopsys.com/job/michigan/sales-account-management-staff/44408/103122221264",
     "posted_date": "2026-11-10",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:36:58.189397+00:00",
+    "fetched_at": "2026-12-29T00:36:44.133225+00:00",
     "date_confidence": "high",
     "description": "We Are Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon desi"
+  },
+  {
+    "company": "Ansys",
+    "source": "ansys_official_careers",
+    "job_id": "102570969840",
+    "title": "Applications Engineer - Staff",
+    "location": "Sunnyvale, California",
+    "official_url": "https://careers.synopsys.com/job/sunnyvale/applications-engineer-staff/44408/102570969840",
+    "posted_date": "2026-10-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:36:44.133225+00:00",
+    "date_confidence": "high",
+    "description": "We Are: At Synopsys, we drive the innovations that shape the way we live and connect. Our technology is central to the Era of Pervasive Intelligence, from self-driving cars to lear"
   }
 ]
 ```
@@ -6702,8 +6590,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.089s
-- Company elapsed time: 0.090s
+- HTTP requests/cumulative request time: 1 / 0.073s
+- Company elapsed time: 0.074s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6720,8 +6608,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.072s
-- Company elapsed time: 0.073s
+- HTTP requests/cumulative request time: 1 / 0.080s
+- Company elapsed time: 0.081s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6738,8 +6626,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.114s
-- Company elapsed time: 0.115s
+- HTTP requests/cumulative request time: 1 / 0.045s
+- Company elapsed time: 0.046s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6756,8 +6644,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.086s
-- Company elapsed time: 0.086s
+- HTTP requests/cumulative request time: 1 / 0.047s
+- Company elapsed time: 0.048s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6774,8 +6662,8 @@ Sample normalized records:
 - Search URL/API: `https://api.lever.co/v0/postings/pointclickcare`
 - Pagination: single JSON payload
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 12.139s
-- Company elapsed time: 12.208s
+- HTTP requests/cumulative request time: 1 / 0.104s
+- Company elapsed time: 0.156s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 6 / 33
 - Detail cache statuses: {'reused': 6}
@@ -6798,7 +6686,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/pointclickcare/4b421804-280c-4913-9a0b-1be28ee3ff57",
     "posted_date": "2026-12-03",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:04.547028+00:00",
+    "fetched_at": "2026-12-29T00:36:48.914714+00:00",
     "date_confidence": "high",
     "description": "Strategic Partnership and Consulting Act as a trusted advisor to customer executive leadership, including the C-suite, providing strategic guidance and a clear path to value. Partn"
   },
@@ -6811,7 +6699,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/pointclickcare/d668b17e-8c5c-4287-bf44-c7681701d5ce",
     "posted_date": "2026-11-16",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:04.547028+00:00",
+    "fetched_at": "2026-12-29T00:36:48.914714+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -6824,7 +6712,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/pointclickcare/4127008b-8bf2-43b1-9500-102642f0b1e8",
     "posted_date": "2026-12-11",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:04.547028+00:00",
+    "fetched_at": "2026-12-29T00:36:48.914714+00:00",
     "date_confidence": "high",
     "description": "Take the front seat on learning initiatives by leading project plans and timelines, discovery, decision-making, and execution Partner closely with Product, Customer Success, Custom"
   },
@@ -6837,7 +6725,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/pointclickcare/6526fc85-7320-4d6d-adce-5be5e1c1e198",
     "posted_date": "2026-11-23",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:04.547028+00:00",
+    "fetched_at": "2026-12-29T00:36:48.914714+00:00",
     "date_confidence": "high",
     "description": ""
   },
@@ -6850,7 +6738,7 @@ Sample normalized records:
     "official_url": "https://jobs.lever.co/pointclickcare/ccdecc93-aef2-4b2b-a981-6843f3c16221",
     "posted_date": "2026-08-13",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:04.547028+00:00",
+    "fetched_at": "2026-12-29T00:36:48.914714+00:00",
     "date_confidence": "high",
     "description": ""
   }
@@ -6864,8 +6752,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 23 / 3.878s
-- Company elapsed time: 4.518s
+- HTTP requests/cumulative request time: 1 / 0.054s
+- Company elapsed time: 0.055s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6873,25 +6761,107 @@ Sample normalized records:
 - Raw jobs found: 0
 - After US/location filtering: 0
 - With trustworthy posted_date: 0
-- Errors/403s: ['Stryker workday blocked with HTTP 429']
+- Errors/403s: ['Stryker workday probe blocked with HTTP 429']
 
 ## TransUnion
 
-- Status: blocked
-- Scraping method: workday
-- Search URL/API: `-`
-- Pagination: -
-- Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.093s
-- Company elapsed time: 0.094s
-- Incremental mode/page cap: - / -
-- Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
-- Detail cache statuses: none
-- Relevant JD recovery: {'usable_jd': 0}
-- Raw jobs found: 0
-- After US/location filtering: 0
-- With trustworthy posted_date: 0
-- Errors/403s: ['TransUnion workday probe blocked with HTTP 429']
+- Status: ok
+- Scraping method: HTTP POST Workday CXS /wday/cxs/{tenant}/{site}/jobs (+ optional job detail GET)
+- Search URL/API: `https://transunion.wd5.myworkdayjobs.com/TransUnion`
+- Pagination: offset=0,20,40,... ; limit=20; stop on empty/repeat or total
+- Pages/requests fetched: 9
+- HTTP requests/cumulative request time: 31 / 9.076s
+- Company elapsed time: 11.703s
+- Incremental mode/page cap: incremental / 4
+- Detail pages fetched/cache reused/prefilter skipped: 21 / 0 / 0
+- Detail cache statuses: {'fetched:new': 21}
+- Relevant JD recovery: {'eligible': 6, 'usable_jd': 6}
+- Raw jobs found: 92
+- After US/location filtering: 21
+- With trustworthy posted_date: 21
+- Errors/403s: none
+
+- Query diagnostic: {"elapsed_seconds": 6.636, "first_pass_survivors": 18, "group": "official", "jds_resolved": 18, "original_postings_resolved": 18, "page_budget": 4, "pages_fetched": 1, "query": "ai engineer", "raw_jobs": 18, "stop_reason": "early_stop", "unique_contribution": 18, "unique_jobs": 18}
+- Query diagnostic: {"elapsed_seconds": 0.443, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "machine learning engineer", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 3}
+- Query diagnostic: {"elapsed_seconds": 0.696, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "data scientist", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 3}
+- Query diagnostic: {"elapsed_seconds": 1.163, "first_pass_survivors": 2, "group": "official", "jds_resolved": 2, "original_postings_resolved": 2, "page_budget": 3, "pages_fetched": 1, "query": "solutions architect", "raw_jobs": 12, "stop_reason": "early_stop", "unique_contribution": 2, "unique_jobs": 12}
+- Query diagnostic: {"elapsed_seconds": 0.511, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "data engineer", "raw_jobs": 15, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 15}
+- Query diagnostic: {"elapsed_seconds": 0.413, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "platform engineer", "raw_jobs": 13, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 13}
+- Query diagnostic: {"elapsed_seconds": 0.432, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "full stack engineer", "raw_jobs": 17, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 17}
+- Query diagnostic: {"elapsed_seconds": 0.44, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "forward deployed engineer", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 1}
+- Query diagnostic: {"elapsed_seconds": 0.446, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 4, "pages_fetched": 1, "query": "software engineer", "raw_jobs": 10, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 10}
+
+Sample normalized records:
+
+```json
+[
+  {
+    "company": "TransUnion",
+    "source": "transunion_official_careers",
+    "job_id": "19042911",
+    "title": "Principal Engineer, Security AI Tooling and Automation",
+    "location": "Chicago, Illinois",
+    "official_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Principal-Engineer--Security-AI-Tooling-and-Automation_19042911-1",
+    "posted_date": "2026-11-03",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:36:49.126514+00:00",
+    "date_confidence": "high",
+    "description": "TransUnion's Job Applicant Privacy Notice Personal Information We Collect Your Privacy Choices Team Overview Security Forward Deployed Engineering (SFDE) deploys concentrated engin"
+  },
+  {
+    "company": "TransUnion",
+    "source": "transunion_official_careers",
+    "job_id": "19043675",
+    "title": "Security Automation Engineer",
+    "location": "Chicago, Illinois; Reston, Virginia; Crum Lynne, Pennsylvania",
+    "official_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Security-Automation-Engineer_19043675",
+    "posted_date": "2026-12-04",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:36:49.126514+00:00",
+    "date_confidence": "high",
+    "description": "TransUnion's Job Applicant Privacy Notice Personal Information We Collect Your Privacy Choices Team Overview The SOAR Development team designs and delivers automation capabilities "
+  },
+  {
+    "company": "TransUnion",
+    "source": "transunion_official_careers",
+    "job_id": "19043224",
+    "title": "Principal Security Architect",
+    "location": "Chicago, Illinois",
+    "official_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Principal-Security-Architect_19043224",
+    "posted_date": "2026-12-07",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:36:49.126514+00:00",
+    "date_confidence": "high",
+    "description": "TransUnion's Job Applicant Privacy Notice Personal Information We Collect Your Privacy Choices Team Overview This role will act as a key Leader and Technical Advisor of the Securit"
+  },
+  {
+    "company": "TransUnion",
+    "source": "transunion_official_careers",
+    "job_id": "19042854",
+    "title": "Lead, Full Stack Engineer",
+    "location": "Chicago, Illinois; Reston, Virginia; Crum Lynne, Pennsylvania; Boca Raton, Florida",
+    "official_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Lead--Full-Stack-Engineer_19042854",
+    "posted_date": "2026-10-27",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:36:49.126514+00:00",
+    "date_confidence": "high",
+    "description": "TransUnion's Job Applicant Privacy Notice Personal Information We Collect Your Privacy Choices Team Overview TransUnion Consumer Interactive (TUCI) develops and supports consumer-f"
+  },
+  {
+    "company": "TransUnion",
+    "source": "transunion_official_careers",
+    "job_id": "19042113",
+    "title": "Senior Software Engineer",
+    "location": "Chicago, Illinois",
+    "official_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Senior-Software-Engineer_19042113",
+    "posted_date": "2026-09-11",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:36:49.126514+00:00",
+    "date_confidence": "high",
+    "description": "TransUnion's Job Applicant Privacy Notice Personal Information We Collect Your Privacy Choices Team Overview This team designs, builds, and supports scalable, cloud-native software"
+  }
+]
+```
 
 ## Travelers
 
@@ -6900,8 +6870,8 @@ Sample normalized records:
 - Search URL/API: `-`
 - Pagination: -
 - Pages/requests fetched: 0
-- HTTP requests/cumulative request time: 1 / 0.064s
-- Company elapsed time: 0.064s
+- HTTP requests/cumulative request time: 1 / 0.053s
+- Company elapsed time: 0.054s
 - Incremental mode/page cap: - / -
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -6918,28 +6888,41 @@ Sample normalized records:
 - Search URL/API: `https://mycareer.verizon.com/api/jobs/search/`
 - Pagination: page=1,2,... with pagesize=100; stop on total/empty/repeat
 - Pages/requests fetched: 6
-- HTTP requests/cumulative request time: 16 / 3.285s
-- Company elapsed time: 3.454s
+- HTTP requests/cumulative request time: 17 / 3.423s
+- Company elapsed time: 3.563s
 - Incremental mode/page cap: incremental / 4
-- Detail pages fetched/cache reused/prefilter skipped: 10 / 0 / 0
+- Detail pages fetched/cache reused/prefilter skipped: 11 / 0 / 0
 - Detail cache statuses: none
-- Relevant JD recovery: {'eligible': 2, 'usable_jd': 2}
-- Raw jobs found: 14
-- After US/location filtering: 10
-- With trustworthy posted_date: 10
+- Relevant JD recovery: {'eligible': 3, 'usable_jd': 3}
+- Raw jobs found: 15
+- After US/location filtering: 11
+- With trustworthy posted_date: 11
 - Errors/403s: none
 
-- Query diagnostic: {"elapsed_seconds": 0.278, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
-- Query diagnostic: {"elapsed_seconds": 1.005, "first_pass_survivors": 4, "group": "official", "jds_resolved": 4, "original_postings_resolved": 4, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 5, "stop_reason": "early_stop", "unique_contribution": 4, "unique_jobs": 5}
-- Query diagnostic: {"elapsed_seconds": 1.054, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 3, "unique_jobs": 3}
-- Query diagnostic: {"elapsed_seconds": 0.306, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 2}
-- Query diagnostic: {"elapsed_seconds": 0.32, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 1}
-- Query diagnostic: {"elapsed_seconds": 0.492, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 3}
+- Query diagnostic: {"elapsed_seconds": 0.54, "first_pass_survivors": 0, "group": "official", "jds_resolved": 0, "original_postings_resolved": 0, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 0, "stop_reason": "early_stop", "unique_contribution": 0, "unique_jobs": 0}
+- Query diagnostic: {"elapsed_seconds": 0.904, "first_pass_survivors": 5, "group": "official", "jds_resolved": 5, "original_postings_resolved": 5, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 6, "stop_reason": "early_stop", "unique_contribution": 5, "unique_jobs": 6}
+- Query diagnostic: {"elapsed_seconds": 0.886, "first_pass_survivors": 3, "group": "official", "jds_resolved": 3, "original_postings_resolved": 3, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 3, "unique_jobs": 3}
+- Query diagnostic: {"elapsed_seconds": 0.432, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 2, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 2}
+- Query diagnostic: {"elapsed_seconds": 0.37, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 1, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 1}
+- Query diagnostic: {"elapsed_seconds": 0.432, "first_pass_survivors": 1, "group": "official", "jds_resolved": 1, "original_postings_resolved": 1, "page_budget": 3, "pages_fetched": 1, "query": "", "raw_jobs": 3, "stop_reason": "early_stop", "unique_contribution": 1, "unique_jobs": 3}
 
 Sample normalized records:
 
 ```json
 [
+  {
+    "company": "Verizon",
+    "source": "verizon_official_careers",
+    "job_id": "r-1105023",
+    "title": "Full Stack AI Software Engineer",
+    "location": "Irving, Texas; Alpharetta, Georgia; Basking Ridge, New Jersey",
+    "official_url": "https://mycareer.verizon.com/jobs/r-1105023/full-stack-ai-software-engineer/",
+    "posted_date": "2026-12-28",
+    "updated_date": "",
+    "fetched_at": "2026-12-29T00:36:52.376911+00:00",
+    "date_confidence": "high",
+    "description": "When you join Verizon You want more out of a career. A place to share your ideas freely — even if they’re daring or different. Where the true you can learn, grow, and thrive. At Ve"
+  },
   {
     "company": "Verizon",
     "source": "verizon_official_careers",
@@ -6949,7 +6932,7 @@ Sample normalized records:
     "official_url": "https://mycareer.verizon.com/jobs/r-1103673/principal-forward-deployed-ai-engineer/",
     "posted_date": "2026-12-22",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:10.484354+00:00",
+    "fetched_at": "2026-12-29T00:36:52.376911+00:00",
     "date_confidence": "high",
     "description": "When you join Verizon You want more out of a career. A place to share your ideas freely — even if they’re daring or different. Where the true you can learn, grow, and thrive. At Ve"
   },
@@ -6962,7 +6945,7 @@ Sample normalized records:
     "official_url": "https://mycareer.verizon.com/jobs/r-1104707/principal-forward-deployed-ai-engineer/",
     "posted_date": "2026-12-16",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:10.484354+00:00",
+    "fetched_at": "2026-12-29T00:36:52.376911+00:00",
     "date_confidence": "high",
     "description": "When you join Verizon You want more out of a career. A place to share your ideas freely — even if they’re daring or different. Where the true you can learn, grow, and thrive. At Ve"
   },
@@ -6975,7 +6958,7 @@ Sample normalized records:
     "official_url": "https://mycareer.verizon.com/jobs/r-1104959/forward-deployed-ai-engineer/",
     "posted_date": "2026-12-16",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:10.484354+00:00",
+    "fetched_at": "2026-12-29T00:36:52.376911+00:00",
     "date_confidence": "high",
     "description": "When you join Verizon You want more out of a career. A place to share your ideas freely — even if they’re daring or different. Where the true you can learn, grow, and thrive. At Ve"
   },
@@ -6988,20 +6971,7 @@ Sample normalized records:
     "official_url": "https://mycareer.verizon.com/jobs/r-1104561/senior-agentic-ai-engineer/",
     "posted_date": "2026-12-18",
     "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:10.484354+00:00",
-    "date_confidence": "high",
-    "description": "When you join Verizon You want more out of a career. A place to share your ideas freely — even if they’re daring or different. Where the true you can learn, grow, and thrive. At Ve"
-  },
-  {
-    "company": "Verizon",
-    "source": "verizon_official_careers",
-    "job_id": "r-1105218",
-    "title": "Associate Director – Data Science",
-    "location": "Temple Terrace, Florida",
-    "official_url": "https://mycareer.verizon.com/jobs/r-1105218/associate-director-data-science/",
-    "posted_date": "2026-12-23",
-    "updated_date": "",
-    "fetched_at": "2026-12-28T15:37:10.484354+00:00",
+    "fetched_at": "2026-12-29T00:36:52.376911+00:00",
     "date_confidence": "high",
     "description": "When you join Verizon You want more out of a career. A place to share your ideas freely — even if they’re daring or different. Where the true you can learn, grow, and thrive. At Ve"
   }
@@ -7015,8 +6985,8 @@ Sample normalized records:
 - Search URL/API: `https://boards-api.greenhouse.io/v1/boards/yext/jobs`
 - Pagination: single JSON payload (no paging)
 - Pages/requests fetched: 1
-- HTTP requests/cumulative request time: 1 / 0.181s
-- Company elapsed time: 0.242s
+- HTTP requests/cumulative request time: 1 / 0.083s
+- Company elapsed time: 0.133s
 - Incremental mode/page cap: incremental / 12
 - Detail pages fetched/cache reused/prefilter skipped: 0 / 0 / 0
 - Detail cache statuses: none
@@ -7039,7 +7009,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/yext/jobs/8334849",
     "posted_date": "2026-11-02",
     "updated_date": "2026-11-06",
-    "fetched_at": "2026-12-28T15:37:13.939984+00:00",
+    "fetched_at": "2026-12-29T00:36:55.941037+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Yext (NYSE: YEXT) is the enterprise agentic marketing platform. Built on the world's most comprehensive structured data platform for local businesses,"
   },
@@ -7052,7 +7022,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/yext/jobs/8463643",
     "posted_date": "2026-12-09",
     "updated_date": "2026-12-09",
-    "fetched_at": "2026-12-28T15:37:13.939984+00:00",
+    "fetched_at": "2026-12-29T00:36:55.941037+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Yext (NYSE: YEXT) is the enterprise agentic marketing platform. Built on the world's most comprehensive structured data platform for local businesses,"
   },
@@ -7064,8 +7034,8 @@ Sample normalized records:
     "location": "Remote - U.S.",
     "official_url": "https://job-boards.greenhouse.io/yext/jobs/8469285",
     "posted_date": "2026-12-09",
-    "updated_date": "2026-12-22",
-    "fetched_at": "2026-12-28T15:37:13.939984+00:00",
+    "updated_date": "2026-12-28",
+    "fetched_at": "2026-12-29T00:36:55.941037+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Yext (NYSE: YEXT) is the enterprise agentic marketing platform. Built on the world's most comprehensive structured data platform for local businesses,"
   },
@@ -7078,7 +7048,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/yext/jobs/8268048",
     "posted_date": "2026-12-03",
     "updated_date": "2026-12-03",
-    "fetched_at": "2026-12-28T15:37:13.939984+00:00",
+    "fetched_at": "2026-12-29T00:36:55.941037+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Yext (NYSE: YEXT) is the enterprise agentic marketing platform. Built on the world's most comprehensive structured data platform for local businesses,"
   },
@@ -7091,7 +7061,7 @@ Sample normalized records:
     "official_url": "https://job-boards.greenhouse.io/yext/jobs/8402139",
     "posted_date": "2026-11-19",
     "updated_date": "2026-11-24",
-    "fetched_at": "2026-12-28T15:37:13.939984+00:00",
+    "fetched_at": "2026-12-29T00:36:55.941037+00:00",
     "date_confidence": "high",
     "description": "<div class=\"content-intro\"><p>Yext (NYSE: YEXT) is the enterprise agentic marketing platform. Built on the world's most comprehensive structured data platform for local businesses,"
   }
