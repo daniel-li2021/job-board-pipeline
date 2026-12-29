@@ -2,6 +2,113 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-29T20:41:08.064131+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 173,
+      "peer_reused": 0,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2022,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8715,
+        "after_company": 8210,
+        "after_hard_filter": 7573,
+        "after_prefilter": 2578,
+        "official_duplicates_suppressed": 383,
+        "retry_only_carried": 0,
+        "dropped": 5958
+      },
+      "output": {
+        "tier_a": 29,
+        "tier_b": 133,
+        "ab_before_cap": 162,
+        "shown": 162,
+        "new_jobs": 0,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3755,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 35,
+          "identity_needed": 32,
+          "http_requests": 29,
+          "identities_resolved": 16,
+          "jds_resolved": 3,
+          "direct_http_resolved": 3,
+          "remaining_no_jd": 3755,
+          "failure_reasons": {
+            "no_direct_or_official_url": 3
+          }
+        },
+        "remaining_no_jd": 3719,
+        "failure_reasons": {
+          "no_enrichment_path": 3061,
+          "linkedin_rate_limited": 205,
+          "linkedin_http_429": 11,
+          "no_direct_or_official_url": 3,
+          "official_detail_deferred": 56,
+          "linkedin_http_network_error": 4,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-29T20:03:14.247615+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -8201,235 +8308,6 @@
                 "Semiconductor process engineering",
                 "Materials science fundamentals"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-25T02:15:07.276384+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 4,
-      "cache_reused": 220,
-      "peer_reused": 0,
-      "same_content_reused": 4,
-      "non_material_change_reused": 0,
-      "new_or_changed": 4,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 4
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1995,
-      "requests": 2,
-      "input_tokens": 8705,
-      "cached_input_tokens": 0,
-      "output_tokens": 674,
-      "reasoning_tokens": 408,
-      "estimated_usd": 0.001207,
-      "latency_seconds": 6.913,
-      "latency_measured": true,
-      "effective_rpm": 17.36,
-      "effective_tpm": 81403.15,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 4,
-      "funnel": {
-        "after_dedup": 8742,
-        "after_company": 8232,
-        "after_hard_filter": 7585,
-        "after_prefilter": 2598,
-        "official_duplicates_suppressed": 379,
-        "retry_only_carried": 0,
-        "dropped": 5971
-      },
-      "output": {
-        "tier_a": 32,
-        "tier_b": 164,
-        "ab_before_cap": 196,
-        "shown": 196,
-        "new_jobs": 66,
-        "new_jobs_added": 18,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 66,
-            "added": 18
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3686,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 65,
-          "identity_needed": 37,
-          "identities_resolved": 26,
-          "cache_reused": 3,
-          "http_requests": 35,
-          "scrapling_requests": 1,
-          "jds_resolved": 3,
-          "direct_http_resolved": 3,
-          "remaining_no_jd": 3686,
-          "failure_reasons": {
-            "no_direct_or_official_url": 27,
-            "structured_jd_not_found": 1
-          }
-        },
-        "remaining_no_jd": 3653,
-        "failure_reasons": {
-          "no_enrichment_path": 2975,
-          "linkedin_rate_limited": 204,
-          "no_direct_or_official_url": 27,
-          "linkedin_http_429": 11,
-          "official_detail_deferred": 55,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/twitch/jobs/8934067002",
-              "company": "Twitch",
-              "title": "Software Engineer I, Commerce"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 2.467,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3303,
-            "cached_input_tokens": 0,
-            "output_tokens": 254,
-            "reasoning_tokens": 171,
-            "estimated_usd": 0.000457
-          },
-          "decisions": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/twitch/jobs/8934067002",
-              "match_score": 77.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "React/TypeScript product development",
-                "AWS ECS production deployment"
-              ],
-              "main_gaps": [
-                "Consumer products at scale"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/gleanwork/jobs/4744818005",
-              "company": "Glean",
-              "title": "Machine Learning Engineer, Enterprise Brain"
-            },
-            {
-              "key": "id::linkedin::4505204232",
-              "company": "Emonics LLC",
-              "title": "Associate AI Engineer"
-            },
-            {
-              "key": "id::linkedin::4504992712",
-              "company": "Emonics LLC",
-              "title": "Junior LLM Application Engineer / Entry-Level Generative AI Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.446,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 3,
-            "input_tokens": 5402,
-            "cached_input_tokens": 0,
-            "output_tokens": 420,
-            "reasoning_tokens": 237,
-            "estimated_usd": 0.00075
-          },
-          "decisions": [
-            {
-              "key": "url::https://job-boards.greenhouse.io/gleanwork/jobs/4744818005",
-              "match_score": 48.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production ML and evaluation",
-                "Enterprise retrieval systems"
-              ],
-              "main_gaps": [
-                "6+ years ML engineering"
-              ]
-            },
-            {
-              "key": "id::linkedin::4505204232",
-              "match_score": 91.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python AI applications",
-                "Production APIs and deployment"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "id::linkedin::4504992712",
-              "match_score": 96.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "RAG and LLM applications",
-                "Agents and tool integration"
-              ],
-              "main_gaps": []
             }
           ]
         }
