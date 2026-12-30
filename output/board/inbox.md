@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-30 10:04 PST
-- Snapshot (UTC): 2026-12-30T18:04:07.801243+00:00
-- Jobs: 56 (Tier A/B only)
-- Last 24 hours: 34
-- Last 3 days: 56
+- Updated (PT): 2026-12-30 15:26 PST
+- Snapshot (UTC): 2026-12-30T23:26:56.851705+00:00
+- Jobs: 58 (Tier A/B only)
+- Last 24 hours: 39
+- Last 3 days: 58
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -28,6 +28,7 @@ The 7-day dump is `latest.md`.
 | A | 88 | indeed | State of Hawaii | INFORMATION TECHNOLOGY (BAND A) - PROGRAMMER - OAHU | O'ahu, HI, US | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=05e807708a0f85e7) |
 | A | 87 | indeed |  | Cloud System Engineer – EHRA – Early Career | NC, US | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=8c68ab389acca1df) |
 | A | 86 | indeed | GeoPoint | Full Stack Developer | Tampa, FL, US | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=338564e3f1d024af) |
+| B | 92 | linkedin | Emonics LLC | Associate Full Stack Developer | Phoenix, AZ | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-emonics-llc-4506566006) |
 | B | 87 | indeed | Fearless | Software Developer | Baltimore, MD, US | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=dd62ddc3c97e591a) |
 | B | 85 | indeed | PIPING & EQUIPMENT | Product Developer | The Woodlands, TX, US | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1434301f9ac7809b) |
 | B | 87 | indeed | Zendesk | Junior Forward Deployed Engineer | TX, US | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6bcaf86c8fbb5c59) |
@@ -40,23 +41,24 @@ The 7-day dump is `latest.md`.
 | B | 82 | indeed | Canvas Credit Union | Symitar Programmer Analyst I | Lone Tree, CO, US | 2026-12-28 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4eb848e13205fc64) |
 | B | 82 | indeed | Bitdeer Technologies Group | Software Engineer, SRE & Monitoring Platform | San Jose, CA, US | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=a7412b7541a8b376) |
 | B | 77 | indeed | Advanced Facility Solutions | Web Developer | San Jose, CA, US | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=3055bbbab092430e) |
-| B | 75 | linkedin | Fidelity Investments | Software Engineer, Python | Covington, KY | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-python-at-fidelity-investments-4499285106) |
+| B | 75 | linkedin | Humana | Software Engineer | Louisville, KY | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-humana-4490156491) |
+| B | 75 | linkedin | John Deere | Software Engineer | Johnston, IA | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4499074234) |
+| B | 75 | linkedin | McKesson | Software Engineer | Columbus, OH | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-mckesson-4500261745) |
+| B | 76 | linkedin | Fidelity Investments | Software Engineer, Python | Covington, KY | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-python-at-fidelity-investments-4499285106) |
 | B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Boston, MA | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506253112) |
 | B | 75 | linkedin | Evlo AI | Machine Learning Engineer | Boston, MA | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4506236734) |
 | B | 75 | linkedin | TENEX.AI | Software Engineer | San Jose, CA | 2026-12-28 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-tenex-ai-4315979563) |
-| B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Austin, TX | 2026-12-27 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4505525668) |
-| B | 75 | linkedin | Evlo AI | Machine Learning Engineer | New York, NY | 2026-12-27 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4505537140) |
 | B | 75 | linkedin | Meow | Software Engineer - December 2026 Graduates | New York, NY | 2026-12-28 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-december-2026-graduates-at-meow-4506825303) |
+| B | 76 | linkedin | Serval | Software Engineer, Backend | New York, NY | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-at-serval-4499083060) |
 | B | 75 | linkedin | Cloud Reboot | AI Engineer | Tampa, FL | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-cloud-reboot-4506545256) |
 | B | 75 | linkedin | CodeRound AI | Machine Learning Engineer ($175K- 250K) | San Francisco Bay Area | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-%24175k-250k-at-coderound-ai-4505352565) |
 | B | 75 | linkedin | Cogniify | Applied AI /ML Engineer | San Francisco Bay Area | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-ml-engineer-at-cogniify-4505350643) |
 | B | 75 | linkedin | Serval | Software Engineer, Agent Systems | New York, NY | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-agent-systems-at-serval-4499065680) |
-| B | 75 | linkedin | Serval | Software Engineer, Backend | New York, NY | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-at-serval-4499083060) |
 | B | 75 | linkedin | Venmo | Software Engineer | New York, NY | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-venmo-4499448891) |
 | B | 75 | linkedin | Venmo | Software Engineer | Austin, TX | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-venmo-4499465149) |
 | B | 75 | linkedin | Berkley Hunt | Full Stack Engineer | San Francisco, CA | 2026-12-28 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/full-stack-engineer-at-berkley-hunt-4490372265) |
 | B | 75 | linkedin | Craftbridge Digital | Software Engineer | San Diego, CA | 2026-12-28 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-craftbridge-digital-4505587540) |
-| B | 75 | linkedin | Ancile Inc | Jr AI Engineer | Dallas, TX | 2026-12-27 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/jr-ai-engineer-at-ancile-inc-4505517337) |
+| B | 75 | linkedin | Harnham | Software Engineer | San Francisco Bay Area | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-harnham-4507397386) |
 | B | 75 | linkedin | Atos | AI/ML Engineer | Atlanta, GA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-ml-engineer-at-atos-4498333195) |
 | B | 78 | indeed | Kin Insurance | Software Engineer, AI Engineering | Saint Petersburg, FL, US | 2026-12-29 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4642ef025ae405d6) |
 | B | 79 | indeed | EmCom, Inc | Software Engineer | Manchester, NH, US | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=77ad4406600a3632) |
