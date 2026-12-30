@@ -2,6 +2,309 @@
   "runs": [
     {
       "pipeline": "official",
+      "run_at": "2026-12-30T15:38:42.807478+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 7,
+      "cache_reused": 100,
+      "peer_reused": 2,
+      "same_content_reused": 2,
+      "non_material_change_reused": 0,
+      "new_or_changed": 7,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 7
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2128,
+      "requests": 2,
+      "input_tokens": 12062,
+      "cached_input_tokens": 0,
+      "output_tokens": 1909,
+      "reasoning_tokens": 1333,
+      "estimated_usd": 0.002161,
+      "latency_seconds": 14.395,
+      "latency_measured": true,
+      "effective_rpm": 8.34,
+      "effective_tpm": 58232.72,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 2,
+      "primary_batches_total": 2,
+      "batches_attempted": 2,
+      "batches_succeeded": 2,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 7,
+      "funnel": {
+        "after_dedup": 12757,
+        "after_company": 12757,
+        "after_hard_filter": 10097,
+        "after_prefilter": 2235,
+        "dropped": 10522
+      },
+      "output": {
+        "tier_a": 3,
+        "tier_b": 9,
+        "shown": 12,
+        "new_jobs": 43,
+        "new_jobs_added": 1
+      },
+      "enrichment": {
+        "discovered": 12819,
+        "needed": 250,
+        "source_jds_available": 12569,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 250
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/137245359217746630-platform-customer-engineer-smb-google-cloud",
+              "company": "Google",
+              "title": "Platform Customer Engineer SMB, Google Cloud"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10638187/solutions-architect-iii-amz27601-1",
+              "company": "Amazon",
+              "title": "Solutions Architect III - AMZ27601.1"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10637904/solutions-architect-ii-amz26538-2",
+              "company": "Amazon",
+              "title": "Solutions Architect II - AMZ26538.2"
+            },
+            {
+              "key": "url::https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
+              "company": "Roblox",
+              "title": "Technical Developer Support Specialist, Jumpstart (Part-Time Contract)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 9.377,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 4,
+            "input_tokens": 5616,
+            "cached_input_tokens": 0,
+            "output_tokens": 1170,
+            "reasoning_tokens": 848,
+            "estimated_usd": 0.001147
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/137245359217746630-platform-customer-engineer-smb-google-cloud",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS cloud deployment",
+                "Containerized application delivery"
+              ],
+              "main_gaps": [
+                "Technical presales experience",
+                "Customer-facing cloud architecture"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10638187/solutions-architect-iii-amz27601-1",
+              "match_score": 54.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed application development",
+                "Cloud deployment experience"
+              ],
+              "main_gaps": [
+                "Customer architecture consulting",
+                "Database performance tuning"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10637904/solutions-architect-ii-amz26538-2",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems development",
+                "AWS application deployment"
+              ],
+              "main_gaps": [
+                "Customer-facing architecture consulting",
+                "Database performance tuning"
+              ]
+            },
+            {
+              "key": "url::https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
+              "match_score": 25.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Technical troubleshooting",
+                "Developer documentation"
+              ],
+              "main_gaps": [
+                "Roblox Studio proficiency",
+                "Lua/Luau game development"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Amazon Legal Technologies"
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816458",
+              "company": "JPMorgan Chase",
+              "title": "Software Engineer III - Java, AI, AWS"
+            },
+            {
+              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src%3D&gh_jid=8486080",
+              "company": "Robinhood",
+              "title": "Backend Software Engineer, Credit Cards & Banking"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.018,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 3,
+            "input_tokens": 6446,
+            "cached_input_tokens": 0,
+            "output_tokens": 739,
+            "reasoning_tokens": 485,
+            "estimated_usd": 0.001014
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production AWS services",
+                "AI agents and MCP"
+              ],
+              "main_gaps": [
+                "3+ years non-internship experience",
+                "Large-scale Java/C++ services"
+              ]
+            },
+            {
+              "key": "url::https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816458",
+              "match_score": 72.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM integration",
+                "Backend APIs and reliability"
+              ],
+              "main_gaps": [
+                "3+ years applied experience",
+                "Spring Boot microservices"
+              ]
+            },
+            {
+              "key": "url::https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src%3D&gh_jid=8486080",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production backend APIs",
+                "Distributed systems reliability"
+              ],
+              "main_gaps": [
+                "2+ years production backend"
+              ]
+            }
+          ]
+        }
+      ],
+      "scrape_failure_sources": [
+        "nvidia",
+        "adobe",
+        "meta",
+        "walmart",
+        "cisco",
+        "hpe",
+        "ebay",
+        "amd",
+        "zoom",
+        "intel",
+        "redhat",
+        "visa",
+        "workday",
+        "zillow",
+        "cvs",
+        "f5",
+        "wells-fargo",
+        "yahoo",
+        "flex",
+        "iqvia",
+        "johnson-johnson",
+        "nasdaq",
+        "stryker",
+        "transunion",
+        "travelers"
+      ],
+      "scrape_failure_causes": {
+        "nvidia": "429",
+        "adobe": "429",
+        "meta": "error",
+        "walmart": "429",
+        "cisco": "429",
+        "hpe": "429",
+        "ebay": "429",
+        "amd": "timeout",
+        "zoom": "429",
+        "intel": "429",
+        "redhat": "429",
+        "visa": "429",
+        "workday": "429",
+        "zillow": "429",
+        "cvs": "429",
+        "f5": "429",
+        "wells-fargo": "429",
+        "yahoo": "429",
+        "flex": "429",
+        "iqvia": "429",
+        "johnson-johnson": "429",
+        "nasdaq": "429",
+        "stryker": "429",
+        "transunion": "429",
+        "travelers": "429"
+      }
+    },
+    {
+      "pipeline": "official",
       "run_at": "2026-12-30T00:37:30.963253+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -7364,128 +7667,6 @@
       ],
       "scrape_failure_causes": {
         "amazon": "error",
-        "nvidia": "429",
-        "adobe": "429",
-        "meta": "error",
-        "walmart": "429",
-        "cisco": "429",
-        "hpe": "429",
-        "ebay": "429",
-        "amd": "timeout",
-        "zoom": "429",
-        "intel": "429",
-        "redhat": "429",
-        "visa": "429",
-        "workday": "429",
-        "zillow": "429",
-        "cvs": "429",
-        "f5": "429",
-        "wells-fargo": "429",
-        "yahoo": "429",
-        "flex": "429",
-        "iqvia": "429",
-        "johnson-johnson": "429",
-        "nasdaq": "429",
-        "stryker": "429",
-        "transunion": "429",
-        "travelers": "429"
-      }
-    },
-    {
-      "pipeline": "official",
-      "run_at": "2026-12-20T15:37:56.791855+00:00",
-      "mode": "pipeline",
-      "health": "degraded",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 0,
-      "cache_reused": 345,
-      "peer_reused": 0,
-      "same_content_reused": 3,
-      "non_material_change_reused": 0,
-      "new_or_changed": 1,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1892,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 13277,
-        "after_company": 13277,
-        "after_hard_filter": 10521,
-        "after_prefilter": 2237,
-        "dropped": 11040
-      },
-      "output": {
-        "tier_a": 1,
-        "tier_b": 42,
-        "shown": 43,
-        "new_jobs": 5,
-        "new_jobs_added": 0
-      },
-      "enrichment": {
-        "discovered": 13342,
-        "needed": 192,
-        "source_jds_available": 13150,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 192
-      },
-      "comparison": {},
-      "batches": [],
-      "scrape_failure_sources": [
-        "nvidia",
-        "adobe",
-        "meta",
-        "walmart",
-        "cisco",
-        "hpe",
-        "ebay",
-        "amd",
-        "zoom",
-        "intel",
-        "redhat",
-        "visa",
-        "workday",
-        "zillow",
-        "cvs",
-        "f5",
-        "wells-fargo",
-        "yahoo",
-        "flex",
-        "iqvia",
-        "johnson-johnson",
-        "nasdaq",
-        "stryker",
-        "transunion",
-        "travelers"
-      ],
-      "scrape_failure_causes": {
         "nvidia": "429",
         "adobe": "429",
         "meta": "error",
