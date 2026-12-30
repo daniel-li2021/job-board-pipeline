@@ -2,6 +2,249 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-30T18:04:07.801243+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 5,
+      "cache_reused": 184,
+      "peer_reused": 0,
+      "same_content_reused": 2,
+      "non_material_change_reused": 0,
+      "new_or_changed": 5,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 4,
+        "prior_rule_result_now_eligible_for_llm": 1
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2037,
+      "requests": 2,
+      "input_tokens": 9591,
+      "cached_input_tokens": 0,
+      "output_tokens": 1158,
+      "reasoning_tokens": 682,
+      "estimated_usd": 0.001538,
+      "latency_seconds": 7.858,
+      "latency_measured": true,
+      "effective_rpm": 15.27,
+      "effective_tpm": 82074.32,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 2,
+      "primary_batches_total": 2,
+      "batches_attempted": 2,
+      "batches_succeeded": 2,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 5,
+      "funnel": {
+        "after_dedup": 8760,
+        "after_company": 8240,
+        "after_hard_filter": 7602,
+        "after_prefilter": 2614,
+        "official_duplicates_suppressed": 388,
+        "retry_only_carried": 0,
+        "dropped": 5957
+      },
+      "output": {
+        "tier_a": 34,
+        "tier_b": 150,
+        "ab_before_cap": 184,
+        "shown": 184,
+        "new_jobs": 25,
+        "new_jobs_added": 12,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 1,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 24,
+            "added": 12
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3782,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 56,
+          "identity_needed": 40,
+          "identities_resolved": 23,
+          "cache_reused": 5,
+          "http_requests": 34,
+          "remaining_no_jd": 3782,
+          "failure_reasons": {
+            "no_direct_or_official_url": 16
+          }
+        },
+        "remaining_no_jd": 3746,
+        "failure_reasons": {
+          "no_enrichment_path": 3075,
+          "linkedin_rate_limited": 205,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 56,
+          "no_direct_or_official_url": 16,
+          "linkedin_http_network_error": 4,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::linkedin::4500093130",
+              "company": "Little Caesars Pizza",
+              "title": "Applied AI Engineer I"
+            },
+            {
+              "key": "url::https://jobs.citi.com/job/irving/agentic-ai-engineer-avp/287/105224708128",
+              "company": "Citi",
+              "title": "Agentic AI Engineer (AVP)"
+            },
+            {
+              "key": "url::https://careers.aflac.com/job/AI-Applied-Engineer-III-%28Agentic-AI%29-GA-31999/1459366300",
+              "company": "Aflac",
+              "title": "AI Applied Engineer III (Agentic AI)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.638,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 3,
+            "input_tokens": 5442,
+            "cached_input_tokens": 0,
+            "output_tokens": 736,
+            "reasoning_tokens": 423,
+            "estimated_usd": 0.000912
+          },
+          "decisions": [
+            {
+              "key": "id::linkedin::4500093130",
+              "match_score": 95.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "End-to-end production AI",
+                "Databricks and API experience"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://jobs.citi.com/job/irving/agentic-ai-engineer-avp/287/105224708128",
+              "match_score": 82.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production RAG and agents",
+                "MCP and LangGraph integration"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://careers.aflac.com/job/AI-Applied-Engineer-III-%28Agentic-AI%29-GA-31999/1459366300",
+              "match_score": 57.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM systems",
+                "Python, SQL, and cloud"
+              ],
+              "main_gaps": [
+                "4+ years production experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34618?mode=job-location",
+              "company": "Navy Federal Credit Union",
+              "title": "Associate AI Engineer"
+            },
+            {
+              "key": "id::linkedin::4506802837",
+              "company": "Aevius Labs",
+              "title": "Machine Learning Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 3.22,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 4149,
+            "cached_input_tokens": 0,
+            "output_tokens": 422,
+            "reasoning_tokens": 259,
+            "estimated_usd": 0.000626
+          },
+          "decisions": [
+            {
+              "key": "url::https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34618?mode=job-location",
+              "match_score": 92.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production RAG and LLM systems",
+                "Cloud deployment and evaluation"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::linkedin::4506802837",
+              "match_score": 66.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production LLM agents",
+                "Model fine-tuning and evaluation"
+              ],
+              "main_gaps": [
+                "Longitudinal clinical modeling",
+                "Production PyTorch ML depth"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-30T16:21:10.079889+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -10262,118 +10505,6 @@
           ]
         }
       ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-25T23:01:15.776588+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 188,
-      "peer_reused": 0,
-      "same_content_reused": 1,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2010,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8663,
-        "after_company": 8166,
-        "after_hard_filter": 7518,
-        "after_prefilter": 2567,
-        "official_duplicates_suppressed": 369,
-        "retry_only_carried": 0,
-        "dropped": 5917
-      },
-      "output": {
-        "tier_a": 27,
-        "tier_b": 167,
-        "ab_before_cap": 194,
-        "shown": 194,
-        "new_jobs": 8,
-        "new_jobs_added": 4,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 8,
-            "added": 4
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3716,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 68,
-          "http_requests": 21,
-          "identity_needed": 25,
-          "identities_resolved": 15,
-          "cache_reused": 4,
-          "scrapling_requests": 1,
-          "jds_resolved": 2,
-          "direct_http_resolved": 2,
-          "remaining_no_jd": 3716,
-          "failure_reasons": {
-            "no_direct_or_official_url": 41,
-            "identity_mismatch": 1,
-            "structured_jd_not_found": 1
-          }
-        },
-        "remaining_no_jd": 3682,
-        "failure_reasons": {
-          "no_enrichment_path": 2991,
-          "linkedin_rate_limited": 202,
-          "no_direct_or_official_url": 41,
-          "linkedin_http_429": 11,
-          "official_detail_deferred": 55,
-          "identity_mismatch": 1,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": []
     }
   ]
 }
