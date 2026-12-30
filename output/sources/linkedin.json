@@ -1,48 +1,65 @@
 {
   "schema_version": 1,
   "source": "linkedin",
-  "count": 4661,
+  "count": 4673,
   "meta": {
     "snapshot_schema_version": 1,
-    "scraped_at": "2026-12-29T09:22:54.367491+00:00",
+    "scraped_at": "2026-12-30T00:10:39.793700+00:00",
     "collector": {
-      "commit": "bd1bf0f9ace1ef6f5dedb20478df104a3aab44ae",
+      "commit": "c1e6508f73b3387b04327940dec0815e371e140c",
       "dirty": false
     },
     "source_provenance": {
       "implementation": "sources.linkedin_local"
     },
-    "elapsed_seconds": 30.881,
+    "elapsed_seconds": 28.46,
     "query_stats": [
       {
-        "query": "ai engineer",
+        "query": "software engineer",
         "group": "primary",
-        "page_budget": 3,
+        "page_budget": 5,
         "pages_fetched": 2,
         "stop_reason": "recovery_search_budget",
         "raw_jobs": 20,
         "unique_jobs": 20,
-        "unique_contribution": 18,
-        "first_pass_survivors": 17,
+        "unique_contribution": 20,
+        "first_pass_survivors": 20,
         "original_postings_resolved": 0,
-        "jds_resolved": 3,
-        "elapsed_seconds": 13.271,
+        "jds_resolved": 5,
+        "elapsed_seconds": 11.626,
         "new_to_ledger": 12,
         "rediscovered": 8,
         "page_yields": [
           {
             "page": 0,
             "raw": 10,
-            "new_to_ledger": 4,
-            "known": 6
+            "new_to_ledger": 5,
+            "known": 5
           },
           {
             "page": 1,
             "raw": 10,
-            "new_to_ledger": 8,
-            "known": 2
+            "new_to_ledger": 7,
+            "known": 3
           }
         ]
+      },
+      {
+        "query": "ai engineer",
+        "group": "primary",
+        "page_budget": 3,
+        "pages_fetched": 0,
+        "stop_reason": "recovery_search_budget",
+        "raw_jobs": 0,
+        "unique_jobs": 0,
+        "unique_contribution": 0,
+        "first_pass_survivors": 0,
+        "original_postings_resolved": 0,
+        "jds_resolved": 0,
+        "elapsed_seconds": 0.0,
+        "new_to_ledger": 0,
+        "rediscovered": 0,
+        "page_yields": []
       },
       {
         "query": "full-stack engineer",
@@ -60,29 +77,12 @@
         "new_to_ledger": 0,
         "rediscovered": 0,
         "page_yields": []
-      },
-      {
-        "query": "software engineer",
-        "group": "primary",
-        "page_budget": 5,
-        "pages_fetched": 0,
-        "stop_reason": "recovery_search_budget",
-        "raw_jobs": 0,
-        "unique_jobs": 0,
-        "unique_contribution": 0,
-        "first_pass_survivors": 0,
-        "original_postings_resolved": 0,
-        "jds_resolved": 0,
-        "elapsed_seconds": 0.0,
-        "new_to_ledger": 0,
-        "rediscovered": 0,
-        "page_yields": []
       }
     ],
     "search_collection": {
       "cooldown_active": false,
       "probe": false,
-      "query_cursor": 139,
+      "query_cursor": 141,
       "requests": 2,
       "responses": 2,
       "pages_fetched": 2,
@@ -96,73 +96,107 @@
       "coverage_limited": true
     },
     "detail_enrichment": {
-      "eligible": 9,
+      "eligible": 12,
       "cache_reused": 0,
       "requests": 1,
       "responses": 1,
-      "successful_responses": 0,
+      "successful_responses": 1,
       "attempted_ids": [
-        "4506825303"
+        "4505802918"
       ],
       "http_status_counts": {
-        "429": 1
+        "200": 1
       },
-      "request_limit": 12,
-      "budget_deferred": 0,
-      "budget_exhausted": false,
+      "request_limit": 1,
+      "budget_deferred": 11,
+      "budget_exhausted": true,
       "retry_deferred": 0,
       "retry_attempts": 0,
       "exact_official": 0,
       "official_deferred": 0,
-      "rate_limited": true,
-      "jds_resolved": 0,
+      "rate_limited": false,
+      "jds_resolved": 1,
       "external_apply_urls": 0,
       "failed": 0,
-      "detail_jds_fetched": 0,
+      "detail_jds_fetched": 1,
       "intentional_skips": 0,
-      "blocked": "blocked with HTTP 429",
+      "blocked": "",
       "scrapling_requests": 0,
       "scrapling_jds_resolved": 0,
       "scrapling_error": "",
-      "remaining_no_jd": 9,
+      "remaining_no_jd": 11,
       "failure_reasons": {
-        "linkedin_http_429": 1,
-        "no_description": 3,
-        "linkedin_rate_limited": 5
-      },
-      "rate_limit_event": {
-        "at": "2026-12-29T09:23:25.134597+00:00",
-        "endpoint": "detail",
-        "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4506825303",
-        "query": "Software Engineer - December 2026 Graduates",
-        "page": null,
-        "retry_after": "",
-        "retry_after_until": "2026-12-29T09:23:25.134597+00:00",
-        "request_ordinal": 3,
-        "endpoint_ordinal": 1,
-        "round_counts": {
-          "search": 2,
-          "detail": 1
-        },
-        "rolling_counts": {
-          "60": {
-            "search": 2,
-            "detail": 1
-          },
-          "3600": {
-            "search": 2,
-            "detail": 1
-          },
-          "86400": {
-            "search": 10,
-            "detail": 2
-          }
-        }
+        "no_description": 11
       },
       "protected_requests": 0,
       "protected_jds_resolved": 0,
-      "protected_deferred": 8,
+      "protected_deferred": 11,
       "queue": [
+        {
+          "job_id": "4504053195",
+          "first_seen": "2026-12-30T00:10:39.793700+00:00",
+          "priority": "low",
+          "needs_jd": false,
+          "deferred_at": null,
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_not_worthwhile",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4499448891",
+          "first_seen": "2026-12-30T00:10:39.793700+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-30T00:10:39.793700+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4499465149",
+          "first_seen": "2026-12-30T00:10:39.793700+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-30T00:10:39.793700+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4499285106",
+          "first_seen": "2026-12-30T00:10:39.793700+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-30T00:10:39.793700+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": false
+        },
+        {
+          "job_id": "4499446914",
+          "first_seen": "2026-12-30T00:10:39.793700+00:00",
+          "priority": "high",
+          "needs_jd": true,
+          "deferred_at": "2026-12-30T00:10:39.793700+00:00",
+          "attempted_at": null,
+          "attempted_this_phase": false,
+          "resolved": false,
+          "method": null,
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": false
+        },
         {
           "job_id": "4506802837",
           "first_seen": "2026-12-29T09:22:54.367491+00:00",
@@ -173,20 +207,7 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4506823619",
-          "first_seen": "2026-12-29T09:22:54.367491+00:00",
-          "priority": "normal",
-          "needs_jd": null,
-          "deferred_at": null,
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": true,
-          "method": "exact_indeed_peer",
-          "deferred_reason": null,
+          "deferred_reason": "linkedin_detail_round_budget",
           "past_fresh": false
         },
         {
@@ -199,20 +220,7 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
-        },
-        {
-          "job_id": "4505802918",
-          "first_seen": "2026-12-29T09:22:54.367491+00:00",
-          "priority": "high",
-          "needs_jd": true,
-          "deferred_at": "2026-12-29T09:22:54.367491+00:00",
-          "attempted_at": null,
-          "attempted_this_phase": false,
-          "resolved": false,
-          "method": null,
-          "deferred_reason": "linkedin_rate_limited",
+          "deferred_reason": "linkedin_detail_round_budget",
           "past_fresh": false
         },
         {
@@ -225,8 +233,8 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": true
         },
         {
           "job_id": "4505585754",
@@ -238,8 +246,8 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": true
         },
         {
           "job_id": "4505587540",
@@ -251,8 +259,8 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": true
         },
         {
           "job_id": "4505021802",
@@ -264,19 +272,19 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": true
         },
         {
-          "job_id": "4506825303",
-          "first_seen": "2026-12-28T20:09:28.082617+00:00",
+          "job_id": "4505802918",
+          "first_seen": "2026-12-29T09:22:54.367491+00:00",
           "priority": "high",
           "needs_jd": true,
-          "deferred_at": "2026-12-28T20:09:28.082617+00:00",
-          "attempted_at": "2026-12-29T09:23:24.524172+00:00",
+          "deferred_at": "2026-12-29T09:22:54.367491+00:00",
+          "attempted_at": "2026-12-30T00:11:07.599827+00:00",
           "attempted_this_phase": true,
-          "resolved": false,
-          "method": null,
+          "resolved": true,
+          "method": "linkedin_http",
           "deferred_reason": null,
           "past_fresh": false
         },
@@ -290,48 +298,47 @@
           "attempted_this_phase": false,
           "resolved": false,
           "method": null,
-          "deferred_reason": "linkedin_rate_limited",
-          "past_fresh": false
+          "deferred_reason": "linkedin_detail_round_budget",
+          "past_fresh": true
         }
       ],
       "admission": {
-        "candidates": 15,
+        "candidates": 18,
         "rules_skipped": 5,
         "rule_reasons": {
-          "prefilter:senior": 4,
-          "citizen_or_clearance": 1
+          "prefilter:senior": 5
         },
         "cache_reused": 0,
-        "non_linkedin_resolved": 1,
-        "triage_evaluated": 9,
-        "triage_deferred": 0,
-        "worth_detail": 9
+        "non_linkedin_resolved": 0,
+        "triage_evaluated": 8,
+        "triage_deferred": 1,
+        "worth_detail": 12
       },
       "cooldown_active": false,
-      "probe": false,
-      "round_request_limit": 12,
+      "probe": true,
+      "round_request_limit": 1,
       "round_requests": 1,
-      "status": "cooldown"
+      "status": "probe"
     },
     "official_enrichment": {
-      "cache": 2,
-      "exact_indeed_peer": 1,
+      "cache": 3,
       "dedicated_matches": 1,
+      "remote_exact_peer": 2,
       "search_provider_failures": 1,
-      "no_match": 9,
-      "search_requests": 10,
+      "no_match": 8,
+      "search_requests": 9,
       "search_provider": "bing",
       "official_page_requests": 0,
       "remaining_no_jd": 15
     },
     "partial": true,
     "blocked_reason": "focused query coverage",
-    "collected_count": 18,
-    "carried_count": 4644,
+    "collected_count": 20,
+    "carried_count": 4653,
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-29T20:02:22.141768+00:00"
+    "jd_recovery_at": "2026-12-30T00:11:08.662600+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -5086,7 +5093,19 @@
     "linkedin|id|4434758293": "2026-09-12T02:36:39.478299+00:00",
     "linkedin|id|4505802918": "2026-12-29T09:22:54.367491+00:00",
     "linkedin|id|4474557116": "2026-12-29T09:22:54.367491+00:00",
-    "linkedin|id|4506845182": "2026-12-29T09:22:54.367491+00:00"
+    "linkedin|id|4506845182": "2026-12-29T09:22:54.367491+00:00",
+    "linkedin|id|4504053195": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4456259802": "2026-09-12T10:56:55.979723+00:00",
+    "linkedin|id|4499448891": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4499465149": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4505867363": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4456269773": "2026-09-12T10:56:55.979723+00:00",
+    "linkedin|id|4499285106": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4506883828": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4507304807": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4474079226": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4507039515": "2026-12-30T00:10:39.793700+00:00",
+    "linkedin|id|4499446914": "2026-12-30T00:10:39.793700+00:00"
   },
   "jobs": [
     {
@@ -7006,24 +7025,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "152f6074d2db4f704a7f",
-          "attempted_at": "2026-12-29T09:22:54.367491+00:00",
+          "attempted_at": "2026-12-30T00:10:39.793700+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-29T20:02:22.141768+00:00",
+      "official_search_attempted_at": "2026-12-30T00:10:39.793700+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
-        "reason": "Machine learning role matches target; qualifications and hands-on scope could change fit."
+        "reason": "Machine learning role matches target; seniority and required skills remain unknown."
       },
-      "linkedin_detail_triage_hash": "6726ac124d84f752fc46",
+      "linkedin_detail_triage_hash": "b64d8ef3efc4605cb2ab",
       "linkedin_detail_deferred_at": "2026-12-29T09:22:54.367491+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4445164767",
@@ -9283,6 +9302,31 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4456259802",
+      "source": "linkedin",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (App Experience)",
+      "location": "Houston, TX",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-fullstack-app-experience-at-affirm-4456259802",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-09-12T10:56:55.979723+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4456260775",
       "source": "linkedin",
       "company": "Affirm",
@@ -9356,6 +9400,31 @@
       "recovery_methods": {},
       "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4456269773",
+      "source": "linkedin",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (App Experience)",
+      "location": "Washington, DC",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-fullstack-app-experience-at-affirm-4456269773",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-09-12T10:56:55.979723+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4456271771",
@@ -14355,6 +14424,32 @@
       "recovery_methods": {},
       "source_verified_at": "2026-10-23T05:21:04.640752+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4507039515",
+      "source": "linkedin",
+      "company": "Amazon Web Services (AWS)",
+      "title": "Senior Software Development Engineer, Kinesis Data Streams",
+      "location": "Santa Monica, CA",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-development-engineer-kinesis-data-streams-at-amazon-web-services-aws-4507039515",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4476183349",
@@ -21791,24 +21886,24 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "d01eb1cb0c45fafdd6d4",
-          "attempted_at": "2026-12-29T09:22:54.367491+00:00",
+          "attempted_at": "2026-12-30T00:10:39.793700+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-29T20:02:22.141768+00:00",
+      "official_search_attempted_at": "2026-12-30T00:10:39.793700+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "normal",
-        "reason": "AI/ML role is relevant; seniority and implementation responsibilities are unknown."
+        "reason": "AI/ML role is relevant; responsibilities and qualifications could clarify candidate fit."
       },
-      "linkedin_detail_triage_hash": "1b07634dabbdc60dee24",
+      "linkedin_detail_triage_hash": "3043c50956f633e8ed73",
       "linkedin_detail_deferred_at": "2026-12-29T09:22:54.367491+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4372115228",
@@ -25183,7 +25278,7 @@
       "linkedin_detail_attempted_at": "2026-10-08T22:54:54.799888+00:00",
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4490372265",
@@ -25226,7 +25321,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4470469634",
@@ -27050,6 +27145,32 @@
       "source_verified_at": "2026-10-24T07:20:40.180927+00:00",
       "verified_this_run": false,
       "enrichment_deferred_reason": "linkedin_detail_round_budget"
+    },
+    {
+      "job_id": "4474079226",
+      "source": "linkedin",
+      "company": "Boeing",
+      "title": "Software Engineer, Missile Defense National Team, C2BMC (Associate, Experienced or Senior)",
+      "location": "Colorado Springs, CO",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-missile-defense-national-team-c2bmc-associate-experienced-or-senior-at-boeing-4474079226",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4464227034",
@@ -30743,7 +30864,7 @@
       "enrichment_status": "resolved",
       "direct_original_fetched": true,
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4506834441",
@@ -33323,18 +33444,60 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4504053195",
+      "source": "linkedin",
+      "company": "Cambia Health Solutions",
+      "title": "Software Dev Engineer III",
+      "location": "Boise, ID",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-dev-engineer-iii-at-cambia-health-solutions-4504053195",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "eb1c50bb21996b6b698b",
+          "attempted_at": "2026-12-30T00:10:39.793700+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-30T00:10:39.793700+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": false,
+        "priority": "low",
+        "reason": "Engineer III likely exceeds early-career scope; missing details unlikely to change fit."
+      },
+      "linkedin_detail_triage_hash": "68b0534ba5310bb4df49",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4504059146",
       "source": "linkedin",
       "company": "Cambia Health Solutions",
       "title": "Software Dev Engineer III",
       "location": "Salt Lake City, UT",
       "posted_date": "2026-12-21",
-      "aggregator_posted_date": "2026-12-21",
+      "aggregator_posted_date": "2026-12-29",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-dev-engineer-iii-at-cambia-health-solutions-4504059146",
       "official_url": "",
-      "description": "**Software Development Engineer III or IV (DOE)** Hybrid role (3 days/week in office) at our Salt Lake City, Fargo, Boise, Lewiston, Portland, Vancouver, Renton, Medford, Burlington, Little Rock, and Springdale offices. Preference will be given to current employees and candidates who reside within a commutable distance from our AR, ND, ID, or UT locations. **Build a career with purpose. Join our** **Cause** **to create a person\\-focused and economically sustainable health care system.** **Who We Are Looking For:** Every day, Cambia’s dedicated team of Software Development Engineers is living our mission to make health care easier and lives better. As a member of the Software Development Engineering team, our Software Development Engineers are responsible for programming, debugging, building, deploying, testing, and documentation of applications in development and production environments – all in service of making our members’ health journeys easier. Do you have a passion for solving complex technical problems and learning new things? Do you thrive as part of a collaborative, caring team that shares knowledge and lifts others up? Then this role may be the perfect fit. **What You Bring to Cambia:** **Qualifications:** * **Software Dev Engineer III** : Bachelor's degree in Computer Science, Mathematics, Business Administration, Engineering, or a related field and at least 5 years of relevant experience in a multi\\-platform environment. * **Software Dev Engineer IV** : Bachelor's degree in Computer Science, Mathematics, Business Administration, Engineering, or a related field and at least 8 years of relevant experience in a multi\\-platform environment, including, but not limited to, application development or database development. * Hands\\-on experience with Azure or AWS cloud services is required for both levels; experience with both platforms is strongly preferred. **Skills and Attributes:** **Software Dev Engineer III** * Ability to analyze, diagnose, and resolve complex programming problems and system coordination issues * Ability to provide technical direction and solutions to other software development engineers * Demonstrated skill in mentoring others in Test Driven Development (TDD), Behavior Driven Development (BDD), and defensive programming * Ability to mentor junior team members in CI/CD practices, containerization and orchestration technologies, and modern API design and best practices * Ability to plan and manage your own work as well as that of one or two other team members * Ability to lead multi\\-discipline teams, including estimating, coordinating, tracking progress, resolving issues, and providing status * Clear, timely verbal and written communication; comfortable working in a remote and/or distributed team and proficient with asynchronous tools such as Microsoft Teams or Slack * Experience building data pipelines (data exchange, cleansing, validation, standardization) may be desired depending on business area * Experience with AI tools and technologies to enhance productivity and decision\\-making in professional settings highly desired **Software Dev Engineer IV** * Includes all Level III skills and attributes, plus: * Ability to resolve highly complex programming problems and system coordination issues * High technical proficiency in the team's core technologies and methodologies, with the ability to drive and champion rapidly changing technologies for needs of significant scope * Demonstrated expertise in mentoring others in TDD and BDD, and in leading others in defensive programming * Ability to drive the team's adoption of CI/CD practices, containerization and orchestration technologies, and modern API design and best practices * Ability to lead large multi\\-discipline teams (5\\+) on complex work efforts, creating a climate where people want to do their best and motivating and empowering others * Ability to work with, and potentially lead, groups of business customers and external technology partners * Ability to communicate clearly and effectively with Executives and understand how senior managers think and work **What You Will Do at Cambia:** **Software Dev Engineer III** * Develop efficient, maintainable code and build complex programs and systems that support business processes and objectives * Research, identify, and resolve complex technical problems, providing consulting support to Engineering and Business partners * Determine program design and prepare work estimates for assigned development or changes * Prepare and/or direct the creation of unit test plans, test criteria, test data, and system documentation, and perform and/or direct testing * Mentor and coach junior team members, contribute to Communities of Practice, and serve as a Team Champion when identified * Develop Cambia technology learning courses to capture and share knowledge * Meet deadlines with high quality and security, negotiating delivery date changes as needed, while following Cambia technical, architecture,  Utah locations outside the metro areas listed above: The full salary range is $95,000 \\- $155,000, and the bonus target is 10%. **Software Dev Engineer IV** * National pay structure — applies to the Boise, Portland, Salem, Seattle/Renton/Tacoma, Burlington, Vancouver, Lewiston, Minneapolis, St. Paul, and Salt Lake City metro areas: The full salary range is $115,000 \\- $188,000, and the bonus target is 15%. * Regional pay structure — applies to Arkansas, North Dakota, Minnesota, Idaho, Oregon, Washington, and Utah locations outside the metro areas listed above: The full salary range is $103,000 \\- $169,000, and the bonus target is 15%. **About Cambia** Working at Cambia means being part of a purpose\\-driven, award\\-winning culture built on trust and innovation anchored in our 100\\+ year history. Our caring and supportive colleagues are some of the best and brightest in the industry, innovating together toward sustainable, person\\-focused health care. Whether we're helping members, lending a hand to a colleague or volunteering in our communities, our compassion, empathy and team spirit always shine through. **Why Join the Cambia Team?** At Cambia, you can: * Work alongside diverse teams building cutting\\-edge solutions to transform health care. * Earn a competitive salary and enjoy generous benefits while doing work that changes lives. * Grow your career with a company committed to helping you succeed. * Give back to your community by participating in Cambia\\-supported outreach programs. Connect with colleagues who share similar interests and backgrounds through our employee resource groups. * We believe a career at Cambia is more than just a paycheck – and your compensation should be too. Our compensation package includes competitive base pay as well as a market\\-leading 401(k) with a significant company match, bonus opportunities and more. In exchange for helping members live healthy lives, we offer benefits that empower you to do the same. Just a few highlights include: * Medical, dental and vision coverage for employees and their eligible family members, including mental health benefits. * Annual employer contribution to a health savings account. * Generous paid time off varying by role and tenure in addition to 10 company\\-paid holidays. * Market\\-leading retirement plan including a company match on employee 401(k) contributions, with a potential discretionary contribution based on company performance (no vesting period). * Up to 12 weeks of paid parental time off (eligibility requires 12 months of continuous service with Cambia immediately preceding leave). * Award\\-winning wellness programs that reward you for participation. * Employee Assistance Fund for those in need. Commute and parking benefits. * Learn more about our benefits . We are happy to offer work from home options for most of our roles. To take advantage of this flexible option, we require employees to have a wired internet connection that is not satellite or cellular and internet service with a minimum upload speed of 5Mb and a minimum download speed of 10 Mb. As part of our security requirements, new hires will need access to a personal mobile device to set up Multi\\-Factor Authentication (MFA) upon joining the company. MFA is an important layer of protection for accessing Cambia systems and is required for all employees. We are an Equal Opportunity employer dedicated to a drug and tobacco\\-free workplace. All qualified applicants will receive consideration for employment without regard to race, color, national origin, religion, age, sex, sexual orientation, gender identity, disability, protected veteran status or any other status protected by law. A background check is required. If you need accommodation for any part of the application process because of a medical condition or disability, please email CambiaCareers@cambiahealth.com . Information about how Cambia Health Solutions collects, uses, and discloses information is available in our Privacy Policy .",
+      "description": "",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-22T14:55:45.754390+00:00",
@@ -33344,12 +33507,8 @@
         ]
       },
       "recovery_methods": {},
-      "jd_recovery_at": "2026-12-22T14:55:45.754390+00:00",
-      "enrichment_method": "exact_indeed_peer",
-      "enrichment_status": "resolved",
-      "direct_original_fetched": true,
-      "source_verified_at": "2026-12-22T14:55:45.754390+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4475123420",
@@ -38267,6 +38426,32 @@
       "enrichment_deferred_reason": "linkedin_detail_cooldown",
       "jd_recovery_at": "2026-10-11T05:04:13.978383+00:00",
       "enrichment_method": "exact_indeed_peer"
+    },
+    {
+      "job_id": "4506883828",
+      "source": "linkedin",
+      "company": "Cedar",
+      "title": "Sr. Software Engineer (Corporate Acceleration)",
+      "location": "New York, NY",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/sr-software-engineer-corporate-acceleration-at-cedar-4506883828",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4473354175",
@@ -43957,7 +44142,7 @@
       "title": "Senior Software Engineer",
       "location": "West Valley City, UT",
       "posted_date": "2026-11-17",
-      "aggregator_posted_date": "2026-11-17",
+      "aggregator_posted_date": "2026-12-29",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-collins-aerospace-4491113151",
@@ -43973,8 +44158,8 @@
       },
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4365019669",
@@ -46858,7 +47043,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4495035380",
@@ -46988,7 +47173,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4443436655",
@@ -48022,7 +48207,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4451253302",
@@ -50453,7 +50638,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4475056628",
@@ -50479,7 +50664,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4475060384",
@@ -58253,7 +58438,7 @@
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/applied-ai-engineer-build-and-ship-next-generation-ai-products-at-evolution-usa-4505802918",
       "official_url": "",
-      "description": "",
+      "description": "Santa Clara, CA | Well-Funded AI Startup | 1–5 Years' Experience There's a big difference between experimenting with AI and building AI products that people genuinely love using. We're partnering with an ambitious, well-funded AI startup looking for exceptional engineers who can take powerful AI capabilities and turn them into polished, production-ready products. This is a proper builder's role. You'll work in a small, highly technical team, taking complete ownership of features from initial concept through to deployment and iteration. No endless handoffs, no layers of bureaucracy, and plenty of opportunity to make a meaningful impact. What you'll be building: Intelligent AI agents capable of handling complex conversations, workflows and real-world tasks. Production-grade applications using LLMs, tool calling, retrieval and context management. Backend services, APIs and data pipelines supporting sophisticated AI functionality. New AI-powered features that demand thoughtful engineering, excellent performance and a great user experience. Reliable, scalable systems where latency, quality and cost all matter. What we're looking for: 1–5 years of professional software engineering experience. A strong Computer Science background, ideally from a highly regarded technical university. Excellent software engineering fundamentals and strong Python skills. Hands-on experience building, deploying and operating production systems. Experience independently shipping at least one meaningful AI-powered product or feature. Practical understanding of LLMs, agent architectures, retrieval and modern AI development tools. A genuine 0→1 mindset. You enjoy building from scratch and taking ownership. Any experience with voice AI, memory systems, search, personalisation or early-stage startups would be a bonus, but isn't essential. Why is this interesting? You'll be joining a well-resourced AI company at a stage where individual engineers can still have an enormous influence on the product and technical direction. You'll have access to cutting-edge AI technologies, work alongside exceptionally talented engineers and see your work go into the hands of real users. We're particularly interested in engineers who've achieved a lot early in their careers and want an environment that will push them further. If you've already built and shipped something impressive, I'd love to hear about it.",
       "sponsorship": "Unknown",
       "fetched_at": "",
       "first_seen": "2026-12-29T09:22:54.367491+00:00",
@@ -58265,24 +58450,27 @@
       "recovery_methods": {
         "generic_search": {
           "input_hash": "83e4d8af5092c492a0ed",
-          "attempted_at": "2026-12-29T09:22:54.367491+00:00",
+          "attempted_at": "2026-12-30T00:10:39.793700+00:00",
           "outcome": "no_match"
         }
       },
       "recovery_candidates": [],
-      "official_search_attempted_at": "2026-12-29T20:02:22.141768+00:00",
+      "official_search_attempted_at": "2026-12-30T00:10:39.793700+00:00",
       "official_search_status": "no_match",
       "linkedin_detail_triage": {
         "needs_jd": true,
         "priority": "high",
-        "reason": "Applied AI product-building role aligns closely; requirements could change fit."
+        "reason": "Applied AI product role matches target; scope and qualifications could change fit."
       },
-      "linkedin_detail_triage_hash": "6b247d0e1dfaa3309e26",
+      "linkedin_detail_triage_hash": "ebebd2a1c9f5cf03e33c",
       "linkedin_detail_deferred_at": "2026-12-29T09:22:54.367491+00:00",
-      "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_status": "resolved",
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false,
+      "linkedin_detail_attempted_at": "2026-12-30T00:11:07.599827+00:00",
+      "linkedin_detail_fetched_at": "2026-12-30T00:11:07.599827+00:00",
+      "linkedin_detail_resolved": true,
+      "enrichment_method": "linkedin_http"
     },
     {
       "job_id": "4490050406",
@@ -59484,7 +59672,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4504252310",
@@ -59924,6 +60112,49 @@
       "direct_original_fetched": true,
       "source_verified_at": "2026-10-06T05:42:20.415919+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4499285106",
+      "source": "linkedin",
+      "company": "Fidelity Investments",
+      "title": "Software Engineer, Python",
+      "location": "Covington, KY",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-python-at-fidelity-investments-4499285106",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "cbcde9aa52b47a75f910",
+          "attempted_at": "2026-12-30T00:10:39.793700+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-30T00:10:39.793700+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Python software role is relevant; requirements and duties could change fit."
+      },
+      "linkedin_detail_triage_hash": "9258585a6fd10632243f",
+      "linkedin_detail_deferred_at": "2026-12-30T00:10:39.793700+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4361173628",
@@ -66587,6 +66818,41 @@
       "direct_original_fetched_at": "2026-11-14T08:24:22.168358+00:00",
       "source_verified_at": "2026-11-14T08:24:22.168358+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4505867363",
+      "source": "linkedin",
+      "company": "Google",
+      "title": "Senior Software Engineer, Infrastructure, Cloud Bigtable",
+      "location": "New York, United States",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-infrastructure-cloud-bigtable-at-google-4505867363",
+      "official_url": "",
+      "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward. Cloud Bigtable is the premier NoSQL/wide-column database offering on Google Cloud Platform (GCP). It is loved by GCP customers who are looking for a fully managed database that provides low latency and high throughput at incredible scale. Our competitive landscape includes DynamoDB and OSS databases like HBase and Cassandra. It is an exciting and competitive space to work in and we are looking for strong and motivated engineers to help us achieve our ambitious goals. Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems. Individual pay is determined by factors including job-related skills, experience, and relevant education or training. US: $174000 - $252000 (USD) + 15% bonus target + equity + benefits Learn more about benefits at Google . Write product or system development code. Participate in, or lead design reviews with peers and stakeholders to decide amongst available technologies. Review code developed by other developers and provide feedback to ensure best practices (e.g., style guidelines, checking code in, accuracy, testability, and efficiency). Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback. Triage product or system issues and debug/track/resolve by analyzing the sources of issues and its impact. Minimum qualifications: Bachelor’s degree in Computer Science, Mathematics, a related technical field, or equivalent practical experience. 5 years of experience with software development using C++. 5 years of experience with concurrent programming (e.g., multi-threading, asynchronous processing) or analyzing and optimizing software performance. 5 years of experience architecting and developing large-scale distributed systems (e.g., compute, storage, or databases). Experience in API design and development for large-scale systems. Preferred qualifications: Master's degree or PhD in Computer Science or related technical fields. Experience engineering database internals (e.g., storage engines, consensus algorithms, replication protocols, or query optimization). Experience building and operating high-throughput backend services, distributed architectures, or systems with strict high-availability requirements. Experience contributing to shared enterprise-level codebases or utilizing continuous integration and delivery (CI/CD) pipelines.",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "application_url": "https://www.google.com/about/careers/applications/jobs/results/125251886381966022-senior-software-engineer-infrastructure-cloud-bigtable",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-30T00:10:39.793700+00:00",
+      "jd_recovery_at": "2026-12-30T00:10:39.793700+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-30T00:10:39.793700+00:00",
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4451143242",
@@ -75695,7 +75961,7 @@
       "title": "Java Fullstack Software Engineer II - React / Oracle",
       "location": "Tampa, FL",
       "posted_date": "2026-11-17",
-      "aggregator_posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-29",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/java-fullstack-software-engineer-ii-react-oracle-at-jpmorganchase-4490197011",
@@ -75718,9 +75984,8 @@
       "official_jd_fetched_at": "2026-12-08T23:13:45.182161+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793180",
-      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4489410685",
@@ -75763,7 +76028,7 @@
       "title": "Java Fullstack Software Engineer III - React / Oracle",
       "location": "Tampa, FL",
       "posted_date": "2026-11-17",
-      "aggregator_posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-29",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/java-fullstack-software-engineer-iii-react-oracle-at-jpmorganchase-4490193317",
@@ -75786,9 +76051,8 @@
       "official_jd_fetched_at": "2026-12-08T23:13:45.182161+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784713",
-      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4476117968",
@@ -82829,7 +83093,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4468783529",
@@ -93468,7 +93732,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4294629759",
@@ -102865,7 +103129,7 @@
       "official_jd_fetched_at": "2026-10-24T19:00:36.401270+00:00",
       "direct_original_fetched": true,
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4182357321",
@@ -102927,7 +103191,7 @@
       "official_jd_fetched_at": "2026-10-04T20:38:30.474792+00:00",
       "direct_original_fetched": true,
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "3981020696",
@@ -103478,7 +103742,7 @@
       "title": "Software Engineer, Backend",
       "location": "San Francisco Bay Area",
       "posted_date": "2026-10-02",
-      "aggregator_posted_date": "2026-11-15",
+      "aggregator_posted_date": "2026-12-29",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-engineer-backend-at-plaid-4410265188",
@@ -103493,8 +103757,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-15T21:57:24.043710+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4483685100",
@@ -110935,7 +111199,7 @@
       "title": "Senior Software Engineer, Backend - Platform",
       "location": "San Francisco, CA",
       "posted_date": "2026-11-16",
-      "aggregator_posted_date": "2026-11-16",
+      "aggregator_posted_date": "2026-12-29",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-platform-at-rippling-4466492101",
@@ -110946,13 +111210,12 @@
       "first_seen": "2026-09-12T13:04:55.284183+00:00",
       "discovery_queries": {
         "linkedin": [
-          "software engineer",
-          "backend engineer"
+          "software engineer"
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4460335262",
@@ -111204,6 +111467,49 @@
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited",
       "enrichment_deferred_reason": "recovery_detail_budget"
+    },
+    {
+      "job_id": "4499446914",
+      "source": "linkedin",
+      "company": "Rippling",
+      "title": "Software Engineer II, Backend - HR Product",
+      "location": "Seattle, WA",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-ii-backend-hr-product-at-rippling-4499446914",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "3ddf597baae476ab8c9d",
+          "attempted_at": "2026-12-30T00:10:39.793700+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-30T00:10:39.793700+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Backend Engineer II is plausible; experience expectations and scope could change fit."
+      },
+      "linkedin_detail_triage_hash": "9f3e26881be5d4ad547a",
+      "linkedin_detail_deferred_at": "2026-12-30T00:10:39.793700+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4477880898",
@@ -112934,7 +113240,7 @@
       "title": "Software Engineer, Backend - Government Products",
       "location": "New York, NY",
       "posted_date": "2026-11-16",
-      "aggregator_posted_date": "2026-12-08",
+      "aggregator_posted_date": "2026-12-29",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/software-engineer-backend-government-products-at-robinhood-4490146444",
@@ -112957,9 +113263,8 @@
       "official_jd_fetched_at": "2026-12-08T23:13:45.182161+00:00",
       "direct_original_fetched": true,
       "direct_original_fetched_at": "2026-11-17T07:53:12.094912+00:00",
-      "application_url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
-      "source_verified_at": "2026-12-08T23:13:45.182161+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4463470511",
@@ -118775,7 +119080,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4437435404",
@@ -125792,7 +126097,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_detail_cooldown"
+      "enrichment_deferred_reason": "linkedin_detail_round_budget"
     },
     {
       "job_id": "4396244313",
@@ -128951,7 +129256,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4473837218",
@@ -128977,7 +129282,7 @@
       "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4452741653",
@@ -129170,7 +129475,7 @@
       "title": "Senior Software Engineer - AI, CoCounsel International",
       "location": "Eagan, MN",
       "posted_date": "2026-11-16",
-      "aggregator_posted_date": "2026-11-16",
+      "aggregator_posted_date": "2026-12-29",
       "updated_date": "",
       "date_confidence": "low",
       "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-ai-cocounsel-international-at-thomson-reuters-4465162043",
@@ -129185,8 +129490,8 @@
         ]
       },
       "recovery_methods": {},
-      "source_verified_at": "2026-11-17T07:53:12.094912+00:00",
-      "verified_this_run": false
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4465163059",
@@ -136816,7 +137121,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4485241687",
@@ -137826,6 +138131,92 @@
       "recovery_methods": {},
       "source_verified_at": "2026-12-19T05:00:29.734725+00:00",
       "verified_this_run": false
+    },
+    {
+      "job_id": "4499448891",
+      "source": "linkedin",
+      "company": "Venmo",
+      "title": "Software Engineer",
+      "location": "New York, NY",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-at-venmo-4499448891",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "bd60321443492ad2e3fd",
+          "attempted_at": "2026-12-30T00:10:39.793700+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-30T00:10:39.793700+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Generic software title; responsibilities and experience requirements could establish early-career fit."
+      },
+      "linkedin_detail_triage_hash": "766f2789f73873ed36fc",
+      "linkedin_detail_deferred_at": "2026-12-30T00:10:39.793700+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
+    },
+    {
+      "job_id": "4499465149",
+      "source": "linkedin",
+      "company": "Venmo",
+      "title": "Software Engineer",
+      "location": "Austin, TX",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/software-engineer-at-venmo-4499465149",
+      "official_url": "",
+      "description": "",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "recovery_methods": {
+        "generic_search": {
+          "input_hash": "a8bd92b453bd5ceb1b04",
+          "attempted_at": "2026-12-30T00:10:39.793700+00:00",
+          "outcome": "no_match"
+        }
+      },
+      "recovery_candidates": [],
+      "official_search_attempted_at": "2026-12-30T00:10:39.793700+00:00",
+      "official_search_status": "no_match",
+      "linkedin_detail_triage": {
+        "needs_jd": true,
+        "priority": "high",
+        "reason": "Generic software title; responsibilities and experience requirements could establish early-career fit."
+      },
+      "linkedin_detail_triage_hash": "b02f6417119973699390",
+      "linkedin_detail_deferred_at": "2026-12-30T00:10:39.793700+00:00",
+      "enrichment_status": "deferred",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
     },
     {
       "job_id": "4476935325",
@@ -142224,6 +142615,41 @@
       "verified_this_run": false
     },
     {
+      "job_id": "4507304807",
+      "source": "linkedin",
+      "company": "Wells Fargo",
+      "title": "Senior Software Engineer-XVA Risk Technology",
+      "location": "Charlotte, NC",
+      "posted_date": "2026-12-29",
+      "aggregator_posted_date": "2026-12-29",
+      "updated_date": "",
+      "date_confidence": "low",
+      "source_url": "https://www.linkedin.com/jobs/view/senior-software-engineer-xva-risk-technology-at-wells-fargo-4507304807",
+      "official_url": "",
+      "description": "Java | Python | Distributed Computing | XVA Risk Technology About This Role Wells Fargo is seeking a Senior Software Engineer to join the XVA Technology team within Corporate & Investment Banking Technology The XVA Technology team develops and supports the platforms responsible for calculating counterparty credit risk and valuation adjustments, including CVA, FVA, PFE, SA-CVA, and PLA, supporting Wells Fargo's derivatives business These platforms deliver critical risk analytics to Trading, Market Risk, Finance, and regulatory stakeholders while processing large-scale overnight and intraday workloads across distributed computing environments This role focuses on developing, enhancing, and optimizing high-performance risk applications while supporting platform modernization, expanded PFE product coverage, data integration improvements, and migration to the Next-Gen Data Center (NGDC) The ideal candidate is a hands-on software engineer with strong Java development experience, knowledge of distributed systems, and the ability to deliver scalable, reliable solutions supporting complex financial risk calculations In This Role, You Will Design, develop, test, and implement high-performance Java applications supporting counterparty credit risk and XVA calculations Develop and enhance distributed computing applications supporting large-scale overnight and intraday risk processing Optimize application throughput, latency, memory utilization, and overall system performance Develop and maintain application components supporting risk analytics, compute grids, data processing, and data ingestion Collaborate with Quantitative Analysts, Business Analysts, QA, Production Support, and Platform Engineering teams to deliver scalable technology solutions Translate complex analytics and regulatory requirements into technical designs and working software Support application modernization initiatives, including Next-Gen Data Center migration and improvements to data architecture Troubleshoot complex production issues, perform root-cause analysis, and implement sustainable solutions Identify opportunities to improve application reliability, operational efficiency, and infrastructure costs Support application resilience initiatives, including disaster recovery, business continuity, and multi-data-center processing Develop automated testing solutions and contribute to CI/CD pipelines and software delivery improvements Apply software engineering best practices, including code reviews, performance testing, vulnerability remediation, and secure development Collaborate with engineering teams to improve application architecture, scalability, and maintainability Contribute to technical design discussions and continuous improvement initiatives Required Qualifications 4+ years of Software Engineering experience, or equivalent demonstrated through one or a combination of the following: work experience, training, military experience, education 4+ years of experience developing enterprise applications using Core Java, including multithreading, concurrency, memory management, and performance optimization 3+ years of experience developing or supporting large-scale server-side applications, batch processing systems, or distributed computing environments 3+ years of experience using Python and SQL for application development, data processing, or system integration 3+ years of experience working with distributed computing technologies, in-memory data platforms, or messaging frameworks such as IBM Spectrum Symphony, GridGain, Apache Ignite, AMPS, or Kafka 3+ years of experience troubleshooting and optimizing application performance, including throughput, latency, memory utilization, and I/O processing 3+ years of experience supporting production applications, including incident investigation, root-cause analysis, and application reliability improvements 3+ years of experience collaborating with technical and business stakeholders to deliver enterprise software solutions Desired Qualifications Experience developing applications supporting Capital Markets, derivatives trading, counterparty credit risk, or financial risk management Knowledge of XVA calculations, including CVA, FVA, PFE, SA-CVA, FRTB/PLA, or Monte Carlo risk simulation Experience collaborating with Quantitative Analysts to implement financial models and risk analytics in production applications Experience with Linux-based distributed computing environments and large-scale batch processing Experience with IBM Spectrum Symphony, GridGain, Apache Ignite, AMPS, Kafka, or similar distributed computing technologies Experience supporting data center migrations, cloud infrastructure, or application modernization initiatives Experience with AWS technologies, including Amazon S3 and cloud-based data architectures Experience developing automated tests and supporting CI/CD platforms such as Harness, Jenkins, or similar technologies Experience with SonarQube, application performance monitoring, and software quality tools Experience optimizing infrastructure utilization, reducing processing costs, and improving application efficiency Strong understanding of application resilience, disaster recovery, and business continuity practices Bachelor's or Master's degree in Computer Science, Engineering, Mathematics, or a related quantitative field Experience leveraging AI-assisted software development tools such as GitHub Copilot or approved enterprise AI platforms to support coding, debugging, automated testing, and engineering productivity Experience applying AI-enabled development practices to improve code quality, accelerate application modernization, optimize development workflows, and automate repetitive engineering tasks Job Expectations This position offers a hybrid work schedule Ability to travel up to 10% of the time This position is not eligible for visa sponsorship Posting Location 300 S Brevard St, Charlotte, NC 28202 Posting End Date: 1 Jan 2027 *Job posting may come down early due to volume of applicants. We Value Equal Opportunity Wells Fargo is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other legally protected characteristic. Employees support our focus on building strong customer relationships balanced with a strong risk mitigating and compliance-driven culture which firmly establishes those disciplines as critical to the success of our customers and company. They are accountable for execution of all applicable risk programs (Credit, Market, Financial Crimes, Operational, Regulatory Compliance), which includes effectively following and adhering to applicable Wells Fargo policies and procedures, appropriately fulfilling risk and compliance obligations, timely and effective escalation and remediation of issues, and making sound risk decisions. There is emphasis on proactive monitoring, governance, risk identification and escalation, as well as making sound risk decisions commensurate with the business unit’s risk appetite and all risk and compliance program requirements. Candidates applying to job openings posted in Canada: Applications for employment are encouraged from all qualified candidates, including women, persons with disabilities, aboriginal peoples and visible minorities. Accommodation for applicants with disabilities is available upon request in connection with the recruitment process. Applicants with Disabilities To request a medical accommodation during the application or interview process, visit Disability Inclusion at Wells Fargo . Drug and Alcohol Policy Wells Fargo maintains a drug free workplace. Please see our Drug and Alcohol Policy to learn more. Wells Fargo Recruitment and Hiring Requirements: a. Third-Party recordings are prohibited unless authorized by Wells Fargo. b. Wells Fargo requires you to directly represent your own experiences during the recruiting and hiring process. c. Please be prepared to provide accurate information and supporting documentation in connection with any lawful employment and education verification conducted by Wells Fargo. #DNP-IND",
+      "sponsorship": "Unknown",
+      "fetched_at": "",
+      "first_seen": "2026-12-30T00:10:39.793700+00:00",
+      "discovery_queries": {
+        "linkedin": [
+          "software engineer"
+        ]
+      },
+      "enrichment_deferred_reason": "linkedin_detail_rules:prefilter:senior",
+      "recovery_methods": {},
+      "application_url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/CHARLOTTE-NC/Senior-Software-Engineer-XVA-Risk-Technology_R-593518-1",
+      "official_search_verified": true,
+      "official_jd_fetched_at": "2026-12-30T00:10:39.793700+00:00",
+      "jd_recovery_at": "2026-12-30T00:10:39.793700+00:00",
+      "enrichment_method": "remote_exact_peer",
+      "enrichment_status": "resolved",
+      "official_search_status": "resolved",
+      "direct_original_fetched": true,
+      "direct_original_fetched_at": "2026-12-30T00:10:39.793700+00:00",
+      "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
+      "verified_this_run": true
+    },
+    {
       "job_id": "4471438339",
       "source": "linkedin",
       "company": "Wells Fargo",
@@ -142819,7 +143245,7 @@
       },
       "recovery_methods": {},
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
-      "verified_this_run": true
+      "verified_this_run": false
     },
     {
       "job_id": "4474415952",
