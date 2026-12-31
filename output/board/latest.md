@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2026-12-31_2301
+# ATS / LinkedIn board — 7-day view — 2026-12-31_2311
 
-- Updated (PT): 2026-12-31 15:03 PST
-- Snapshot (UTC): 2026-12-31T23:03:37.434529+00:00
+- Updated (PT): 2026-12-31 15:13 PST
+- Snapshot (UTC): 2026-12-31T23:13:43.699049+00:00
 - Last 24 hours: 21
 - Last 3 days: 57
 
@@ -10,14 +10,14 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 ## Run stats
 
 - Source raw: ATS 2974 / Linkedin 5039 / Indeed 480 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8815 -> after company filter 8295 -> after hard filter 7656 -> after role+seniority prefilter 2631 | dropped 5997
-- LLM usage: jobs scored 1 / API requests 1 / cache reused 194 (cross-pipeline 0) / rule fallback+overflow 2052 (thin local cards 1322, recency-gated 0, overflow 0, new/changed 1)
-- LLM cache causes: new 1 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 1 / rescored <24h 0
-- LLM cost: model gpt-6-luna / API requests 1 / jobs scored 1 / tokens input 5233 (cached 0) / output 340 (reasoning 249) / estimated cost $0.0007
-- New jobs discovered this run: 2
+- Funnel: after dedup 8814 -> after company filter 8296 -> after hard filter 7657 -> after role+seniority prefilter 2631 | dropped 5998
+- LLM usage: jobs scored 0 / API requests 0 / cache reused 195 (cross-pipeline 0) / rule fallback+overflow 2052 (thin local cards 1322, recency-gated 0, overflow 0, new/changed 0)
+- LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 1 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
+- New jobs discovered this run: 0
 - Output sizing: Tier A 34 / Tier B 152 / A+B actionable 186 / Shown in latest.md 186 (no hard cap)
 - Recency (kept): <3h 0 / 3-24h 4 / 1-3d 90 / newly-disc 115 / 3-7d 56 / >7d 1982
-- LinkedIn vs Indeed exact coverage: overlap 2 / LinkedIn unique 4251 of 4253 / Indeed unique 458 of 458
+- LinkedIn vs Indeed exact coverage: overlap 2 / LinkedIn unique 4250 of 4252 / Indeed unique 458 of 458
 - Linkedin top exact-unique queries: software engineer=1580, ai engineer=1132, full-stack engineer=514
 - Indeed top exact-unique queries: software engineer=215, platform engineer=93, infrastructure engineer=86, software engineer ii=83, associate software engineer=82
 
@@ -64,7 +64,7 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Verified | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 93 | metadata_ai_fallback | linkedin | Emonics LLC | Associate Full Stack Developer | Phoenix, AZ | 2026-12-30 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-emonics-llc-4506566006) |
+| 88 | rule_fallback | linkedin | Emonics LLC | Associate Full Stack Developer | Phoenix, AZ | 2026-12-30 | newly_discovered | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-emonics-llc-4506566006) |
 | 87 | cached_llm | indeed | Zendesk | Junior Forward Deployed Engineer | TX, US | 2026-12-29 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.indeed.com/viewjob?jk=6bcaf86c8fbb5c59) |
 | 83 | cached_llm | indeed | Visa | Data Engineer | Foster City, CA, US | 2026-12-30 | newly_discovered | low | swe | Visa | unreviewed | official_identity_unmatched | - | [open](https://www.indeed.com/viewjob?jk=2939c490f7e61010) |
 | 80 | rule_fallback | linkedin | Rippling | Software Engineer II, Backend - HR Product | Seattle, WA | 2026-12-29 | 1to3d | low | swe | - | unreviewed | not_dedicated | - | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-hr-product-at-rippling-4499446914) |
