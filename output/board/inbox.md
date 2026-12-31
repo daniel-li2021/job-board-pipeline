@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-31 11:07 PST
-- Snapshot (UTC): 2026-12-31T19:07:21.677835+00:00
-- Jobs: 57 (Tier A/B only)
-- Last 24 hours: 16
-- Last 3 days: 57
+- Updated (PT): 2026-12-31 12:01 PST
+- Snapshot (UTC): 2026-12-31T20:01:22.019245+00:00
+- Jobs: 62 (Tier A/B only)
+- Last 24 hours: 21
+- Last 3 days: 62
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -28,7 +28,7 @@ The 7-day dump is `latest.md`.
 | A | 87 | indeed | Fearless | Software Developer | Baltimore, MD, US | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=dd62ddc3c97e591a) |
 | A | 85 | indeed | PIPING & EQUIPMENT | Product Developer | The Woodlands, TX, US | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1434301f9ac7809b) |
 | A | 88 | linkedin | PracticeSuite, Inc. | Junior AI Engineer | Tampa, FL | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-ai-engineer-at-practicesuite-inc-4507387367) |
-| B | 92 | linkedin | Emonics LLC | Associate Full Stack Developer | Phoenix, AZ | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-emonics-llc-4506566006) |
+| B | 88 | linkedin | Emonics LLC | Associate Full Stack Developer | Phoenix, AZ | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-emonics-llc-4506566006) |
 | B | 87 | indeed | Zendesk | Junior Forward Deployed Engineer | TX, US | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6bcaf86c8fbb5c59) |
 | B | 83 | indeed | Visa | Data Engineer | Foster City, CA, US | 2026-12-30 | newly_discovered | Visa | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=2939c490f7e61010) |
 | B | 80 | linkedin | Rippling | Software Engineer II, Backend - HR Product | Seattle, WA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-hr-product-at-rippling-4499446914) |
@@ -44,10 +44,15 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | John Deere | Software Engineer | Johnston, IA | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4499074234) |
 | B | 75 | linkedin | McKesson | Software Engineer | Columbus, OH | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-mckesson-4500261745) |
 | B | 75 | linkedin | Fidelity Investments | Software Engineer, Python | Covington, KY | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-python-at-fidelity-investments-4499285106) |
+| B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Los Angeles, CA | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506753272) |
+| B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Chicago, IL | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506755194) |
 | B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Boston, MA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506253112) |
 | B | 75 | linkedin | Evlo AI | Machine Learning Engineer | Boston, MA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4506236734) |
 | B | 75 | linkedin | TENEX.AI | Software Engineer | San Jose, CA | 2026-12-28 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-tenex-ai-4315979563) |
 | B | 75 | linkedin | Meow | Software Engineer - December 2026 Graduates | New York, NY | 2026-12-28 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-december-2026-graduates-at-meow-4506825303) |
+| B | 75 | linkedin | Bios Life | AI Engineer | Cambridge, MA | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-bios-life-4476365695) |
+| B | 75 | linkedin | CodeRound AI | AI Engineer ($250K- 375K) | San Francisco Bay Area | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-%24250k-375k-at-coderound-ai-4505732493) |
+| B | 75 | linkedin | Echelon Services, LLC | AI Engineer | Herndon, VA | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-echelon-services-llc-4505727397) |
 | B | 75 | linkedin | Cloud Reboot | AI Engineer | Tampa, FL | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-cloud-reboot-4506545256) |
 | B | 75 | linkedin | CodeRound AI | Machine Learning Engineer ($175K- 250K) | San Francisco Bay Area | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-%24175k-250k-at-coderound-ai-4505352565) |
 | B | 75 | linkedin | Cogniify | Applied AI /ML Engineer | San Francisco Bay Area | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-ml-engineer-at-cogniify-4505350643) |
