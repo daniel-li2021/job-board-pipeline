@@ -1,7 +1,7 @@
-# Big Tech official careers — 7-day view — 2026-12-31_0037
+# Big Tech official careers — 7-day view — 2026-12-31_1538
 
-- Updated (PT): 2026-12-30 16:39 PST
-- Snapshot (UTC): 2026-12-31T00:39:57.435292+00:00
+- Updated (PT): 2026-12-31 07:39 PST
+- Snapshot (UTC): 2026-12-31T15:39:37.567887+00:00
 - Last 24 hours: 0
 - Last 3 days: 18
 
@@ -9,21 +9,21 @@ Discovery: `official_careers.py scrape`. Matching: shared `board_pipeline` scori
 
 ## Run stats
 
-- Scraped companies: {'Google': 198, 'Amazon': 803, 'ByteDance': 439, 'Zillow': 4, 'F5': 1, 'IQVIA': 1, 'Wells Fargo': 1, 'NVIDIA': 14, 'Workday': 2, 'Johnson & Johnson': 1, 'Intel': 9, 'Oracle': 458, 'CVS Health': 5, 'JPMorgan Chase': 541, 'Apple': 289, 'Microsoft': 197, 'Salesforce': 171, 'TikTok': 677, 'Uber': 202, 'DoorDash': 393, 'Snap': 92, 'Pinterest': 99, 'Snowflake': 280, 'Bloomberg': 24, 'Capital One': 155, 'Cloudflare': 532, 'Stripe': 380, 'Coinbase': 180, 'Robinhood': 204, 'Figma': 100, 'GitLab': 111, 'Discord': 26, 'Asana': 79, 'Brex': 274, 'Samsara': 268, 'Lyft': 91, 'Ramp': 155, 'Notion': 94, 'Linear': 24, 'Cohere': 100, 'SAP': 47, 'Disney': 130, 'Qualcomm': 133, 'Pure Storage': 259, 'Databricks': 360, 'Roblox': 229, 'Airbnb': 101, 'Anthropic': 735, 'AppLovin': 25, 'Chime': 75, 'Dell': 127, 'Dropbox': 75, 'Expedia Group': 30, 'HubSpot': 11, 'Instacart': 64, 'MathWorks': 36, 'MongoDB': 266, 'Morgan Stanley': 110, 'NetApp': 95, 'Netflix': 54, 'OpenAI': 658, 'Palantir': 247, 'PayPal': 107, 'Reddit': 140, 'Roku': 70, 'Block / Square': 159, 'Two Sigma': 43, 'Verkada': 292, 'WeRide': 2, 'Zscaler': 184, 'Chewy': 3, 'Duolingo': 53, 'IXL Learning': 97, 'Ansys': 18, 'PointClickCare': 66, 'Verizon': 10, 'Yext': 15}
-- Funnel: after dedup 12738 -> after company filter 12738 -> after hard filter 10083 -> after role+seniority prefilter 2231 | dropped 10507
-- LLM usage: scored 11 / API requests 3 / cache reused 83 (cross-pipeline 0) / rule fallback 2137
-- LLM cache causes: new 11 / material JD 1 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 3 / rescored <24h 1
-- LLM cost: model gpt-6-luna / API requests 3 / jobs scored 11 / tokens input 17918 (cached 0) / output 3228 (reasoning 2227) / estimated cost $0.0034
-- New jobs discovered this run: 50
+- Scraped companies: {'Google': 199, 'Amazon': 800, 'ByteDance': 439, 'Zillow': 4, 'F5': 1, 'IQVIA': 1, 'Wells Fargo': 1, 'NVIDIA': 14, 'Workday': 2, 'Johnson & Johnson': 1, 'Intel': 9, 'Oracle': 465, 'CVS Health': 5, 'Microsoft': 198, 'Apple': 289, 'Salesforce': 171, 'TikTok': 677, 'Uber': 202, 'DoorDash': 393, 'Snap': 91, 'Pinterest': 99, 'Snowflake': 280, 'Bloomberg': 25, 'JPMorgan Chase': 550, 'Capital One': 154, 'Cloudflare': 529, 'Stripe': 380, 'Coinbase': 180, 'Robinhood': 204, 'Figma': 100, 'GitLab': 111, 'Discord': 26, 'Asana': 78, 'Brex': 274, 'Samsara': 267, 'Lyft': 90, 'Ramp': 155, 'Notion': 94, 'Linear': 24, 'Cohere': 100, 'SAP': 47, 'Disney': 127, 'Qualcomm': 133, 'Pure Storage': 259, 'Databricks': 360, 'Roblox': 229, 'Airbnb': 101, 'Anthropic': 735, 'AppLovin': 25, 'Chime': 75, 'Dell': 116, 'Dropbox': 75, 'Expedia Group': 24, 'HubSpot': 11, 'Instacart': 64, 'MathWorks': 36, 'MongoDB': 264, 'Morgan Stanley': 111, 'NetApp': 95, 'Netflix': 54, 'OpenAI': 658, 'Palantir': 247, 'PayPal': 107, 'Reddit': 140, 'Roku': 70, 'Block / Square': 159, 'Two Sigma': 42, 'Verkada': 292, 'WeRide': 2, 'Zscaler': 183, 'Chewy': 3, 'Duolingo': 53, 'IXL Learning': 97, 'Ansys': 16, 'PointClickCare': 66, 'Verizon': 6, 'Yext': 15}
+- Funnel: after dedup 12717 -> after company filter 12717 -> after hard filter 10065 -> after role+seniority prefilter 2221 | dropped 10496
+- LLM usage: scored 3 / API requests 1 / cache reused 93 (cross-pipeline 0) / rule fallback 2125
+- LLM cache causes: new 3 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 2 / rescored <24h 0
+- LLM cost: model gpt-6-luna / API requests 1 / jobs scored 3 / tokens input 5239 (cached 0) / output 828 (reasoning 559) / estimated cost $0.0009
+- New jobs discovered this run: 19
 - Output: Tier A 3 / Tier B 20 / shown 23
 
 ## Tier A - apply now / referral (3)
 
 | Score | Src | Source | Company | Title | Location | Posted | Recency | Conf | Resume | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 88 | llm | official | Amazon | Software Dev Engineer II - AMZ10618425 | Santa Clara, California, USA | 2026-12-30 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10639347/software-dev-engineer-ii-amz10618425) |
-| 86 | llm | official | Amazon | Software Dev Engineer II - AMZ10593797 | East Palo Alto, California, USA | 2026-12-30 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10639355/software-dev-engineer-ii-amz10593797) |
-| 86 | llm | official | Oracle | Software Developer | Austin, TX, United States | 2026-12-30 | 1to3d | high | swe | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355446) |
+| 88 | cached_llm | official | Amazon | Software Dev Engineer II - AMZ10618425 | Santa Clara, California, USA | 2026-12-30 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10639347/software-dev-engineer-ii-amz10618425) |
+| 86 | cached_llm | official | Amazon | Software Dev Engineer II - AMZ10593797 | East Palo Alto, California, USA | 2026-12-30 | 1to3d | high | swe | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10639355/software-dev-engineer-ii-amz10593797) |
+| 86 | cached_llm | official | Oracle | Software Developer | Austin, TX, United States | 2026-12-30 | 1to3d | high | swe | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355446) |
 
 ## Tier B - worth applying (20)
 
