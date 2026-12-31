@@ -2,6 +2,112 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2026-12-31T18:57:22.814449+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 194,
+      "peer_reused": 0,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2047,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8796,
+        "after_company": 8282,
+        "after_hard_filter": 7643,
+        "after_prefilter": 2624,
+        "official_duplicates_suppressed": 383,
+        "retry_only_carried": 0,
+        "dropped": 5990
+      },
+      "output": {
+        "tier_a": 34,
+        "tier_b": 151,
+        "ab_before_cap": 185,
+        "shown": 185,
+        "new_jobs": 1,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 1,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3794,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 37,
+          "identity_needed": 29,
+          "http_requests": 27,
+          "identities_resolved": 11,
+          "jds_resolved": 4,
+          "direct_http_resolved": 4,
+          "remaining_no_jd": 3794,
+          "failure_reasons": {
+            "linkedin_rate_limited": 8
+          }
+        },
+        "remaining_no_jd": 3761,
+        "failure_reasons": {
+          "no_enrichment_path": 3078,
+          "linkedin_rate_limited": 233,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 56,
+          "linkedin_http_network_error": 4,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2026-12-31T16:21:17.088295+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -11906,340 +12012,6 @@
               ],
               "main_gaps": [
                 "3+ years backend experience"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-27T16:21:02.292711+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 10,
-      "cache_reused": 38,
-      "peer_reused": 0,
-      "same_content_reused": 1,
-      "non_material_change_reused": 0,
-      "new_or_changed": 11,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 11
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2022,
-      "requests": 2,
-      "input_tokens": 14854,
-      "cached_input_tokens": 0,
-      "output_tokens": 1938,
-      "reasoning_tokens": 1251,
-      "estimated_usd": 0.002454,
-      "latency_seconds": 17.451,
-      "latency_measured": true,
-      "effective_rpm": 6.88,
-      "effective_tpm": 57734.23,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 10,
-      "funnel": {
-        "after_dedup": 8317,
-        "after_company": 7841,
-        "after_hard_filter": 7194,
-        "after_prefilter": 2433,
-        "official_duplicates_suppressed": 363,
-        "retry_only_carried": 0,
-        "dropped": 5715
-      },
-      "output": {
-        "tier_a": 20,
-        "tier_b": 143,
-        "ab_before_cap": 163,
-        "shown": 163,
-        "new_jobs": 41,
-        "new_jobs_added": 2,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 41,
-            "added": 2
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3716,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 3,
-          "identity_needed": 3,
-          "http_requests": 3,
-          "remaining_no_jd": 3716,
-          "failure_reasons": {}
-        },
-        "remaining_no_jd": 3679,
-        "failure_reasons": {
-          "no_enrichment_path": 3030,
-          "linkedin_rate_limited": 202,
-          "linkedin_http_429": 10,
-          "official_detail_deferred": 56,
-          "linkedin_http_network_error": 2,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-71a77cf0cad23bb1",
-              "company": "Naval Nuclear Laboratory",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "id::indeed::in-d9e1b0892bbaddc3",
-              "company": "Prescient Edge",
-              "title": "Junior Software Developer"
-            },
-            {
-              "key": "id::indeed::in-31a0549401e3f560",
-              "company": "JPMorganChase",
-              "title": "DevOps Software Engineer III - CI/CD Release Automation"
-            },
-            {
-              "key": "id::indeed::in-2bf38b90f8afb6ed",
-              "company": "Point Multimedia",
-              "title": "Software Engineer"
-            },
-            {
-              "key": "id::indeed::in-2366c299b7915172",
-              "company": "Avero",
-              "title": "QA Engineer - Software"
-            },
-            {
-              "key": "id::indeed::in-d74d2ba30881e027",
-              "company": "Grambling State University",
-              "title": "IT STATEWIDE ENGINEER 1 - 3 (Edge Support A Engineer)"
-            },
-            {
-              "key": "id::indeed::in-6013b3fc127be64b",
-              "company": "Grundfos Pumps",
-              "title": "Product Engineer I"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 11.896,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 7,
-            "input_tokens": 9227,
-            "cached_input_tokens": 0,
-            "output_tokens": 1327,
-            "reasoning_tokens": 861,
-            "estimated_usd": 0.001586
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-71a77cf0cad23bb1",
-              "match_score": 35.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "citizen_or_clearance",
-              "top_match_reasons": [
-                "CI/CD automation",
-                "AWS deployment"
-              ],
-              "main_gaps": [
-                "4–6 years experience",
-                "Classified-work eligibility"
-              ]
-            },
-            {
-              "key": "id::indeed::in-d9e1b0892bbaddc3",
-              "match_score": 92.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack application development",
-                "REST APIs and SQL"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "id::indeed::in-31a0549401e3f560",
-              "match_score": 45.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "CI/CD and release automation",
-                "AWS deployment"
-              ],
-              "main_gaps": [
-                "Jenkins and Groovy",
-                "Spinnaker delivery tooling"
-              ]
-            },
-            {
-              "key": "id::indeed::in-2bf38b90f8afb6ed",
-              "match_score": 86.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Full-stack software development",
-                "Cloud APIs and microservices"
-              ],
-              "main_gaps": []
-            },
-            {
-              "key": "id::indeed::in-2366c299b7915172",
-              "match_score": 46.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Automated testing",
-                "Python scripting"
-              ],
-              "main_gaps": [
-                "Electrical systems",
-                "Hands-on hardware testing"
-              ]
-            },
-            {
-              "key": "id::indeed::in-d74d2ba30881e027",
-              "match_score": 31.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Troubleshooting and documentation"
-              ],
-              "main_gaps": [
-                "SDN and network infrastructure",
-                "Enterprise wireless systems"
-              ]
-            },
-            {
-              "key": "id::indeed::in-6013b3fc127be64b",
-              "match_score": 20.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Analytical engineering education"
-              ],
-              "main_gaps": [
-                "3D CAD modeling",
-                "FEA and product design"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::indeed::in-22dc8f7999943f47",
-              "company": "JPMorganChase",
-              "title": "Full-Stack React Software Engineer III"
-            },
-            {
-              "key": "id::indeed::in-cf722003d2d10c1a",
-              "company": "",
-              "title": "Software QA Engineer"
-            },
-            {
-              "key": "id::indeed::in-5bad77eae86272f1",
-              "company": "TPS Nutrients Inc",
-              "title": "Fractional Cybersecurity Architect"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 5.555,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 3,
-            "input_tokens": 5627,
-            "cached_input_tokens": 0,
-            "output_tokens": 611,
-            "reasoning_tokens": 390,
-            "estimated_usd": 0.000868
-          },
-          "decisions": [
-            {
-              "key": "id::indeed::in-22dc8f7999943f47",
-              "match_score": 72.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "React/TypeScript full-stack",
-                "AWS production delivery"
-              ],
-              "main_gaps": [
-                "Java/Spring Boot delivery",
-                "Enterprise AI coding tools"
-              ]
-            },
-            {
-              "key": "id::indeed::in-cf722003d2d10c1a",
-              "match_score": 50.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Python test automation",
-                "CI/CD and regression testing"
-              ],
-              "main_gaps": [
-                "Production QA automation framework",
-                "Physical-device testing"
-              ]
-            },
-            {
-              "key": "id::indeed::in-5bad77eae86272f1",
-              "match_score": 28.0,
-              "seniority_fit": "mismatch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AWS production experience",
-                "AI agent implementation"
-              ],
-              "main_gaps": [
-                "Multi-tenant security architecture",
-                "IAM and compliance leadership"
               ]
             }
           ]
