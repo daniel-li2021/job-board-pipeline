@@ -2,6 +2,402 @@
   "runs": [
     {
       "pipeline": "official",
+      "run_at": "2026-12-31T00:37:40.676953+00:00",
+      "mode": "pipeline",
+      "health": "degraded",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 11,
+      "cache_reused": 83,
+      "peer_reused": 0,
+      "same_content_reused": 3,
+      "non_material_change_reused": 0,
+      "new_or_changed": 12,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 11,
+        "material_jd_change": 1
+      },
+      "rescored_within_24h": 1,
+      "fallback_count": 0,
+      "rule_count": 2137,
+      "requests": 3,
+      "input_tokens": 17918,
+      "cached_input_tokens": 0,
+      "output_tokens": 3228,
+      "reasoning_tokens": 2227,
+      "estimated_usd": 0.003406,
+      "latency_seconds": 27.203,
+      "latency_measured": true,
+      "effective_rpm": 6.62,
+      "effective_tpm": 46640.44,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 11,
+      "funnel": {
+        "after_dedup": 12738,
+        "after_company": 12738,
+        "after_hard_filter": 10083,
+        "after_prefilter": 2231,
+        "dropped": 10507
+      },
+      "output": {
+        "tier_a": 3,
+        "tier_b": 20,
+        "shown": 23,
+        "new_jobs": 50,
+        "new_jobs_added": 3
+      },
+      "enrichment": {
+        "discovered": 12800,
+        "needed": 241,
+        "source_jds_available": 12559,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 241
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355446",
+              "company": "Oracle",
+              "title": "Software Developer"
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355441",
+              "company": "Oracle",
+              "title": "Software Developer 3"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639508/solutions-architect-iii-amz10618406",
+              "company": "Amazon",
+              "title": "Solutions Architect III - AMZ10618406"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639355/software-dev-engineer-ii-amz10593797",
+              "company": "Amazon",
+              "title": "Software Dev Engineer II - AMZ10593797"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639347/software-dev-engineer-ii-amz10618425",
+              "company": "Amazon",
+              "title": "Software Dev Engineer II - AMZ10618425"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639337/software-dev-engineer-iii-amz10455896",
+              "company": "Amazon",
+              "title": "Software Dev Engineer III - AMZ10455896"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 16.551,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 6,
+            "input_tokens": 6706,
+            "cached_input_tokens": 0,
+            "output_tokens": 1975,
+            "reasoning_tokens": 1395,
+            "estimated_usd": 0.001658
+          },
+          "decisions": [
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355446",
+              "match_score": 86.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud software development",
+                "Distributed systems"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355441",
+              "match_score": 54.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed systems",
+                "AWS and Spark experience"
+              ],
+              "main_gaps": [
+                "C#/Go/Rust",
+                "Grafana/Humio performance tuning"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639508/solutions-architect-iii-amz10618406",
+              "match_score": 28.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS cloud deployment",
+                "Distributed systems"
+              ],
+              "main_gaps": [
+                "Customer-resource management",
+                "Windows/VMware migrations"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639355/software-dev-engineer-ii-amz10593797",
+              "match_score": 86.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed software services",
+                "Java and C++"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639347/software-dev-engineer-ii-amz10618425",
+              "match_score": 88.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed software services",
+                "Python, Java, and C++"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639337/software-dev-engineer-iii-amz10455896",
+              "match_score": 57.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed software development",
+                "Full lifecycle implementation"
+              ],
+              "main_gaps": [
+                "Technical leadership",
+                "Project/resource management"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639720/applied-scientist-ii-robotics-autonomous-lab-ww-sustainability",
+              "company": "Amazon",
+              "title": "Applied Scientist II— Robotics & Autonomous Lab, WW Sustainability"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna",
+              "company": "Amazon",
+              "title": "Applied Scientist - Contextual Understanding, Fauna"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 4.121,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 4651,
+            "cached_input_tokens": 0,
+            "output_tokens": 502,
+            "reasoning_tokens": 320,
+            "estimated_usd": 0.000716
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639720/applied-scientist-ii-robotics-autonomous-lab-ww-sustainability",
+              "match_score": 15.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and production systems",
+                "AI workflow experience"
+              ],
+              "main_gaps": [
+                "Robot manipulation and ROS 2",
+                "Robotics research experience"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna",
+              "match_score": 20.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and applied AI",
+                "Evaluation and dataset experience"
+              ],
+              "main_gaps": [
+                "3D scene understanding and mapping",
+                "3D geometry and state estimation"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639341/software-development-engineer-ii-afx",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, AFX"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639340/software-development-engineer-ii-afx",
+              "company": "Amazon",
+              "title": "Software Development Engineer II, AFX"
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639512/software-development-engineer-agent-platforms-services",
+              "company": "Amazon",
+              "title": "Software Development Engineer, Agent Platforms & Services"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 6.531,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 3,
+            "input_tokens": 6561,
+            "cached_input_tokens": 0,
+            "output_tokens": 751,
+            "reasoning_tokens": 512,
+            "estimated_usd": 0.001032
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639341/software-development-engineer-ii-afx",
+              "match_score": 58.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed services",
+                "LLM-powered workflows"
+              ],
+              "main_gaps": [
+                "3+ years professional SWE",
+                "2+ years system architecture"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639340/software-development-engineer-ii-afx",
+              "match_score": 62.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Distributed services",
+                "Production LLM systems"
+              ],
+              "main_gaps": [
+                "3+ years professional SWE",
+                "Large-scale Java/C++ systems"
+              ]
+            },
+            {
+              "key": "url::https://www.amazon.jobs/en/jobs/10639512/software-development-engineer-agent-platforms-services",
+              "match_score": 64.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Agentic systems",
+                "Full-stack platform development"
+              ],
+              "main_gaps": [
+                "3+ years professional SWE",
+                "Large-scale Java/C++ systems"
+              ]
+            }
+          ]
+        }
+      ],
+      "scrape_failure_sources": [
+        "nvidia",
+        "adobe",
+        "meta",
+        "walmart",
+        "cisco",
+        "hpe",
+        "ebay",
+        "amd",
+        "zoom",
+        "intel",
+        "redhat",
+        "visa",
+        "workday",
+        "zillow",
+        "cvs",
+        "f5",
+        "wells-fargo",
+        "yahoo",
+        "flex",
+        "iqvia",
+        "johnson-johnson",
+        "nasdaq",
+        "stryker",
+        "transunion",
+        "travelers"
+      ],
+      "scrape_failure_causes": {
+        "nvidia": "429",
+        "adobe": "429",
+        "meta": "error",
+        "walmart": "429",
+        "cisco": "429",
+        "hpe": "429",
+        "ebay": "429",
+        "amd": "timeout",
+        "zoom": "429",
+        "intel": "429",
+        "redhat": "429",
+        "visa": "429",
+        "workday": "429",
+        "zillow": "429",
+        "cvs": "429",
+        "f5": "429",
+        "wells-fargo": "429",
+        "yahoo": "429",
+        "flex": "429",
+        "iqvia": "429",
+        "johnson-johnson": "429",
+        "nasdaq": "429",
+        "stryker": "429",
+        "transunion": "429",
+        "travelers": "429"
+      }
+    },
+    {
+      "pipeline": "official",
       "run_at": "2026-12-30T15:38:42.807478+00:00",
       "mode": "pipeline",
       "health": "degraded",
@@ -7555,128 +7951,6 @@
         "zoom": "429",
         "intel": "429",
         "palantir": "error",
-        "redhat": "429",
-        "visa": "429",
-        "workday": "429",
-        "zillow": "429",
-        "cvs": "429",
-        "f5": "429",
-        "wells-fargo": "429",
-        "yahoo": "429",
-        "flex": "429",
-        "iqvia": "429",
-        "johnson-johnson": "429",
-        "nasdaq": "429",
-        "stryker": "429",
-        "transunion": "429",
-        "travelers": "429"
-      }
-    },
-    {
-      "pipeline": "official",
-      "run_at": "2026-12-21T00:37:23.509675+00:00",
-      "mode": "pipeline",
-      "health": "degraded",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 187,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 1917,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 12300,
-        "after_company": 12300,
-        "after_hard_filter": 9730,
-        "after_prefilter": 2104,
-        "dropped": 10196
-      },
-      "output": {
-        "tier_a": 1,
-        "tier_b": 11,
-        "shown": 12,
-        "new_jobs": 6,
-        "new_jobs_added": 0
-      },
-      "enrichment": {
-        "discovered": 12365,
-        "needed": 444,
-        "source_jds_available": 11921,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 444
-      },
-      "comparison": {},
-      "batches": [],
-      "scrape_failure_sources": [
-        "amazon",
-        "nvidia",
-        "adobe",
-        "meta",
-        "walmart",
-        "cisco",
-        "hpe",
-        "ebay",
-        "amd",
-        "zoom",
-        "intel",
-        "redhat",
-        "visa",
-        "workday",
-        "zillow",
-        "cvs",
-        "f5",
-        "wells-fargo",
-        "yahoo",
-        "flex",
-        "iqvia",
-        "johnson-johnson",
-        "nasdaq",
-        "stryker",
-        "transunion",
-        "travelers"
-      ],
-      "scrape_failure_causes": {
-        "amazon": "error",
-        "nvidia": "429",
-        "adobe": "429",
-        "meta": "error",
-        "walmart": "429",
-        "cisco": "429",
-        "hpe": "429",
-        "ebay": "429",
-        "amd": "timeout",
-        "zoom": "429",
-        "intel": "429",
         "redhat": "429",
         "visa": "429",
         "workday": "429",
