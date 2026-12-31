@@ -550,7 +550,7 @@
     "last_full_snapshot_at": "",
     "last_full_collector": {},
     "last_full_source_provenance": {},
-    "jd_recovery_at": "2026-12-31T18:56:01.963709+00:00"
+    "jd_recovery_at": "2026-12-31T19:06:37.134093+00:00"
   },
   "first_seen_ledger": {
     "linkedin|id|4468531880": "",
@@ -22193,7 +22193,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-29T09:22:54.367491+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -25612,7 +25612,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -28203,7 +28203,7 @@
       "linkedin_detail_triage_hash": "f3240a7bd8147fd7627e",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -28247,7 +28247,7 @@
       "linkedin_detail_triage_hash": "620225febce1182127ab",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -32963,7 +32963,7 @@
       "linkedin_detail_triage_hash": "e80f240a83e8d8eddd97",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -42448,7 +42448,7 @@
       "linkedin_detail_triage_hash": "a00d6b1bfe30f8cc8c77",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -43077,7 +43077,7 @@
       "linkedin_detail_triage_hash": "25bc03f0325e06d4eccc",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -43217,7 +43217,7 @@
       "linkedin_detail_triage_hash": "dda5db4841f28b75e748",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -47801,7 +47801,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -47932,7 +47932,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -48967,7 +48967,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -55661,7 +55661,7 @@
       "official_search_attempted_at": "2026-12-31T18:56:01.963709+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-30T23:25:32.679189+00:00",
       "verified_this_run": true,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -58318,7 +58318,7 @@
       "linkedin_detail_triage_hash": "14355cf3b60c5228b353",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -58812,7 +58812,7 @@
       "linkedin_detail_triage_hash": "0ff9b970fe04bc8c2d32",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -61143,7 +61143,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -71474,7 +71474,7 @@
       "official_search_attempted_at": "2026-12-31T18:56:01.963709+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-30T23:25:32.679189+00:00",
       "verified_this_run": true,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -74239,7 +74239,7 @@
       "official_search_attempted_at": "2026-12-31T18:56:01.963709+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-30T23:25:32.679189+00:00",
       "verified_this_run": true,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -81783,7 +81783,7 @@
       "official_search_attempted_at": "2026-12-31T18:56:01.963709+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-30T23:25:32.679189+00:00",
       "verified_this_run": true,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -88789,7 +88789,7 @@
       "official_search_attempted_at": "2026-12-31T18:56:01.963709+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-30T23:25:32.679189+00:00",
       "verified_this_run": true,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -112953,7 +112953,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -118577,7 +118577,7 @@
       "linkedin_detail_triage_hash": "465bb7be6382b222193e",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -118646,7 +118646,7 @@
       "linkedin_detail_triage_hash": "1920cd3af05a8bc05d12",
       "linkedin_detail_deferred_at": "2026-12-30T18:01:48.484075+00:00",
       "enrichment_status": "deferred",
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "source_verified_at": "2026-12-30T18:01:48.484075+00:00",
       "verified_this_run": false,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -122944,7 +122944,7 @@
       "official_search_attempted_at": "2026-12-31T18:56:01.963709+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-30T23:25:32.679189+00:00",
       "verified_this_run": true,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -123358,7 +123358,7 @@
       "official_search_attempted_at": "2026-12-31T18:56:01.963709+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-30T23:25:32.679189+00:00",
       "verified_this_run": true,
       "enrichment_failure_reason": "linkedin_rate_limited"
@@ -127738,7 +127738,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-28T20:09:28.082617+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -139814,7 +139814,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -139858,7 +139858,7 @@
       "enrichment_status": "deferred",
       "source_verified_at": "2026-12-30T00:10:39.793700+00:00",
       "verified_this_run": false,
-      "enrichment_deferred_reason": "linkedin_rate_limited",
+      "enrichment_deferred_reason": "global_429_pause",
       "enrichment_failure_reason": "linkedin_rate_limited"
     },
     {
@@ -141527,7 +141527,7 @@
       "official_search_attempted_at": "2026-12-31T18:56:01.963709+00:00",
       "official_search_status": "no_match",
       "enrichment_status": "unresolved",
-      "enrichment_deferred_reason": "linkedin_detail_cooldown",
+      "enrichment_deferred_reason": "linkedin_detail_round_budget",
       "source_verified_at": "2026-12-30T23:25:32.679189+00:00",
       "verified_this_run": true,
       "enrichment_failure_reason": "linkedin_rate_limited"
