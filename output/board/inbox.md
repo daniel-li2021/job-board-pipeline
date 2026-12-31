@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-31 10:57 PST
-- Snapshot (UTC): 2026-12-31T18:57:22.814449+00:00
+- Updated (PT): 2026-12-31 11:07 PST
+- Snapshot (UTC): 2026-12-31T19:07:21.677835+00:00
 - Jobs: 57 (Tier A/B only)
 - Last 24 hours: 16
 - Last 3 days: 57
@@ -28,7 +28,7 @@ The 7-day dump is `latest.md`.
 | A | 87 | indeed | Fearless | Software Developer | Baltimore, MD, US | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=dd62ddc3c97e591a) |
 | A | 85 | indeed | PIPING & EQUIPMENT | Product Developer | The Woodlands, TX, US | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1434301f9ac7809b) |
 | A | 88 | linkedin | PracticeSuite, Inc. | Junior AI Engineer | Tampa, FL | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-ai-engineer-at-practicesuite-inc-4507387367) |
-| B | 93 | linkedin | Emonics LLC | Associate Full Stack Developer | Phoenix, AZ | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-emonics-llc-4506566006) |
+| B | 92 | linkedin | Emonics LLC | Associate Full Stack Developer | Phoenix, AZ | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-emonics-llc-4506566006) |
 | B | 87 | indeed | Zendesk | Junior Forward Deployed Engineer | TX, US | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=6bcaf86c8fbb5c59) |
 | B | 83 | indeed | Visa | Data Engineer | Foster City, CA, US | 2026-12-30 | newly_discovered | Visa | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=2939c490f7e61010) |
 | B | 80 | linkedin | Rippling | Software Engineer II, Backend - HR Product | Seattle, WA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-hr-product-at-rippling-4499446914) |
