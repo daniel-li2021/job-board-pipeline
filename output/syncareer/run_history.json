@@ -2,6 +2,555 @@
   "runs": [
     {
       "pipeline": "syncareer",
+      "run_at": "2026-12-31T15:52:32.667322+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 22,
+      "cache_reused": 49,
+      "peer_reused": 3,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 22,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 22
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 1,
+      "requests": 3,
+      "input_tokens": 30949,
+      "cached_input_tokens": 2724,
+      "output_tokens": 6355,
+      "reasoning_tokens": 4064,
+      "estimated_usd": 0.006028,
+      "latency_seconds": 42.009,
+      "latency_measured": true,
+      "effective_rpm": 4.28,
+      "effective_tpm": 53280.01,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 22,
+      "funnel": {
+        "scoring_candidates": 68
+      },
+      "output": {
+        "tier_a": 4,
+        "tier_b": 7,
+        "tier_c": 57,
+        "shown": 11,
+        "new_jobs": 37,
+        "new_jobs_added": 3
+      },
+      "enrichment": {
+        "needed": 9,
+        "detail_api_resolved": 96,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 9
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://careers.moodys.com/en/job/charlotte/software-engineer/49841/105237205376",
+              "company": "Moody's",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1485586263688079",
+              "company": "Meta",
+              "title": "Software Engineer, Systems"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1957352641897209",
+              "company": "Meta",
+              "title": "Software Engineer, Systems"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/3034787196888006",
+              "company": "Meta",
+              "title": "Software Engineer (Android)"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/2033225534322260",
+              "company": "Meta",
+              "title": "Software Engineer, Systems"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1689569252609655",
+              "company": "Meta",
+              "title": "Software Engineer (Systems)"
+            },
+            {
+              "key": "url::https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451",
+              "company": "Motorola Solutions",
+              "title": "Embedded Software Engineer"
+            },
+            {
+              "key": "url::https://jobs.lincolnfinancial.com/job/Greensboro-Platform-Engineer-Informatica-NC-27395/1461909500",
+              "company": "Lincoln Financial Corporation",
+              "title": "Platform Engineer - Informatica"
+            },
+            {
+              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157520BR",
+              "company": "Infosys",
+              "title": "Platform Engineer -Opcon/Automic"
+            },
+            {
+              "key": "url::https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/HPC-Operations-Engineer---EDA-Infrastructure_JR2032293?locationHierarchy1=2fcb99c455831013ea52df1adb7432a8&locationHierarchy1=2fcb99c455831013ea52f785717432d2&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8&locationHierarchy1=2fcb99c455831013ea52ed162d4932c0&locationHierarchy1=2fcb99c455831013ea52b157d0d6325a&locationHierarchy1=2fcb99c455831013ea529fe151e3323c&locationHierarchy1=2fcb99c455831013ea529c3b93ba3236&locationHierarchy1=2fcb99c455831013ea528dce556b3224",
+              "company": "NVIDIA",
+              "title": "HPC Operations Engineer - EDA Infrastructure"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 15.127,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 11353,
+            "cached_input_tokens": 0,
+            "output_tokens": 2261,
+            "reasoning_tokens": 1281,
+            "estimated_usd": 0.002266
+          },
+          "decisions": [
+            {
+              "key": "url::https://careers.moodys.com/en/job/charlotte/software-engineer/49841/105237205376",
+              "match_score": 51.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Service-oriented application development",
+                "AWS deployment and CI/CD"
+              ],
+              "main_gaps": [
+                "Informatica PowerCenter",
+                "Oracle PL/SQL performance tuning"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1485586263688079",
+              "match_score": 53.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend and distributed systems",
+                "Scalable production services"
+              ],
+              "main_gaps": [
+                "Three years’ experience",
+                "Independent large-scale systems features"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1957352641897209",
+              "match_score": 74.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend systems development",
+                "Scalable services and SQL"
+              ],
+              "main_gaps": [
+                "Two years’ experience",
+                "Sharding and consistency"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/3034787196888006",
+              "match_score": 35.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "General software development",
+                "Java programming"
+              ],
+              "main_gaps": [
+                "Android SDK development",
+                "AOSP internals"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/2033225534322260",
+              "match_score": 52.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend and distributed systems",
+                "Production software development"
+              ],
+              "main_gaps": [
+                "Three years’ experience",
+                "Large-scale infrastructure ownership"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1689569252609655",
+              "match_score": 54.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Backend software development",
+                "Scalability and reliability"
+              ],
+              "main_gaps": [
+                "36 months’ experience",
+                "Independent system ownership"
+              ]
+            },
+            {
+              "key": "url::https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451",
+              "match_score": 48.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "C++ and Linux familiarity",
+                "CI/CD and software testing"
+              ],
+              "main_gaps": [
+                "Embedded Linux experience",
+                "Demonstrated C++ development"
+              ]
+            },
+            {
+              "key": "url::https://jobs.lincolnfinancial.com/job/Greensboro-Platform-Engineer-Informatica-NC-27395/1461909500",
+              "match_score": 45.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud and infrastructure automation",
+                "Production reliability experience"
+              ],
+              "main_gaps": [
+                "Informatica platform administration",
+                "Secure Agent deployment"
+              ]
+            },
+            {
+              "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157520BR",
+              "match_score": 56.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production troubleshooting",
+                "Software lifecycle and documentation"
+              ],
+              "main_gaps": [
+                "Opcon or Automic implementation",
+                "Batch job troubleshooting"
+              ]
+            },
+            {
+              "key": "url::https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/HPC-Operations-Engineer---EDA-Infrastructure_JR2032293?locationHierarchy1=2fcb99c455831013ea52df1adb7432a8&locationHierarchy1=2fcb99c455831013ea52f785717432d2&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8&locationHierarchy1=2fcb99c455831013ea52ed162d4932c0&locationHierarchy1=2fcb99c455831013ea52b157d0d6325a&locationHierarchy1=2fcb99c455831013ea529fe151e3323c&locationHierarchy1=2fcb99c455831013ea529c3b93ba3236&locationHierarchy1=2fcb99c455831013ea528dce556b3224",
+              "match_score": 58.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python automation and CI/CD",
+                "Production deployment reliability"
+              ],
+              "main_gaps": [
+                "Slurm or LSF operations",
+                "Linux production support experience"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/AI-Systems-Engineer--Remote-_R31086-1",
+              "company": "CrowdStrike",
+              "title": "AI Systems Engineer (Remote)"
+            },
+            {
+              "key": "url::https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Texas-United-States-of-America/Junior-Forward-Deployed-Engineer_R36261",
+              "company": "Zendesk",
+              "title": "Junior Forward Deployed Engineer"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1840012173969619",
+              "company": "Meta",
+              "title": "Software Engineer, Systems ML - Frameworks / Compilers / Kernels"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1643567554209923",
+              "company": "Meta",
+              "title": "Software Engineer, ML"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1980138896302704",
+              "company": "Meta",
+              "title": "Software Engineer, Machine Learning"
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b",
+              "company": "Kin Insurance",
+              "title": "Software Engineer, AI Engineering"
+            },
+            {
+              "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Systems-Engineer-III--Hybrid-_R31296",
+              "company": "CrowdStrike",
+              "title": "AI Security Engineer III (Hybrid)"
+            },
+            {
+              "key": "url::https://higher.gs.com/roles/191635",
+              "company": "Goldman Sachs",
+              "title": "Engineering - Cloud Security - Security Architecture & Platform Engineering - Associate"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1717395896720243",
+              "company": "Meta",
+              "title": "Data Engineer, Analytics"
+            },
+            {
+              "key": "url::https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Solution-Architect-Global-Future-Leaders-2027/84616",
+              "company": "Lenovo",
+              "title": "AI Solution Architect - Global Future Leaders Program (2027)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 20.949,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 10,
+            "input_tokens": 13897,
+            "cached_input_tokens": 0,
+            "output_tokens": 3318,
+            "reasoning_tokens": 2271,
+            "estimated_usd": 0.003049
+          },
+          "decisions": [
+            {
+              "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/AI-Systems-Engineer--Remote-_R31086-1",
+              "match_score": 62.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production LLM and RAG systems",
+                "agent orchestration and evaluation"
+              ],
+              "main_gaps": [
+                "adversary emulation experience",
+                "MITRE ATT&CK expertise"
+              ]
+            },
+            {
+              "key": "url::https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Texas-United-States-of-America/Junior-Forward-Deployed-Engineer_R36261",
+              "match_score": 90.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production AI implementations",
+                "Python and TypeScript integrations"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1840012173969619",
+              "match_score": 82.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "software engineering experience",
+                "Python and C++ programming"
+              ],
+              "main_gaps": [
+                "compiler and kernel systems"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1643567554209923",
+              "match_score": 56.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "ML pipeline experience",
+                "Spark and Databricks workflows"
+              ],
+              "main_gaps": [
+                "two years ML experience",
+                "large-scale ML systems"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1980138896302704",
+              "match_score": 38.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "ML pipeline experience",
+                "distributed data workflows"
+              ],
+              "main_gaps": [
+                "technical leadership",
+                "two years ML experience"
+              ]
+            },
+            {
+              "key": "url::https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production RAG systems",
+                "AI product development"
+              ],
+              "main_gaps": [
+                "on-call ownership",
+                "coding-agent usage"
+              ]
+            },
+            {
+              "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Systems-Engineer-III--Hybrid-_R31296",
+              "match_score": 58.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "production LLM and RAG systems",
+                "agent orchestration and evaluation"
+              ],
+              "main_gaps": [
+                "adversary emulation experience",
+                "MITRE ATT&CK expertise"
+              ]
+            },
+            {
+              "key": "url::https://higher.gs.com/roles/191635",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS and Terraform deployment",
+                "CI/CD platform engineering"
+              ],
+              "main_gaps": [
+                "cloud security frameworks",
+                "OAuth/mTLS authentication"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1717395896720243",
+              "match_score": 57.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "ETL and data pipelines",
+                "Spark and Databricks"
+              ],
+              "main_gaps": [
+                "four years data engineering",
+                "petabyte-scale data"
+              ]
+            },
+            {
+              "key": "url::https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Solution-Architect-Global-Future-Leaders-2027/84616",
+              "match_score": 88.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "other",
+              "top_match_reasons": [
+                "AI solution implementation",
+                "Python/SQL ML workflows"
+              ],
+              "main_gaps": []
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Forward-Deployed-Sales-Engineer--Corporate---AI--Remote-_R31542",
+              "company": "CrowdStrike",
+              "title": "Forward Deployed Sales Engineer, Corporate - AI (Remote)"
+            },
+            {
+              "key": "url::https://uhaul.wd1.myworkdayjobs.com/en-US/UhaulJobs/job/Phoenix-Arizona/Data-Engineer_R261758?jobFamilyGroup=81586da719a0012db7c8e8630633bf1f&jobFamilyGroup=2a5762831a2b0106f511965ca101a8d9&jobFamilyGroup=81586da719a001e988e2ca630633ab1f",
+              "company": "U-Haul",
+              "title": "Data Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 5.933,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 2,
+            "input_tokens": 5699,
+            "cached_input_tokens": 2724,
+            "output_tokens": 776,
+            "reasoning_tokens": 512,
+            "estimated_usd": 0.000713
+          },
+          "decisions": [
+            {
+              "key": "url::https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Forward-Deployed-Sales-Engineer--Corporate---AI--Remote-_R31542",
+              "match_score": 50.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production AI agents and RAG",
+                "REST APIs and AWS"
+              ],
+              "main_gaps": [
+                "Sales engineering experience",
+                "AI security knowledge"
+              ]
+            },
+            {
+              "key": "url::https://uhaul.wd1.myworkdayjobs.com/en-US/UhaulJobs/job/Phoenix-Arizona/Data-Engineer_R261758?jobFamilyGroup=81586da719a0012db7c8e8630633bf1f&jobFamilyGroup=2a5762831a2b0106f511965ca101a8d9&jobFamilyGroup=81586da719a001e988e2ca630633ab1f",
+              "match_score": 57.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python pipelines and Spark",
+                "Databricks workflow experience"
+              ],
+              "main_gaps": [
+                "Databricks/Spark depth",
+                "Semantic data modeling"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "syncareer",
       "run_at": "2026-12-31T00:52:34.974265+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -8421,177 +8970,6 @@
                 "AI retrieval applications"
               ],
               "main_gaps": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "syncareer",
-      "run_at": "2026-12-21T15:52:09.907990+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 3,
-      "cache_reused": 50,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 3,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 3
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 0,
-      "requests": 2,
-      "input_tokens": 7942,
-      "cached_input_tokens": 4575,
-      "output_tokens": 873,
-      "reasoning_tokens": 489,
-      "estimated_usd": 0.000819,
-      "latency_seconds": 7.431,
-      "latency_measured": true,
-      "effective_rpm": 16.15,
-      "effective_tpm": 71174.81,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 3,
-      "funnel": {
-        "scoring_candidates": 53
-      },
-      "output": {
-        "tier_a": 3,
-        "tier_b": 10,
-        "tier_c": 40,
-        "shown": 13,
-        "new_jobs": 3,
-        "new_jobs_added": 1
-      },
-      "enrichment": {
-        "needed": 4,
-        "detail_api_resolved": 74,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 4
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://careers.oracle.com/en/sites/jobsearch/job/352950?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000149325%253B300000000106863",
-              "company": "Oracle",
-              "title": "Core Infrastructure Engineer 2"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.746,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3201,
-            "cached_input_tokens": 1851,
-            "output_tokens": 407,
-            "reasoning_tokens": 302,
-            "estimated_usd": 0.000357
-          },
-          "decisions": [
-            {
-              "key": "url::https://careers.oracle.com/en/sites/jobsearch/job/352950?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000149325%253B300000000106863",
-              "match_score": 79.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Backend service development",
-                "Concurrency and production reliability"
-              ],
-              "main_gaps": [
-                "Networking fundamentals",
-                "Storage systems concepts"
-              ]
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://career8.successfactors.com/career?career_ns=job_listing&company=amkor&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=29200&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=undefined&_s.crb=cVmrrLprXGgElCFp8tkzx9WxzBmpgpvSeXagggaB%2B9Y%3D",
-              "company": "Amkor Technology",
-              "title": "MES Factory Automation Software Engineer"
-            },
-            {
-              "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018107?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
-              "company": "American Express",
-              "title": "Infrastructure Engineer III"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 3.685,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 2,
-            "input_tokens": 4741,
-            "cached_input_tokens": 2724,
-            "output_tokens": 466,
-            "reasoning_tokens": 187,
-            "estimated_usd": 0.000462
-          },
-          "decisions": [
-            {
-              "key": "url::https://career8.successfactors.com/career?career_ns=job_listing&company=amkor&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=29200&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=undefined&_s.crb=cVmrrLprXGgElCFp8tkzx9WxzBmpgpvSeXagggaB%2B9Y%3D",
-              "match_score": 49.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production system troubleshooting",
-                "Data workflow integration"
-              ],
-              "main_gaps": [
-                "MES and semiconductor fab experience",
-                "Manufacturing systems production support"
-              ]
-            },
-            {
-              "key": "url::https://careers.americanexpress.com/en/sites/CX_1/job/26018107?intlink=us-amex-career-en-us-navigation-jobs&lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000229164",
-              "match_score": 63.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "AWS and Terraform deployment",
-                "CI/CD and observability"
-              ],
-              "main_gaps": [
-                "Infrastructure operations experience",
-                "Networking and virtualization fundamentals"
-              ]
             }
           ]
         }
