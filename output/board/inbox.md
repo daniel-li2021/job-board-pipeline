@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2026-12-31 17:21 PST
-- Snapshot (UTC): 2027-01-01T01:21:40.028602+00:00
-- Jobs: 52 (Tier A/B only)
+- Updated (PT): 2027-01-01 06:36 PST
+- Snapshot (UTC): 2027-01-01T14:36:04.491759+00:00
+- Jobs: 50 (Tier A/B only)
 - Last 24 hours: 17
-- Last 3 days: 52
+- Last 3 days: 50
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -18,7 +18,6 @@ The 7-day dump is `latest.md`.
 | A | 92 | linkedin | Navy Federal Credit Union | Associate AI Engineer | Vienna, VA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-ai-engineer-at-navy-federal-credit-union-4499441301) |
 | A | 93 | indeed | NuAxis Innovations | Junior Full Stack & AI Developer | Washington, DC, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=3931cc87f755270f) |
 | A | 91 | indeed | FAM Brands | Full Stack Software Engineer, Product Platform | Los Angeles, CA, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f045633a31a97c67) |
-| A | 91 | linkedin | Evolution USA | Applied AI Engineer - Build and Ship Next-Generation AI Products | San Francisco Bay Area | 2026-12-28 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-engineer-build-and-ship-next-generation-ai-products-at-evolution-usa-4505802918) |
 | A | 90 | indeed | Medical Mutual of Ohio | Software Developer I (Summer 2027 IT Boot Camper) | Cleveland, OH, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=feb9ecdaff4b9b71) |
 | A | 88 | indeed | Kessler Foundation | Full Stack Developer | East Hanover, NJ, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=683e856ebfe31c77) |
 | A | 89 | indeed | Agiliti | Associate Software Engineer | Eden Prairie, MN, US | 2026-12-30 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b521d995f20d6cd9) |
@@ -56,7 +55,6 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Venmo | Software Engineer | New York, NY | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-venmo-4499448891) |
 | B | 75 | linkedin | Venmo | Software Engineer | Austin, TX | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-venmo-4499465149) |
 | B | 75 | linkedin | Harnham | Software Engineer | San Francisco Bay Area | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-harnham-4507397386) |
-| B | 75 | linkedin | Atos | AI/ML Engineer | Atlanta, GA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-ml-engineer-at-atos-4498333195) |
 | B | 78 | indeed | Temp Experts | AI Software Engineer 100% Remote | FL, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f03ea310b0c40206) |
 | B | 78 | indeed | FAM Brands | Full Stack Developer, Business Applications | Los Angeles, CA, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2e1c9cacc41349fe) |
 | B | 76 | indeed | Imprivata | Cloud Platform DevOps Co-op (January-June) | Waltham, MA, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=48b3b7a202350555) |

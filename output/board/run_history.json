@@ -2,6 +2,112 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2027-01-01T14:36:04.491759+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 165,
+      "peer_reused": 0,
+      "same_content_reused": 1,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2053,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8752,
+        "after_company": 8233,
+        "after_hard_filter": 7607,
+        "after_prefilter": 2605,
+        "official_duplicates_suppressed": 387,
+        "retry_only_carried": 0,
+        "dropped": 5961
+      },
+      "output": {
+        "tier_a": 28,
+        "tier_b": 152,
+        "ab_before_cap": 180,
+        "shown": 180,
+        "new_jobs": 0,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3806,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 32,
+          "identity_needed": 26,
+          "http_requests": 23,
+          "identities_resolved": 11,
+          "jds_resolved": 5,
+          "direct_http_resolved": 5,
+          "remaining_no_jd": 3806,
+          "failure_reasons": {
+            "linkedin_rate_limited": 6
+          }
+        },
+        "remaining_no_jd": 3773,
+        "failure_reasons": {
+          "no_enrichment_path": 3098,
+          "linkedin_rate_limited": 225,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 56,
+          "linkedin_http_network_error": 4,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2027-01-01T01:21:40.028602+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -11671,154 +11777,6 @@
       },
       "comparison": {},
       "batches": []
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-28T20:11:13.395482+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 1,
-      "cache_reused": 81,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 1,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 1
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2013,
-      "requests": 1,
-      "input_tokens": 2145,
-      "cached_input_tokens": 0,
-      "output_tokens": 123,
-      "reasoning_tokens": 57,
-      "estimated_usd": 0.000276,
-      "latency_seconds": 1.709,
-      "latency_measured": true,
-      "effective_rpm": 35.11,
-      "effective_tpm": 79625.51,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 1,
-      "primary_batches_total": 1,
-      "batches_attempted": 1,
-      "batches_succeeded": 1,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 1,
-      "funnel": {
-        "after_dedup": 8437,
-        "after_company": 7952,
-        "after_hard_filter": 7310,
-        "after_prefilter": 2471,
-        "official_duplicates_suppressed": 376,
-        "retry_only_carried": 0,
-        "dropped": 5788
-      },
-      "output": {
-        "tier_a": 25,
-        "tier_b": 138,
-        "ab_before_cap": 163,
-        "shown": 163,
-        "new_jobs": 22,
-        "new_jobs_added": 5,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 2,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 20,
-            "added": 5
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3738,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 14,
-          "identity_needed": 5,
-          "http_requests": 5,
-          "identities_resolved": 2,
-          "remaining_no_jd": 3738,
-          "failure_reasons": {
-            "no_direct_or_official_url": 9
-          }
-        },
-        "remaining_no_jd": 3703,
-        "failure_reasons": {
-          "no_enrichment_path": 3042,
-          "linkedin_rate_limited": 202,
-          "linkedin_http_429": 11,
-          "official_detail_deferred": 56,
-          "no_direct_or_official_url": 9,
-          "linkedin_http_network_error": 4,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_swe",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "id::linkedin::4505572913",
-              "company": "Emonics LLC",
-              "title": "Associate Full Stack Developer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 1.709,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 2145,
-            "cached_input_tokens": 0,
-            "output_tokens": 123,
-            "reasoning_tokens": 57,
-            "estimated_usd": 0.000276
-          },
-          "decisions": [
-            {
-              "key": "id::linkedin::4505572913",
-              "match_score": 94.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production full-stack applications",
-                "REST APIs and databases"
-              ],
-              "main_gaps": []
-            }
-          ]
-        }
-      ]
     }
   ]
 }
