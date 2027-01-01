@@ -1,9 +1,9 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2027-01-01 08:21 PST
-- Snapshot (UTC): 2027-01-01T16:21:08.640322+00:00
+- Updated (PT): 2027-01-01 12:10 PST
+- Snapshot (UTC): 2027-01-01T20:10:16.509056+00:00
 - Jobs: 50 (Tier A/B only)
-- Last 24 hours: 16
+- Last 24 hours: 11
 - Last 3 days: 50
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
@@ -41,13 +41,13 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | John Deere | Software Engineer | Johnston, IA | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4499074234) |
 | B | 75 | linkedin | McKesson | Software Engineer | Columbus, OH | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-mckesson-4500261745) |
 | B | 75 | linkedin | Fidelity Investments | Software Engineer, Python | Covington, KY | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-python-at-fidelity-investments-4499285106) |
-| B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Los Angeles, CA | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506753272) |
-| B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Chicago, IL | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506755194) |
+| B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Los Angeles, CA | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506753272) |
+| B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Chicago, IL | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506755194) |
 | B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Boston, MA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506253112) |
 | B | 75 | linkedin | Evlo AI | Machine Learning Engineer | Boston, MA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-at-evlo-ai-4506236734) |
-| B | 75 | linkedin | Bios Life | AI Engineer | Cambridge, MA | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-bios-life-4476365695) |
-| B | 75 | linkedin | CodeRound AI | AI Engineer ($250K- 375K) | San Francisco Bay Area | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-%24250k-375k-at-coderound-ai-4505732493) |
-| B | 75 | linkedin | Echelon Services, LLC | AI Engineer | Herndon, VA | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-echelon-services-llc-4505727397) |
+| B | 75 | linkedin | Bios Life | AI Engineer | Cambridge, MA | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-bios-life-4476365695) |
+| B | 75 | linkedin | CodeRound AI | AI Engineer ($250K- 375K) | San Francisco Bay Area | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-%24250k-375k-at-coderound-ai-4505732493) |
+| B | 75 | linkedin | Echelon Services, LLC | AI Engineer | Herndon, VA | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-echelon-services-llc-4505727397) |
 | B | 75 | linkedin | Cloud Reboot | AI Engineer | Tampa, FL | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/ai-engineer-at-cloud-reboot-4506545256) |
 | B | 75 | linkedin | CodeRound AI | Machine Learning Engineer ($175K- 250K) | San Francisco Bay Area | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-%24175k-250k-at-coderound-ai-4505352565) |
 | B | 75 | linkedin | Cogniify | Applied AI /ML Engineer | San Francisco Bay Area | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-ml-engineer-at-cogniify-4505350643) |
