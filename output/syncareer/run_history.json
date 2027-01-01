@@ -2,6 +2,384 @@
   "runs": [
     {
       "pipeline": "syncareer",
+      "run_at": "2027-01-01T00:52:43.948727+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 13,
+      "cache_reused": 62,
+      "peer_reused": 4,
+      "same_content_reused": 0,
+      "non_material_change_reused": 0,
+      "new_or_changed": 13,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 13
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 0,
+      "requests": 3,
+      "input_tokens": 20792,
+      "cached_input_tokens": 0,
+      "output_tokens": 2491,
+      "reasoning_tokens": 1316,
+      "estimated_usd": 0.003325,
+      "latency_seconds": 20.986,
+      "latency_measured": true,
+      "effective_rpm": 8.58,
+      "effective_tpm": 66567.24,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 3,
+      "primary_batches_total": 3,
+      "batches_attempted": 3,
+      "batches_succeeded": 3,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 13,
+      "funnel": {
+        "scoring_candidates": 71
+      },
+      "output": {
+        "tier_a": 2,
+        "tier_b": 7,
+        "tier_c": 62,
+        "shown": 9,
+        "new_jobs": 24,
+        "new_jobs_added": 1
+      },
+      "enrichment": {
+        "needed": 9,
+        "detail_api_resolved": 100,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "remaining_no_jd": 9
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.qube-rt.com/careers/job?gh_jid=8642412002",
+              "company": "Qube Research & Technologies",
+              "title": "Software Engineer – Site Reliability Engineering"
+            },
+            {
+              "key": "url::https://careers.rocket.com/us/en/job/R-085470/Software-Development-Engineer-2-Cloud-Infrastructure",
+              "company": "Rocket",
+              "title": "Software Development Engineer 2, Cloud Infrastructure"
+            },
+            {
+              "key": "url::https://careers.intuitive.com/en/jobs/744000169289294/JOB219098/full-stack-engineer",
+              "company": "Intuitive",
+              "title": "Full Stack Engineer"
+            },
+            {
+              "key": "url::https://senecahq.com/wp-content/plugins/bullhorn-oscp",
+              "company": "Seneca Resources",
+              "title": "QA Engineer – Azure DevOps, Functional & API Testing"
+            },
+            {
+              "key": "url::https://www.kcecareers.com/job/JR60009/Workday-Platform-Administrator-Remote-Opportunity",
+              "company": "KinderCare Learning Companies",
+              "title": "Workday Platform Administrator - Remote Opportunity"
+            },
+            {
+              "key": "url::https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5",
+              "company": "Allegiant Air",
+              "title": "Data Engineer"
+            },
+            {
+              "key": "url::https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=a30a87ed25634629aa6c3958aa2b91ea",
+              "company": "Haemonetics",
+              "title": "Internship - DevOps (Hybrid, Boston)"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 9.659,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 7,
+            "input_tokens": 10138,
+            "cached_input_tokens": 0,
+            "output_tokens": 1278,
+            "reasoning_tokens": 655,
+            "estimated_usd": 0.001653
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.qube-rt.com/careers/job?gh_jid=8642412002",
+              "match_score": 63.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production systems reliability",
+                "Infrastructure automation experience"
+              ],
+              "main_gaps": [
+                "Bare-metal Linux operations",
+                "Trading infrastructure expertise"
+              ]
+            },
+            {
+              "key": "url::https://careers.rocket.com/us/en/job/R-085470/Software-Development-Engineer-2-Cloud-Infrastructure",
+              "match_score": 68.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "AWS production deployments",
+                "Terraform and automation"
+              ],
+              "main_gaps": [
+                "Three years AWS infrastructure",
+                "Production Kafka operations"
+              ]
+            },
+            {
+              "key": "url::https://careers.intuitive.com/en/jobs/744000169289294/JOB219098/full-stack-engineer",
+              "match_score": 76.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack application development",
+                "FastAPI and REST APIs"
+              ],
+              "main_gaps": [
+                "Three years industry experience",
+                "Vue and SQL Server"
+              ]
+            },
+            {
+              "key": "url::https://senecahq.com/wp-content/plugins/bullhorn-oscp",
+              "match_score": 50.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Automated integration testing",
+                "Postman API testing"
+              ],
+              "main_gaps": [
+                "Azure DevOps Test Plans",
+                "Enterprise QA test management"
+              ]
+            },
+            {
+              "key": "url::https://www.kcecareers.com/job/JR60009/Workday-Platform-Administrator-Remote-Opportunity",
+              "match_score": 29.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "System troubleshooting experience"
+              ],
+              "main_gaps": [
+                "Workday payroll configuration",
+                "Payroll processing expertise"
+              ]
+            },
+            {
+              "key": "url::https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5",
+              "match_score": 58.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Data pipeline development",
+                "AWS and Spark experience"
+              ],
+              "main_gaps": [
+                "Data warehousing and dimensional modeling",
+                "Redshift and SQL Server"
+              ]
+            },
+            {
+              "key": "url::https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=a30a87ed25634629aa6c3958aa2b91ea",
+              "match_score": 89.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and GitHub Actions",
+                "AWS and Terraform experience"
+              ],
+              "main_gaps": []
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "resume_ai",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://jobs.exxonmobil.com/ExxonMobil/job/Spring-AI-Engineer-TX-77389/1447010000",
+              "company": "ExxonMobil",
+              "title": "AI Engineer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 3.593,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 1,
+            "input_tokens": 3420,
+            "cached_input_tokens": 0,
+            "output_tokens": 359,
+            "reasoning_tokens": 261,
+            "estimated_usd": 0.000522
+          },
+          "decisions": [
+            {
+              "key": "url::https://jobs.exxonmobil.com/ExxonMobil/job/Spring-AI-Engineer-TX-77389/1447010000",
+              "match_score": 58.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Cloud deployment automation",
+                "Observability and platform reliability"
+              ],
+              "main_gaps": [
+                "Virtualization/storage administration",
+                "Disaster recovery operations"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 3,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "url::https://www.virtusa.com/careers/job-search/global/en/job/P-111747/Software-Engineer",
+              "company": "Virtusa",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "url::https://careers.aflac.com/job/Software-Engineer-III-%28COBOLJava%29-GA-31999/1436847900",
+              "company": "Aflac",
+              "title": "Software Engineer III (COBOL/Java)"
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/102271887203017414-software-engineer-hardware-accelerators-performance-for-gemini-deepmind",
+              "company": "Google",
+              "title": "Software Engineer, Hardware Accelerators Performance for Gemini, DeepMind"
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1849177283023720",
+              "company": "Meta",
+              "title": "Leadership Sourcer, Infrastructure"
+            },
+            {
+              "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USFLOrlando482-S-Keller-Rd/Software-Developer_R-173865-1",
+              "company": "AtkinsRéalis",
+              "title": "Software Developer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 7.734,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 5,
+            "input_tokens": 7234,
+            "cached_input_tokens": 0,
+            "output_tokens": 854,
+            "reasoning_tokens": 400,
+            "estimated_usd": 0.00115
+          },
+          "decisions": [
+            {
+              "key": "url::https://www.virtusa.com/careers/job-search/global/en/job/P-111747/Software-Engineer",
+              "match_score": 68.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack Python development",
+                "Production LLM and retrieval APIs"
+              ],
+              "main_gaps": [
+                "AI-assisted coding platform proficiency",
+                "Open-source or community support"
+              ]
+            },
+            {
+              "key": "url::https://careers.aflac.com/job/Software-Engineer-III-%28COBOLJava%29-GA-31999/1436847900",
+              "match_score": 45.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Java and REST API experience",
+                "Software testing and delivery"
+              ],
+              "main_gaps": [
+                "COBOL, CICS, and DB2",
+                "Four-plus years and technical leadership"
+              ]
+            },
+            {
+              "key": "url::https://www.google.com/about/careers/applications/jobs/results/102271887203017414-software-engineer-hardware-accelerators-performance-for-gemini-deepmind",
+              "match_score": 30.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python and ML systems experience",
+                "Automated evaluation and regression testing"
+              ],
+              "main_gaps": [
+                "Low-level accelerator performance optimization",
+                "JAX/XLA and distributed ML scaling"
+              ]
+            },
+            {
+              "key": "url::https://www.metacareers.com/profile/job_details/1849177283023720",
+              "match_score": 5.0,
+              "seniority_fit": "mismatch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [],
+              "main_gaps": [
+                "Recruiting and candidate sourcing",
+                "Full-cycle recruiting experience"
+              ]
+            },
+            {
+              "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USFLOrlando482-S-Keller-Rd/Software-Developer_R-173865-1",
+              "match_score": 60.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Python data processing and pipelines",
+                "ML evaluation and feature engineering"
+              ],
+              "main_gaps": [
+                "Three-to-seven years professional experience",
+                "Statistical analysis and dashboard development"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "syncareer",
       "run_at": "2026-12-31T15:52:32.667322+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -8822,152 +9200,6 @@
               "top_match_reasons": [
                 "Full-stack prototypes and applications",
                 "Production LLM/RAG experience"
-              ],
-              "main_gaps": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "pipeline": "syncareer",
-      "run_at": "2026-12-22T00:52:16.136849+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "v7-compact-early-career",
-      "reasoning_effort": "medium",
-      "jobs_scored": 2,
-      "cache_reused": 32,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 2,
-      "new_or_changed_reasons": {
-        "genuinely_new_job": 2
-      },
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 0,
-      "requests": 2,
-      "input_tokens": 6306,
-      "cached_input_tokens": 0,
-      "output_tokens": 1338,
-      "reasoning_tokens": 1105,
-      "estimated_usd": 0.0013,
-      "latency_seconds": 10.271,
-      "latency_measured": true,
-      "effective_rpm": 11.68,
-      "effective_tpm": 44653.88,
-      "json_reliability": 1.0,
-      "json_reliability_measured": true,
-      "batches_total": 2,
-      "primary_batches_total": 2,
-      "batches_attempted": 2,
-      "batches_succeeded": 2,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 2,
-      "funnel": {
-        "scoring_candidates": 34
-      },
-      "output": {
-        "tier_a": 1,
-        "tier_b": 5,
-        "tier_c": 28,
-        "shown": 6,
-        "new_jobs": 2,
-        "new_jobs_added": 2
-      },
-      "enrichment": {
-        "needed": 3,
-        "detail_api_resolved": 48,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "remaining_no_jd": 3
-      },
-      "comparison": {},
-      "batches": [
-        {
-          "batch": 1,
-          "route": "resume_ai",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Senior-AI-Engineeer_184657",
-              "company": "Vanguard",
-              "title": "AI Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 5.862,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3013,
-            "cached_input_tokens": 0,
-            "output_tokens": 781,
-            "reasoning_tokens": 679,
-            "estimated_usd": 0.000692
-          },
-          "decisions": [
-            {
-              "key": "url::https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Senior-AI-Engineeer_184657",
-              "match_score": 90.0,
-              "seniority_fit": "good",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production LLM applications",
-                "Agentic AI and RAG"
-              ],
-              "main_gaps": []
-            }
-          ]
-        },
-        {
-          "batch": 2,
-          "route": "both",
-          "attempt": "initial",
-          "jobs": [
-            {
-              "key": "url::https://recruiting.ultipro.com/EMP1009EMPR/JobBoard/66cc7cd1-2035-478e-9190-3061cc7cec2a/OpportunityDetail?opportunityId=4614b2b0-f97e-47cd-a8a5-30983e3596ee",
-              "company": "Emprise Bank",
-              "title": "Software Engineer"
-            }
-          ],
-          "model": "gpt-6-luna",
-          "scoring_version": "v7-compact-early-career",
-          "reasoning_effort": "medium",
-          "status": "success",
-          "latency_seconds": 4.409,
-          "usage": {
-            "model": "gpt-6-luna",
-            "api_requests": 1,
-            "jobs_scored": 1,
-            "input_tokens": 3293,
-            "cached_input_tokens": 0,
-            "output_tokens": 557,
-            "reasoning_tokens": 426,
-            "estimated_usd": 0.000608
-          },
-          "decisions": [
-            {
-              "key": "url::https://recruiting.ultipro.com/EMP1009EMPR/JobBoard/66cc7cd1-2035-478e-9190-3061cc7cec2a/OpportunityDetail?opportunityId=4614b2b0-f97e-47cd-a8a5-30983e3596ee",
-              "match_score": 84.0,
-              "seniority_fit": "stretch",
-              "hard_constraint_status": "ok",
-              "top_match_reasons": [
-                "Production APIs and services",
-                "AI retrieval applications"
               ],
               "main_gaps": []
             }
