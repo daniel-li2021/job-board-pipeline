@@ -1,18 +1,20 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-31 07:38 PST
-- Snapshot (UTC): 2026-12-31T15:38:02.588620+00:00
-- Jobs: 18 (Tier A/B only)
+- Updated (PT): 2026-12-31 16:37 PST
+- Snapshot (UTC): 2027-01-01T00:37:31.182749+00:00
+- Jobs: 19 (Tier A/B only)
 - Last 24 hours: 0
-- Last 3 days: 18
+- Last 3 days: 19
 
 Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Recency | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| A | 86 | official | Amazon | Software Dev Engineer II - AMZ10593785 | Seattle, Washington, USA | 2026-12-31 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10640257/software-dev-engineer-ii-amz10593785) |
 | A | 88 | official | Amazon | Software Dev Engineer II - AMZ10618425 | Santa Clara, California, USA | 2026-12-30 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10639347/software-dev-engineer-ii-amz10618425) |
 | A | 86 | official | Amazon | Software Dev Engineer II - AMZ10593797 | East Palo Alto, California, USA | 2026-12-30 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10639355/software-dev-engineer-ii-amz10593797) |
-| A | 86 | official | Oracle | Software Developer | Austin, TX, United States | 2026-12-30 | 1to3d | Oracle | unreviewed | official_canonical | [open](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355446) |
+| B | 75 | official | Qualcomm | Automation Developer Engineer | San Diego, California, United States of America; Boulder, Colorado, United States of America | 2026-12-31 | 1to3d | Qualcomm | unreviewed | official_canonical | [open](https://careers.qualcomm.com/careers/job/446721803210) |
+| B | 75 | official | Capital One | Full-stack Engineer 4 | Cambridge, MA; McLean, VA; Richmond, VA | 2026-12-31 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Full-stack-Engineer-4_R1001232-1) |
 | B | 75 | official | JPMorgan Chase | Software Engineer III – MLOps | Plano, TX, United States | 2026-12-30 | 1to3d | J.P. Morgan | unreviewed | official_canonical | [open](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795601) |
 | B | 75 | official | Capital One | Full Stack Engineer 4 (Java, AWS) | Richmond, VA | 2026-12-30 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 5 | Chicago, IL; McLean, VA; Richmond, VA | 2026-12-30 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Full-Stack-Engineer-5_R1004161-2) |
@@ -25,6 +27,5 @@ Coverage gaps from ATS/Syncareer are reviewed in `../cross_pipeline/coverage.md`
 | B | 75 | official | Capital One | Full-stack Engineer 4 (React, TypeScript, AWS) | McLean, VA | 2026-12-30 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1) |
 | B | 75 | official | Capital One | Full Stack Engineer 4 | Richmond, VA | 2026-12-30 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1) |
 | B | 75 | official | Capital One | Data Engineer 4 | Chicago, IL | 2026-12-30 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Data-Engineer-4_R1007551-1) |
-| B | 75 | official | Capital One | Full-stack Engineer 4 | Plano, TX | 2026-12-29 | 1to3d | Capital One | unreviewed | official_canonical | [open](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1001715) |
-| B | 77 | official | Lyft | Software Engineer | San Francisco, CA; San Francisco, California, United States | 2026-12-29 | 1to3d | - | unreviewed | official_canonical | [open](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) |
-| B | 74 | official | Google | Data Engineer, Users and Products Engineering | Boulder, CO, USA | 2026-12-29 | 1to3d | Google | unreviewed | official_canonical | [open](https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering) |
+| B | 78 | official | Amazon | Front-End Engineer II - AMZ10608668 | New York, New York, USA | 2026-12-30 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10639357/front-end-engineer-ii-amz10608668) |
+| B | 73 | official | Amazon | Software Dev Engineer II - AMZ10593743 | Portland, Oregon, USA | 2026-12-30 | 1to3d | Amazon | unreviewed | official_canonical | [open](https://www.amazon.jobs/en/jobs/10639359/software-dev-engineer-ii-amz10593743) |
