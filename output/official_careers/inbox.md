@@ -1,7 +1,7 @@
 # Big Tech official careers inbox (last 3 days)
 
-- Updated (PT): 2026-12-31 16:37 PST
-- Snapshot (UTC): 2027-01-01T00:37:31.182749+00:00
+- Updated (PT): 2027-01-01 07:37 PST
+- Snapshot (UTC): 2027-01-01T15:37:01.343007+00:00
 - Jobs: 19 (Tier A/B only)
 - Last 24 hours: 0
 - Last 3 days: 19
