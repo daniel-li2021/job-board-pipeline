@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2027-01-01_2010
+# ATS / LinkedIn board — 7-day view — 2027-01-01_2312
 
-- Updated (PT): 2027-01-01 12:13 PST
-- Snapshot (UTC): 2027-01-01T20:13:03.179751+00:00
+- Updated (PT): 2027-01-01 15:15 PST
+- Snapshot (UTC): 2027-01-01T23:15:15.327620+00:00
 - Last 24 hours: 11
 - Last 3 days: 50
 
@@ -9,15 +9,15 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 
 ## Run stats
 
-- Source raw: ATS 2958 / Linkedin 5037 / Indeed 349 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8666 -> after company filter 8153 -> after hard filter 7528 -> after role+seniority prefilter 2581 | dropped 5900
+- Source raw: ATS 2956 / Linkedin 5039 / Indeed 349 / Glassdoor 381 (Big Company Official runs separately)
+- Funnel: after dedup 8665 -> after company filter 8151 -> after hard filter 7526 -> after role+seniority prefilter 2581 | dropped 5898
 - LLM usage: jobs scored 0 / API requests 0 / cache reused 144 (cross-pipeline 0) / rule fallback+overflow 2045 (thin local cards 1319, recency-gated 0, overflow 0, new/changed 0)
 - LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 1 / rescored <24h 0
 - LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
 - New jobs discovered this run: 0
 - Output sizing: Tier A 30 / Tier B 150 / A+B actionable 180 / Shown in latest.md 180 (no hard cap)
-- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 91 / newly-disc 64 / 3-7d 23 / >7d 2011
-- LinkedIn vs Indeed exact coverage: overlap 2 / LinkedIn unique 4249 of 4251 / Indeed unique 332 of 332
+- Recency (kept): <3h 0 / 3-24h 0 / 1-3d 91 / newly-disc 64 / 3-7d 14 / >7d 2020
+- LinkedIn vs Indeed exact coverage: overlap 2 / LinkedIn unique 4250 of 4252 / Indeed unique 332 of 332
 - Linkedin top exact-unique queries: software engineer=1580, ai engineer=1132, full-stack engineer=514
 - Indeed top exact-unique queries: software engineer=191, platform engineer=79, infrastructure engineer=65, new grad software engineer=61, software engineer ii=59
 
