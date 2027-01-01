@@ -1,43 +1,43 @@
 {
-  "run_at": "2027-01-01T00:52:43.948727+00:00",
-  "elapsed_seconds": 91.935,
-  "remote_elapsed_seconds": 63.039,
+  "run_at": "2027-01-01T15:52:10.513259+00:00",
+  "elapsed_seconds": 57.74,
+  "remote_elapsed_seconds": 34.883,
   "funnel": {
-    "scoring_candidates": 71
+    "scoring_candidates": 52
   },
   "llm": {
-    "reused": 62,
-    "llm": 13,
-    "new_or_changed": 13,
-    "rule": 0,
-    "sent": 13,
-    "api_requests": 3,
+    "reused": 49,
+    "llm": 4,
+    "new_or_changed": 5,
+    "rule": 1,
+    "sent": 5,
+    "api_requests": 2,
     "recency_skipped": 0,
     "overflow": 0,
-    "peer_reused": 4,
+    "peer_reused": 2,
     "thin_source_rule": 0,
-    "retryable_fallbacks": 0,
+    "retryable_fallbacks": 1,
     "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
     "non_material_change_reused": 0,
     "same_content_reused": 0,
     "rescored_within_24h": 0,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 13
+      "genuinely_new_job": 5
     },
     "batch_size": 10,
-    "primary_batches_total": 3,
-    "batches_total": 3,
-    "batches_succeeded": 3,
-    "batches_attempted": 3,
+    "primary_batches_total": 2,
+    "batches_total": 2,
+    "batches_succeeded": 2,
+    "batches_attempted": 2,
     "batches_failed": 0,
     "batches_skipped": 0,
     "retry_splits": 0,
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 20.986,
-    "json_results": 13,
+    "latency_seconds": 15.866,
+    "json_results": 5,
     "batches": [
       {
         "batch": 1,
@@ -45,150 +45,97 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://www.qube-rt.com/careers/job?gh_jid=8642412002",
-            "company": "Qube Research & Technologies",
-            "title": "Software Engineer – Site Reliability Engineering"
+            "key": "url::https://careers.cisco.com/global/en/job/2035076/Software-Engineer-Hybrid",
+            "company": "Cisco",
+            "title": "Software Engineer Hybrid"
           },
           {
-            "key": "url::https://careers.rocket.com/us/en/job/R-085470/Software-Development-Engineer-2-Cloud-Infrastructure",
-            "company": "Rocket",
-            "title": "Software Development Engineer 2, Cloud Infrastructure"
+            "key": "url::https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Power-Platform-Engineer_R2610214-1?jobFamily=9326f997682501011c4157c929120000&jobFamily=75633dceeee801a3e86442060601631a&jobFamily=75633dceeee8012004fd44060601731a&jobFamily=75633dceeee8018a0aaf670606010f1b&jobFamily=75633dceeee801a7e41f4c060601a11a&jobFamily=75633dceeee80139dc966a0606011f1b&jobFamily=75633dceeee801d65e213e060601471a&jobFamily=75633dceeee80187c176410606015d1a&jobFamily=75633dceeee801e44ea93e0606014b1a&jobFamily=75633dceeee8012734fb63060601fd1a&jobFamily=75633dceeee801d8d63f63060601f91a&jobFamily=75633dceeee801a5921a62060601f51a&jobFamily=75633dceeee801a286c561060601f31a&jobFamily=75633dceeee801e77b6d61060601f11a&jobFamily=75633dceeee8014d94653e060601491a&jobFamily=75633dceeee801dbdfac460606017f1a&jobFamily=75633dceeee8014bdee827ae0701621b&jobFamily=75633dceeee801a7d62e440606016d1a&jobFamily=75633dceeee801c444c345060601791a&jobFamily=75633dceeee801fe3106460606017b1a&jobFamily=75633dceeee801e09c4f3c060601431a&jobFamily=75633dceeee80184b8763f060601511a&jobFamily=75633dceeee8015936bd690606011b1b&jobFamily=75633dceeee8015adba256060601b71a&jobFamily=75633dceeee80140daee59060601c91a&jobFamily=75633dceeee801085f8065060601051b&jobFamily=75633dceeee801c6fa7057060601bb1a&jobFamily=75633dceeee80116110a58060601bd1a&jobFamily=75633dceeee8018659a555060601b11a&jobFamily=75633dceeee801b95f9e63060601fb1a&jobFamily=75633dceeee80143f04c48060601891a&jobFamily=75633dceeee80182519662060601f71a&jobFamily=75633dceeee80133c3ef5d060601df1a&jobFamily=75633dceeee801c119584a060601951a&jobFamily=75633dceeee801314da754060601ab1a&jobFamily=75633dceeee80146315454060601a91a&jobFamily=75633dceeee80145dab153060601a71a&Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=bc33aa3152ec42d4995f4791a106ed09",
+            "company": "Uline",
+            "title": "Power Platform Engineer"
           },
           {
-            "key": "url::https://careers.intuitive.com/en/jobs/744000169289294/JOB219098/full-stack-engineer",
-            "company": "Intuitive",
-            "title": "Full Stack Engineer"
-          },
-          {
-            "key": "url::https://senecahq.com/wp-content/plugins/bullhorn-oscp",
-            "company": "Seneca Resources",
-            "title": "QA Engineer – Azure DevOps, Functional & API Testing"
-          },
-          {
-            "key": "url::https://www.kcecareers.com/job/JR60009/Workday-Platform-Administrator-Remote-Opportunity",
-            "company": "KinderCare Learning Companies",
-            "title": "Workday Platform Administrator - Remote Opportunity"
-          },
-          {
-            "key": "url::https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5",
-            "company": "Allegiant Air",
+            "key": "url::https://careers.regions.com/us/en/job/R107720/Data-Engineer",
+            "company": "Regions Financial",
             "title": "Data Engineer"
           },
           {
-            "key": "url::https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=a30a87ed25634629aa6c3958aa2b91ea",
-            "company": "Haemonetics",
-            "title": "Internship - DevOps (Hybrid, Boston)"
+            "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157623BR",
+            "company": "Infosys",
+            "title": "AWS Python Data Engineer"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 9.659,
+        "latency_seconds": 11.335,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 7,
-          "input_tokens": 10138,
+          "jobs_scored": 4,
+          "input_tokens": 7004,
           "cached_input_tokens": 0,
-          "output_tokens": 1278,
-          "reasoning_tokens": 655,
-          "estimated_usd": 0.001653
+          "output_tokens": 1841,
+          "reasoning_tokens": 743,
+          "estimated_usd": 0.001621
         },
         "decisions": [
           {
-            "key": "url::https://www.qube-rt.com/careers/job?gh_jid=8642412002",
-            "match_score": 63.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production systems reliability",
-              "Infrastructure automation experience"
-            ],
-            "main_gaps": [
-              "Bare-metal Linux operations",
-              "Trading infrastructure expertise"
-            ]
-          },
-          {
-            "key": "url::https://careers.rocket.com/us/en/job/R-085470/Software-Development-Engineer-2-Cloud-Infrastructure",
-            "match_score": 68.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "AWS production deployments",
-              "Terraform and automation"
-            ],
-            "main_gaps": [
-              "Three years AWS infrastructure",
-              "Production Kafka operations"
-            ]
-          },
-          {
-            "key": "url::https://careers.intuitive.com/en/jobs/744000169289294/JOB219098/full-stack-engineer",
-            "match_score": 76.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Full-stack application development",
-              "FastAPI and REST APIs"
-            ],
-            "main_gaps": [
-              "Three years industry experience",
-              "Vue and SQL Server"
-            ]
-          },
-          {
-            "key": "url::https://senecahq.com/wp-content/plugins/bullhorn-oscp",
-            "match_score": 50.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Automated integration testing",
-              "Postman API testing"
-            ],
-            "main_gaps": [
-              "Azure DevOps Test Plans",
-              "Enterprise QA test management"
-            ]
-          },
-          {
-            "key": "url::https://www.kcecareers.com/job/JR60009/Workday-Platform-Administrator-Remote-Opportunity",
-            "match_score": 29.0,
+            "key": "url::https://careers.cisco.com/global/en/job/2035076/Software-Engineer-Hybrid",
+            "match_score": 47.0,
             "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "System troubleshooting experience"
+              "Production software ownership",
+              "Clean code and testing"
             ],
             "main_gaps": [
-              "Workday payroll configuration",
-              "Payroll processing expertise"
+              "4 years related experience",
+              "Technical leadership and mentorship"
             ]
           },
           {
-            "key": "url::https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5",
-            "match_score": 58.0,
+            "key": "url::https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Power-Platform-Engineer_R2610214-1?jobFamily=9326f997682501011c4157c929120000&jobFamily=75633dceeee801a3e86442060601631a&jobFamily=75633dceeee8012004fd44060601731a&jobFamily=75633dceeee8018a0aaf670606010f1b&jobFamily=75633dceeee801a7e41f4c060601a11a&jobFamily=75633dceeee80139dc966a0606011f1b&jobFamily=75633dceeee801d65e213e060601471a&jobFamily=75633dceeee80187c176410606015d1a&jobFamily=75633dceeee801e44ea93e0606014b1a&jobFamily=75633dceeee8012734fb63060601fd1a&jobFamily=75633dceeee801d8d63f63060601f91a&jobFamily=75633dceeee801a5921a62060601f51a&jobFamily=75633dceeee801a286c561060601f31a&jobFamily=75633dceeee801e77b6d61060601f11a&jobFamily=75633dceeee8014d94653e060601491a&jobFamily=75633dceeee801dbdfac460606017f1a&jobFamily=75633dceeee8014bdee827ae0701621b&jobFamily=75633dceeee801a7d62e440606016d1a&jobFamily=75633dceeee801c444c345060601791a&jobFamily=75633dceeee801fe3106460606017b1a&jobFamily=75633dceeee801e09c4f3c060601431a&jobFamily=75633dceeee80184b8763f060601511a&jobFamily=75633dceeee8015936bd690606011b1b&jobFamily=75633dceeee8015adba256060601b71a&jobFamily=75633dceeee80140daee59060601c91a&jobFamily=75633dceeee801085f8065060601051b&jobFamily=75633dceeee801c6fa7057060601bb1a&jobFamily=75633dceeee80116110a58060601bd1a&jobFamily=75633dceeee8018659a555060601b11a&jobFamily=75633dceeee801b95f9e63060601fb1a&jobFamily=75633dceeee80143f04c48060601891a&jobFamily=75633dceeee80182519662060601f71a&jobFamily=75633dceeee80133c3ef5d06060601df1a&jobFamily=75633dceeee801c119584a060601951a&jobFamily=75633dceeee801314da754060601ab1a&jobFamily=75633dceeee80146315454060601a91a&jobFamily=75633dceeee80145dab153060601a71a&Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=bc33aa3152ec42d4995f4791a106ed09",
+            "match_score": 43.0,
             "seniority_fit": "stretch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Data pipeline development",
-              "AWS and Spark experience"
+              "Automation and scripting experience",
+              "Microsoft 365-adjacent software support"
             ],
             "main_gaps": [
-              "Data warehousing and dimensional modeling",
-              "Redshift and SQL Server"
+              "Power Platform experience",
+              "PowerShell and Microsoft 365"
             ]
           },
           {
-            "key": "url::https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=a30a87ed25634629aa6c3958aa2b91ea",
-            "match_score": 89.0,
+            "key": "url::https://careers.regions.com/us/en/job/R107720/Data-Engineer",
+            "match_score": 55.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Spark data workflows",
+              "Python pipeline development"
+            ],
+            "main_gaps": [
+              "Three years data engineering",
+              "Enterprise big data technologies"
+            ]
+          },
+          {
+            "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157623BR",
+            "match_score": 84.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Python and GitHub Actions",
-              "AWS and Terraform experience"
+              "Python and FastAPI services",
+              "AWS deployment and CI/CD"
             ],
-            "main_gaps": []
+            "main_gaps": [
+              "PySpark experience",
+              "AWS data services"
+            ]
           }
         ]
       },
@@ -198,177 +145,58 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://jobs.exxonmobil.com/ExxonMobil/job/Spring-AI-Engineer-TX-77389/1447010000",
-            "company": "ExxonMobil",
-            "title": "AI Engineer"
+            "key": "url::https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb",
+            "company": "Shield AI",
+            "title": "Engineer I, Mechanical"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 3.593,
+        "latency_seconds": 4.531,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
           "jobs_scored": 1,
-          "input_tokens": 3420,
+          "input_tokens": 2649,
           "cached_input_tokens": 0,
-          "output_tokens": 359,
-          "reasoning_tokens": 261,
-          "estimated_usd": 0.000522
+          "output_tokens": 296,
+          "reasoning_tokens": 200,
+          "estimated_usd": 0.000413
         },
         "decisions": [
           {
-            "key": "url::https://jobs.exxonmobil.com/ExxonMobil/job/Spring-AI-Engineer-TX-77389/1447010000",
-            "match_score": 58.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Cloud deployment automation",
-              "Observability and platform reliability"
-            ],
-            "main_gaps": [
-              "Virtualization/storage administration",
-              "Disaster recovery operations"
-            ]
-          }
-        ]
-      },
-      {
-        "batch": 3,
-        "route": "both",
-        "attempt": "initial",
-        "jobs": [
-          {
-            "key": "url::https://www.virtusa.com/careers/job-search/global/en/job/P-111747/Software-Engineer",
-            "company": "Virtusa",
-            "title": "Software Engineer"
-          },
-          {
-            "key": "url::https://careers.aflac.com/job/Software-Engineer-III-%28COBOLJava%29-GA-31999/1436847900",
-            "company": "Aflac",
-            "title": "Software Engineer III (COBOL/Java)"
-          },
-          {
-            "key": "url::https://www.google.com/about/careers/applications/jobs/results/102271887203017414-software-engineer-hardware-accelerators-performance-for-gemini-deepmind",
-            "company": "Google",
-            "title": "Software Engineer, Hardware Accelerators Performance for Gemini, DeepMind"
-          },
-          {
-            "key": "url::https://www.metacareers.com/profile/job_details/1849177283023720",
-            "company": "Meta",
-            "title": "Leadership Sourcer, Infrastructure"
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USFLOrlando482-S-Keller-Rd/Software-Developer_R-173865-1",
-            "company": "AtkinsRéalis",
-            "title": "Software Developer"
-          }
-        ],
-        "model": "gpt-6-luna",
-        "scoring_version": "v7-compact-early-career",
-        "reasoning_effort": "medium",
-        "status": "success",
-        "latency_seconds": 7.734,
-        "usage": {
-          "model": "gpt-6-luna",
-          "api_requests": 1,
-          "jobs_scored": 5,
-          "input_tokens": 7234,
-          "cached_input_tokens": 0,
-          "output_tokens": 854,
-          "reasoning_tokens": 400,
-          "estimated_usd": 0.00115
-        },
-        "decisions": [
-          {
-            "key": "url::https://www.virtusa.com/careers/job-search/global/en/job/P-111747/Software-Engineer",
-            "match_score": 68.0,
+            "key": "url::https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb",
+            "match_score": 18.0,
             "seniority_fit": "good",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Full-stack Python development",
-              "Production LLM and retrieval APIs"
-            ],
-            "main_gaps": [
-              "AI-assisted coding platform proficiency",
-              "Open-source or community support"
-            ]
-          },
-          {
-            "key": "url::https://careers.aflac.com/job/Software-Engineer-III-%28COBOLJava%29-GA-31999/1436847900",
-            "match_score": 45.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Java and REST API experience",
-              "Software testing and delivery"
-            ],
-            "main_gaps": [
-              "COBOL, CICS, and DB2",
-              "Four-plus years and technical leadership"
-            ]
-          },
-          {
-            "key": "url::https://www.google.com/about/careers/applications/jobs/results/102271887203017414-software-engineer-hardware-accelerators-performance-for-gemini-deepmind",
-            "match_score": 30.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python and ML systems experience",
-              "Automated evaluation and regression testing"
-            ],
-            "main_gaps": [
-              "Low-level accelerator performance optimization",
-              "JAX/XLA and distributed ML scaling"
-            ]
-          },
-          {
-            "key": "url::https://www.metacareers.com/profile/job_details/1849177283023720",
-            "match_score": 5.0,
-            "seniority_fit": "mismatch",
             "hard_constraint_status": "ok",
             "top_match_reasons": [],
             "main_gaps": [
-              "Recruiting and candidate sourcing",
-              "Full-cycle recruiting experience"
-            ]
-          },
-          {
-            "key": "url::https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/USFLOrlando482-S-Keller-Rd/Software-Developer_R-173865-1",
-            "match_score": 60.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Python data processing and pipelines",
-              "ML evaluation and feature engineering"
-            ],
-            "main_gaps": [
-              "Three-to-seven years professional experience",
-              "Statistical analysis and dashboard development"
+              "Mechanical engineering degree",
+              "3D CAD and hardware design"
             ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 13,
-    "input_tokens": 20792,
+    "jobs_scored": 4,
+    "input_tokens": 9653,
     "cached_input_tokens": 0,
-    "output_tokens": 2491,
-    "reasoning_tokens": 1316,
-    "estimated_usd": 0.003325,
+    "output_tokens": 2137,
+    "reasoning_tokens": 943,
+    "estimated_usd": 0.002034,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 13
+    "scored": 4
   },
   "output": {
-    "tier_a": 2,
-    "tier_b": 7,
-    "tier_c": 62,
-    "shown": 9,
-    "new_jobs": 24,
+    "tier_a": 1,
+    "tier_b": 5,
+    "tier_c": 46,
+    "shown": 6,
+    "new_jobs": 17,
     "new_jobs_added": 1
   },
   "screen_method": "cache+llm",
@@ -380,15 +208,15 @@
       "query": "Software",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 5,
+      "pages_fetched": 4,
       "stop_reason": "empty_page",
-      "raw_jobs": 58,
-      "unique_jobs": 58,
-      "unique_contribution": 58,
-      "first_pass_survivors": 50,
-      "original_postings_resolved": 12,
-      "jds_resolved": 12,
-      "elapsed_seconds": 2.439
+      "raw_jobs": 44,
+      "unique_jobs": 44,
+      "unique_contribution": 44,
+      "first_pass_survivors": 36,
+      "original_postings_resolved": 10,
+      "jds_resolved": 10,
+      "elapsed_seconds": 2.162
     },
     {
       "query": "Full Stack",
@@ -396,27 +224,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 3,
-      "unique_jobs": 3,
-      "unique_contribution": 3,
-      "first_pass_survivors": 3,
+      "raw_jobs": 1,
+      "unique_jobs": 1,
+      "unique_contribution": 1,
+      "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.932
+      "elapsed_seconds": 0.664
     },
     {
       "query": "AI",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 4,
+      "pages_fetched": 3,
       "stop_reason": "empty_page",
-      "raw_jobs": 34,
-      "unique_jobs": 34,
-      "unique_contribution": 32,
-      "first_pass_survivors": 9,
+      "raw_jobs": 30,
+      "unique_jobs": 30,
+      "unique_contribution": 27,
+      "first_pass_survivors": 8,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 3.936
+      "elapsed_seconds": 1.202
     },
     {
       "query": "Machine Learning",
@@ -424,27 +252,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 6,
-      "unique_jobs": 6,
+      "raw_jobs": 4,
+      "unique_jobs": 4,
       "unique_contribution": 1,
-      "first_pass_survivors": 4,
+      "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 2.882
+      "elapsed_seconds": 0.663
     },
     {
       "query": "Infrastructure",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 19,
-      "unique_jobs": 19,
-      "unique_contribution": 15,
-      "first_pass_survivors": 11,
-      "original_postings_resolved": 2,
-      "jds_resolved": 1,
-      "elapsed_seconds": 4.821
+      "raw_jobs": 10,
+      "unique_jobs": 10,
+      "unique_contribution": 7,
+      "first_pass_survivors": 5,
+      "original_postings_resolved": 1,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.67
     },
     {
       "query": "Forward Deployed",
@@ -452,13 +280,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 2,
-      "unique_jobs": 2,
+      "raw_jobs": 3,
+      "unique_jobs": 3,
       "unique_contribution": 1,
       "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 2.67
+      "elapsed_seconds": 0.639
     },
     {
       "query": "DevOps",
@@ -466,13 +294,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 7,
-      "unique_jobs": 7,
-      "unique_contribution": 7,
-      "first_pass_survivors": 5,
+      "raw_jobs": 5,
+      "unique_jobs": 5,
+      "unique_contribution": 5,
+      "first_pass_survivors": 3,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 2.448
+      "elapsed_seconds": 0.652
     },
     {
       "query": "Backend",
@@ -486,7 +314,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 2.483
+      "elapsed_seconds": 0.643
     },
     {
       "query": "Platform",
@@ -494,13 +322,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 11,
-      "unique_jobs": 11,
+      "raw_jobs": 10,
+      "unique_jobs": 10,
       "unique_contribution": 10,
-      "first_pass_survivors": 7,
+      "first_pass_survivors": 8,
       "original_postings_resolved": 2,
       "jds_resolved": 0,
-      "elapsed_seconds": 2.068
+      "elapsed_seconds": 0.649
     },
     {
       "query": "New Grad",
@@ -514,7 +342,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 2.708
+      "elapsed_seconds": 0.635
     },
     {
       "query": "LLM",
@@ -528,7 +356,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 1.008
+      "elapsed_seconds": 0.153
     },
     {
       "query": "Data Engineer",
@@ -536,13 +364,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 11,
-      "unique_jobs": 11,
-      "unique_contribution": 11,
-      "first_pass_survivors": 7,
-      "original_postings_resolved": 3,
-      "jds_resolved": 1,
-      "elapsed_seconds": 2.122
+      "raw_jobs": 8,
+      "unique_jobs": 8,
+      "unique_contribution": 8,
+      "first_pass_survivors": 8,
+      "original_postings_resolved": 2,
+      "jds_resolved": 0,
+      "elapsed_seconds": 0.671
     },
     {
       "query": "Site Reliability",
@@ -556,14 +384,14 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 2.658
+      "elapsed_seconds": 0.641
     }
   ],
   "enrichment": {
-    "needed": 9,
-    "detail_api_resolved": 100,
+    "needed": 10,
+    "detail_api_resolved": 76,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 9
+    "remaining_no_jd": 10
   }
 }

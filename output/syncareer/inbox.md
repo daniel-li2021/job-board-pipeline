@@ -1,18 +1,19 @@
 # Syncareer inbox (last 3 days)
 
-- Updated (PT): 2026-12-31 16:52 PST
-- Snapshot (UTC): 2027-01-01T00:52:45.171042+00:00
-- Jobs: 15
-- Last 24 hours: 4
-- Last 3 days: 15
+- Updated (PT): 2027-01-01 07:52 PST
+- Snapshot (UTC): 2027-01-01T15:52:11.496819+00:00
+- Jobs: 16
+- Last 24 hours: 2
+- Last 3 days: 16
 
 If you check every 1–2 days, **only open this file**. Dated run files are in `runs/`.
 
 | Tier | Score | Source | Company | Title | Location | Posted | Sponsorship | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| B | 84.0 | Syncareer | Infosys | AWS Python Data Engineer | Atlanta, Georgia, United States | 2026-12-31 | Sponsor | - | unreviewed | not_dedicated | [open](https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157623BR) |
+| B | 89.0 | Syncareer | Haemonetics | Internship - DevOps (Hybrid, Boston) | Boston, Massachusetts, United States | 2026-12-30 | No sponsor | - | unreviewed | not_dedicated | [open](https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=a30a87ed25634629aa6c3958aa2b91ea) |
 | A | 90.0 | Syncareer | Zendesk | Junior Forward Deployed Engineer | Texas, United States | 2026-12-30 | Sponsor | - | unreviewed | not_dedicated | [open](https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Texas-United-States-of-America/Junior-Forward-Deployed-Engineer_R36261) |
 | B | 78.0 | Syncareer | Kin Insurance | Software Engineer, AI Engineering | St. Petersburg, Florida, United States | 2026-12-30 | No sponsor | - | unreviewed | not_dedicated | [open](https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b) |
-| B | 89.0 | Syncareer | Haemonetics | Internship - DevOps (Hybrid, Boston) | Boston, Massachusetts, United States | 2026-12-30 | No sponsor | - | unreviewed | not_dedicated | [open](https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=a30a87ed25634629aa6c3958aa2b91ea) |
 | B | 85.0 | Syncareer | UnitedHealth Group | AI/ML Engineer- Digital Experience - Remote | Eden Prairie, Minnesota, United States | 2026-12-29 | Sponsor | - | unreviewed | not_dedicated | [open](https://careers.unitedhealthgroup.com/job/eden-prairie/ai-ml-engineer-digital-experience-remote/34088/105213675232) |
 | B | 89.0 | Syncareer | BNY | Associate, Full-Stack Engineer | New York, New York, United States | 2026-12-29 | Sponsor | - | unreviewed | not_dedicated | [open](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84983/?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000378743%253B300000000378281) |
 | A | 95.0 | Syncareer | Supermicro | Software Engineer | San Jose, California, United States | 2026-12-29 | Sponsor | - | unreviewed | not_dedicated | [open](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/) |
