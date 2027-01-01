@@ -2,6 +2,112 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2027-01-01T15:11:23.744664+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "",
+      "reasoning_effort": "",
+      "jobs_scored": 0,
+      "cache_reused": 165,
+      "peer_reused": 0,
+      "same_content_reused": 1,
+      "non_material_change_reused": 0,
+      "new_or_changed": 0,
+      "new_or_changed_reasons": {},
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2053,
+      "requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_seconds": 0.0,
+      "latency_measured": true,
+      "effective_rpm": null,
+      "effective_tpm": null,
+      "json_reliability": null,
+      "json_reliability_measured": true,
+      "batches_total": 0,
+      "primary_batches_total": 0,
+      "batches_attempted": 0,
+      "batches_succeeded": 0,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 0,
+      "funnel": {
+        "after_dedup": 8751,
+        "after_company": 8234,
+        "after_hard_filter": 7608,
+        "after_prefilter": 2605,
+        "official_duplicates_suppressed": 387,
+        "retry_only_carried": 0,
+        "dropped": 5962
+      },
+      "output": {
+        "tier_a": 28,
+        "tier_b": 152,
+        "ab_before_cap": 180,
+        "shown": 180,
+        "new_jobs": 0,
+        "new_jobs_added": 0,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 0,
+            "added": 0
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3806,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 32,
+          "identity_needed": 26,
+          "http_requests": 26,
+          "identities_resolved": 11,
+          "jds_resolved": 5,
+          "direct_http_resolved": 5,
+          "remaining_no_jd": 3806,
+          "failure_reasons": {
+            "linkedin_rate_limited": 6
+          }
+        },
+        "remaining_no_jd": 3773,
+        "failure_reasons": {
+          "no_enrichment_path": 3098,
+          "linkedin_rate_limited": 225,
+          "linkedin_http_429": 11,
+          "official_detail_deferred": 56,
+          "linkedin_http_network_error": 4,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": []
+    },
+    {
+      "pipeline": "board",
       "run_at": "2027-01-01T14:36:04.491759+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -11673,110 +11779,6 @@
           ]
         }
       ]
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-28T23:01:41.757716+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 78,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2017,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8443,
-        "after_company": 7952,
-        "after_hard_filter": 7312,
-        "after_prefilter": 2471,
-        "official_duplicates_suppressed": 376,
-        "retry_only_carried": 0,
-        "dropped": 5790
-      },
-      "output": {
-        "tier_a": 24,
-        "tier_b": 129,
-        "ab_before_cap": 153,
-        "shown": 153,
-        "new_jobs": 6,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 0,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 6,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3745,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 14,
-          "identity_needed": 5,
-          "http_requests": 5,
-          "identities_resolved": 2,
-          "remaining_no_jd": 3745,
-          "failure_reasons": {
-            "linkedin_rate_limited": 9
-          }
-        },
-        "remaining_no_jd": 3710,
-        "failure_reasons": {
-          "no_enrichment_path": 3049,
-          "linkedin_rate_limited": 211,
-          "linkedin_http_429": 11,
-          "official_detail_deferred": 56,
-          "linkedin_http_network_error": 4,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": []
     }
   ]
 }

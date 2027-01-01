@@ -1,7 +1,7 @@
-# ATS / LinkedIn board — 7-day view — 2027-01-01_1436
+# ATS / LinkedIn board — 7-day view — 2027-01-01_1511
 
-- Updated (PT): 2027-01-01 06:39 PST
-- Snapshot (UTC): 2027-01-01T14:39:03.104995+00:00
+- Updated (PT): 2027-01-01 07:15 PST
+- Snapshot (UTC): 2027-01-01T15:15:06.538752+00:00
 - Last 24 hours: 17
 - Last 3 days: 50
 
@@ -10,14 +10,14 @@ If you check every 1–2 days, open **`output/board/inbox.md`** (last 3 days) in
 ## Run stats
 
 - Source raw: ATS 2959 / Linkedin 5039 / Indeed 432 / Glassdoor 381 (Big Company Official runs separately)
-- Funnel: after dedup 8752 -> after company filter 8233 -> after hard filter 7607 -> after role+seniority prefilter 2605 | dropped 5961
+- Funnel: after dedup 8751 -> after company filter 8234 -> after hard filter 7608 -> after role+seniority prefilter 2605 | dropped 5962
 - LLM usage: jobs scored 0 / API requests 0 / cache reused 165 (cross-pipeline 0) / rule fallback+overflow 2053 (thin local cards 1322, recency-gated 0, overflow 0, new/changed 0)
 - LLM cache causes: new 0 / material JD 0 / matching context 0 / prior rule now eligible 0 / non-material reused 0 / same-content reused 1 / rescored <24h 0
 - LLM cost: model gpt-6-luna / API requests 0 / jobs scored 0 / tokens input 0 (cached 0) / output 0 (reasoning 0) / estimated cost $0.0000
 - New jobs discovered this run: 0
 - Output sizing: Tier A 28 / Tier B 152 / A+B actionable 180 / Shown in latest.md 180 (no hard cap)
 - Recency (kept): <3h 0 / 3-24h 0 / 1-3d 86 / newly-disc 90 / 3-7d 28 / >7d 2014
-- LinkedIn vs Indeed exact coverage: overlap 2 / LinkedIn unique 4251 of 4253 / Indeed unique 408 of 408
+- LinkedIn vs Indeed exact coverage: overlap 2 / LinkedIn unique 4250 of 4252 / Indeed unique 408 of 408
 - Linkedin top exact-unique queries: software engineer=1580, ai engineer=1132, full-stack engineer=514
 - Indeed top exact-unique queries: software engineer=205, platform engineer=83, infrastructure engineer=77, new grad software engineer=72, software engineer ii=70
 

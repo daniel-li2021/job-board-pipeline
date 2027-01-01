@@ -1,7 +1,7 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2027-01-01 06:36 PST
-- Snapshot (UTC): 2027-01-01T14:36:04.491759+00:00
+- Updated (PT): 2027-01-01 07:11 PST
+- Snapshot (UTC): 2027-01-01T15:11:23.744664+00:00
 - Jobs: 50 (Tier A/B only)
 - Last 24 hours: 17
 - Last 3 days: 50
