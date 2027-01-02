@@ -1,10 +1,10 @@
 # ATS / LinkedIn inbox (last 3 days)
 
-- Updated (PT): 2027-01-01 15:12 PST
-- Snapshot (UTC): 2027-01-01T23:12:48.834709+00:00
-- Jobs: 50 (Tier A/B only)
-- Last 24 hours: 11
-- Last 3 days: 50
+- Updated (PT): 2027-01-01 17:21 PST
+- Snapshot (UTC): 2027-01-02T01:21:33.129796+00:00
+- Jobs: 43 (Tier A/B only)
+- Last 24 hours: 6
+- Last 3 days: 43
 
 If you check every 1–2 days, **only open this file**. This-run snapshots are in `runs/`.
 The 7-day dump is `latest.md`.
@@ -12,35 +12,28 @@ The 7-day dump is `latest.md`.
 | Tier | Score | Source | Company | Title | Location | Posted | Recency | Referral | Review | Coverage | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | 97 | indeed | MXI | AI Engineer | Austin, TX, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=13dba59075155ce3) |
-| A | 96 | indeed |  | Junior Software Developer | Spring, TX, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=cad07ea3cd0f6a5a) |
-| A | 95 | indeed | Hawaii Medical Service Association | Associate AI Engineer | Honolulu, HI, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b101ffd571109126) |
+| A | 95 | indeed | Hawaii Medical Service Association | Associate AI Engineer | Honolulu, HI, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b101ffd571109126) |
 | A | 95 | linkedin | Little Caesars Pizza | Applied AI Engineer I | Detroit, MI | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-engineer-i-at-little-caesars-pizza-4500093130) |
 | A | 92 | linkedin | Navy Federal Credit Union | Associate AI Engineer | Vienna, VA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34618/?mode=job-location) |
 | A | 92 | linkedin | Navy Federal Credit Union | Associate AI Engineer | Vienna, VA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-ai-engineer-at-navy-federal-credit-union-4499441301) |
-| A | 93 | indeed | NuAxis Innovations | Junior Full Stack & AI Developer | Washington, DC, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=3931cc87f755270f) |
-| A | 92 | indeed | SPS Commerce | Software Engineer | Remote, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=e218290930490289) |
-| A | 91 | indeed | FAM Brands | Full Stack Software Engineer, Product Platform | Los Angeles, CA, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f045633a31a97c67) |
-| A | 90 | indeed | Medical Mutual of Ohio | Software Developer I (Summer 2027 IT Boot Camper) | Cleveland, OH, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=feb9ecdaff4b9b71) |
+| A | 91 | indeed | FAM Brands | Full Stack Software Engineer, Product Platform | Los Angeles, CA, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f045633a31a97c67) |
+| A | 90 | indeed | Medical Mutual of Ohio | Software Developer I (Summer 2027 IT Boot Camper) | Cleveland, OH, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=feb9ecdaff4b9b71) |
 | A | 88 | indeed | Kessler Foundation | Full Stack Developer | East Hanover, NJ, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=683e856ebfe31c77) |
 | A | 89 | indeed | Agiliti | Associate Software Engineer | Eden Prairie, MN, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=b521d995f20d6cd9) |
 | A | 89 | indeed | Food Source International | AI Engineer | Exton, PA, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=7643ec5183bf6fc7) |
-| A | 88 | indeed | Bridge Tower Properties | Junior Automations Specialist | Dallas, TX, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=90e7b9ee55170550) |
+| A | 88 | indeed | Bridge Tower Properties | Junior Automations Specialist | Dallas, TX, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=90e7b9ee55170550) |
+| A | 86 | indeed | Quest Defense Systems & Solutions, Inc. | Software Engineer | Blue Ash, OH, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=80c9e1371ed2d3e6) |
 | A | 88 | linkedin | PracticeSuite, Inc. | Junior AI Engineer | Tampa, FL | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/junior-ai-engineer-at-practicesuite-inc-4507387367) |
-| B | 87 | indeed | The Canton Group, LLC | Software Developer | Baltimore, MD, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=4074ead26e0b5037) |
-| B | 86 | indeed | Quest Defense Systems & Solutions, Inc. | Software Engineer | Blue Ash, OH, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=80c9e1371ed2d3e6) |
+| B | 86 | indeed | Cherokee Federal | Software Engineer | Tulsa, OK, US | 2027-01-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=fc2e9259e3756e55) |
 | B | 88 | linkedin | Emonics LLC | Associate Full Stack Developer | Phoenix, AZ | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/associate-full-stack-developer-at-emonics-llc-4506566006) |
-| B | 83 | indeed | Visa | Data Engineer | Foster City, CA, US | 2026-12-30 | 1to3d | Visa | unreviewed | official_identity_unmatched | [open](https://www.indeed.com/viewjob?jk=2939c490f7e61010) |
-| B | 80 | linkedin | Rippling | Software Engineer II, Backend - HR Product | Seattle, WA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-backend-hr-product-at-rippling-4499446914) |
 | B | 80 | linkedin | CHAMP | Software Engineer II | Cleveland, OH | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-ii-at-champ-4507085693) |
 | B | 82 | linkedin | Citi | Agentic AI Engineer (AVP) | Irving, TX | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://jobs.citi.com/job/irving/agentic-ai-engineer-avp/287/105224708128) |
 | B | 82 | linkedin | Citi | Agentic AI Engineer (AVP) | Irving, TX | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/agentic-ai-engineer-avp-at-citi-4506515662) |
 | B | 80 | indeed | CU*Answers | Junior Programmer | Grand Rapids, MI, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=ffb9249af31959e5) |
-| B | 83 | indeed | The Jackson Laboratory | Associate Scientific Software Engineer | Farmington, CT, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=267bc61ae20b0a1d) |
 | B | 75 | linkedin | Capital One | Machine Learning Engineer 4 - Machine Learning Experiences (MLX) | Richmond, VA | 2026-12-30 | 1to3d | Capital One | unreviewed | official_identity_unmatched | [open](https://www.linkedin.com/jobs/view/machine-learning-engineer-4-machine-learning-experiences-mlx-at-capital-one-4500412589) |
 | B | 75 | linkedin | Humana | Software Engineer | Louisville, KY | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-humana-4490156491) |
 | B | 75 | linkedin | John Deere | Software Engineer | Johnston, IA | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-john-deere-4499074234) |
 | B | 75 | linkedin | McKesson | Software Engineer | Columbus, OH | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-mckesson-4500261745) |
-| B | 75 | linkedin | Fidelity Investments | Software Engineer, Python | Covington, KY | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-python-at-fidelity-investments-4499285106) |
 | B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Los Angeles, CA | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506753272) |
 | B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Chicago, IL | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506755194) |
 | B | 75 | linkedin | Evlo AI | LLM / GenAI Engineer | Boston, MA | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506253112) |
@@ -53,11 +46,11 @@ The 7-day dump is `latest.md`.
 | B | 75 | linkedin | Cogniify | Applied AI /ML Engineer | San Francisco Bay Area | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/applied-ai-ml-engineer-at-cogniify-4505350643) |
 | B | 75 | linkedin | Serval | Software Engineer, Agent Systems | New York, NY | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-agent-systems-at-serval-4499065680) |
 | B | 75 | linkedin | Serval | Software Engineer, Backend | New York, NY | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-backend-at-serval-4499083060) |
-| B | 75 | linkedin | Venmo | Software Engineer | New York, NY | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-venmo-4499448891) |
-| B | 75 | linkedin | Venmo | Software Engineer | Austin, TX | 2026-12-29 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-venmo-4499465149) |
 | B | 75 | linkedin | Harnham | Software Engineer | San Francisco Bay Area | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.linkedin.com/jobs/view/software-engineer-at-harnham-4507397386) |
-| B | 78 | indeed | Temp Experts | AI Software Engineer 100% Remote | FL, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f03ea310b0c40206) |
-| B | 78 | indeed | FAM Brands | Full Stack Developer, Business Applications | Los Angeles, CA, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2e1c9cacc41349fe) |
+| B | 78 | indeed |  | Software Developer | Remote, US | 2027-01-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=1449fc3a54372062) |
+| B | 78 | indeed |  | UI Developer | Hayward, CA, US | 2027-01-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=3852c5d62f0f0530) |
+| B | 78 | indeed | Temp Experts | AI Software Engineer 100% Remote | FL, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=f03ea310b0c40206) |
+| B | 77 | indeed |  | Web UI Developer | Hayward, CA, US | 2027-01-01 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=37616a5170aea3f0) |
+| B | 78 | indeed | FAM Brands | Full Stack Developer, Business Applications | Los Angeles, CA, US | 2026-12-31 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=2e1c9cacc41349fe) |
 | B | 75 | indeed | Fortinet | Early Careers: Applied AI Engineer | Sunnyvale, CA, US | 2026-12-31 | newly_discovered | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=783c6029fe85372d) |
-| B | 76 | indeed | Imprivata | Cloud Platform DevOps Co-op (January-June) | Waltham, MA, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=48b3b7a202350555) |
 | B | 74 | indeed | AAA Auto Club Enterprises | Associate Java/Guidewire Developer | Coppell, TX, US | 2026-12-30 | 1to3d | - | unreviewed | not_dedicated | [open](https://www.indeed.com/viewjob?jk=d732d3b903542d14) |

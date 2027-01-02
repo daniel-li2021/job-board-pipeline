@@ -2,6 +2,394 @@
   "runs": [
     {
       "pipeline": "board",
+      "run_at": "2027-01-02T01:21:33.129796+00:00",
+      "mode": "pipeline",
+      "health": "success",
+      "model": "gpt-6-luna",
+      "scoring_version": "v7-compact-early-career",
+      "reasoning_effort": "medium",
+      "jobs_scored": 13,
+      "cache_reused": 92,
+      "peer_reused": 0,
+      "same_content_reused": 4,
+      "non_material_change_reused": 0,
+      "new_or_changed": 13,
+      "new_or_changed_reasons": {
+        "genuinely_new_job": 13
+      },
+      "rescored_within_24h": 0,
+      "fallback_count": 0,
+      "rule_count": 2047,
+      "requests": 2,
+      "input_tokens": 13542,
+      "cached_input_tokens": 0,
+      "output_tokens": 4181,
+      "reasoning_tokens": 3291,
+      "estimated_usd": 0.003445,
+      "latency_seconds": 33.981,
+      "latency_measured": true,
+      "effective_rpm": 3.53,
+      "effective_tpm": 31293.37,
+      "json_reliability": 1.0,
+      "json_reliability_measured": true,
+      "batches_total": 2,
+      "primary_batches_total": 2,
+      "batches_attempted": 2,
+      "batches_succeeded": 2,
+      "batches_failed": 0,
+      "batches_skipped": 0,
+      "retry_splits": 0,
+      "retry_batches": 0,
+      "retry_batches_succeeded": 0,
+      "retry_batches_failed": 0,
+      "batch_outcomes_measured": true,
+      "json_results": 13,
+      "funnel": {
+        "after_dedup": 8576,
+        "after_company": 8071,
+        "after_hard_filter": 7446,
+        "after_prefilter": 2538,
+        "official_duplicates_suppressed": 386,
+        "retry_only_carried": 0,
+        "dropped": 5852
+      },
+      "output": {
+        "tier_a": 28,
+        "tier_b": 145,
+        "ab_before_cap": 173,
+        "shown": 173,
+        "new_jobs": 102,
+        "new_jobs_added": 4,
+        "new_jobs_by_source": {
+          "ats": {
+            "found": 0,
+            "added": 0
+          },
+          "linkedin": {
+            "found": 0,
+            "added": 0
+          },
+          "indeed": {
+            "found": 102,
+            "added": 4
+          },
+          "glassdoor": {
+            "found": 0,
+            "added": 0
+          }
+        }
+      },
+      "enrichment": {
+        "needed": 3806,
+        "official_exact_resolved": 0,
+        "exact_peer_resolved": 0,
+        "direct": {
+          "needed": 4,
+          "identity_needed": 4,
+          "http_requests": 4,
+          "identities_resolved": 2,
+          "remaining_no_jd": 3806,
+          "failure_reasons": {}
+        },
+        "remaining_no_jd": 3773,
+        "failure_reasons": {
+          "no_enrichment_path": 3115,
+          "linkedin_rate_limited": 207,
+          "linkedin_http_429": 12,
+          "official_detail_deferred": 56,
+          "linkedin_http_network_error": 4,
+          "glassdoor_detail_http_403_static_card_only": 379
+        }
+      },
+      "comparison": {},
+      "batches": [
+        {
+          "batch": 1,
+          "route": "resume_swe",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-673ed0714cb8e7fe",
+              "company": "DIVERSIFIED TECHNOLOGY",
+              "title": "Software Developer - C++"
+            },
+            {
+              "key": "id::indeed::in-af42b8265d784d06",
+              "company": "Elite Permanent makeup",
+              "title": "Junior ServiceNow Developer"
+            },
+            {
+              "key": "id::indeed::in-fc2e9259e3756e55",
+              "company": "Cherokee Federal",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-b81db9ad1b1ba6e1",
+              "company": "WeFi Technology Group",
+              "title": "Software Engineer"
+            },
+            {
+              "key": "id::indeed::in-3aed0164087668a3",
+              "company": "",
+              "title": "Shopify Website Developer & E-Commerce Merchandising"
+            },
+            {
+              "key": "id::indeed::in-3852c5d62f0f0530",
+              "company": "",
+              "title": "UI Developer"
+            },
+            {
+              "key": "id::indeed::in-37616a5170aea3f0",
+              "company": "",
+              "title": "Web UI Developer"
+            },
+            {
+              "key": "id::indeed::in-0f6583136f5f4952",
+              "company": "Colorado State University",
+              "title": "27-104: Fire Weather Testbed Cloud Developer"
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 17.692,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 8,
+            "input_tokens": 7230,
+            "cached_input_tokens": 0,
+            "output_tokens": 2136,
+            "reasoning_tokens": 1600,
+            "estimated_usd": 0.001791
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-673ed0714cb8e7fe",
+              "match_score": 72.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "REST and microservices",
+                "AWS and Linux experience"
+              ],
+              "main_gaps": [
+                "C++ development experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-af42b8265d784d06",
+              "match_score": 66.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "JavaScript and REST APIs",
+                "Agile software development"
+              ],
+              "main_gaps": [
+                "ServiceNow platform experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-fc2e9259e3756e55",
+              "match_score": 86.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production REST APIs",
+                "AWS and React delivery"
+              ],
+              "main_gaps": []
+            },
+            {
+              "key": "id::indeed::in-b81db9ad1b1ba6e1",
+              "match_score": 73.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "JavaScript and web apps",
+                "SQL, cloud, and CI/CD"
+              ],
+              "main_gaps": [
+                "EDI integration experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-3aed0164087668a3",
+              "match_score": 42.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and web development"
+              ],
+              "main_gaps": [
+                "Shopify development experience",
+                "E-commerce merchandising"
+              ]
+            },
+            {
+              "key": "id::indeed::in-3852c5d62f0f0530",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript development",
+                "REST API integration"
+              ],
+              "main_gaps": [
+                "Responsive UI design experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-37616a5170aea3f0",
+              "match_score": 77.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript development",
+                "Frontend and API integration"
+              ],
+              "main_gaps": [
+                "Responsive UI design experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-0f6583136f5f4952",
+              "match_score": 69.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "citizen_or_clearance",
+              "top_match_reasons": [
+                "AWS cloud deployment",
+                "React and full-stack development"
+              ],
+              "main_gaps": [
+                "Cloud architecture leadership"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": 2,
+          "route": "both",
+          "attempt": "initial",
+          "jobs": [
+            {
+              "key": "id::indeed::in-6c16f45fc0ec014b",
+              "company": "Burns & McDonnell",
+              "title": "AI Engineer - 1898 & Co."
+            },
+            {
+              "key": "id::indeed::in-2011377188351543",
+              "company": "CLERA",
+              "title": "Founding Product Engineer"
+            },
+            {
+              "key": "id::indeed::in-1449fc3a54372062",
+              "company": "",
+              "title": "Software Developer"
+            },
+            {
+              "key": "id::indeed::in-0d5b6cf7238ddc0f",
+              "company": "CLERA",
+              "title": "Founding Data Engineer"
+            },
+            {
+              "key": "id::indeed::in-dcb206171f190e76",
+              "company": "Burns & McDonnell",
+              "title": "Data Scientist / Data Science Consultant – 1898 & Co."
+            }
+          ],
+          "model": "gpt-6-luna",
+          "scoring_version": "v7-compact-early-career",
+          "reasoning_effort": "medium",
+          "status": "success",
+          "latency_seconds": 16.289,
+          "usage": {
+            "model": "gpt-6-luna",
+            "api_requests": 1,
+            "jobs_scored": 5,
+            "input_tokens": 6312,
+            "cached_input_tokens": 0,
+            "output_tokens": 2045,
+            "reasoning_tokens": 1691,
+            "estimated_usd": 0.001654
+          },
+          "decisions": [
+            {
+              "key": "id::indeed::in-6c16f45fc0ec014b",
+              "match_score": 79.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production RAG and agents",
+                "Python APIs and deployment"
+              ],
+              "main_gaps": [
+                "2 years industry experience"
+              ]
+            },
+            {
+              "key": "id::indeed::in-2011377188351543",
+              "match_score": 58.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Full-stack product delivery",
+                "Production LLM systems"
+              ],
+              "main_gaps": [
+                "4 years professional experience",
+                "First-product ownership"
+              ]
+            },
+            {
+              "key": "id::indeed::in-1449fc3a54372062",
+              "match_score": 78.0,
+              "seniority_fit": "good",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "React and TypeScript",
+                "Production API-backed features"
+              ],
+              "main_gaps": [
+                "Accessibility testing"
+              ]
+            },
+            {
+              "key": "id::indeed::in-0d5b6cf7238ddc0f",
+              "match_score": 75.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Production data ingestion",
+                "Data quality evaluation"
+              ],
+              "main_gaps": [
+                "2–4 years engineering experience",
+                "Connector framework design"
+              ]
+            },
+            {
+              "key": "id::indeed::in-dcb206171f190e76",
+              "match_score": 61.0,
+              "seniority_fit": "stretch",
+              "hard_constraint_status": "ok",
+              "top_match_reasons": [
+                "Spark data workflows",
+                "Applied ML evaluation"
+              ],
+              "main_gaps": [
+                "Commercial analytics and BI tools",
+                "Statistical modeling depth"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pipeline": "board",
       "run_at": "2027-01-01T23:12:48.834709+00:00",
       "mode": "pipeline",
       "health": "success",
@@ -8964,113 +9352,6 @@
           "linkedin_rate_limited": 205,
           "linkedin_http_429": 11,
           "no_direct_or_official_url": 3,
-          "official_detail_deferred": 56,
-          "linkedin_http_network_error": 4,
-          "glassdoor_detail_http_403_static_card_only": 379
-        }
-      },
-      "comparison": {},
-      "batches": []
-    },
-    {
-      "pipeline": "board",
-      "run_at": "2026-12-29T20:03:14.247615+00:00",
-      "mode": "pipeline",
-      "health": "success",
-      "model": "gpt-6-luna",
-      "scoring_version": "",
-      "reasoning_effort": "",
-      "jobs_scored": 0,
-      "cache_reused": 173,
-      "peer_reused": 0,
-      "same_content_reused": 0,
-      "non_material_change_reused": 0,
-      "new_or_changed": 0,
-      "new_or_changed_reasons": {},
-      "rescored_within_24h": 0,
-      "fallback_count": 0,
-      "rule_count": 2022,
-      "requests": 0,
-      "input_tokens": 0,
-      "cached_input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "estimated_usd": 0.0,
-      "latency_seconds": 0.0,
-      "latency_measured": true,
-      "effective_rpm": null,
-      "effective_tpm": null,
-      "json_reliability": null,
-      "json_reliability_measured": true,
-      "batches_total": 0,
-      "primary_batches_total": 0,
-      "batches_attempted": 0,
-      "batches_succeeded": 0,
-      "batches_failed": 0,
-      "batches_skipped": 0,
-      "retry_splits": 0,
-      "retry_batches": 0,
-      "retry_batches_succeeded": 0,
-      "retry_batches_failed": 0,
-      "batch_outcomes_measured": true,
-      "json_results": 0,
-      "funnel": {
-        "after_dedup": 8719,
-        "after_company": 8211,
-        "after_hard_filter": 7574,
-        "after_prefilter": 2578,
-        "official_duplicates_suppressed": 383,
-        "retry_only_carried": 0,
-        "dropped": 5959
-      },
-      "output": {
-        "tier_a": 29,
-        "tier_b": 133,
-        "ab_before_cap": 162,
-        "shown": 162,
-        "new_jobs": 2,
-        "new_jobs_added": 0,
-        "new_jobs_by_source": {
-          "ats": {
-            "found": 2,
-            "added": 0
-          },
-          "linkedin": {
-            "found": 0,
-            "added": 0
-          },
-          "indeed": {
-            "found": 0,
-            "added": 0
-          },
-          "glassdoor": {
-            "found": 0,
-            "added": 0
-          }
-        }
-      },
-      "enrichment": {
-        "needed": 3754,
-        "official_exact_resolved": 0,
-        "exact_peer_resolved": 0,
-        "direct": {
-          "needed": 41,
-          "identity_needed": 32,
-          "http_requests": 29,
-          "identities_resolved": 16,
-          "jds_resolved": 3,
-          "direct_http_resolved": 3,
-          "remaining_no_jd": 3754,
-          "failure_reasons": {
-            "no_direct_or_official_url": 9
-          }
-        },
-        "remaining_no_jd": 3719,
-        "failure_reasons": {
-          "no_enrichment_path": 3055,
-          "linkedin_rate_limited": 205,
-          "linkedin_http_429": 11,
-          "no_direct_or_official_url": 9,
           "official_detail_deferred": 56,
           "linkedin_http_network_error": 4,
           "glassdoor_detail_http_403_static_card_only": 379
