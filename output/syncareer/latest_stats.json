@@ -1,29 +1,30 @@
 {
-  "run_at": "2027-01-01T15:52:10.513259+00:00",
-  "elapsed_seconds": 57.74,
-  "remote_elapsed_seconds": 34.883,
+  "run_at": "2027-01-02T00:52:31.352095+00:00",
+  "elapsed_seconds": 60.843,
+  "remote_elapsed_seconds": 29.038,
   "funnel": {
-    "scoring_candidates": 52
+    "scoring_candidates": 51
   },
   "llm": {
-    "reused": 49,
-    "llm": 4,
-    "new_or_changed": 5,
+    "reused": 39,
+    "llm": 11,
+    "new_or_changed": 12,
     "rule": 1,
-    "sent": 5,
+    "sent": 11,
     "api_requests": 2,
-    "recency_skipped": 0,
+    "recency_skipped": 1,
     "overflow": 0,
-    "peer_reused": 2,
+    "peer_reused": 0,
     "thin_source_rule": 0,
-    "retryable_fallbacks": 1,
+    "retryable_fallbacks": 0,
     "historical_seen_skipped": 0,
     "historical_llm_retained": 0,
     "non_material_change_reused": 0,
     "same_content_reused": 0,
-    "rescored_within_24h": 0,
+    "rescored_within_24h": 1,
     "new_or_changed_reasons": {
-      "genuinely_new_job": 5
+      "genuinely_new_job": 11,
+      "prior_rule_result_now_eligible_for_llm": 1
     },
     "batch_size": 10,
     "primary_batches_total": 2,
@@ -36,8 +37,8 @@
     "retry_batches": 0,
     "retry_batches_succeeded": 0,
     "retry_batches_failed": 0,
-    "latency_seconds": 15.866,
-    "json_results": 5,
+    "latency_seconds": 29.3,
+    "json_results": 11,
     "batches": [
       {
         "batch": 1,
@@ -45,9 +46,29 @@
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://careers.cisco.com/global/en/job/2035076/Software-Engineer-Hybrid",
-            "company": "Cisco",
-            "title": "Software Engineer Hybrid"
+            "key": "url::https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280",
+            "company": "Q2 Software",
+            "title": "Software Engineer"
+          },
+          {
+            "key": "url::https://careers.northwesternmutual.com/corporate-careers/jr-46562/data-engineer-ii",
+            "company": "Northwestern Mutual",
+            "title": "Data Engineer II"
+          },
+          {
+            "key": "url::https://careers.northwesternmutual.com/corporate-careers/jr-46561/data-engineer-i",
+            "company": "Northwestern Mutual",
+            "title": "Data Engineer I"
+          },
+          {
+            "key": "url::https://careers.aflac.com/job/Software-Engineer-II-%28JavaReact%29-GA-31999/1460255800",
+            "company": "Aflac",
+            "title": "Software Engineer II (Java/React)"
+          },
+          {
+            "key": "url::https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Scottsdale-Arizona-United-States-of-America/DevOps-Engineer--Cloud-Operations-and-Infrastructure_R015788-1",
+            "company": "AVEVA",
+            "title": "DevOps Engineer, Cloud Operations and Infrastructure"
           },
           {
             "key": "url::https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Power-Platform-Engineer_R2610214-1?jobFamily=9326f997682501011c4157c929120000&jobFamily=75633dceeee801a3e86442060601631a&jobFamily=75633dceeee8012004fd44060601731a&jobFamily=75633dceeee8018a0aaf670606010f1b&jobFamily=75633dceeee801a7e41f4c060601a11a&jobFamily=75633dceeee80139dc966a0606011f1b&jobFamily=75633dceeee801d65e213e060601471a&jobFamily=75633dceeee80187c176410606015d1a&jobFamily=75633dceeee801e44ea93e0606014b1a&jobFamily=75633dceeee8012734fb63060601fd1a&jobFamily=75633dceeee801d8d63f63060601f91a&jobFamily=75633dceeee801a5921a62060601f51a&jobFamily=75633dceeee801a286c561060601f31a&jobFamily=75633dceeee801e77b6d61060601f11a&jobFamily=75633dceeee8014d94653e060601491a&jobFamily=75633dceeee801dbdfac460606017f1a&jobFamily=75633dceeee8014bdee827ae0701621b&jobFamily=75633dceeee801a7d62e440606016d1a&jobFamily=75633dceeee801c444c345060601791a&jobFamily=75633dceeee801fe3106460606017b1a&jobFamily=75633dceeee801e09c4f3c060601431a&jobFamily=75633dceeee80184b8763f060601511a&jobFamily=75633dceeee8015936bd690606011b1b&jobFamily=75633dceeee8015adba256060601b71a&jobFamily=75633dceeee80140daee59060601c91a&jobFamily=75633dceeee801085f8065060601051b&jobFamily=75633dceeee801c6fa7057060601bb1a&jobFamily=75633dceeee80116110a58060601bd1a&jobFamily=75633dceeee8018659a555060601b11a&jobFamily=75633dceeee801b95f9e63060601fb1a&jobFamily=75633dceeee80143f04c48060601891a&jobFamily=75633dceeee80182519662060601f71a&jobFamily=75633dceeee80133c3ef5d060601df1a&jobFamily=75633dceeee801c119584a060601951a&jobFamily=75633dceeee801314da754060601ab1a&jobFamily=75633dceeee80146315454060601a91a&jobFamily=75633dceeee80145dab153060601a71a&Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=bc33aa3152ec42d4995f4791a106ed09",
@@ -55,149 +76,238 @@
             "title": "Power Platform Engineer"
           },
           {
-            "key": "url::https://careers.regions.com/us/en/job/R107720/Data-Engineer",
-            "company": "Regions Financial",
-            "title": "Data Engineer"
-          },
-          {
-            "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157623BR",
-            "company": "Infosys",
-            "title": "AWS Python Data Engineer"
+            "key": "url::https://upboundcareers.com/marketing-specialist-crm-platform-acquisition/job/D2B7AD46935D035577CF1E5449C15525",
+            "company": "Upbound Group",
+            "title": "Marketing Specialist-CRM Platform (Acquisition)"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 11.335,
+        "latency_seconds": 18.325,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 4,
-          "input_tokens": 7004,
+          "jobs_scored": 7,
+          "input_tokens": 9755,
           "cached_input_tokens": 0,
-          "output_tokens": 1841,
-          "reasoning_tokens": 743,
-          "estimated_usd": 0.001621
+          "output_tokens": 2309,
+          "reasoning_tokens": 805,
+          "estimated_usd": 0.00213
         },
         "decisions": [
           {
-            "key": "url::https://careers.cisco.com/global/en/job/2035076/Software-Engineer-Hybrid",
-            "match_score": 47.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Production software ownership",
-              "Clean code and testing"
-            ],
-            "main_gaps": [
-              "4 years related experience",
-              "Technical leadership and mentorship"
-            ]
-          },
-          {
-            "key": "url::https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Power-Platform-Engineer_R2610214-1?jobFamily=9326f997682501011c4157c929120000&jobFamily=75633dceeee801a3e86442060601631a&jobFamily=75633dceeee8012004fd44060601731a&jobFamily=75633dceeee8018a0aaf670606010f1b&jobFamily=75633dceeee801a7e41f4c060601a11a&jobFamily=75633dceeee80139dc966a0606011f1b&jobFamily=75633dceeee801d65e213e060601471a&jobFamily=75633dceeee80187c176410606015d1a&jobFamily=75633dceeee801e44ea93e0606014b1a&jobFamily=75633dceeee8012734fb63060601fd1a&jobFamily=75633dceeee801d8d63f63060601f91a&jobFamily=75633dceeee801a5921a62060601f51a&jobFamily=75633dceeee801a286c561060601f31a&jobFamily=75633dceeee801e77b6d61060601f11a&jobFamily=75633dceeee8014d94653e060601491a&jobFamily=75633dceeee801dbdfac460606017f1a&jobFamily=75633dceeee8014bdee827ae0701621b&jobFamily=75633dceeee801a7d62e440606016d1a&jobFamily=75633dceeee801c444c345060601791a&jobFamily=75633dceeee801fe3106460606017b1a&jobFamily=75633dceeee801e09c4f3c060601431a&jobFamily=75633dceeee80184b8763f060601511a&jobFamily=75633dceeee8015936bd690606011b1b&jobFamily=75633dceeee8015adba256060601b71a&jobFamily=75633dceeee80140daee59060601c91a&jobFamily=75633dceeee801085f8065060601051b&jobFamily=75633dceeee801c6fa7057060601bb1a&jobFamily=75633dceeee80116110a58060601bd1a&jobFamily=75633dceeee8018659a555060601b11a&jobFamily=75633dceeee801b95f9e63060601fb1a&jobFamily=75633dceeee80143f04c48060601891a&jobFamily=75633dceeee80182519662060601f71a&jobFamily=75633dceeee80133c3ef5d06060601df1a&jobFamily=75633dceeee801c119584a060601951a&jobFamily=75633dceeee801314da754060601ab1a&jobFamily=75633dceeee80146315454060601a91a&jobFamily=75633dceeee80145dab153060601a71a&Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=bc33aa3152ec42d4995f4791a106ed09",
-            "match_score": 43.0,
-            "seniority_fit": "stretch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Automation and scripting experience",
-              "Microsoft 365-adjacent software support"
-            ],
-            "main_gaps": [
-              "Power Platform experience",
-              "PowerShell and Microsoft 365"
-            ]
-          },
-          {
-            "key": "url::https://careers.regions.com/us/en/job/R107720/Data-Engineer",
-            "match_score": 55.0,
-            "seniority_fit": "mismatch",
-            "hard_constraint_status": "ok",
-            "top_match_reasons": [
-              "Spark data workflows",
-              "Python pipeline development"
-            ],
-            "main_gaps": [
-              "Three years data engineering",
-              "Enterprise big data technologies"
-            ]
-          },
-          {
-            "key": "url::https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157623BR",
-            "match_score": 84.0,
+            "key": "url::https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280",
+            "match_score": 89.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
             "top_match_reasons": [
-              "Python and FastAPI services",
-              "AWS deployment and CI/CD"
+              "Full-stack web development",
+              "Python and REST APIs"
             ],
             "main_gaps": [
-              "PySpark experience",
-              "AWS data services"
+              "WCAG accessibility"
+            ]
+          },
+          {
+            "key": "url::https://careers.northwesternmutual.com/corporate-careers/jr-46562/data-engineer-ii",
+            "match_score": 76.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python, Spark, and SQL",
+              "Data pipeline experience"
+            ],
+            "main_gaps": [
+              "Scala"
+            ]
+          },
+          {
+            "key": "url::https://careers.northwesternmutual.com/corporate-careers/jr-46561/data-engineer-i",
+            "match_score": 87.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python, Spark, and SQL",
+              "CI/CD and data workflows"
+            ],
+            "main_gaps": [
+              "Scala"
+            ]
+          },
+          {
+            "key": "url::https://careers.aflac.com/job/Software-Engineer-II-%28JavaReact%29-GA-31999/1460255800",
+            "match_score": 69.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "React and REST API experience",
+              "SQL and testing"
+            ],
+            "main_gaps": [
+              "Spring Boot",
+              "JUnit"
+            ]
+          },
+          {
+            "key": "url::https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Scottsdale-Arizona-United-States-of-America/DevOps-Engineer--Cloud-Operations-and-Infrastructure_R015788-1",
+            "match_score": 67.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Docker, Kubernetes, and Terraform",
+              "CI/CD and cloud deployment"
+            ],
+            "main_gaps": [
+              "PowerShell",
+              "Azure DevOps"
+            ]
+          },
+          {
+            "key": "url::https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Power-Platform-Engineer_R2610214-1?jobFamily=9326f997682501011c4157c929120000&jobFamily=75633dceeee801a3e86442060601631a&jobFamily=75633dceeee8012004fd44060601731a&jobFamily=75633dceeee8018a0aaf670606010f1b&jobFamily=75633dceeee801a7e41f4c060601a11a&jobFamily=75633dceeee80139dc966a0606011f1b&jobFamily=75633dceeee801d65e213e060601471a&jobFamily=75633dceeee80187c176410606015d1a&jobFamily=75633dceeee801e44ea93e0606014b1a&jobFamily=75633dceeee8012734fb63060601fd1a&jobFamily=75633dceeee801d8d63f63060601f91a&jobFamily=75633dceeee801a5921a62060601f51a&jobFamily=75633dceeee801a286c561060601f31a&jobFamily=75633dceeee801e77b6d61060601f11a&jobFamily=75633dceeee8014d94653e060601491a&jobFamily=75633dceeee801dbdfac460606017f1a&jobFamily=75633dceeee8014bdee827ae0701621b&jobFamily=75633dceeee801a7d62e440606016d1a&jobFamily=75633dceeee801c444c345060601791a&jobFamily=75633dceeee801fe3106460606017b1a&jobFamily=75633dceeee801e09c4f3c060601431a&jobFamily=75633dceeee80184b8763f060601511a&jobFamily=75633dceeee8015936bd690606011b1b&jobFamily=75633dceeee8015adba256060601b71a&jobFamily=75633dceeee80140daee59060601c91a&jobFamily=75633dceeee801085f8065060601051b&jobFamily=75633dceeee801c6fa7057060601bb1a&jobFamily=75633dceeee80116110a58060601bd1a&jobFamily=75633dceeee8018659a555060601b11a&jobFamily=75633dceeee801b95f9e63060601fb1a&jobFamily=75633dceeee80143f04c48060601891a&jobFamily=75633dceeee80182519662060601f71a&jobFamily=75633dceeee80133c3ef5d060601df1a&jobFamily=75633dceeee801c119584a060601951a&jobFamily=75633dceeee801314da754060601ab1a&jobFamily=75633dceeee80146315454060601a91a&jobFamily=75633dceeee80145dab153060601a71a&Location_Country=a30a87ed25634629aa6c3958aa2b91ea&Location_Country=bc33aa3152ec42d4995f4791a106ed09",
+            "match_score": 36.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Python and automation experience"
+            ],
+            "main_gaps": [
+              "Power Platform",
+              "Microsoft 365 and PowerShell"
+            ]
+          },
+          {
+            "key": "url::https://upboundcareers.com/marketing-specialist-crm-platform-acquisition/job/D2B7AD46935D035577CF1E5449C15525",
+            "match_score": 18.0,
+            "seniority_fit": "mismatch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Some SQL experience"
+            ],
+            "main_gaps": [
+              "CRM campaign execution",
+              "Email personalization and deliverability"
             ]
           }
         ]
       },
       {
         "batch": 2,
-        "route": "resume_ai",
+        "route": "both",
         "attempt": "initial",
         "jobs": [
           {
-            "key": "url::https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb",
-            "company": "Shield AI",
-            "title": "Engineer I, Mechanical"
+            "key": "url::https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff",
+            "company": "MeridianLink",
+            "title": "Software Engineer II - Java"
+          },
+          {
+            "key": "url::https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=a30a87ed25634629aa6c3958aa2b91ea",
+            "company": "Haemonetics",
+            "title": "Internship - R&D Software Development (Hybrid, Boston)"
+          },
+          {
+            "key": "url::https://jobs.gartner.com/jobs/job/108775-software-engineer-applied-ai-python",
+            "company": "Gartner",
+            "title": "Software Engineer – Applied AI (Python)"
+          },
+          {
+            "key": "url::https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000361862%253B300000000361286",
+            "company": "Fortinet",
+            "title": "Early Careers: Applied AI Engineer"
           }
         ],
         "model": "gpt-6-luna",
         "scoring_version": "v7-compact-early-career",
         "reasoning_effort": "medium",
         "status": "success",
-        "latency_seconds": 4.531,
+        "latency_seconds": 10.975,
         "usage": {
           "model": "gpt-6-luna",
           "api_requests": 1,
-          "jobs_scored": 1,
-          "input_tokens": 2649,
+          "jobs_scored": 4,
+          "input_tokens": 6733,
           "cached_input_tokens": 0,
-          "output_tokens": 296,
-          "reasoning_tokens": 200,
-          "estimated_usd": 0.000413
+          "output_tokens": 1324,
+          "reasoning_tokens": 764,
+          "estimated_usd": 0.001335
         },
         "decisions": [
           {
-            "key": "url::https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb",
-            "match_score": 18.0,
+            "key": "url::https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff",
+            "match_score": 68.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Backend REST APIs",
+              "TypeScript and Docker"
+            ],
+            "main_gaps": [
+              "Java depth",
+              "3–5 years experience"
+            ]
+          },
+          {
+            "key": "url::https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359?Location_Country=bc33aa3152ec42d4995f4791a106ed09&Location_Country=29247e57dbaf46fb855b224e03170bc7&Location_Country=a30a87ed25634629aa6c3958aa2b91ea",
+            "match_score": 94.0,
             "seniority_fit": "good",
             "hard_constraint_status": "ok",
-            "top_match_reasons": [],
+            "top_match_reasons": [
+              "AI/ML prototypes",
+              "Production AI integration"
+            ],
+            "main_gaps": []
+          },
+          {
+            "key": "url::https://jobs.gartner.com/jobs/job/108775-software-engineer-applied-ai-python",
+            "match_score": 76.0,
+            "seniority_fit": "stretch",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "Production RAG and evaluation",
+              "FastAPI, React, AWS"
+            ],
             "main_gaps": [
-              "Mechanical engineering degree",
-              "3D CAD and hardware design"
+              "4+ years software engineering",
+              "Production LLM tenure"
+            ]
+          },
+          {
+            "key": "url::https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000361862%253B300000000361286",
+            "match_score": 75.0,
+            "seniority_fit": "good",
+            "hard_constraint_status": "ok",
+            "top_match_reasons": [
+              "RAG and agentic AI",
+              "Backend AI services"
+            ],
+            "main_gaps": [
+              "Networking fundamentals",
+              "Packet analysis"
             ]
           }
         ]
       }
     ],
     "model": "gpt-6-luna",
-    "jobs_scored": 4,
-    "input_tokens": 9653,
+    "jobs_scored": 11,
+    "input_tokens": 16488,
     "cached_input_tokens": 0,
-    "output_tokens": 2137,
-    "reasoning_tokens": 943,
-    "estimated_usd": 0.002034,
+    "output_tokens": 3633,
+    "reasoning_tokens": 1569,
+    "estimated_usd": 0.003465,
     "scoring_version": "v7-compact-early-career",
     "reasoning_effort": "medium",
-    "scored": 4
+    "scored": 11
   },
   "output": {
     "tier_a": 1,
-    "tier_b": 5,
-    "tier_c": 46,
-    "shown": 6,
-    "new_jobs": 17,
-    "new_jobs_added": 1
+    "tier_b": 7,
+    "tier_c": 43,
+    "shown": 8,
+    "new_jobs": 39,
+    "new_jobs_added": 4
   },
   "screen_method": "cache+llm",
   "failures": {
@@ -210,13 +320,13 @@
       "page_budget": 6,
       "pages_fetched": 4,
       "stop_reason": "empty_page",
-      "raw_jobs": 44,
-      "unique_jobs": 44,
-      "unique_contribution": 44,
-      "first_pass_survivors": 36,
+      "raw_jobs": 43,
+      "unique_jobs": 43,
+      "unique_contribution": 43,
+      "first_pass_survivors": 34,
       "original_postings_resolved": 10,
       "jds_resolved": 10,
-      "elapsed_seconds": 2.162
+      "elapsed_seconds": 1.494
     },
     {
       "query": "Full Stack",
@@ -224,27 +334,27 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 1,
-      "unique_jobs": 1,
-      "unique_contribution": 1,
+      "raw_jobs": 2,
+      "unique_jobs": 2,
+      "unique_contribution": 2,
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.664
+      "elapsed_seconds": 0.481
     },
     {
       "query": "AI",
       "group": "syncareer",
       "page_budget": 6,
-      "pages_fetched": 3,
+      "pages_fetched": 4,
       "stop_reason": "empty_page",
-      "raw_jobs": 30,
-      "unique_jobs": 30,
-      "unique_contribution": 27,
-      "first_pass_survivors": 8,
+      "raw_jobs": 45,
+      "unique_jobs": 45,
+      "unique_contribution": 42,
+      "first_pass_survivors": 9,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 1.202
+      "elapsed_seconds": 1.361
     },
     {
       "query": "Machine Learning",
@@ -254,11 +364,11 @@
       "stop_reason": "empty_page",
       "raw_jobs": 4,
       "unique_jobs": 4,
-      "unique_contribution": 1,
+      "unique_contribution": 2,
       "first_pass_survivors": 2,
-      "original_postings_resolved": 0,
-      "jds_resolved": 0,
-      "elapsed_seconds": 0.663
+      "original_postings_resolved": 1,
+      "jds_resolved": 1,
+      "elapsed_seconds": 0.483
     },
     {
       "query": "Infrastructure",
@@ -266,13 +376,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 10,
-      "unique_jobs": 10,
-      "unique_contribution": 7,
-      "first_pass_survivors": 5,
-      "original_postings_resolved": 1,
+      "raw_jobs": 7,
+      "unique_jobs": 7,
+      "unique_contribution": 6,
+      "first_pass_survivors": 4,
+      "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.67
+      "elapsed_seconds": 0.495
     },
     {
       "query": "Forward Deployed",
@@ -286,7 +396,7 @@
       "first_pass_survivors": 2,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.639
+      "elapsed_seconds": 0.49
     },
     {
       "query": "DevOps",
@@ -296,11 +406,11 @@
       "stop_reason": "empty_page",
       "raw_jobs": 5,
       "unique_jobs": 5,
-      "unique_contribution": 5,
+      "unique_contribution": 4,
       "first_pass_survivors": 3,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.652
+      "elapsed_seconds": 0.484
     },
     {
       "query": "Backend",
@@ -314,7 +424,7 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 1,
       "jds_resolved": 1,
-      "elapsed_seconds": 0.643
+      "elapsed_seconds": 0.465
     },
     {
       "query": "Platform",
@@ -322,13 +432,13 @@
       "page_budget": 6,
       "pages_fetched": 2,
       "stop_reason": "empty_page",
-      "raw_jobs": 10,
-      "unique_jobs": 10,
-      "unique_contribution": 10,
-      "first_pass_survivors": 8,
-      "original_postings_resolved": 2,
+      "raw_jobs": 8,
+      "unique_jobs": 8,
+      "unique_contribution": 8,
+      "first_pass_survivors": 7,
+      "original_postings_resolved": 1,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.649
+      "elapsed_seconds": 0.488
     },
     {
       "query": "New Grad",
@@ -342,7 +452,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.635
+      "elapsed_seconds": 0.461
     },
     {
       "query": "LLM",
@@ -356,7 +466,7 @@
       "first_pass_survivors": 0,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.153
+      "elapsed_seconds": 0.072
     },
     {
       "query": "Data Engineer",
@@ -368,9 +478,9 @@
       "unique_jobs": 8,
       "unique_contribution": 8,
       "first_pass_survivors": 8,
-      "original_postings_resolved": 2,
+      "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.671
+      "elapsed_seconds": 0.491
     },
     {
       "query": "Site Reliability",
@@ -384,14 +494,14 @@
       "first_pass_survivors": 1,
       "original_postings_resolved": 0,
       "jds_resolved": 0,
-      "elapsed_seconds": 0.641
+      "elapsed_seconds": 0.475
     }
   ],
   "enrichment": {
-    "needed": 10,
-    "detail_api_resolved": 76,
+    "needed": 4,
+    "detail_api_resolved": 91,
     "official_exact_resolved": 0,
     "exact_peer_resolved": 0,
-    "remaining_no_jd": 10
+    "remaining_no_jd": 4
   }
 }
